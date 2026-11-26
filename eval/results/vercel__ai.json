@@ -1,0 +1,4218 @@
+{
+  "group": "B",
+  "repo": "vercel/ai",
+  "branch": "main",
+  "sha": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+  "clone_status": "cached",
+  "doc_files": 438,
+  "code_files": 8942,
+  "files_scanned": 9380,
+  "cold_seconds": 33.2228,
+  "warm_seconds": 15.5397,
+  "cold_peak_mb": 78.67,
+  "warm_peak_mb": 78.71,
+  "summary": {
+    "errors": 84,
+    "warnings": 0,
+    "doc_files": 438,
+    "total_claims": 763,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 33.2107
+  },
+  "findings": [
+    {
+      "id": "0b01fd3b3002103c",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "AGENTS.md",
+      "line_start": 93,
+      "line_end": 93,
+      "raw_text": "pnpm tsx src/stream-text/openai/basic.ts # Run a specific example",
+      "normalized": "pnpm tsx",
+      "message": "`pnpm tsx`: no such package.json script `tsx`",
+      "evidence": [
+        {
+          "file": "tools/analyze-downloads/package.json",
+          "line": 8
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c6ba85743aa4d9ff",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "AGENTS.md",
+      "line_start": 101,
+      "line_end": 101,
+      "raw_text": "src/stream-text/openai.ts",
+      "normalized": "src/stream-text/openai.ts",
+      "message": "path `src/stream-text/openai.ts` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1628b84b2cb651b3",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "CONTRIBUTING.md",
+      "line_start": 86,
+      "line_end": 86,
+      "raw_text": "pnpm tsx src/stream-text/openai.ts",
+      "normalized": "pnpm tsx",
+      "message": "`pnpm tsx`: no such package.json script `tsx`",
+      "evidence": [
+        {
+          "file": "tools/analyze-downloads/package.json",
+          "line": 8
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "db04b8ec23f0b354",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "apps/docs/README.md",
+      "line_start": 7,
+      "line_end": 7,
+      "raw_text": "Node.js 22 or newer",
+      "normalized": "node:>=22",
+      "message": "node 22 documented, but package.json:60 specifies `^22.13.0 || ^24.0.0 || ^26.0.0`",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line": 60
+        }
+      ],
+      "suggestion": {
+        "file": "apps/docs/README.md",
+        "line_start": 7,
+        "line_end": 7,
+        "old_text": "22",
+        "new_text": "22.13.0",
+        "description": "Update node version to 22.13.0"
+      }
+    },
+    {
+      "id": "174d0f60f9f8000d",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "apps/docs/README.md",
+      "line_start": 14,
+      "line_end": 14,
+      "raw_text": "apps/docs/content/",
+      "normalized": "apps/docs/content/",
+      "message": "path `apps/docs/content/` does not exist",
+      "evidence": [
+        {
+          "file": "apps/docs",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1d89fe80798466bb",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "apps/docs/README.md",
+      "line_start": 28,
+      "line_end": 28,
+      "raw_text": "apps/docs/.search-index/",
+      "normalized": "apps/docs/.search-index/",
+      "message": "path `apps/docs/.search-index/` does not exist. did you mean `apps/docs/search-index.d.ts`?",
+      "evidence": [
+        {
+          "file": "apps/docs/search-index.d.ts",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "apps/docs/README.md",
+        "line_start": 28,
+        "line_end": 28,
+        "old_text": "apps/docs/.search-index/",
+        "new_text": "apps/docs/search-index.d.ts",
+        "description": "Replace `apps/docs/.search-index/` with `apps/docs/search-index.d.ts`"
+      }
+    },
+    {
+      "id": "bbba3e61ee09bbe0",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/00-introduction/index.mdx",
+      "line_start": 68,
+      "line_end": 68,
+      "raw_text": "/llms.txt",
+      "normalized": "/llms.txt",
+      "message": "broken link `/llms.txt`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b2c4399cd7433050",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/02-getting-started/02-nextjs-app-router.mdx",
+      "line_start": 18,
+      "line_end": 18,
+      "raw_text": "Node.js 22+",
+      "normalized": "node:>=22",
+      "message": "node 22 documented, but package.json:60 specifies `^22.13.0 || ^24.0.0 || ^26.0.0`",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line": 60
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/02-getting-started/02-nextjs-app-router.mdx",
+        "line_start": 18,
+        "line_end": 18,
+        "old_text": "22",
+        "new_text": "22.13.0",
+        "description": "Update node version to 22.13.0"
+      }
+    },
+    {
+      "id": "e54ebc0db22235ca",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/02-getting-started/02-nextjs-app-router.mdx",
+      "line_start": 75,
+      "line_end": 75,
+      "raw_text": "app/api/chat/route.ts",
+      "normalized": "app/api/chat/route.ts",
+      "message": "path `app/api/chat/route.ts` does not exist. did you mean `apps/docs/app/api/chat/route.ts`?",
+      "evidence": [
+        {
+          "file": "apps/docs/app/api/chat/route.ts",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/02-getting-started/02-nextjs-app-router.mdx",
+        "line_start": 75,
+        "line_end": 75,
+        "old_text": "app/api/chat/route.ts",
+        "new_text": "apps/docs/app/api/chat/route.ts",
+        "description": "Replace `app/api/chat/route.ts` with `apps/docs/app/api/chat/route.ts`"
+      }
+    },
+    {
+      "id": "f48407ec9768c0cc",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/02-getting-started/02-nextjs-app-router.mdx",
+      "line_start": 154,
+      "line_end": 154,
+      "raw_text": "app/page.tsx",
+      "normalized": "app/page.tsx",
+      "message": "path `app/page.tsx` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ebfb5678a44760e2",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/02-getting-started/04-svelte.mdx",
+      "line_start": 18,
+      "line_end": 18,
+      "raw_text": "Node.js 22+",
+      "normalized": "node:>=22",
+      "message": "node 22 documented, but package.json:60 specifies `^22.13.0 || ^24.0.0 || ^26.0.0`",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line": 60
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/02-getting-started/04-svelte.mdx",
+        "line_start": 18,
+        "line_end": 18,
+        "old_text": "22",
+        "new_text": "22.13.0",
+        "description": "Update node version to 22.13.0"
+      }
+    },
+    {
+      "id": "b689c067c37f34b9",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/02-getting-started/04-svelte.mdx",
+      "line_start": 68,
+      "line_end": 68,
+      "raw_text": "src/routes/api/chat/+server.ts",
+      "normalized": "src/routes/api/chat/+server.ts",
+      "message": "path `src/routes/api/chat/+server.ts` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "17a3815a19883ef4",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/02-getting-started/05-nuxt.mdx",
+      "line_start": 18,
+      "line_end": 18,
+      "raw_text": "Node.js 22+",
+      "normalized": "node:>=22",
+      "message": "node 22 documented, but package.json:60 specifies `^22.13.0 || ^24.0.0 || ^26.0.0`",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line": 60
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/02-getting-started/05-nuxt.mdx",
+        "line_start": 18,
+        "line_end": 18,
+        "old_text": "22",
+        "new_text": "22.13.0",
+        "description": "Update node version to 22.13.0"
+      }
+    },
+    {
+      "id": "cb5ef2cbb5ca2fc7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/02-getting-started/05-nuxt.mdx",
+      "line_start": 55,
+      "line_end": 55,
+      "raw_text": "NUXT_AI_GATEWAY_API_KEY=xxxxxxxxx",
+      "normalized": "NUXT_AI_GATEWAY_API_KEY",
+      "message": "env var NUXT_AI_GATEWAY_API_KEY is not read in code (code reads AI_GATEWAY_API_KEY at examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts:22). did you mean AI_GATEWAY_API_KEY?",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts",
+          "line": 22
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/02-getting-started/05-nuxt.mdx",
+        "line_start": 55,
+        "line_end": 55,
+        "old_text": "NUXT_AI_GATEWAY_API_KEY",
+        "new_text": "AI_GATEWAY_API_KEY",
+        "description": "Replace `NUXT_AI_GATEWAY_API_KEY` with `AI_GATEWAY_API_KEY`"
+      }
+    },
+    {
+      "id": "b879b640dd8aa179",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/02-getting-started/05-nuxt.mdx",
+      "line_start": 79,
+      "line_end": 79,
+      "raw_text": "server/api/chat.ts",
+      "normalized": "server/api/chat.ts",
+      "message": "path `server/api/chat.ts` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "31d1f6226222656f",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/02-getting-started/06-nodejs.mdx",
+      "line_start": 18,
+      "line_end": 18,
+      "raw_text": "Node.js 22+",
+      "normalized": "node:>=22",
+      "message": "node 22 documented, but package.json:60 specifies `^22.13.0 || ^24.0.0 || ^26.0.0`",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line": 60
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/02-getting-started/06-nodejs.mdx",
+        "line_start": 18,
+        "line_end": 18,
+        "old_text": "22",
+        "new_text": "22.13.0",
+        "description": "Update node version to 22.13.0"
+      }
+    },
+    {
+      "id": "337e49b621f1e0bb",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/02-getting-started/07-expo.mdx",
+      "line_start": 16,
+      "line_end": 16,
+      "raw_text": "Node.js 22+",
+      "normalized": "node:>=22",
+      "message": "node 22 documented, but package.json:60 specifies `^22.13.0 || ^24.0.0 || ^26.0.0`",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line": 60
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/02-getting-started/07-expo.mdx",
+        "line_start": 16,
+        "line_end": 16,
+        "old_text": "22",
+        "new_text": "22.13.0",
+        "description": "Update node version to 22.13.0"
+      }
+    },
+    {
+      "id": "9f410db86cea883f",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/02-getting-started/07-expo.mdx",
+      "line_start": 67,
+      "line_end": 67,
+      "raw_text": "app/api/chat+api.ts",
+      "normalized": "app/api/chat+api.ts",
+      "message": "path `app/api/chat+api.ts` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a54de3fc16dc634f",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/02-getting-started/07-expo.mdx",
+      "line_start": 720,
+      "line_end": 720,
+      "raw_text": "_layout.tsx",
+      "normalized": "_layout.tsx",
+      "message": "path `_layout.tsx` does not exist. did you mean `apps/docs/app/[lang]/layout.tsx`?",
+      "evidence": [
+        {
+          "file": "apps/docs/app/[lang]/layout.tsx",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/02-getting-started/07-expo.mdx",
+        "line_start": 720,
+        "line_end": 720,
+        "old_text": "_layout.tsx",
+        "new_text": "apps/docs/app/[lang]/layout.tsx",
+        "description": "Replace `_layout.tsx` with `apps/docs/app/[lang]/layout.tsx`"
+      }
+    },
+    {
+      "id": "450e7bac1ec5597b",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/02-getting-started/08-angular.mdx",
+      "line_start": 142,
+      "line_end": 142,
+      "raw_text": "src/app/app.ts",
+      "normalized": "src/app/app.ts",
+      "message": "path `src/app/app.ts` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "92861bef1f25e8a0",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/02-getting-started/08-tanstack-start.mdx",
+      "line_start": 18,
+      "line_end": 18,
+      "raw_text": "Node.js 22+",
+      "normalized": "node:>=22",
+      "message": "node 22 documented, but package.json:60 specifies `^22.13.0 || ^24.0.0 || ^26.0.0`",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line": 60
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/02-getting-started/08-tanstack-start.mdx",
+        "line_start": 18,
+        "line_end": 18,
+        "old_text": "22",
+        "new_text": "22.13.0",
+        "description": "Update node version to 22.13.0"
+      }
+    },
+    {
+      "id": "2a24282eb093e812",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/02-getting-started/08-tanstack-start.mdx",
+      "line_start": 67,
+      "line_end": 67,
+      "raw_text": "src/routes/api/chat.ts",
+      "normalized": "src/routes/api/chat.ts",
+      "message": "path `src/routes/api/chat.ts` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "96573e0fbed3ebc9",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/02-getting-started/08-tanstack-start.mdx",
+      "line_start": 153,
+      "line_end": 153,
+      "raw_text": "src/routes/index.tsx",
+      "normalized": "src/routes/index.tsx",
+      "message": "path `src/routes/index.tsx` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cf1fd6ed783f6562",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/02-getting-started/10-nextjs-pages-router.mdx",
+      "line_start": 22,
+      "line_end": 22,
+      "raw_text": "Node.js 22+",
+      "normalized": "node:>=22",
+      "message": "node 22 documented, but package.json:60 specifies `^22.13.0 || ^24.0.0 || ^26.0.0`",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line": 60
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/02-getting-started/10-nextjs-pages-router.mdx",
+        "line_start": 22,
+        "line_end": 22,
+        "old_text": "22",
+        "new_text": "22.13.0",
+        "description": "Update node version to 22.13.0"
+      }
+    },
+    {
+      "id": "39663e4d6b50affb",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/02-getting-started/10-nextjs-pages-router.mdx",
+      "line_start": 71,
+      "line_end": 71,
+      "raw_text": "app/api/chat/route.ts",
+      "normalized": "app/api/chat/route.ts",
+      "message": "path `app/api/chat/route.ts` does not exist. did you mean `apps/docs/app/api/chat/route.ts`?",
+      "evidence": [
+        {
+          "file": "apps/docs/app/api/chat/route.ts",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/02-getting-started/10-nextjs-pages-router.mdx",
+        "line_start": 71,
+        "line_end": 71,
+        "old_text": "app/api/chat/route.ts",
+        "new_text": "apps/docs/app/api/chat/route.ts",
+        "description": "Replace `app/api/chat/route.ts` with `apps/docs/app/api/chat/route.ts`"
+      }
+    },
+    {
+      "id": "4fed7d2522b6a750",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/02-getting-started/10-nextjs-pages-router.mdx",
+      "line_start": 150,
+      "line_end": 150,
+      "raw_text": "pages/index.tsx",
+      "normalized": "pages/index.tsx",
+      "message": "path `pages/index.tsx` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d170e635ee6df1f3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/03-agents/06-memory.mdx",
+      "line_start": 326,
+      "line_end": 326,
+      "raw_text": "UPSTASH_REDIS_REST_TOKEN",
+      "normalized": "UPSTASH_REDIS_REST_TOKEN",
+      "message": "env var UPSTASH_REDIS_REST_TOKEN is not read in code (code reads GITHUB_REFRESH_TOKEN at examples/mcp/src/repro-test.ts:8). did you mean GITHUB_REFRESH_TOKEN?",
+      "evidence": [
+        {
+          "file": "examples/mcp/src/repro-test.ts",
+          "line": 8
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/03-agents/06-memory.mdx",
+        "line_start": 326,
+        "line_end": 326,
+        "old_text": "UPSTASH_REDIS_REST_TOKEN",
+        "new_text": "GITHUB_REFRESH_TOKEN",
+        "description": "Replace `UPSTASH_REDIS_REST_TOKEN` with `GITHUB_REFRESH_TOKEN`"
+      }
+    },
+    {
+      "id": "52b885d5fca02632",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/03-agents/06-memory.mdx",
+      "line_start": 326,
+      "line_end": 326,
+      "raw_text": "UPSTASH_REDIS_REST_URL",
+      "normalized": "UPSTASH_REDIS_REST_URL",
+      "message": "env var UPSTASH_REDIS_REST_URL is not read in code (env vars read in code e.g. at examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts:22)",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts",
+          "line": 22
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "16b6a6af639f00a3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/03-agents/06-policy-tool-approvals.mdx",
+      "line_start": 375,
+      "line_end": 375,
+      "raw_text": "POLICY_WASM_PATH",
+      "normalized": "POLICY_WASM_PATH",
+      "message": "env var POLICY_WASM_PATH is not read in code (code reads PATH at packages/harness-deepagents/src/bridge/index.test.ts:7). did you mean PATH?",
+      "evidence": [
+        {
+          "file": "packages/harness-deepagents/src/bridge/index.test.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/03-agents/06-policy-tool-approvals.mdx",
+        "line_start": 375,
+        "line_end": 375,
+        "old_text": "POLICY_WASM_PATH",
+        "new_text": "PATH",
+        "description": "Replace `POLICY_WASM_PATH` with `PATH`"
+      }
+    },
+    {
+      "id": "0337b63c39915a97",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/03-agents/06-policy-tool-approvals.mdx",
+      "line_start": 411,
+      "line_end": 411,
+      "raw_text": "POLICY_MODE",
+      "normalized": "POLICY_MODE",
+      "message": "env var POLICY_MODE is not read in code (env vars read in code e.g. at examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts:22)",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts",
+          "line": 22
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b68d401c36e39242",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/03-agents/09-chat-platforms.mdx",
+      "line_start": 24,
+      "line_end": 24,
+      "raw_text": "REDIS_URL",
+      "normalized": "REDIS_URL",
+      "message": "env var REDIS_URL is not read in code (code reads AZURE_BASE_URL at examples/ai-functions/src/generate-text/azure/deepseek-reasoning.ts:7). did you mean AZURE_BASE_URL?",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-text/azure/deepseek-reasoning.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/03-agents/09-chat-platforms.mdx",
+        "line_start": 24,
+        "line_end": 24,
+        "old_text": "REDIS_URL",
+        "new_text": "AZURE_BASE_URL",
+        "description": "Replace `REDIS_URL` with `AZURE_BASE_URL`"
+      }
+    },
+    {
+      "id": "c578fadda1816f80",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/03-agents/09-chat-platforms.mdx",
+      "line_start": 24,
+      "line_end": 24,
+      "raw_text": "SLACK_BOT_TOKEN",
+      "normalized": "SLACK_BOT_TOKEN",
+      "message": "env var SLACK_BOT_TOKEN is not read in code (code reads GITLAB_TOKEN at packages/harness-opencode/src/opencode-harness.test.ts:812). did you mean GITLAB_TOKEN?",
+      "evidence": [
+        {
+          "file": "packages/harness-opencode/src/opencode-harness.test.ts",
+          "line": 812
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/03-agents/09-chat-platforms.mdx",
+        "line_start": 24,
+        "line_end": 24,
+        "old_text": "SLACK_BOT_TOKEN",
+        "new_text": "GITLAB_TOKEN",
+        "description": "Replace `SLACK_BOT_TOKEN` with `GITLAB_TOKEN`"
+      }
+    },
+    {
+      "id": "e340911deb2efac8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/03-agents/09-chat-platforms.mdx",
+      "line_start": 24,
+      "line_end": 24,
+      "raw_text": "SLACK_SIGNING_SECRET",
+      "normalized": "SLACK_SIGNING_SECRET",
+      "message": "env var SLACK_SIGNING_SECRET is not read in code (env vars read in code e.g. at examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts:22)",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts",
+          "line": 22
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e7d76f9d2c59e59f",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/03-agents/10-eve.mdx",
+      "line_start": 52,
+      "line_end": 52,
+      "raw_text": "agent/instructions.md",
+      "normalized": "agent/instructions.md",
+      "message": "path `agent/instructions.md` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c244e4103c8e6c43",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/03-agents/10-eve.mdx",
+      "line_start": 58,
+      "line_end": 58,
+      "raw_text": "agent/tools/get_weather.ts",
+      "normalized": "agent/tools/get_weather.ts",
+      "message": "path `agent/tools/get_weather.ts` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bfd71f8fbc210512",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/03-agents/10-eve.mdx",
+      "line_start": 73,
+      "line_end": 73,
+      "raw_text": "agent/agent.ts",
+      "normalized": "agent/agent.ts",
+      "message": "path `agent/agent.ts` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "db66bf74b25b10d6",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/03-ai-sdk-core/01-overview.mdx",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_text": "./generating-structured-data",
+      "normalized": "./generating-structured-data",
+      "message": "broken link `./generating-structured-data`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "98bb72f99e7aaf8d",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/03-ai-sdk-core/01-overview.mdx",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_text": "./generating-text",
+      "normalized": "./generating-text",
+      "message": "broken link `./generating-text`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4a8fdb88f37428ea",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/03-ai-sdk-core/01-overview.mdx",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_text": "./tools-and-tool-calling",
+      "normalized": "./tools-and-tool-calling",
+      "message": "broken link `./tools-and-tool-calling`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c8c07aaec228fe10",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/03-ai-sdk-core/01-overview.mdx",
+      "line_start": 20,
+      "line_end": 20,
+      "raw_text": "./settings",
+      "normalized": "./settings",
+      "message": "broken link `./settings`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3b4a1f0b3693fce1",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/03-ai-sdk-core/05-generating-text.mdx",
+      "line_start": 21,
+      "line_end": 21,
+      "raw_text": "./generating-structured-data",
+      "normalized": "./generating-structured-data",
+      "message": "broken link `./generating-structured-data`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5b00213ddb623f08",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/03-ai-sdk-core/05-generating-text.mdx",
+      "line_start": 21,
+      "line_end": 21,
+      "raw_text": "./tools-and-tool-calling",
+      "normalized": "./tools-and-tool-calling",
+      "message": "broken link `./tools-and-tool-calling`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b3ff5cd52ec23011",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/03-ai-sdk-harnesses/04-skills.mdx",
+      "line_start": 47,
+      "line_end": 47,
+      "raw_text": "references/codes.md",
+      "normalized": "references/codes.md",
+      "message": "path `references/codes.md` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ecb7177bf040a6db",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/03-ai-sdk-harnesses/04-skills.mdx",
+      "line_start": 47,
+      "line_end": 47,
+      "raw_text": "templates/config.json",
+      "normalized": "templates/config.json",
+      "message": "path `templates/config.json` does not exist. did you mean `examples/mcp/tsconfig.json`?",
+      "evidence": [
+        {
+          "file": "examples/mcp/tsconfig.json",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/03-ai-sdk-harnesses/04-skills.mdx",
+        "line_start": 47,
+        "line_end": 47,
+        "old_text": "templates/config.json",
+        "new_text": "examples/mcp/tsconfig.json",
+        "description": "Replace `templates/config.json` with `examples/mcp/tsconfig.json`"
+      }
+    },
+    {
+      "id": "ff28a3d63bd066ad",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/04-ai-sdk-ui/02-chatbot.mdx",
+      "line_start": 1090,
+      "line_end": 1090,
+      "raw_text": "PERPLEXITY_API_KEY",
+      "normalized": "PERPLEXITY_API_KEY",
+      "message": "env var PERPLEXITY_API_KEY is not read in code (code reads XAI_API_KEY at examples/ai-functions/src/harness-agent/grok-build/native-subscription.ts:7). did you mean XAI_API_KEY?",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/grok-build/native-subscription.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/04-ai-sdk-ui/02-chatbot.mdx",
+        "line_start": 1090,
+        "line_end": 1090,
+        "old_text": "PERPLEXITY_API_KEY",
+        "new_text": "XAI_API_KEY",
+        "description": "Replace `PERPLEXITY_API_KEY` with `XAI_API_KEY`"
+      }
+    },
+    {
+      "id": "9b8309a931e51b4e",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/04-ai-sdk-ui/04-generative-user-interfaces.mdx",
+      "line_start": 172,
+      "line_end": 172,
+      "raw_text": "components/weather.tsx",
+      "normalized": "components/weather.tsx",
+      "message": "path `components/weather.tsx` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "78a331bfb91dea50",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/04-ai-sdk-ui/04-generative-user-interfaces.mdx",
+      "line_start": 304,
+      "line_end": 304,
+      "raw_text": "components/stock.tsx",
+      "normalized": "components/stock.tsx",
+      "message": "path `components/stock.tsx` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d214e0cd9c3f66d3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/04-ai-sdk-ui/21-error-handling.mdx",
+      "line_start": 119,
+      "line_end": 119,
+      "raw_text": "AISDK_DEP_GENERATE_OBJECT",
+      "normalized": "AISDK_DEP_GENERATE_OBJECT",
+      "message": "env var AISDK_DEP_GENERATE_OBJECT is not read in code (env vars read in code e.g. at examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts:22)",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts",
+          "line": 22
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "366b2dde0ee75a59",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/04-ai-sdk-ui/21-error-handling.mdx",
+      "line_start": 120,
+      "line_end": 120,
+      "raw_text": "AISDK_DEP_STREAM_OBJECT",
+      "normalized": "AISDK_DEP_STREAM_OBJECT",
+      "message": "env var AISDK_DEP_STREAM_OBJECT is not read in code (env vars read in code e.g. at examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts:22)",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts",
+          "line": 22
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b0fcccf9ec5bcc20",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/04-ai-sdk-ui/21-error-handling.mdx",
+      "line_start": 121,
+      "line_end": 121,
+      "raw_text": "AISDK_DEP_EXPERIMENTAL_GENERATE_SPEECH",
+      "normalized": "AISDK_DEP_EXPERIMENTAL_GENERATE_SPEECH",
+      "message": "env var AISDK_DEP_EXPERIMENTAL_GENERATE_SPEECH is not read in code (env vars read in code e.g. at examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts:22)",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts",
+          "line": 22
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "44830abe014c20d0",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/04-ai-sdk-ui/21-error-handling.mdx",
+      "line_start": 122,
+      "line_end": 122,
+      "raw_text": "AISDK_DEP_EXPERIMENTAL_TRANSCRIBE",
+      "normalized": "AISDK_DEP_EXPERIMENTAL_TRANSCRIBE",
+      "message": "env var AISDK_DEP_EXPERIMENTAL_TRANSCRIBE is not read in code (env vars read in code e.g. at examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts:22)",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts",
+          "line": 22
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a544a07a3667995d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/04-ai-sdk-ui/21-error-handling.mdx",
+      "line_start": 124,
+      "line_end": 124,
+      "raw_text": "AISDK_DEP_UI_MESSAGE_RAW_INPUT",
+      "normalized": "AISDK_DEP_UI_MESSAGE_RAW_INPUT",
+      "message": "env var AISDK_DEP_UI_MESSAGE_RAW_INPUT is not read in code (env vars read in code e.g. at examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts:22)",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts",
+          "line": 22
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7bd6f08256af9edf",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/04-ai-sdk-ui/21-error-handling.mdx",
+      "line_start": 125,
+      "line_end": 125,
+      "raw_text": "AISDK_DEP_IMAGE_CONTENT_PART",
+      "normalized": "AISDK_DEP_IMAGE_CONTENT_PART",
+      "message": "env var AISDK_DEP_IMAGE_CONTENT_PART is not read in code (env vars read in code e.g. at examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts:22)",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts",
+          "line": 22
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cc4dae773e3ea8fb",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/05-ai-sdk-rsc/02-streaming-react-components.mdx",
+      "line_start": 110,
+      "line_end": 110,
+      "raw_text": "app/actions.tsx",
+      "normalized": "app/actions.tsx",
+      "message": "path `app/actions.tsx` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a0963662d3d4ee2a",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/05-ai-sdk-rsc/02-streaming-react-components.mdx",
+      "line_start": 175,
+      "line_end": 175,
+      "raw_text": "app/page.tsx",
+      "normalized": "app/page.tsx",
+      "message": "path `app/page.tsx` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b9fb3e1341e51be5",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/06-advanced/11-secure-url-fetching.mdx",
+      "line_start": 178,
+      "line_end": 178,
+      "raw_text": "requires Node.js 20.19 or later",
+      "normalized": "node:>=20.19",
+      "message": "node 20.19 documented, but package.json:60 specifies `^22.13.0 || ^24.0.0 || ^26.0.0`",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line": 60
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/06-advanced/11-secure-url-fetching.mdx",
+        "line_start": 178,
+        "line_end": 178,
+        "old_text": "20.19",
+        "new_text": "22.13.0",
+        "description": "Update node version to 22.13.0"
+      }
+    },
+    {
+      "id": "9f137dfa1fe900f9",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/07-reference/01-ai-sdk-core/15-agent.mdx",
+      "line_start": 171,
+      "line_end": 171,
+      "raw_text": "CALL_OPTIONS",
+      "normalized": "CALL_OPTIONS",
+      "message": "env var CALL_OPTIONS is not read in code (code reads DOCS_ALL_VERSIONS at apps/docs/scripts/sync-content.mjs:37). did you mean DOCS_ALL_VERSIONS?",
+      "evidence": [
+        {
+          "file": "apps/docs/scripts/sync-content.mjs",
+          "line": 37
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/07-reference/01-ai-sdk-core/15-agent.mdx",
+        "line_start": 171,
+        "line_end": 171,
+        "old_text": "CALL_OPTIONS",
+        "new_text": "DOCS_ALL_VERSIONS",
+        "description": "Replace `CALL_OPTIONS` with `DOCS_ALL_VERSIONS`"
+      }
+    },
+    {
+      "id": "ae8eae941265a249",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/07-reference/01-ai-sdk-core/18-create-agent-ui-stream-response.mdx",
+      "line_start": 93,
+      "line_end": 93,
+      "raw_text": "CALL_OPTIONS",
+      "normalized": "CALL_OPTIONS",
+      "message": "env var CALL_OPTIONS is not read in code (code reads DOCS_ALL_VERSIONS at apps/docs/scripts/sync-content.mjs:37). did you mean DOCS_ALL_VERSIONS?",
+      "evidence": [
+        {
+          "file": "apps/docs/scripts/sync-content.mjs",
+          "line": 37
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/07-reference/01-ai-sdk-core/18-create-agent-ui-stream-response.mdx",
+        "line_start": 93,
+        "line_end": 93,
+        "old_text": "CALL_OPTIONS",
+        "new_text": "DOCS_ALL_VERSIONS",
+        "description": "Replace `CALL_OPTIONS` with `DOCS_ALL_VERSIONS`"
+      }
+    },
+    {
+      "id": "6debfe240d677c65",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/07-reference/01-ai-sdk-core/18-pipe-agent-ui-stream-to-response.mdx",
+      "line_start": 97,
+      "line_end": 97,
+      "raw_text": "CALL_OPTIONS",
+      "normalized": "CALL_OPTIONS",
+      "message": "env var CALL_OPTIONS is not read in code (code reads DOCS_ALL_VERSIONS at apps/docs/scripts/sync-content.mjs:37). did you mean DOCS_ALL_VERSIONS?",
+      "evidence": [
+        {
+          "file": "apps/docs/scripts/sync-content.mjs",
+          "line": 37
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/07-reference/01-ai-sdk-core/18-pipe-agent-ui-stream-to-response.mdx",
+        "line_start": 97,
+        "line_end": 97,
+        "old_text": "CALL_OPTIONS",
+        "new_text": "DOCS_ALL_VERSIONS",
+        "description": "Replace `CALL_OPTIONS` with `DOCS_ALL_VERSIONS`"
+      }
+    },
+    {
+      "id": "40ab0daa96d75e87",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/08-migration-guides/24-migration-guide-6-0.mdx",
+      "line_start": 497,
+      "line_end": 497,
+      "raw_text": "AI_SDK_LOG_WARNINGS",
+      "normalized": "AI_SDK_LOG_WARNINGS",
+      "message": "env var AI_SDK_LOG_WARNINGS is not read in code (env vars read in code e.g. at examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts:22)",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/codex-acp/vercel-sandbox-resume.ts",
+          "line": 22
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "733cbf359ec15371",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/08-migration-guides/25-migration-guide-5-0-data.mdx",
+      "line_start": 585,
+      "line_end": 585,
+      "raw_text": "pnpm drizzle-kit generate",
+      "normalized": "pnpm drizzle-kit",
+      "message": "`pnpm drizzle-kit`: no such package.json script `drizzle-kit`",
+      "evidence": [
+        {
+          "file": "tools/analyze-downloads/package.json",
+          "line": 8
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8b39927e3bf9c85f",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "content/docs/08-migration-guides/26-migration-guide-5-0.mdx",
+      "line_start": 23,
+      "line_end": 23,
+      "raw_text": ".cursor/mcp.json",
+      "normalized": ".cursor/mcp.json",
+      "message": "path `.cursor/mcp.json` does not exist. did you mean `.cursor/hooks.json`?",
+      "evidence": [
+        {
+          "file": ".cursor/hooks.json",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "content/docs/08-migration-guides/26-migration-guide-5-0.mdx",
+        "line_start": 23,
+        "line_end": 23,
+        "old_text": ".cursor/mcp.json",
+        "new_text": ".cursor/hooks.json",
+        "description": "Replace `.cursor/mcp.json` with `.cursor/hooks.json`"
+      }
+    },
+    {
+      "id": "604ce3ff2fd7c403",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "examples/ai-e2e-next/app/chat/mcp-elicitation/README.md",
+      "line_start": 20,
+      "line_end": 20,
+      "raw_text": "pnpm tsx src/elicitation-ui/server.ts",
+      "normalized": "pnpm tsx",
+      "message": "`pnpm tsx`: no such package.json script `tsx`",
+      "evidence": [
+        {
+          "file": "tools/analyze-downloads/package.json",
+          "line": 8
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e2002f243d26e8c7",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "examples/ai-e2e-next/app/chat/webmcp/README.md",
+      "line_start": 60,
+      "line_end": 60,
+      "raw_text": "app/api/chat/webmcp/route.ts",
+      "normalized": "app/api/chat/webmcp/route.ts",
+      "message": "path `app/api/chat/webmcp/route.ts` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4847cac499be86dd",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "examples/ai-functions/README.md",
+      "line_start": 28,
+      "line_end": 28,
+      "raw_text": "pnpm tsx src/path/to/example.ts",
+      "normalized": "pnpm tsx",
+      "message": "`pnpm tsx`: no such package.json script `tsx`",
+      "evidence": [
+        {
+          "file": "tools/analyze-downloads/package.json",
+          "line": 8
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "50b1a1119180dd41",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "examples/ai-functions/src/decide/README.md",
+      "line_start": 21,
+      "line_end": 21,
+      "raw_text": "pnpm tsx src/decide/mock/basic.ts",
+      "normalized": "pnpm tsx",
+      "message": "`pnpm tsx`: no such package.json script `tsx`",
+      "evidence": [
+        {
+          "file": "tools/analyze-downloads/package.json",
+          "line": 8
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5b05e2ef6999abeb",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "examples/ai-functions/src/decide/README.md",
+      "line_start": 32,
+      "line_end": 32,
+      "raw_text": "BASETEN_API_KEY",
+      "normalized": "BASETEN_API_KEY",
+      "message": "env var BASETEN_API_KEY is not read in code (code reads AZURE_API_KEY at examples/ai-e2e-next/app/api/download-container-file/azure/route.ts:28). did you mean AZURE_API_KEY?",
+      "evidence": [
+        {
+          "file": "examples/ai-e2e-next/app/api/download-container-file/azure/route.ts",
+          "line": 28
+        }
+      ],
+      "suggestion": {
+        "file": "examples/ai-functions/src/decide/README.md",
+        "line_start": 32,
+        "line_end": 32,
+        "old_text": "BASETEN_API_KEY",
+        "new_text": "AZURE_API_KEY",
+        "description": "Replace `BASETEN_API_KEY` with `AZURE_API_KEY`"
+      }
+    },
+    {
+      "id": "1fb17491cd57d5c8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "examples/ai-functions/src/decide/README.md",
+      "line_start": 33,
+      "line_end": 33,
+      "raw_text": "PERPLEXITY_API_KEY",
+      "normalized": "PERPLEXITY_API_KEY",
+      "message": "env var PERPLEXITY_API_KEY is not read in code (code reads XAI_API_KEY at examples/ai-functions/src/harness-agent/grok-build/native-subscription.ts:7). did you mean XAI_API_KEY?",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/grok-build/native-subscription.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": {
+        "file": "examples/ai-functions/src/decide/README.md",
+        "line_start": 33,
+        "line_end": 33,
+        "old_text": "PERPLEXITY_API_KEY",
+        "new_text": "XAI_API_KEY",
+        "description": "Replace `PERPLEXITY_API_KEY` with `XAI_API_KEY`"
+      }
+    },
+    {
+      "id": "2ed480380923a62e",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "examples/ai-functions/src/realtime/openai/README.md",
+      "line_start": 7,
+      "line_end": 7,
+      "raw_text": "pnpm tsx src/realtime/openai/live-relay.ts",
+      "normalized": "pnpm tsx",
+      "message": "`pnpm tsx`: no such package.json script `tsx`",
+      "evidence": [
+        {
+          "file": "tools/analyze-downloads/package.json",
+          "line": 8
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "35d02d5e961453b3",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "examples/mcp/README.md",
+      "line_start": 26,
+      "line_end": 26,
+      "raw_text": "pnpm server:<folder-name>",
+      "normalized": "pnpm server:<folder-name>",
+      "message": "`pnpm server:<folder-name>`: no such package.json script `server:<folder-name>`. did you mean `server:tool-meta`?",
+      "evidence": [
+        {
+          "file": "tools/analyze-downloads/package.json",
+          "line": 8
+        }
+      ],
+      "suggestion": {
+        "file": "examples/mcp/README.md",
+        "line_start": 26,
+        "line_end": 26,
+        "old_text": "server:<folder-name>",
+        "new_text": "server:tool-meta",
+        "description": "Replace `server:<folder-name>` with `server:tool-meta`"
+      }
+    },
+    {
+      "id": "68c9052a8de1fb64",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "examples/mcp/README.md",
+      "line_start": 32,
+      "line_end": 32,
+      "raw_text": "pnpm client:<folder-name>",
+      "normalized": "pnpm client:<folder-name>",
+      "message": "`pnpm client:<folder-name>`: no such package.json script `client:<folder-name>`. did you mean `client:tool-meta`?",
+      "evidence": [
+        {
+          "file": "tools/analyze-downloads/package.json",
+          "line": 8
+        }
+      ],
+      "suggestion": {
+        "file": "examples/mcp/README.md",
+        "line_start": 32,
+        "line_end": 32,
+        "old_text": "client:<folder-name>",
+        "new_text": "client:tool-meta",
+        "description": "Replace `client:<folder-name>` with `client:tool-meta`"
+      }
+    },
+    {
+      "id": "10d49d730e040660",
+      "kind": "config_key",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "examples/next-langchain/langgraph-server/README.md",
+      "line_start": 93,
+      "line_end": 100,
+      "raw_text": "graphs",
+      "normalized": "graphs",
+      "message": "config key `graphs` is never read by project config. did you mean `graphId`?",
+      "evidence": [
+        {
+          "file": "packages/langchain/src/transport.ts",
+          "line": 26
+        }
+      ],
+      "suggestion": {
+        "file": "examples/next-langchain/langgraph-server/README.md",
+        "line_start": 93,
+        "line_end": 100,
+        "old_text": "graphs",
+        "new_text": "graphId",
+        "description": "Replace config key `graphs` with `graphId`"
+      }
+    },
+    {
+      "id": "1ce3d5f0baca1b76",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "examples/next-openai-kasada-bot-protection/README.md",
+      "line_start": 23,
+      "line_end": 23,
+      "raw_text": "KASADA_ENDPOINT",
+      "normalized": "KASADA_ENDPOINT",
+      "message": "env var KASADA_ENDPOINT is not read in code (code reads AWS_ENDPOINT_URL at packages/amazon-bedrock/src/resolve-amazon-bedrock-base-url.test.ts:104). did you mean AWS_ENDPOINT_URL?",
+      "evidence": [
+        {
+          "file": "packages/amazon-bedrock/src/resolve-amazon-bedrock-base-url.test.ts",
+          "line": 104
+        }
+      ],
+      "suggestion": {
+        "file": "examples/next-openai-kasada-bot-protection/README.md",
+        "line_start": 23,
+        "line_end": 23,
+        "old_text": "KASADA_ENDPOINT",
+        "new_text": "AWS_ENDPOINT_URL",
+        "description": "Replace `KASADA_ENDPOINT` with `AWS_ENDPOINT_URL`"
+      }
+    },
+    {
+      "id": "6f4d7cad3d001eea",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "examples/next-openai-telemetry-sentry/README.md",
+      "line_start": 35,
+      "line_end": 35,
+      "raw_text": "SENTRY_AUTH_TOKEN",
+      "normalized": "SENTRY_AUTH_TOKEN",
+      "message": "env var SENTRY_AUTH_TOKEN is not read in code (code reads ANTHROPIC_AUTH_TOKEN at examples/ai-functions/src/generate-text/anthropic/auth-token.ts:8). did you mean ANTHROPIC_AUTH_TOKEN?",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-text/anthropic/auth-token.ts",
+          "line": 8
+        }
+      ],
+      "suggestion": {
+        "file": "examples/next-openai-telemetry-sentry/README.md",
+        "line_start": 35,
+        "line_end": 35,
+        "old_text": "SENTRY_AUTH_TOKEN",
+        "new_text": "ANTHROPIC_AUTH_TOKEN",
+        "description": "Replace `SENTRY_AUTH_TOKEN` with `ANTHROPIC_AUTH_TOKEN`"
+      }
+    },
+    {
+      "id": "ea7047179959045b",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "examples/next-openai-telemetry/app/README.md",
+      "line_start": 31,
+      "line_end": 31,
+      "raw_text": "./.env.local.example",
+      "normalized": "./.env.local.example",
+      "message": "broken link `./.env.local.example`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2978cc8af89ecfb8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "examples/next-workflow/README.md",
+      "line_start": 32,
+      "line_end": 32,
+      "raw_text": "WORKFLOW_TOOL_APPROVAL_SECRET",
+      "normalized": "WORKFLOW_TOOL_APPROVAL_SECRET",
+      "message": "env var WORKFLOW_TOOL_APPROVAL_SECRET is not read in code (code reads TOOL_APPROVAL_SECRET at examples/ai-functions/src/agent/openai/generate-tool-approval-secret.ts:12). did you mean TOOL_APPROVAL_SECRET?",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/agent/openai/generate-tool-approval-secret.ts",
+          "line": 12
+        }
+      ],
+      "suggestion": {
+        "file": "examples/next-workflow/README.md",
+        "line_start": 32,
+        "line_end": 32,
+        "old_text": "WORKFLOW_TOOL_APPROVAL_SECRET",
+        "new_text": "TOOL_APPROVAL_SECRET",
+        "description": "Replace `WORKFLOW_TOOL_APPROVAL_SECRET` with `TOOL_APPROVAL_SECRET`"
+      }
+    },
+    {
+      "id": "e4bb9d82b4b3c02d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "examples/next/README.md",
+      "line_start": 33,
+      "line_end": 33,
+      "raw_text": "REDIS_URL",
+      "normalized": "REDIS_URL",
+      "message": "env var REDIS_URL is not read in code (code reads AZURE_BASE_URL at examples/ai-functions/src/generate-text/azure/deepseek-reasoning.ts:7). did you mean AZURE_BASE_URL?",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-text/azure/deepseek-reasoning.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": {
+        "file": "examples/next/README.md",
+        "line_start": 33,
+        "line_end": 33,
+        "old_text": "REDIS_URL",
+        "new_text": "AZURE_BASE_URL",
+        "description": "Replace `REDIS_URL` with `AZURE_BASE_URL`"
+      }
+    },
+    {
+      "id": "a2292f6bff029d33",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "examples/nuxt-openai/README.md",
+      "line_start": 38,
+      "line_end": 38,
+      "raw_text": "NITRO_PRESET",
+      "normalized": "NITRO_PRESET",
+      "message": "env var NITRO_PRESET is not read in code (code reads SENTRY_PROJECT at examples/next-openai-telemetry-sentry/next.config.ts:7). did you mean SENTRY_PROJECT?",
+      "evidence": [
+        {
+          "file": "examples/next-openai-telemetry-sentry/next.config.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": {
+        "file": "examples/nuxt-openai/README.md",
+        "line_start": 38,
+        "line_end": 38,
+        "old_text": "NITRO_PRESET",
+        "new_text": "SENTRY_PROJECT",
+        "description": "Replace `NITRO_PRESET` with `SENTRY_PROJECT`"
+      }
+    },
+    {
+      "id": "dc870d17bede9aa0",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "packages/ai/README.md",
+      "line_start": 11,
+      "line_end": 11,
+      "raw_text": "Node.js 22+",
+      "normalized": "node:>=22",
+      "message": "node 22 documented, but package.json:60 specifies `^22.13.0 || ^24.0.0 || ^26.0.0`",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line": 60
+        }
+      ],
+      "suggestion": {
+        "file": "packages/ai/README.md",
+        "line_start": 11,
+        "line_end": 11,
+        "old_text": "22",
+        "new_text": "22.13.0",
+        "description": "Update node version to 22.13.0"
+      }
+    },
+    {
+      "id": "d85ae6b52b198627",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "packages/policy-opa/examples/git-in-bash/README.md",
+      "line_start": 46,
+      "line_end": 46,
+      "raw_text": "pnpm tsx packages/policy-opa/examples/git-in-bash/git-in-bash.ts",
+      "normalized": "pnpm tsx",
+      "message": "`pnpm tsx`: no such package.json script `tsx`",
+      "evidence": [
+        {
+          "file": "tools/analyze-downloads/package.json",
+          "line": 8
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a5511493fe7c0c11",
+      "kind": "config_key",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "tools/konsistent-provider/README.md",
+      "line_start": 32,
+      "line_end": 45,
+      "raw_text": "conventionSources",
+      "normalized": "conventionSources",
+      "message": "config key `conventionSources` is never read by project config",
+      "evidence": [
+        {
+          "file": "packages/provider-utils/src/to-json-schema/zod3-to-json-schema/options.ts",
+          "line": 43
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "41e2a25e62401742",
+      "kind": "config_key",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "tools/konsistent-provider/README.md",
+      "line_start": 32,
+      "line_end": 45,
+      "raw_text": "conventionSources.aisdk",
+      "normalized": "conventionSources.aisdk",
+      "message": "config key `conventionSources.aisdk` is never read by project config. did you mean `mask`?",
+      "evidence": [
+        {
+          "file": "packages/klingai/src/klingai-video-model-options.ts",
+          "line": 95
+        }
+      ],
+      "suggestion": {
+        "file": "tools/konsistent-provider/README.md",
+        "line_start": 32,
+        "line_end": 45,
+        "old_text": "aisdk",
+        "new_text": "mask",
+        "description": "Replace config key `aisdk` with `mask`"
+      }
+    },
+    {
+      "id": "0a39a7e5e9eeed01",
+      "kind": "config_key",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "tools/konsistent-provider/README.md",
+      "line_start": 32,
+      "line_end": 45,
+      "raw_text": "conventions",
+      "normalized": "conventions",
+      "message": "config key `conventions` is never read by project config. did you mean `contents`?",
+      "evidence": [
+        {
+          "file": "packages/gateway/src/tool/exa-search.ts",
+          "line": 91
+        }
+      ],
+      "suggestion": {
+        "file": "tools/konsistent-provider/README.md",
+        "line_start": 32,
+        "line_end": 45,
+        "old_text": "conventions",
+        "new_text": "contents",
+        "description": "Replace config key `conventions` with `contents`"
+      }
+    },
+    {
+      "id": "6b46bfcb2ea09f22",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "tools/memory-benchmark/README.md",
+      "line_start": 56,
+      "line_end": 56,
+      "raw_text": "neovate-code/run-XX/summary.json",
+      "normalized": "neovate-code/run-XX/summary.json",
+      "message": "path `neovate-code/run-XX/summary.json` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "9bef6c5e7a7ab65f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": ".github/scripts/notify-released/index.mjs",
+      "line_start": 7,
+      "line_end": 7,
+      "raw_text": "NPM_VERIFY_TIMEOUT_MS",
+      "normalized": "NPM_VERIFY_TIMEOUT_MS",
+      "message": "undocumented env var NPM_VERIFY_TIMEOUT_MS read at .github/scripts/notify-released/index.mjs:7",
+      "evidence": [
+        {
+          "file": ".github/scripts/notify-released/index.mjs",
+          "line": 7
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f99027b28354e8cf",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": ".github/scripts/notify-released/index.mjs",
+      "line_start": 15,
+      "line_end": 15,
+      "raw_text": "PUBLISHED_PACKAGES",
+      "normalized": "PUBLISHED_PACKAGES",
+      "message": "undocumented env var PUBLISHED_PACKAGES read at .github/scripts/notify-released/index.mjs:15",
+      "evidence": [
+        {
+          "file": ".github/scripts/notify-released/index.mjs",
+          "line": 15
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a3f77925e53cb70b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": ".github/scripts/notify-released/index.mjs",
+      "line_start": 21,
+      "line_end": 21,
+      "raw_text": "PULL_REQUEST_NUMBER",
+      "normalized": "PULL_REQUEST_NUMBER",
+      "message": "undocumented env var PULL_REQUEST_NUMBER read at .github/scripts/notify-released/index.mjs:21",
+      "evidence": [
+        {
+          "file": ".github/scripts/notify-released/index.mjs",
+          "line": 21
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "95b2c00d5d1f38b3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": ".github/scripts/notify-released/index.mjs",
+      "line_start": 26,
+      "line_end": 26,
+      "raw_text": "GITHUB_TOKEN",
+      "normalized": "GITHUB_TOKEN",
+      "message": "undocumented env var GITHUB_TOKEN read at .github/scripts/notify-released/index.mjs:26",
+      "evidence": [
+        {
+          "file": ".github/scripts/notify-released/index.mjs",
+          "line": 26
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bef4a07a119ab280",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": ".github/scripts/notify-released/index.mjs",
+      "line_start": 31,
+      "line_end": 31,
+      "raw_text": "GITHUB_REPOSITORY",
+      "normalized": "GITHUB_REPOSITORY",
+      "message": "undocumented env var GITHUB_REPOSITORY read at .github/scripts/notify-released/index.mjs:31",
+      "evidence": [
+        {
+          "file": ".github/scripts/notify-released/index.mjs",
+          "line": 31
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bc0406949590c113",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": ".github/scripts/upload-provenance/index.mjs",
+      "line_start": 24,
+      "line_end": 24,
+      "raw_text": "ATTESTATION_TIMEOUT_MS",
+      "normalized": "ATTESTATION_TIMEOUT_MS",
+      "message": "undocumented env var ATTESTATION_TIMEOUT_MS read at .github/scripts/upload-provenance/index.mjs:24",
+      "evidence": [
+        {
+          "file": ".github/scripts/upload-provenance/index.mjs",
+          "line": 24
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "20406788d76a086e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": ".github/scripts/upload-provenance/index.mjs",
+      "line_start": 31,
+      "line_end": 31,
+      "raw_text": "RELEASE_LOOKUP_TIMEOUT_MS",
+      "normalized": "RELEASE_LOOKUP_TIMEOUT_MS",
+      "message": "undocumented env var RELEASE_LOOKUP_TIMEOUT_MS read at .github/scripts/upload-provenance/index.mjs:31",
+      "evidence": [
+        {
+          "file": ".github/scripts/upload-provenance/index.mjs",
+          "line": 31
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "aa9c3f7abd3f3d17",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": ".github/workflows/actions/verify-changesets/index.js",
+      "line_start": 92,
+      "line_end": 92,
+      "raw_text": "GITHUB_EVENT_PATH",
+      "normalized": "GITHUB_EVENT_PATH",
+      "message": "undocumented env var GITHUB_EVENT_PATH read at .github/workflows/actions/verify-changesets/index.js:92",
+      "evidence": [
+        {
+          "file": ".github/workflows/actions/verify-changesets/index.js",
+          "line": 92
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8aa0018f284bda2c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": ".github/workflows/actions/verify-changesets/index.js",
+      "line_start": 103,
+      "line_end": 103,
+      "raw_text": "GITHUB_STEP_SUMMARY",
+      "normalized": "GITHUB_STEP_SUMMARY",
+      "message": "undocumented env var GITHUB_STEP_SUMMARY read at .github/workflows/actions/verify-changesets/index.js:103",
+      "evidence": [
+        {
+          "file": ".github/workflows/actions/verify-changesets/index.js",
+          "line": 103
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1154bc915130de24",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/docs/app/api/chat/route.ts",
+      "line_start": 5,
+      "line_end": 5,
+      "raw_text": "GEISTDOCS_CHAT_PROXY_URL",
+      "normalized": "GEISTDOCS_CHAT_PROXY_URL",
+      "message": "undocumented env var GEISTDOCS_CHAT_PROXY_URL read at apps/docs/app/api/chat/route.ts:5",
+      "evidence": [
+        {
+          "file": "apps/docs/app/api/chat/route.ts",
+          "line": 5
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "527e8899d6c76811",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/docs/app/api/chat/route.ts",
+      "line_start": 6,
+      "line_end": 6,
+      "raw_text": "GEISTDOCS_CHAT_PROXY_TOKEN",
+      "normalized": "GEISTDOCS_CHAT_PROXY_TOKEN",
+      "message": "undocumented env var GEISTDOCS_CHAT_PROXY_TOKEN read at apps/docs/app/api/chat/route.ts:6",
+      "evidence": [
+        {
+          "file": "apps/docs/app/api/chat/route.ts",
+          "line": 6
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "25d66f04fe76d3da",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/docs/lib/geistdocs/search-sources.ts",
+      "line_start": 15,
+      "line_end": 15,
+      "raw_text": "DOCS_PREBUILT_SEARCH_INDEX",
+      "normalized": "DOCS_PREBUILT_SEARCH_INDEX",
+      "message": "undocumented env var DOCS_PREBUILT_SEARCH_INDEX read at apps/docs/lib/geistdocs/search-sources.ts:15",
+      "evidence": [
+        {
+          "file": "apps/docs/lib/geistdocs/search-sources.ts",
+          "line": 15
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9049cffb9b549a9a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/docs/lib/geistdocs/site-url-warning.ts",
+      "line_start": 3,
+      "line_end": 3,
+      "raw_text": "NODE_ENV",
+      "normalized": "NODE_ENV",
+      "message": "undocumented env var NODE_ENV read at apps/docs/lib/geistdocs/site-url-warning.ts:3",
+      "evidence": [
+        {
+          "file": "apps/docs/lib/geistdocs/site-url-warning.ts",
+          "line": 3
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5ceab2b2e5a77c40",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-e2e-next/agent/anthropic/microsoft-agent.ts",
+      "line_start": 5,
+      "line_end": 5,
+      "raw_text": "ANTHROPIC_MICROSOFT_RESOURCE_NAME",
+      "normalized": "ANTHROPIC_MICROSOFT_RESOURCE_NAME",
+      "message": "undocumented env var ANTHROPIC_MICROSOFT_RESOURCE_NAME read at examples/ai-e2e-next/agent/anthropic/microsoft-agent.ts:5",
+      "evidence": [
+        {
+          "file": "examples/ai-e2e-next/agent/anthropic/microsoft-agent.ts",
+          "line": 5
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fe20a1a3c2c90462",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-e2e-next/agent/anthropic/microsoft-agent.ts",
+      "line_start": 6,
+      "line_end": 6,
+      "raw_text": "ANTHROPIC_MICROSOFT_API_KEY",
+      "normalized": "ANTHROPIC_MICROSOFT_API_KEY",
+      "message": "undocumented env var ANTHROPIC_MICROSOFT_API_KEY read at examples/ai-e2e-next/agent/anthropic/microsoft-agent.ts:6",
+      "evidence": [
+        {
+          "file": "examples/ai-e2e-next/agent/anthropic/microsoft-agent.ts",
+          "line": 6
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6e758ffdde91c9cd",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-e2e-next/app/api/chat/bedrock-guard-content/route.ts",
+      "line_start": 26,
+      "line_end": 26,
+      "raw_text": "BEDROCK_GUARDRAIL_IDENTIFIER",
+      "normalized": "BEDROCK_GUARDRAIL_IDENTIFIER",
+      "message": "undocumented env var BEDROCK_GUARDRAIL_IDENTIFIER read at examples/ai-e2e-next/app/api/chat/bedrock-guard-content/route.ts:26",
+      "evidence": [
+        {
+          "file": "examples/ai-e2e-next/app/api/chat/bedrock-guard-content/route.ts",
+          "line": 26
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "07b0b5011a0f16fa",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-e2e-next/app/api/chat/bedrock-guard-content/route.ts",
+      "line_start": 27,
+      "line_end": 27,
+      "raw_text": "BEDROCK_GUARDRAIL_VERSION",
+      "normalized": "BEDROCK_GUARDRAIL_VERSION",
+      "message": "undocumented env var BEDROCK_GUARDRAIL_VERSION read at examples/ai-e2e-next/app/api/chat/bedrock-guard-content/route.ts:27",
+      "evidence": [
+        {
+          "file": "examples/ai-e2e-next/app/api/chat/bedrock-guard-content/route.ts",
+          "line": 27
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6d7d8def5facb3fe",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-e2e-next/app/api/code-execution-files/is-local-development-request.ts",
+      "line_start": 6,
+      "line_end": 6,
+      "raw_text": "VERCEL",
+      "normalized": "VERCEL",
+      "message": "undocumented env var VERCEL read at examples/ai-e2e-next/app/api/code-execution-files/is-local-development-request.ts:6",
+      "evidence": [
+        {
+          "file": "examples/ai-e2e-next/app/api/code-execution-files/is-local-development-request.ts",
+          "line": 6
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fa6b868e33f56641",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-e2e-next/app/api/download-container-file/azure/route.ts",
+      "line_start": 23,
+      "line_end": 23,
+      "raw_text": "AZURE_RESOURCE_NAME",
+      "normalized": "AZURE_RESOURCE_NAME",
+      "message": "undocumented env var AZURE_RESOURCE_NAME read at examples/ai-e2e-next/app/api/download-container-file/azure/route.ts:23",
+      "evidence": [
+        {
+          "file": "examples/ai-e2e-next/app/api/download-container-file/azure/route.ts",
+          "line": 23
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f211c99c13ff86ce",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-e2e-next/app/api/download-container-file/azure/route.ts",
+      "line_start": 28,
+      "line_end": 28,
+      "raw_text": "AZURE_API_KEY",
+      "normalized": "AZURE_API_KEY",
+      "message": "undocumented env var AZURE_API_KEY read at examples/ai-e2e-next/app/api/download-container-file/azure/route.ts:28",
+      "evidence": [
+        {
+          "file": "examples/ai-e2e-next/app/api/download-container-file/azure/route.ts",
+          "line": 28
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d02e25888eb877ab",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-e2e-next/app/chat/direct-transport/page.tsx",
+      "line_start": 16,
+      "line_end": 16,
+      "raw_text": "NEXT_PUBLIC_OPENAI_API_KEY",
+      "normalized": "NEXT_PUBLIC_OPENAI_API_KEY",
+      "message": "undocumented env var NEXT_PUBLIC_OPENAI_API_KEY read at examples/ai-e2e-next/app/chat/direct-transport/page.tsx:16",
+      "evidence": [
+        {
+          "file": "examples/ai-e2e-next/app/chat/direct-transport/page.tsx",
+          "line": 16
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "697a63802c7e7667",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-e2e-next/playwright.websocket.config.ts",
+      "line_start": 12,
+      "line_end": 12,
+      "raw_text": "CI",
+      "normalized": "CI",
+      "message": "undocumented env var CI read at examples/ai-e2e-next/playwright.websocket.config.ts:12",
+      "evidence": [
+        {
+          "file": "examples/ai-e2e-next/playwright.websocket.config.ts",
+          "line": 12
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "53fdbb9f1b95079f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-e2e-next/scripts/websocket-chat-server.ts",
+      "line_start": 22,
+      "line_end": 22,
+      "raw_text": "WEBSOCKET_CHAT_MOCK",
+      "normalized": "WEBSOCKET_CHAT_MOCK",
+      "message": "undocumented env var WEBSOCKET_CHAT_MOCK read at examples/ai-e2e-next/scripts/websocket-chat-server.ts:22",
+      "evidence": [
+        {
+          "file": "examples/ai-e2e-next/scripts/websocket-chat-server.ts",
+          "line": 22
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bfbc234d1f457a75",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/agent/openai/generate-local-sandbox.ts",
+      "line_start": 7,
+      "line_end": 7,
+      "raw_text": "HOME",
+      "normalized": "HOME",
+      "message": "undocumented env var HOME read at examples/ai-functions/src/agent/openai/generate-local-sandbox.ts:7",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/agent/openai/generate-local-sandbox.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fd23e27868d8f497",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/agent/openai/generate-tool-approval-secret.ts",
+      "line_start": 12,
+      "line_end": 12,
+      "raw_text": "TOOL_APPROVAL_SECRET",
+      "normalized": "TOOL_APPROVAL_SECRET",
+      "message": "undocumented env var TOOL_APPROVAL_SECRET read at examples/ai-functions/src/agent/openai/generate-tool-approval-secret.ts:12",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/agent/openai/generate-tool-approval-secret.ts",
+          "line": 12
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d74de26f01b2153d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/decide/typesafe-ai/environment-base-url.ts",
+      "line_start": 39,
+      "line_end": 39,
+      "raw_text": "TYPESAFE_AI_BASE_URL",
+      "normalized": "TYPESAFE_AI_BASE_URL",
+      "message": "undocumented env var TYPESAFE_AI_BASE_URL read at examples/ai-functions/src/decide/typesafe-ai/environment-base-url.ts:39",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/decide/typesafe-ai/environment-base-url.ts",
+          "line": 39
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4ad648c41864f838",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/e2e/amazon-bedrock-anthropic.test.ts",
+      "line_start": 27,
+      "line_end": 27,
+      "raw_text": "AWS_REGION",
+      "normalized": "AWS_REGION",
+      "message": "undocumented env var AWS_REGION read at examples/ai-functions/src/e2e/amazon-bedrock-anthropic.test.ts:27",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/e2e/amazon-bedrock-anthropic.test.ts",
+          "line": 27
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "55f01eecf5ecaa6c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/e2e/azure.test.ts",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_text": "AZURE_OPENAI_DEPLOYMENT_NAME",
+      "normalized": "AZURE_OPENAI_DEPLOYMENT_NAME",
+      "message": "undocumented env var AZURE_OPENAI_DEPLOYMENT_NAME read at examples/ai-functions/src/e2e/azure.test.ts:19",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/e2e/azure.test.ts",
+          "line": 19
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7104405ea2dee48f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/e2e/azure.test.ts",
+      "line_start": 21,
+      "line_end": 21,
+      "raw_text": "AZURE_OPENAI_EMBEDDING_DEPLOYMENT_NAME",
+      "normalized": "AZURE_OPENAI_EMBEDDING_DEPLOYMENT_NAME",
+      "message": "undocumented env var AZURE_OPENAI_EMBEDDING_DEPLOYMENT_NAME read at examples/ai-functions/src/e2e/azure.test.ts:21",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/e2e/azure.test.ts",
+          "line": 21
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c3d589814abd0add",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/e2e/azure.test.ts",
+      "line_start": 42,
+      "line_end": 42,
+      "raw_text": "AZURE_OPENAI_AD_TOKEN",
+      "normalized": "AZURE_OPENAI_AD_TOKEN",
+      "message": "undocumented env var AZURE_OPENAI_AD_TOKEN read at examples/ai-functions/src/e2e/azure.test.ts:42",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/e2e/azure.test.ts",
+          "line": 42
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f7c4faa02cbbd6a2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/embed/openai/compatible-togetherai.ts",
+      "line_start": 10,
+      "line_end": 10,
+      "raw_text": "TOGETHER_API_KEY",
+      "normalized": "TOGETHER_API_KEY",
+      "message": "undocumented env var TOGETHER_API_KEY read at examples/ai-functions/src/embed/openai/compatible-togetherai.ts:10",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/embed/openai/compatible-togetherai.ts",
+          "line": 10
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "147797d7e1fa5fd6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-image/azure/mai-image-2-6-flash-edit.ts",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_text": "AZURE_MAI_RESOURCE_NAME",
+      "normalized": "AZURE_MAI_RESOURCE_NAME",
+      "message": "undocumented env var AZURE_MAI_RESOURCE_NAME read at examples/ai-functions/src/generate-image/azure/mai-image-2-6-flash-edit.ts:9",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-image/azure/mai-image-2-6-flash-edit.ts",
+          "line": 9
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ccb4c25098209649",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-image/azure/mai-image-2-6-flash-edit.ts",
+      "line_start": 10,
+      "line_end": 10,
+      "raw_text": "AZURE_MAI_API_KEY",
+      "normalized": "AZURE_MAI_API_KEY",
+      "message": "undocumented env var AZURE_MAI_API_KEY read at examples/ai-functions/src/generate-image/azure/mai-image-2-6-flash-edit.ts:10",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-image/azure/mai-image-2-6-flash-edit.ts",
+          "line": 10
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "aa9146be0ceb04bd",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-speech/azure/mai-voice-2-1.ts",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_text": "AZURE_SPEECH_BASE_URL",
+      "normalized": "AZURE_SPEECH_BASE_URL",
+      "message": "undocumented env var AZURE_SPEECH_BASE_URL read at examples/ai-functions/src/generate-speech/azure/mai-voice-2-1.ts:9",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-speech/azure/mai-voice-2-1.ts",
+          "line": 9
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f0fe53696faa41a9",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-speech/azure/mai-voice-2-1.ts",
+      "line_start": 10,
+      "line_end": 10,
+      "raw_text": "AZURE_SPEECH_API_KEY",
+      "normalized": "AZURE_SPEECH_API_KEY",
+      "message": "undocumented env var AZURE_SPEECH_API_KEY read at examples/ai-functions/src/generate-speech/azure/mai-voice-2-1.ts:10",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-speech/azure/mai-voice-2-1.ts",
+          "line": 10
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ebbb6be233d2a90e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-speech/cartesia/pronunciation-dictionary.ts",
+      "line_start": 10,
+      "line_end": 10,
+      "raw_text": "CARTESIA_PRONUNCIATION_DICTIONARY_ID",
+      "normalized": "CARTESIA_PRONUNCIATION_DICTIONARY_ID",
+      "message": "undocumented env var CARTESIA_PRONUNCIATION_DICTIONARY_ID read at examples/ai-functions/src/generate-speech/cartesia/pronunciation-dictionary.ts:10",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-speech/cartesia/pronunciation-dictionary.ts",
+          "line": 10
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a95b1adfce3c37b8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-speech/elevenlabs/basic.ts",
+      "line_start": 10,
+      "line_end": 10,
+      "raw_text": "ELEVENLABS_VOICE_ID",
+      "normalized": "ELEVENLABS_VOICE_ID",
+      "message": "undocumented env var ELEVENLABS_VOICE_ID read at examples/ai-functions/src/generate-speech/elevenlabs/basic.ts:10",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-speech/elevenlabs/basic.ts",
+          "line": 10
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9e2c612e231ca823",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-speech/fish-audio/list-voices.ts",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_text": "FISH_AUDIO_API_KEY",
+      "normalized": "FISH_AUDIO_API_KEY",
+      "message": "undocumented env var FISH_AUDIO_API_KEY read at examples/ai-functions/src/generate-speech/fish-audio/list-voices.ts:37",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-speech/fish-audio/list-voices.ts",
+          "line": 37
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7b19276a32cee72a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-text/amazon-bedrock/api-key.ts",
+      "line_start": 38,
+      "line_end": 38,
+      "raw_text": "AWS_BEARER_TOKEN_BEDROCK",
+      "normalized": "AWS_BEARER_TOKEN_BEDROCK",
+      "message": "undocumented env var AWS_BEARER_TOKEN_BEDROCK read at examples/ai-functions/src/generate-text/amazon-bedrock/api-key.ts:38",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-text/amazon-bedrock/api-key.ts",
+          "line": 38
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dad398e47e7c2e89",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-text/anthropic/auth-token.ts",
+      "line_start": 7,
+      "line_end": 7,
+      "raw_text": "ANTHROPIC_BASE_URL",
+      "normalized": "ANTHROPIC_BASE_URL",
+      "message": "undocumented env var ANTHROPIC_BASE_URL read at examples/ai-functions/src/generate-text/anthropic/auth-token.ts:7",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-text/anthropic/auth-token.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fa4d3fba7c6d4fe7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-text/anthropic/auth-token.ts",
+      "line_start": 8,
+      "line_end": 8,
+      "raw_text": "ANTHROPIC_AUTH_TOKEN",
+      "normalized": "ANTHROPIC_AUTH_TOKEN",
+      "message": "undocumented env var ANTHROPIC_AUTH_TOKEN read at examples/ai-functions/src/generate-text/anthropic/auth-token.ts:8",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-text/anthropic/auth-token.ts",
+          "line": 8
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "23df1c74034fcee7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-text/anthropic/model-id-alias.ts",
+      "line_start": 7,
+      "line_end": 7,
+      "raw_text": "ANTHROPIC_EARLY_ACCESS_MODEL_ID",
+      "normalized": "ANTHROPIC_EARLY_ACCESS_MODEL_ID",
+      "message": "undocumented env var ANTHROPIC_EARLY_ACCESS_MODEL_ID read at examples/ai-functions/src/generate-text/anthropic/model-id-alias.ts:7",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-text/anthropic/model-id-alias.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6767933ff643c0d3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-text/azure/deepseek-reasoning.ts",
+      "line_start": 7,
+      "line_end": 7,
+      "raw_text": "AZURE_BASE_URL",
+      "normalized": "AZURE_BASE_URL",
+      "message": "undocumented env var AZURE_BASE_URL read at examples/ai-functions/src/generate-text/azure/deepseek-reasoning.ts:7",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-text/azure/deepseek-reasoning.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "25c76543ab42eb2e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-text/azure/model-id.ts",
+      "line_start": 7,
+      "line_end": 7,
+      "raw_text": "AZURE_DEPLOYMENT_ID",
+      "normalized": "AZURE_DEPLOYMENT_ID",
+      "message": "undocumented env var AZURE_DEPLOYMENT_ID read at examples/ai-functions/src/generate-text/azure/model-id.ts:7",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-text/azure/model-id.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "42e3f146dad53ac9",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-text/azure/model-id.ts",
+      "line_start": 8,
+      "line_end": 8,
+      "raw_text": "AZURE_MODEL_ID",
+      "normalized": "AZURE_MODEL_ID",
+      "message": "undocumented env var AZURE_MODEL_ID read at examples/ai-functions/src/generate-text/azure/model-id.ts:8",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-text/azure/model-id.ts",
+          "line": 8
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3b90ecc0b88a24bd",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-text/cerebras/service-tier.ts",
+      "line_start": 10,
+      "line_end": 10,
+      "raw_text": "CEREBRAS_BASE_URL",
+      "normalized": "CEREBRAS_BASE_URL",
+      "message": "undocumented env var CEREBRAS_BASE_URL read at examples/ai-functions/src/generate-text/cerebras/service-tier.ts:10",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-text/cerebras/service-tier.ts",
+          "line": 10
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a2e16bca0c428cf5",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-text/cerebras/service-tier.ts",
+      "line_start": 18,
+      "line_end": 18,
+      "raw_text": "CEREBRAS_MODEL",
+      "normalized": "CEREBRAS_MODEL",
+      "message": "undocumented env var CEREBRAS_MODEL read at examples/ai-functions/src/generate-text/cerebras/service-tier.ts:18",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-text/cerebras/service-tier.ts",
+          "line": 18
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c8a7db677abd2a21",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-text/minimax/video.ts",
+      "line_start": 7,
+      "line_end": 7,
+      "raw_text": "MINIMAX_VIDEO_FILE_ID",
+      "normalized": "MINIMAX_VIDEO_FILE_ID",
+      "message": "undocumented env var MINIMAX_VIDEO_FILE_ID read at examples/ai-functions/src/generate-text/minimax/video.ts:7",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-text/minimax/video.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a585691fe9478673",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-text/moonshotai/file-reference.ts",
+      "line_start": 17,
+      "line_end": 17,
+      "raw_text": "MOONSHOT_FILE_REFERENCE",
+      "normalized": "MOONSHOT_FILE_REFERENCE",
+      "message": "undocumented env var MOONSHOT_FILE_REFERENCE read at examples/ai-functions/src/generate-text/moonshotai/file-reference.ts:17",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-text/moonshotai/file-reference.ts",
+          "line": 17
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f8e77559f3835bed",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-text/nim/basic.ts",
+      "line_start": 10,
+      "line_end": 10,
+      "raw_text": "NIM_API_KEY",
+      "normalized": "NIM_API_KEY",
+      "message": "undocumented env var NIM_API_KEY read at examples/ai-functions/src/generate-text/nim/basic.ts:10",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-text/nim/basic.ts",
+          "line": 10
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b0076d4d7d61f3bb",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-text/openai/compatible-alibaba-video.ts",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_text": "ALIBABA_API_KEY",
+      "normalized": "ALIBABA_API_KEY",
+      "message": "undocumented env var ALIBABA_API_KEY read at examples/ai-functions/src/generate-text/openai/compatible-alibaba-video.ts:9",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-text/openai/compatible-alibaba-video.ts",
+          "line": 9
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "13ed145a85f48582",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-text/openai/compatible-deepseek.ts",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_text": "DEEPSEEK_API_KEY",
+      "normalized": "DEEPSEEK_API_KEY",
+      "message": "undocumented env var DEEPSEEK_API_KEY read at examples/ai-functions/src/generate-text/openai/compatible-deepseek.ts:9",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-text/openai/compatible-deepseek.ts",
+          "line": 9
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "07c19b9250bdcd22",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-text/openai/responses-mcp-tool-connectors.ts",
+      "line_start": 5,
+      "line_end": 5,
+      "raw_text": "GOOGLE_TEMP_OAUTH_KEY",
+      "normalized": "GOOGLE_TEMP_OAUTH_KEY",
+      "message": "undocumented env var GOOGLE_TEMP_OAUTH_KEY read at examples/ai-functions/src/generate-text/openai/responses-mcp-tool-connectors.ts:5",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-text/openai/responses-mcp-tool-connectors.ts",
+          "line": 5
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "71e9e8ba9956d2c3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-text/openai/responses-mcp-tool-secure-tunnel.ts",
+      "line_start": 6,
+      "line_end": 6,
+      "raw_text": "OPENAI_MCP_TUNNEL_ID",
+      "normalized": "OPENAI_MCP_TUNNEL_ID",
+      "message": "undocumented env var OPENAI_MCP_TUNNEL_ID read at examples/ai-functions/src/generate-text/openai/responses-mcp-tool-secure-tunnel.ts:6",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-text/openai/responses-mcp-tool-secure-tunnel.ts",
+          "line": 6
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d6d537526692679e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-video/xai/edit-upload-url.ts",
+      "line_start": 6,
+      "line_end": 6,
+      "raw_text": "XAI_VIDEO_UPLOAD_URL",
+      "normalized": "XAI_VIDEO_UPLOAD_URL",
+      "message": "undocumented env var XAI_VIDEO_UPLOAD_URL read at examples/ai-functions/src/generate-video/xai/edit-upload-url.ts:6",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-video/xai/edit-upload-url.ts",
+          "line": 6
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "54b4d4d69bf72aeb",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/generate-video/xai/edit-upload-url.ts",
+      "line_start": 7,
+      "line_end": 7,
+      "raw_text": "XAI_SOURCE_VIDEO_URL",
+      "normalized": "XAI_SOURCE_VIDEO_URL",
+      "message": "undocumented env var XAI_SOURCE_VIDEO_URL read at examples/ai-functions/src/generate-video/xai/edit-upload-url.ts:7",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/generate-video/xai/edit-upload-url.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "87a8f5b41343cb9e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/harness-agent/claude-code/_create.ts",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_text": "HARNESS_FORCE_AUTH",
+      "normalized": "HARNESS_FORCE_AUTH",
+      "message": "undocumented env var HARNESS_FORCE_AUTH read at examples/ai-functions/src/harness-agent/claude-code/_create.ts:9",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/claude-code/_create.ts",
+          "line": 9
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8063115264928fb6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/harness-agent/claude-code/native-subscription.ts",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_text": "CLAUDE_CODE_OAUTH_TOKEN",
+      "normalized": "CLAUDE_CODE_OAUTH_TOKEN",
+      "message": "undocumented env var CLAUDE_CODE_OAUTH_TOKEN read at examples/ai-functions/src/harness-agent/claude-code/native-subscription.ts:9",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/claude-code/native-subscription.ts",
+          "line": 9
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5c1ab3dc90e80a5f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/harness-agent/claude-code/vercel-sandbox-resume.ts",
+      "line_start": 22,
+      "line_end": 22,
+      "raw_text": "VERCEL_TOKEN",
+      "normalized": "VERCEL_TOKEN",
+      "message": "undocumented env var VERCEL_TOKEN read at examples/ai-functions/src/harness-agent/claude-code/vercel-sandbox-resume.ts:22",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/claude-code/vercel-sandbox-resume.ts",
+          "line": 22
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9c1db913cfd9a5e1",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/harness-agent/claude-code/vercel-sandbox-resume.ts",
+      "line_start": 23,
+      "line_end": 23,
+      "raw_text": "VERCEL_TEAM_ID",
+      "normalized": "VERCEL_TEAM_ID",
+      "message": "undocumented env var VERCEL_TEAM_ID read at examples/ai-functions/src/harness-agent/claude-code/vercel-sandbox-resume.ts:23",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/claude-code/vercel-sandbox-resume.ts",
+          "line": 23
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ac663c9dbb0f21a8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/harness-agent/claude-code/vercel-sandbox-resume.ts",
+      "line_start": 24,
+      "line_end": 24,
+      "raw_text": "VERCEL_PROJECT_ID",
+      "normalized": "VERCEL_PROJECT_ID",
+      "message": "undocumented env var VERCEL_PROJECT_ID read at examples/ai-functions/src/harness-agent/claude-code/vercel-sandbox-resume.ts:24",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/claude-code/vercel-sandbox-resume.ts",
+          "line": 24
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "763078b77343ffca",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/harness-agent/cline/native-subscription.ts",
+      "line_start": 7,
+      "line_end": 7,
+      "raw_text": "CLINE_API_KEY",
+      "normalized": "CLINE_API_KEY",
+      "message": "undocumented env var CLINE_API_KEY read at examples/ai-functions/src/harness-agent/cline/native-subscription.ts:7",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/cline/native-subscription.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ee31abba716dedc8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/harness-agent/codex/native-subscription.ts",
+      "line_start": 7,
+      "line_end": 7,
+      "raw_text": "CODEX_API_KEY",
+      "normalized": "CODEX_API_KEY",
+      "message": "undocumented env var CODEX_API_KEY read at examples/ai-functions/src/harness-agent/codex/native-subscription.ts:7",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/codex/native-subscription.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bbfed7562f7d06d6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/harness-agent/cursor/native-subscription.ts",
+      "line_start": 7,
+      "line_end": 7,
+      "raw_text": "CURSOR_API_KEY",
+      "normalized": "CURSOR_API_KEY",
+      "message": "undocumented env var CURSOR_API_KEY read at examples/ai-functions/src/harness-agent/cursor/native-subscription.ts:7",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/cursor/native-subscription.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0d041bf3ab09d648",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/harness-agent/github-copilot/_create.ts",
+      "line_start": 23,
+      "line_end": 23,
+      "raw_text": "GITHUB_COPILOT_EXAMPLE_MODEL",
+      "normalized": "GITHUB_COPILOT_EXAMPLE_MODEL",
+      "message": "undocumented env var GITHUB_COPILOT_EXAMPLE_MODEL read at examples/ai-functions/src/harness-agent/github-copilot/_create.ts:23",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/github-copilot/_create.ts",
+          "line": 23
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5eb1011de59c3e69",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/harness-agent/github-copilot/native-subscription.ts",
+      "line_start": 7,
+      "line_end": 7,
+      "raw_text": "COPILOT_GITHUB_TOKEN",
+      "normalized": "COPILOT_GITHUB_TOKEN",
+      "message": "undocumented env var COPILOT_GITHUB_TOKEN read at examples/ai-functions/src/harness-agent/github-copilot/native-subscription.ts:7",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/github-copilot/native-subscription.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d7da526f15f2948f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/harness-agent/github-copilot/native-subscription.ts",
+      "line_start": 8,
+      "line_end": 8,
+      "raw_text": "GH_TOKEN",
+      "normalized": "GH_TOKEN",
+      "message": "undocumented env var GH_TOKEN read at examples/ai-functions/src/harness-agent/github-copilot/native-subscription.ts:8",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/github-copilot/native-subscription.ts",
+          "line": 8
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4391b98fe7058820",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/harness-agent/grok-build/native-subscription.ts",
+      "line_start": 7,
+      "line_end": 7,
+      "raw_text": "XAI_API_KEY",
+      "normalized": "XAI_API_KEY",
+      "message": "undocumented env var XAI_API_KEY read at examples/ai-functions/src/harness-agent/grok-build/native-subscription.ts:7",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/harness-agent/grok-build/native-subscription.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "04c2c5a87cf69677",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/lib/anthropic-workload-identity.ts",
+      "line_start": 17,
+      "line_end": 17,
+      "raw_text": "ANTHROPIC_WORKSPACE_ID",
+      "normalized": "ANTHROPIC_WORKSPACE_ID",
+      "message": "undocumented env var ANTHROPIC_WORKSPACE_ID read at examples/ai-functions/src/lib/anthropic-workload-identity.ts:17",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/lib/anthropic-workload-identity.ts",
+          "line": 17
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "28bfc5ac537f4a31",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/lib/codex-acp-handoff.ts",
+      "line_start": 34,
+      "line_end": 34,
+      "raw_text": "AI_SDK_ACP_HANDOFF_PHASE",
+      "normalized": "AI_SDK_ACP_HANDOFF_PHASE",
+      "message": "undocumented env var AI_SDK_ACP_HANDOFF_PHASE read at examples/ai-functions/src/lib/codex-acp-handoff.ts:34",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/lib/codex-acp-handoff.ts",
+          "line": 34
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5f93c127230009c5",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/lib/codex-acp-handoff.ts",
+      "line_start": 36,
+      "line_end": 36,
+      "raw_text": "AI_SDK_ACP_HANDOFF_STATE_PATH",
+      "normalized": "AI_SDK_ACP_HANDOFF_STATE_PATH",
+      "message": "undocumented env var AI_SDK_ACP_HANDOFF_STATE_PATH read at examples/ai-functions/src/lib/codex-acp-handoff.ts:36",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/lib/codex-acp-handoff.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d698e18808928d8e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/lib/codex-acp-harness.ts",
+      "line_start": 128,
+      "line_end": 128,
+      "raw_text": "CODEX_CONFIG",
+      "normalized": "CODEX_CONFIG",
+      "message": "undocumented env var CODEX_CONFIG read at examples/ai-functions/src/lib/codex-acp-harness.ts:128",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/lib/codex-acp-harness.ts",
+          "line": 128
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ef5e8c08fb422492",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/lib/run.ts",
+      "line_start": 22,
+      "line_end": 22,
+      "raw_text": "FAIL_ON_ERROR",
+      "normalized": "FAIL_ON_ERROR",
+      "message": "undocumented env var FAIL_ON_ERROR read at examples/ai-functions/src/lib/run.ts:22",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/lib/run.ts",
+          "line": 22
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dd7d5939bc85dc36",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/realtime/openai/live-relay.ts",
+      "line_start": 7,
+      "line_end": 7,
+      "raw_text": "PORT",
+      "normalized": "PORT",
+      "message": "undocumented env var PORT read at examples/ai-functions/src/realtime/openai/live-relay.ts:7",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/realtime/openai/live-relay.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "21ef6e961e3c6769",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/ai-functions/src/stream-transcribe/azure/basic.ts",
+      "line_start": 45,
+      "line_end": 45,
+      "raw_text": "AZURE_MAI_STREAMING_DEPLOYMENT",
+      "normalized": "AZURE_MAI_STREAMING_DEPLOYMENT",
+      "message": "undocumented env var AZURE_MAI_STREAMING_DEPLOYMENT read at examples/ai-functions/src/stream-transcribe/azure/basic.ts:45",
+      "evidence": [
+        {
+          "file": "examples/ai-functions/src/stream-transcribe/azure/basic.ts",
+          "line": 45
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7e70595f28afc384",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/mcp/src/events/client.ts",
+      "line_start": 40,
+      "line_end": 40,
+      "raw_text": "MCP_EVENTS_TOKEN",
+      "normalized": "MCP_EVENTS_TOKEN",
+      "message": "undocumented env var MCP_EVENTS_TOKEN read at examples/mcp/src/events/client.ts:40",
+      "evidence": [
+        {
+          "file": "examples/mcp/src/events/client.ts",
+          "line": 40
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f4a3c72720190767",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/mcp/src/mcp-with-auth/client.ts",
+      "line_start": 34,
+      "line_end": 34,
+      "raw_text": "MCP_CALLBACK_PORT",
+      "normalized": "MCP_CALLBACK_PORT",
+      "message": "undocumented env var MCP_CALLBACK_PORT read at examples/mcp/src/mcp-with-auth/client.ts:34",
+      "evidence": [
+        {
+          "file": "examples/mcp/src/mcp-with-auth/client.ts",
+          "line": 34
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "93f2d8fab9948ea8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/mcp/src/repro-test.ts",
+      "line_start": 6,
+      "line_end": 6,
+      "raw_text": "GITHUB_CLIENT_ID",
+      "normalized": "GITHUB_CLIENT_ID",
+      "message": "undocumented env var GITHUB_CLIENT_ID read at examples/mcp/src/repro-test.ts:6",
+      "evidence": [
+        {
+          "file": "examples/mcp/src/repro-test.ts",
+          "line": 6
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bd388369124ae0c8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/mcp/src/repro-test.ts",
+      "line_start": 7,
+      "line_end": 7,
+      "raw_text": "GITHUB_CLIENT_SECRET",
+      "normalized": "GITHUB_CLIENT_SECRET",
+      "message": "undocumented env var GITHUB_CLIENT_SECRET read at examples/mcp/src/repro-test.ts:7",
+      "evidence": [
+        {
+          "file": "examples/mcp/src/repro-test.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "db014ac6436f622e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/mcp/src/repro-test.ts",
+      "line_start": 8,
+      "line_end": 8,
+      "raw_text": "GITHUB_REFRESH_TOKEN",
+      "normalized": "GITHUB_REFRESH_TOKEN",
+      "message": "undocumented env var GITHUB_REFRESH_TOKEN read at examples/mcp/src/repro-test.ts:8",
+      "evidence": [
+        {
+          "file": "examples/mcp/src/repro-test.ts",
+          "line": 8
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9aae8d64555dbaf4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/next-openai-kasada-bot-protection/kasada/kasada-server.tsx",
+      "line_start": 87,
+      "line_end": 87,
+      "raw_text": "KASADA_TOKEN",
+      "normalized": "KASADA_TOKEN",
+      "message": "undocumented env var KASADA_TOKEN read at examples/next-openai-kasada-bot-protection/kasada/kasada-server.tsx:87",
+      "evidence": [
+        {
+          "file": "examples/next-openai-kasada-bot-protection/kasada/kasada-server.tsx",
+          "line": 87
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "00720e626bb3cb29",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/next-openai-telemetry-sentry/instrumentation.ts",
+      "line_start": 4,
+      "line_end": 4,
+      "raw_text": "NEXT_RUNTIME",
+      "normalized": "NEXT_RUNTIME",
+      "message": "undocumented env var NEXT_RUNTIME read at examples/next-openai-telemetry-sentry/instrumentation.ts:4",
+      "evidence": [
+        {
+          "file": "examples/next-openai-telemetry-sentry/instrumentation.ts",
+          "line": 4
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dc267ef1f136ad1d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/next-openai-upstash-rate-limits/app/api/chat/route.ts",
+      "line_start": 15,
+      "line_end": 15,
+      "raw_text": "KV_REST_API_TOKEN",
+      "normalized": "KV_REST_API_TOKEN",
+      "message": "undocumented env var KV_REST_API_TOKEN read at examples/next-openai-upstash-rate-limits/app/api/chat/route.ts:15",
+      "evidence": [
+        {
+          "file": "examples/next-openai-upstash-rate-limits/app/api/chat/route.ts",
+          "line": 15
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "81ae7c108b66eb9b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/next-openai-upstash-rate-limits/app/api/chat/route.ts",
+      "line_start": 15,
+      "line_end": 15,
+      "raw_text": "KV_REST_API_URL",
+      "normalized": "KV_REST_API_URL",
+      "message": "undocumented env var KV_REST_API_URL read at examples/next-openai-upstash-rate-limits/app/api/chat/route.ts:15",
+      "evidence": [
+        {
+          "file": "examples/next-openai-upstash-rate-limits/app/api/chat/route.ts",
+          "line": 15
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e90e62686893bb04",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/next-workflow/lib/devtools-bridge.ts",
+      "line_start": 5,
+      "line_end": 5,
+      "raw_text": "NEXT_WORKFLOW_DEVTOOLS_BRIDGE_URL",
+      "normalized": "NEXT_WORKFLOW_DEVTOOLS_BRIDGE_URL",
+      "message": "undocumented env var NEXT_WORKFLOW_DEVTOOLS_BRIDGE_URL read at examples/next-workflow/lib/devtools-bridge.ts:5",
+      "evidence": [
+        {
+          "file": "examples/next-workflow/lib/devtools-bridge.ts",
+          "line": 5
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d594cd5342285fa2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/amazon-bedrock/src/resolve-amazon-bedrock-base-url.test.ts",
+      "line_start": 82,
+      "line_end": 82,
+      "raw_text": "AWS_ENDPOINT_URL_BEDROCK_RUNTIME",
+      "normalized": "AWS_ENDPOINT_URL_BEDROCK_RUNTIME",
+      "message": "undocumented env var AWS_ENDPOINT_URL_BEDROCK_RUNTIME read at packages/amazon-bedrock/src/resolve-amazon-bedrock-base-url.test.ts:82",
+      "evidence": [
+        {
+          "file": "packages/amazon-bedrock/src/resolve-amazon-bedrock-base-url.test.ts",
+          "line": 82
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2009d6a666ffcb4a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/amazon-bedrock/src/resolve-amazon-bedrock-base-url.test.ts",
+      "line_start": 104,
+      "line_end": 104,
+      "raw_text": "AWS_ENDPOINT_URL",
+      "normalized": "AWS_ENDPOINT_URL",
+      "message": "undocumented env var AWS_ENDPOINT_URL read at packages/amazon-bedrock/src/resolve-amazon-bedrock-base-url.test.ts:104",
+      "evidence": [
+        {
+          "file": "packages/amazon-bedrock/src/resolve-amazon-bedrock-base-url.test.ts",
+          "line": 104
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9310c2d52740b67c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/codemod/src/bin/codemod.ts",
+      "line_start": 23,
+      "line_end": 23,
+      "raw_text": "--jscodeshift",
+      "normalized": "--jscodeshift",
+      "message": "undocumented CLI flag --jscodeshift defined at packages/codemod/src/bin/codemod.ts:23",
+      "evidence": [
+        {
+          "file": "packages/codemod/src/bin/codemod.ts",
+          "line": 23
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dbb08a063c771e01",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/codemod/src/test/test-utils.ts",
+      "line_start": 156,
+      "line_end": 156,
+      "raw_text": "UPDATE_SNAPSHOT",
+      "normalized": "UPDATE_SNAPSHOT",
+      "message": "undocumented env var UPDATE_SNAPSHOT read at packages/codemod/src/test/test-utils.ts:156",
+      "evidence": [
+        {
+          "file": "packages/codemod/src/test/test-utils.ts",
+          "line": 156
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "031794b0bfd70a72",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/devtools/bin/cli.js",
+      "line_start": 5,
+      "line_end": 5,
+      "raw_text": "AI_SDK_DEVTOOLS_PORT",
+      "normalized": "AI_SDK_DEVTOOLS_PORT",
+      "message": "undocumented env var AI_SDK_DEVTOOLS_PORT read at packages/devtools/bin/cli.js:5",
+      "evidence": [
+        {
+          "file": "packages/devtools/bin/cli.js",
+          "line": 5
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a4bcdc71064f16a0",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/devtools/src/viewer/server.ts",
+      "line_start": 48,
+      "line_end": 48,
+      "raw_text": "AI_SDK_DEVTOOLS_DEV",
+      "normalized": "AI_SDK_DEVTOOLS_DEV",
+      "message": "undocumented env var AI_SDK_DEVTOOLS_DEV read at packages/devtools/src/viewer/server.ts:48",
+      "evidence": [
+        {
+          "file": "packages/devtools/src/viewer/server.ts",
+          "line": 48
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "27eb342f78e6085d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/fal/src/fal-provider.ts",
+      "line_start": 113,
+      "line_end": 113,
+      "raw_text": "FAL_KEY",
+      "normalized": "FAL_KEY",
+      "message": "undocumented env var FAL_KEY read at packages/fal/src/fal-provider.ts:113",
+      "evidence": [
+        {
+          "file": "packages/fal/src/fal-provider.ts",
+          "line": 113
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bf7e293c695d831f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/gateway/src/gateway-provider.test.ts",
+      "line_start": 828,
+      "line_end": 828,
+      "raw_text": "VERCEL_DEPLOYMENT_ID",
+      "normalized": "VERCEL_DEPLOYMENT_ID",
+      "message": "undocumented env var VERCEL_DEPLOYMENT_ID read at packages/gateway/src/gateway-provider.test.ts:828",
+      "evidence": [
+        {
+          "file": "packages/gateway/src/gateway-provider.test.ts",
+          "line": 828
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "25c5fae0092ecfa6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/gateway/src/gateway-provider.test.ts",
+      "line_start": 830,
+      "line_end": 830,
+      "raw_text": "VERCEL_REGION",
+      "normalized": "VERCEL_REGION",
+      "message": "undocumented env var VERCEL_REGION read at packages/gateway/src/gateway-provider.test.ts:830",
+      "evidence": [
+        {
+          "file": "packages/gateway/src/gateway-provider.test.ts",
+          "line": 830
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "774b5b2ae1e81eb1",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/harness-claude-code/src/bridge/index.test.ts",
+      "line_start": 484,
+      "line_end": 484,
+      "raw_text": "CLAUDE_CODE_BRIDGE_INHERITED_TEST",
+      "normalized": "CLAUDE_CODE_BRIDGE_INHERITED_TEST",
+      "message": "undocumented env var CLAUDE_CODE_BRIDGE_INHERITED_TEST read at packages/harness-claude-code/src/bridge/index.test.ts:484",
+      "evidence": [
+        {
+          "file": "packages/harness-claude-code/src/bridge/index.test.ts",
+          "line": 484
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c319f8bda7ecef62",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/harness-claude-code/src/bridge/index.test.ts",
+      "line_start": 485,
+      "line_end": 485,
+      "raw_text": "CLAUDE_CODE_BRIDGE_OVERRIDE_TEST",
+      "normalized": "CLAUDE_CODE_BRIDGE_OVERRIDE_TEST",
+      "message": "undocumented env var CLAUDE_CODE_BRIDGE_OVERRIDE_TEST read at packages/harness-claude-code/src/bridge/index.test.ts:485",
+      "evidence": [
+        {
+          "file": "packages/harness-claude-code/src/bridge/index.test.ts",
+          "line": 485
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4d0e3b4cd33783f2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/harness-claude-code/src/bridge/index.test.ts",
+      "line_start": 1452,
+      "line_end": 1452,
+      "raw_text": "ANTHROPIC_DEFAULT_SONNET_MODEL",
+      "normalized": "ANTHROPIC_DEFAULT_SONNET_MODEL",
+      "message": "undocumented env var ANTHROPIC_DEFAULT_SONNET_MODEL read at packages/harness-claude-code/src/bridge/index.test.ts:1452",
+      "evidence": [
+        {
+          "file": "packages/harness-claude-code/src/bridge/index.test.ts",
+          "line": 1452
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0dd2cc509cc78304",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/harness-claude-code/src/bridge/index.test.ts",
+      "line_start": 1522,
+      "line_end": 1522,
+      "raw_text": "CLAUDE_CODE_SUBAGENT_MODEL",
+      "normalized": "CLAUDE_CODE_SUBAGENT_MODEL",
+      "message": "undocumented env var CLAUDE_CODE_SUBAGENT_MODEL read at packages/harness-claude-code/src/bridge/index.test.ts:1522",
+      "evidence": [
+        {
+          "file": "packages/harness-claude-code/src/bridge/index.test.ts",
+          "line": 1522
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d13dc7c22a12d71e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/harness-claude-code/src/claude-code-subscription.ts",
+      "line_start": 192,
+      "line_end": 192,
+      "raw_text": "USER",
+      "normalized": "USER",
+      "message": "undocumented env var USER read at packages/harness-claude-code/src/claude-code-subscription.ts:192",
+      "evidence": [
+        {
+          "file": "packages/harness-claude-code/src/claude-code-subscription.ts",
+          "line": 192
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bac715c2cb90b571",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/harness-codex/src/bridge/index.test.ts",
+      "line_start": 296,
+      "line_end": 296,
+      "raw_text": "AI_GATEWAY_BASE_URL",
+      "normalized": "AI_GATEWAY_BASE_URL",
+      "message": "undocumented env var AI_GATEWAY_BASE_URL read at packages/harness-codex/src/bridge/index.test.ts:296",
+      "evidence": [
+        {
+          "file": "packages/harness-codex/src/bridge/index.test.ts",
+          "line": 296
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8cbaf9bdab2c104c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/harness-codex/src/bridge/index.test.ts",
+      "line_start": 325,
+      "line_end": 325,
+      "raw_text": "OPENAI_BASE_URL",
+      "normalized": "OPENAI_BASE_URL",
+      "message": "undocumented env var OPENAI_BASE_URL read at packages/harness-codex/src/bridge/index.test.ts:325",
+      "evidence": [
+        {
+          "file": "packages/harness-codex/src/bridge/index.test.ts",
+          "line": 325
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "acae91e661a48a05",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/harness-deepagents/src/bridge/index.test.ts",
+      "line_start": 7,
+      "line_end": 7,
+      "raw_text": "PATH",
+      "normalized": "PATH",
+      "message": "undocumented env var PATH read at packages/harness-deepagents/src/bridge/index.test.ts:7",
+      "evidence": [
+        {
+          "file": "packages/harness-deepagents/src/bridge/index.test.ts",
+          "line": 7
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9e080531c3edd417",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/harness-opencode/src/bridge/host-tool-mcp.ts",
+      "line_start": 17,
+      "line_end": 17,
+      "raw_text": "TOOL_RELAY_URL",
+      "normalized": "TOOL_RELAY_URL",
+      "message": "undocumented env var TOOL_RELAY_URL read at packages/harness-opencode/src/bridge/host-tool-mcp.ts:17",
+      "evidence": [
+        {
+          "file": "packages/harness-opencode/src/bridge/host-tool-mcp.ts",
+          "line": 17
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ba9b584296fabc8c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/harness-opencode/src/bridge/index.test.ts",
+      "line_start": 145,
+      "line_end": 145,
+      "raw_text": "OPENCODE_DISABLE_PROJECT_CONFIG",
+      "normalized": "OPENCODE_DISABLE_PROJECT_CONFIG",
+      "message": "undocumented env var OPENCODE_DISABLE_PROJECT_CONFIG read at packages/harness-opencode/src/bridge/index.test.ts:145",
+      "evidence": [
+        {
+          "file": "packages/harness-opencode/src/bridge/index.test.ts",
+          "line": 145
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "85ec2f89825b70ff",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/harness-opencode/src/opencode-harness.test.ts",
+      "line_start": 812,
+      "line_end": 812,
+      "raw_text": "GITLAB_TOKEN",
+      "normalized": "GITLAB_TOKEN",
+      "message": "undocumented env var GITLAB_TOKEN read at packages/harness-opencode/src/opencode-harness.test.ts:812",
+      "evidence": [
+        {
+          "file": "packages/harness-opencode/src/opencode-harness.test.ts",
+          "line": 812
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c5b6fb08fca78a65",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/harness-opencode/src/opencode-harness.test.ts",
+      "line_start": 813,
+      "line_end": 813,
+      "raw_text": "XDG_DATA_HOME",
+      "normalized": "XDG_DATA_HOME",
+      "message": "undocumented env var XDG_DATA_HOME read at packages/harness-opencode/src/opencode-harness.test.ts:813",
+      "evidence": [
+        {
+          "file": "packages/harness-opencode/src/opencode-harness.test.ts",
+          "line": 813
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "91026d4a7d3f597c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/harness-opencode/src/opencode-harness.test.ts",
+      "line_start": 944,
+      "line_end": 944,
+      "raw_text": "GITHUB_COPILOT_TOKEN",
+      "normalized": "GITHUB_COPILOT_TOKEN",
+      "message": "undocumented env var GITHUB_COPILOT_TOKEN read at packages/harness-opencode/src/opencode-harness.test.ts:944",
+      "evidence": [
+        {
+          "file": "packages/harness-opencode/src/opencode-harness.test.ts",
+          "line": 944
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "93dcdd98ef4a369f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/harness-opencode/src/opencode-harness.ts",
+      "line_start": 387,
+      "line_end": 387,
+      "raw_text": "GITLAB_AI_GATEWAY_URL",
+      "normalized": "GITLAB_AI_GATEWAY_URL",
+      "message": "undocumented env var GITLAB_AI_GATEWAY_URL read at packages/harness-opencode/src/opencode-harness.ts:387",
+      "evidence": [
+        {
+          "file": "packages/harness-opencode/src/opencode-harness.ts",
+          "line": 387
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2c446ecf8273f287",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/harness-pi/src/test-helpers.ts",
+      "line_start": 89,
+      "line_end": 89,
+      "raw_text": "PI_CODING_AGENT_DIR",
+      "normalized": "PI_CODING_AGENT_DIR",
+      "message": "undocumented env var PI_CODING_AGENT_DIR read at packages/harness-pi/src/test-helpers.ts:89",
+      "evidence": [
+        {
+          "file": "packages/harness-pi/src/test-helpers.ts",
+          "line": 89
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "57d85165f1203325",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/harness/src/bridge/disk-replay.integration.test.ts",
+      "line_start": 43,
+      "line_end": 43,
+      "raw_text": "BRIDGE_REPLAY_FROM_DISK",
+      "normalized": "BRIDGE_REPLAY_FROM_DISK",
+      "message": "undocumented env var BRIDGE_REPLAY_FROM_DISK read at packages/harness/src/bridge/disk-replay.integration.test.ts:43",
+      "evidence": [
+        {
+          "file": "packages/harness/src/bridge/disk-replay.integration.test.ts",
+          "line": 43
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3032966aa46fdb3d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/harness/src/bridge/disk-replay.integration.test.ts",
+      "line_start": 66,
+      "line_end": 66,
+      "raw_text": "TMPDIR",
+      "normalized": "TMPDIR",
+      "message": "undocumented env var TMPDIR read at packages/harness/src/bridge/disk-replay.integration.test.ts:66",
+      "evidence": [
+        {
+          "file": "packages/harness/src/bridge/disk-replay.integration.test.ts",
+          "line": 66
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "77c5c13adc666d3d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/harness/src/bridge/index.test.ts",
+      "line_start": 388,
+      "line_end": 388,
+      "raw_text": "BRIDGE_HOST_DISCONNECT_TIMEOUT_MS",
+      "normalized": "BRIDGE_HOST_DISCONNECT_TIMEOUT_MS",
+      "message": "undocumented env var BRIDGE_HOST_DISCONNECT_TIMEOUT_MS read at packages/harness/src/bridge/index.test.ts:388",
+      "evidence": [
+        {
+          "file": "packages/harness/src/bridge/index.test.ts",
+          "line": 388
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ac319609e730681a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/openai/src/tool/mcp.test-d.ts",
+      "line_start": 20,
+      "line_end": 20,
+      "raw_text": "MCP_URL",
+      "normalized": "MCP_URL",
+      "message": "undocumented env var MCP_URL read at packages/openai/src/tool/mcp.test-d.ts:20",
+      "evidence": [
+        {
+          "file": "packages/openai/src/tool/mcp.test-d.ts",
+          "line": 20
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c2ff8bc87865d607",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/openai/src/tool/mcp.test-d.ts",
+      "line_start": 30,
+      "line_end": 30,
+      "raw_text": "CONNECTOR_ID",
+      "normalized": "CONNECTOR_ID",
+      "message": "undocumented env var CONNECTOR_ID read at packages/openai/src/tool/mcp.test-d.ts:30",
+      "evidence": [
+        {
+          "file": "packages/openai/src/tool/mcp.test-d.ts",
+          "line": 30
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "faef309d25377523",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/togetherai/src/togetherai-provider.test.ts",
+      "line_start": 89,
+      "line_end": 89,
+      "raw_text": "TOGETHER_AI_API_KEY",
+      "normalized": "TOGETHER_AI_API_KEY",
+      "message": "undocumented env var TOGETHER_AI_API_KEY read at packages/togetherai/src/togetherai-provider.test.ts:89",
+      "evidence": [
+        {
+          "file": "packages/togetherai/src/togetherai-provider.test.ts",
+          "line": 89
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5d0af7da80c71b6a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/tarballs/pack.mjs",
+      "line_start": 112,
+      "line_end": 112,
+      "raw_text": "TARBALLS_CONTEXT",
+      "normalized": "TARBALLS_CONTEXT",
+      "message": "undocumented env var TARBALLS_CONTEXT read at tools/tarballs/pack.mjs:112",
+      "evidence": [
+        {
+          "file": "tools/tarballs/pack.mjs",
+          "line": 112
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "10bdbe82aa97f25d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/tarballs/smoke.mjs",
+      "line_start": 29,
+      "line_end": 29,
+      "raw_text": "TARBALLS_URL",
+      "normalized": "TARBALLS_URL",
+      "message": "undocumented env var TARBALLS_URL read at tools/tarballs/smoke.mjs:29",
+      "evidence": [
+        {
+          "file": "tools/tarballs/smoke.mjs",
+          "line": 29
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e57e6f51d1d2e14e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/tarballs/smoke.mjs",
+      "line_start": 35,
+      "line_end": 35,
+      "raw_text": "TARBALLS_SHA",
+      "normalized": "TARBALLS_SHA",
+      "message": "undocumented env var TARBALLS_SHA read at tools/tarballs/smoke.mjs:35",
+      "evidence": [
+        {
+          "file": "tools/tarballs/smoke.mjs",
+          "line": 35
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a545ec01aa3a13c5",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/verifiers/internal/discovery.ts",
+      "line_start": 16,
+      "line_end": 16,
+      "raw_text": "--modified",
+      "normalized": "--modified",
+      "message": "undocumented CLI flag --modified defined at tools/verifiers/internal/discovery.ts:16",
+      "evidence": [
+        {
+          "file": "tools/verifiers/internal/discovery.ts",
+          "line": 16
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4d90e508e01b5093",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/verifiers/internal/discovery.ts",
+      "line_start": 16,
+      "line_end": 16,
+      "raw_text": "--paths",
+      "normalized": "--paths",
+      "message": "undocumented CLI flag --paths defined at tools/verifiers/internal/discovery.ts:16",
+      "evidence": [
+        {
+          "file": "tools/verifiers/internal/discovery.ts",
+          "line": 16
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6c9be5185204e506",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/verifiers/internal/discovery.ts",
+      "line_start": 16,
+      "line_end": 16,
+      "raw_text": "--staged",
+      "normalized": "--staged",
+      "message": "undocumented CLI flag --staged defined at tools/verifiers/internal/discovery.ts:16",
+      "evidence": [
+        {
+          "file": "tools/verifiers/internal/discovery.ts",
+          "line": 16
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "454cba9e3810085f",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/verifiers/internal/input.ts",
+      "line_start": 4,
+      "line_end": 4,
+      "raw_text": "--file",
+      "normalized": "--file",
+      "message": "undocumented CLI flag --file defined at tools/verifiers/internal/input.ts:4",
+      "evidence": [
+        {
+          "file": "tools/verifiers/internal/input.ts",
+          "line": 4
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2b28aa38420f17b4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/verifiers/internal/output.test.ts",
+      "line_start": 25,
+      "line_end": 25,
+      "raw_text": "QUIET",
+      "normalized": "QUIET",
+      "message": "undocumented env var QUIET read at tools/verifiers/internal/output.test.ts:25",
+      "evidence": [
+        {
+          "file": "tools/verifiers/internal/output.test.ts",
+          "line": 25
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

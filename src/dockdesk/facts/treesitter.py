@@ -39,6 +39,12 @@ def get_cached_parser(lang: SupportedLanguage) -> Parser:
     return parser
 
 
+def parse_bytes(data: bytes, lang: SupportedLanguage) -> Optional[Tree]:
+    """Parse in-memory source bytes with a cached tree-sitter parser."""
+    parser = get_cached_parser(lang)
+    return parser.parse(data)
+
+
 def parse_source(path: Path) -> Optional[tuple[Tree, bytes, SupportedLanguage]]:
     """Read and parse a source file with tree-sitter."""
     lang = language_for_path(path)
@@ -90,3 +96,18 @@ def iter_nodes(root: Node, target_types: Optional[set[str]] = None) -> Iterator[
         children = node.children
         if children:
             stack.extend(reversed(children))
+
+
+def collect_nodes(root: Node, target_types: set[str]) -> dict[str, list[Node]]:
+    """Single-pass AST traversal collecting nodes grouped by node type."""
+    found: dict[str, list[Node]] = {t: [] for t in target_types}
+    stack: list[Node] = [root]
+    while stack:
+        node = stack.pop()
+        ntype = node.type
+        if ntype in found:
+            found[ntype].append(node)
+        children = node.children
+        if children:
+            stack.extend(reversed(children))
+    return found

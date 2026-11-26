@@ -8,9 +8,10 @@ from pathlib import Path
 from tree_sitter import Node
 
 from dockdesk.facts.treesitter import (
-    iter_nodes,
+    collect_nodes,
+    language_for_path,
     node_text,
-    parse_source,
+    parse_bytes,
     sha256_bytes,
     strip_quotes,
 )
@@ -19,30 +20,67 @@ from dockdesk.models import Fact
 CONFIG_TYPE_RE = re.compile(r"(Config|Settings|Options|Schema)$")
 LONG_FLAG_RE = re.compile(r"--([a-zA-Z0-9][a-zA-Z0-9_-]*)")
 
+_JS_TRIGGERS = (
+    b"process.env",
+    b"import.meta.env",
+    b".option",
+    b".requiredOption",
+    b".options",
+    b".command",
+    b".version",
+    b"allowUnknownOption",
+    b"parseArgs",
+    b"Config",
+    b"Settings",
+    b"Options",
+    b"Schema",
+)
+
 
 def extract_js_facts(path: Path, rel_path: str) -> list[Fact]:
     """Extract env var reads, CLI flags/subcommands, and TS config keys from JS/TS files."""
-    parsed = parse_source(path)
-    if parsed is None:
+    lang = language_for_path(path)
+    if lang is None:
         return []
-    tree, data, _ = parsed
+    try:
+        data = path.read_bytes()
+    except OSError:
+        return []
+
+    if not any(tok in data for tok in _JS_TRIGGERS):
+        return []
+
+    tree = parse_bytes(data, lang)
+    if tree is None:
+        return []
     chash = sha256_bytes(data)
-    root = tree.root_node
+    nodes = collect_nodes(
+        tree.root_node,
+        {
+            "member_expression",
+            "subscript_expression",
+            "variable_declarator",
+            "call_expression",
+            "interface_declaration",
+            "type_alias_declaration",
+        },
+    )
     facts: list[Fact] = []
 
-    _extract_js_env_reads(root, data, rel_path, chash, facts)
-    _extract_js_cli(root, data, rel_path, chash, facts)
-    _extract_ts_config_keys(root, data, rel_path, chash, facts)
+    _extract_js_env_reads(nodes, data, rel_path, chash, facts)
+    _extract_js_cli(nodes, data, rel_path, chash, facts)
+    _extract_ts_config_keys(nodes, data, rel_path, chash, facts)
     return facts
 
 
 def _extract_js_env_reads(
-    root: Node, data: bytes, rel_path: str, chash: str, facts: list[Fact]
+    nodes: dict[str, list[Node]], data: bytes, rel_path: str, chash: str, facts: list[Fact]
 ) -> None:
+    if b"process.env" not in data and b"import.meta.env" not in data:
+        return
     seen: set[tuple[str, int]] = set()
 
-    # process.env.FOO or import.meta.env.FOO
-    for member in iter_nodes(root, {"member_expression"}):
+    for member in nodes["member_expression"]:
         obj_txt = node_text(member.child_by_field_name("object"), data)
         if obj_txt in ("process.env", "import.meta.env"):
             prop = member.child_by_field_name("property")
@@ -52,8 +90,7 @@ def _extract_js_env_reads(
                 seen.add((key, ln))
                 facts.append(Fact("env_var", key, obj_txt, rel_path, ln, chash))
 
-    # process.env["FOO"]
-    for sub in iter_nodes(root, {"subscript_expression"}):
+    for sub in nodes["subscript_expression"]:
         obj_txt = node_text(sub.child_by_field_name("object"), data)
         if obj_txt in ("process.env", "import.meta.env"):
             idx = sub.child_by_field_name("index")
@@ -64,8 +101,7 @@ def _extract_js_env_reads(
                     seen.add((key, ln))
                     facts.append(Fact("env_var", key, f"{obj_txt}[]", rel_path, ln, chash))
 
-    # const { FOO, BAR = "x" } = process.env
-    for decl in iter_nodes(root, {"variable_declarator"}):
+    for decl in nodes["variable_declarator"]:
         val_txt = node_text(decl.child_by_field_name("value"), data)
         if val_txt not in ("process.env", "import.meta.env"):
             continue
@@ -91,9 +127,17 @@ def _extract_js_env_reads(
 
 
 def _extract_js_cli(
-    root: Node, data: bytes, rel_path: str, chash: str, facts: list[Fact]
+    nodes: dict[str, list[Node]], data: bytes, rel_path: str, chash: str, facts: list[Fact]
 ) -> None:
-    for call in iter_nodes(root, {"call_expression"}):
+    if not any(
+        t in data
+        for t in (
+            b".option", b".requiredOption", b".options", b".command",
+            b"allowUnknownOption", b"parseArgs", b".version",
+        )
+    ):
+        return
+    for call in nodes["call_expression"]:
         fn_node = call.child_by_field_name("function")
         fn_txt = node_text(fn_node, data)
         args_node = call.child_by_field_name("arguments")
@@ -152,13 +196,14 @@ def _extract_js_cli(
 
 
 def _extract_ts_config_keys(
-    root: Node, data: bytes, rel_path: str, chash: str, facts: list[Fact]
+    nodes: dict[str, list[Node]], data: bytes, rel_path: str, chash: str, facts: list[Fact]
 ) -> None:
-    for iface in iter_nodes(root, {"interface_declaration", "type_alias_declaration"}):
+    for iface in nodes["interface_declaration"] + nodes["type_alias_declaration"]:
         name = node_text(iface.child_by_field_name("name"), data)
         if not CONFIG_TYPE_RE.search(name):
             continue
-        for prop in iter_nodes(iface, {"property_signature"}):
+        sub = collect_nodes(iface, {"property_signature"})
+        for prop in sub["property_signature"]:
             k = strip_quotes(node_text(prop.child_by_field_name("name"), data))
             if k:
                 ln = prop.start_point[0] + 1

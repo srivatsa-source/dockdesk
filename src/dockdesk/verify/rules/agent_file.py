@@ -138,27 +138,50 @@ def _git_blame_line_timestamps(root: Path, rel_doc: str) -> dict[int, tuple[str,
     return result
 
 
-def _git_last_commit_for_file(root: Path, rel_file: str) -> Optional[tuple[str, int]]:
+def _git_recent_file_commits(
+    root: Path, max_commits: int = 200
+) -> tuple[int, dict[str, tuple[str, int]]]:
+    """Batch-fetch commit count and latest (sha, ts) per file in a single git log call."""
     try:
         proc = subprocess.run(
-            ["git", "log", "-1", "--format=%H %ct", "--", rel_file],
+            ["git", "log", f"-n{max_commits}", "--name-only", "--format=__COMMIT__ %H %ct"],
             cwd=str(root),
             capture_output=True,
             text=True,
-            timeout=3.0,
+            timeout=5.0,
             check=False,
         )
     except (OSError, subprocess.SubprocessError):
-        return None
-    if proc.returncode != 0 or not proc.stdout.strip():
-        return None
-    parts = proc.stdout.strip().split()
-    if len(parts) != 2:
-        return None
-    try:
-        return parts[0], int(parts[1])
-    except ValueError:
-        return None
+        return 0, {}
+    if proc.returncode != 0:
+        return 0, {}
+
+    commit_count = 0
+    file_commits: dict[str, tuple[str, int]] = {}
+    cur_sha = ""
+    cur_ts = 0
+
+    for raw in proc.stdout.splitlines():
+        line = raw.strip()
+        if not line:
+            continue
+        if line.startswith("__COMMIT__ "):
+            parts = line.split()
+            if len(parts) == 3:
+                cur_sha = parts[1]
+                try:
+                    cur_ts = int(parts[2])
+                    commit_count += 1
+                except ValueError:
+                    cur_sha = ""
+                    cur_ts = 0
+            continue
+        if cur_sha:
+            norm = line.replace("\\", "/")
+            if norm not in file_commits:
+                file_commits[norm] = (cur_sha, cur_ts)
+
+    return commit_count, file_commits
 
 
 def find_agent_staleness_warnings(outcomes: list[Finding], index: FactIndex) -> list[Finding]:
@@ -174,8 +197,12 @@ def find_agent_staleness_warnings(outcomes: list[Finding], index: FactIndex) -> 
     if not agent_verified:
         return []
 
+    commit_count, ev_cache = _git_recent_file_commits(index.root)
+    if commit_count <= 1:
+        # Shallow single-commit clone or brand new repo: cannot determine staleness
+        return []
+
     blame_cache: dict[str, dict[int, tuple[str, int]]] = {}
-    ev_cache: dict[str, Optional[tuple[str, int]]] = {}
     warnings: list[Finding] = []
 
     for f in agent_verified:
@@ -192,9 +219,7 @@ def find_agent_staleness_warnings(outcomes: list[Finding], index: FactIndex) -> 
         for ev_file, ev_line in f.evidence:
             if ev_file == doc_path or ev_file == ".":
                 continue
-            if ev_file not in ev_cache:
-                ev_cache[ev_file] = _git_last_commit_for_file(index.root, ev_file)
-            ev_meta = ev_cache[ev_file]
+            ev_meta = ev_cache.get(ev_file)
             if not ev_meta:
                 continue
             ev_sha, ev_ts = ev_meta

@@ -20,12 +20,33 @@ BARE_ENTRYPOINT_NAMES = frozenset({
 })
 
 
+def _fast_close_path(clean: str, all_rel_paths: list[str]) -> list[str]:
+    """Pre-filter repo paths by extension and length before running difflib."""
+    if len(all_rel_paths) <= 400:
+        return difflib.get_close_matches(clean, all_rel_paths, n=1, cutoff=0.72)
+    ext = Path(clean).suffix
+    bname = Path(clean).name
+    min_len = max(1, int(len(clean) * 0.65))
+    max_len = int(len(clean) * 1.45) + 4
+    cands = [
+        p
+        for p in all_rel_paths
+        if min_len <= len(p) <= max_len and (not ext or p.endswith(ext) or Path(p).name == bname)
+    ]
+    if len(cands) > 400:
+        # Prioritize exact basename matches, then same-prefix paths
+        same_base = [p for p in cands if Path(p).name == bname]
+        cands = same_base if same_base else cands[:400]
+    return difflib.get_close_matches(clean, cands, n=1, cutoff=0.72)
+
+
 def verify_file_path(
     claim: Claim,
     index: FactIndex,
     repo_basenames: dict[str, list[str]],
     all_rel_paths: list[str],
     gitignore: Optional[pathspec.GitIgnoreSpec] = None,
+    local_gitignore_cache: Optional[dict[Path, Optional[pathspec.GitIgnoreSpec]]] = None,
 ) -> Finding:
     """Verify that a documented file or directory path exists in the repository."""
     norm = claim.normalized.strip()
@@ -43,7 +64,14 @@ def verify_file_path(
 
     # Generated/ignored paths in root or doc-local .gitignore (e.g. htmlcov/index.html)
     doc_dir = (index.root / claim.doc_path).parent
-    local_gitignore = load_gitignore_spec(doc_dir) if doc_dir != index.root else None
+    if doc_dir == index.root:
+        local_gitignore = None
+    elif local_gitignore_cache is not None:
+        if doc_dir not in local_gitignore_cache:
+            local_gitignore_cache[doc_dir] = load_gitignore_spec(doc_dir)
+        local_gitignore = local_gitignore_cache[doc_dir]
+    else:
+        local_gitignore = load_gitignore_spec(doc_dir)
     for spec in (gitignore, local_gitignore):
         if spec and (spec.match_file(clean) or (is_dir_claim and spec.match_file(norm))):
             return Finding(
@@ -104,9 +132,13 @@ def verify_file_path(
     # Fuzzy close match against repo paths or basenames
     suggestion: Optional[EditSuggestion] = None
     hint_msg = ""
-    close = difflib.get_close_matches(clean, all_rel_paths, n=1, cutoff=0.72)
+    close = _fast_close_path(clean, all_rel_paths)
     if not close and "/" not in clean and clean not in BARE_ENTRYPOINT_NAMES:
-        close_base = difflib.get_close_matches(clean, list(repo_basenames.keys()), n=1, cutoff=0.80)
+        base_keys = list(repo_basenames.keys())
+        if len(base_keys) > 400:
+            ext = Path(clean).suffix
+            base_keys = [k for k in base_keys if not ext or k.endswith(ext)][:400]
+        close_base = difflib.get_close_matches(clean, base_keys, n=1, cutoff=0.80)
         if close_base:
             close = [repo_basenames[close_base[0]][0]]
 

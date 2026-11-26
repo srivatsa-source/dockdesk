@@ -1,0 +1,541 @@
+{
+  "group": "C",
+  "repo": "Textualize/rich",
+  "branch": "main",
+  "sha": "3a109ccdffe5b2d0e30684a304fbd388e99ce57b",
+  "clone_status": "cached",
+  "doc_files": 86,
+  "code_files": 408,
+  "files_scanned": 494,
+  "cold_seconds": 0.9423,
+  "warm_seconds": 0.8486,
+  "cold_peak_mb": 41.07,
+  "warm_peak_mb": 40.76,
+  "summary": {
+    "errors": 3,
+    "warnings": 0,
+    "doc_files": 86,
+    "total_claims": 11,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 0.9393
+  },
+  "findings": [
+    {
+      "id": "36f94e4a700bd39a",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 42,
+      "line_end": 42,
+      "raw_text": "requires Python 3.8 or later",
+      "normalized": "python:>=3.8",
+      "message": "python 3.8 documented, but .python-version:1 specifies `3.15`",
+      "evidence": [
+        {
+          "file": ".python-version",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "README.md",
+        "line_start": 42,
+        "line_end": 42,
+        "old_text": "3.8",
+        "new_text": "3.15",
+        "description": "Update python version to 3.15"
+      }
+    },
+    {
+      "id": "0765eeb890cc03ff",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.tr.md",
+      "line_start": 42,
+      "line_end": 42,
+      "raw_text": "Python 3.6.3",
+      "normalized": "python:>=3.6.3",
+      "message": "python 3.6.3 documented, but .python-version:1 specifies `3.15`",
+      "evidence": [
+        {
+          "file": ".python-version",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "README.tr.md",
+        "line_start": 42,
+        "line_end": 42,
+        "old_text": "3.6.3",
+        "new_text": "3.15",
+        "description": "Update python version to 3.15"
+      }
+    },
+    {
+      "id": "27bc00fca1149409",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/source/introduction.rst",
+      "line_start": 15,
+      "line_end": 15,
+      "raw_text": "requires Python 3.8.0",
+      "normalized": "python:>=3.8.0",
+      "message": "python 3.8.0 documented, but .python-version:1 specifies `3.15`",
+      "evidence": [
+        {
+          "file": ".python-version",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/source/introduction.rst",
+        "line_start": 15,
+        "line_end": 15,
+        "old_text": "3.8.0",
+        "new_text": "3.15",
+        "description": "Update python version to 3.15"
+      }
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "947efaab76f49570",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "examples/suppress.py",
+      "line_start": 14,
+      "line_end": 14,
+      "raw_text": "--count",
+      "normalized": "--count",
+      "message": "undocumented CLI flag --count defined at examples/suppress.py:14",
+      "evidence": [
+        {
+          "file": "examples/suppress.py",
+          "line": 14
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7064e185ba383a00",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/_unicode_data/__init__.py",
+      "line_start": 61,
+      "line_end": 61,
+      "raw_text": "UNICODE_VERSION",
+      "normalized": "UNICODE_VERSION",
+      "message": "undocumented env var UNICODE_VERSION read at rich/_unicode_data/__init__.py:61",
+      "evidence": [
+        {
+          "file": "rich/_unicode_data/__init__.py",
+          "line": 61
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0d67d4fc42c4a1a6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/console.py",
+      "line_start": 509,
+      "line_end": 509,
+      "raw_text": "DATABRICKS_RUNTIME_VERSION",
+      "normalized": "DATABRICKS_RUNTIME_VERSION",
+      "message": "undocumented env var DATABRICKS_RUNTIME_VERSION read at rich/console.py:509",
+      "evidence": [
+        {
+          "file": "rich/console.py",
+          "line": 509
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9c23cfe929099439",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/console.py",
+      "line_start": 949,
+      "line_end": 949,
+      "raw_text": "TTY_COMPATIBLE",
+      "normalized": "TTY_COMPATIBLE",
+      "message": "undocumented env var TTY_COMPATIBLE read at rich/console.py:949",
+      "evidence": [
+        {
+          "file": "rich/console.py",
+          "line": 949
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "493cc708c22566b5",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/console.py",
+      "line_start": 958,
+      "line_end": 958,
+      "raw_text": "FORCE_COLOR",
+      "normalized": "FORCE_COLOR",
+      "message": "undocumented env var FORCE_COLOR read at rich/console.py:958",
+      "evidence": [
+        {
+          "file": "rich/console.py",
+          "line": 958
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "388fd7a535d4b163",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/default_styles.py",
+      "line_start": 182,
+      "line_end": 182,
+      "raw_text": "--html",
+      "normalized": "--html",
+      "message": "undocumented CLI flag --html defined at rich/default_styles.py:182",
+      "evidence": [
+        {
+          "file": "rich/default_styles.py",
+          "line": 182
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f742a23d875806a0",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/json.py",
+      "line_start": 115,
+      "line_end": 115,
+      "raw_text": "--indent",
+      "normalized": "--indent",
+      "message": "undocumented CLI flag --indent defined at rich/json.py:115",
+      "evidence": [
+        {
+          "file": "rich/json.py",
+          "line": 115
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3ee815133d3c899b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/markdown.py",
+      "line_start": 719,
+      "line_end": 719,
+      "raw_text": "--force-color",
+      "normalized": "--force-color",
+      "message": "undocumented CLI flag --force-color defined at rich/markdown.py:719",
+      "evidence": [
+        {
+          "file": "rich/markdown.py",
+          "line": 719
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e882acb136a86aaa",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/markdown.py",
+      "line_start": 727,
+      "line_end": 727,
+      "raw_text": "--code-theme",
+      "normalized": "--code-theme",
+      "message": "undocumented CLI flag --code-theme defined at rich/markdown.py:727",
+      "evidence": [
+        {
+          "file": "rich/markdown.py",
+          "line": 727
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "94c97f8da03ded3c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/markdown.py",
+      "line_start": 734,
+      "line_end": 734,
+      "raw_text": "--inline-code-lexer",
+      "normalized": "--inline-code-lexer",
+      "message": "undocumented CLI flag --inline-code-lexer defined at rich/markdown.py:734",
+      "evidence": [
+        {
+          "file": "rich/markdown.py",
+          "line": 734
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ad64c04af05d996a",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/markdown.py",
+      "line_start": 741,
+      "line_end": 741,
+      "raw_text": "--hyperlinks",
+      "normalized": "--hyperlinks",
+      "message": "undocumented CLI flag --hyperlinks defined at rich/markdown.py:741",
+      "evidence": [
+        {
+          "file": "rich/markdown.py",
+          "line": 741
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d7dff0c7e6f1edd1",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/markdown.py",
+      "line_start": 748,
+      "line_end": 748,
+      "raw_text": "--width",
+      "normalized": "--width",
+      "message": "undocumented CLI flag --width defined at rich/markdown.py:748",
+      "evidence": [
+        {
+          "file": "rich/markdown.py",
+          "line": 748
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "32321d30d11da634",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/markdown.py",
+      "line_start": 756,
+      "line_end": 756,
+      "raw_text": "--justify",
+      "normalized": "--justify",
+      "message": "undocumented CLI flag --justify defined at rich/markdown.py:756",
+      "evidence": [
+        {
+          "file": "rich/markdown.py",
+          "line": 756
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d1c0828d71db4ac3",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/markdown.py",
+      "line_start": 763,
+      "line_end": 763,
+      "raw_text": "--page",
+      "normalized": "--page",
+      "message": "undocumented CLI flag --page defined at rich/markdown.py:763",
+      "evidence": [
+        {
+          "file": "rich/markdown.py",
+          "line": 763
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cfe16501b384c1ad",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/syntax.py",
+      "line_start": 878,
+      "line_end": 878,
+      "raw_text": "--indent-guides",
+      "normalized": "--indent-guides",
+      "message": "undocumented CLI flag --indent-guides defined at rich/syntax.py:878",
+      "evidence": [
+        {
+          "file": "rich/syntax.py",
+          "line": 878
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "16c487b37d33999a",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/syntax.py",
+      "line_start": 886,
+      "line_end": 886,
+      "raw_text": "--line-numbers",
+      "normalized": "--line-numbers",
+      "message": "undocumented CLI flag --line-numbers defined at rich/syntax.py:886",
+      "evidence": [
+        {
+          "file": "rich/syntax.py",
+          "line": 886
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1778e17dbcbff03f",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/syntax.py",
+      "line_start": 901,
+      "line_end": 901,
+      "raw_text": "--wrap",
+      "normalized": "--wrap",
+      "message": "undocumented CLI flag --wrap defined at rich/syntax.py:901",
+      "evidence": [
+        {
+          "file": "rich/syntax.py",
+          "line": 901
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9fd0124c09882c6c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/syntax.py",
+      "line_start": 909,
+      "line_end": 909,
+      "raw_text": "--soft-wrap",
+      "normalized": "--soft-wrap",
+      "message": "undocumented CLI flag --soft-wrap defined at rich/syntax.py:909",
+      "evidence": [
+        {
+          "file": "rich/syntax.py",
+          "line": 909
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4885aa4069100070",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/syntax.py",
+      "line_start": 917,
+      "line_end": 917,
+      "raw_text": "--theme",
+      "normalized": "--theme",
+      "message": "undocumented CLI flag --theme defined at rich/syntax.py:917",
+      "evidence": [
+        {
+          "file": "rich/syntax.py",
+          "line": 917
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1e052b8b465e9f9d",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/syntax.py",
+      "line_start": 920,
+      "line_end": 920,
+      "raw_text": "--background-color",
+      "normalized": "--background-color",
+      "message": "undocumented CLI flag --background-color defined at rich/syntax.py:920",
+      "evidence": [
+        {
+          "file": "rich/syntax.py",
+          "line": 920
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "52d25523d28177a0",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/syntax.py",
+      "line_start": 927,
+      "line_end": 927,
+      "raw_text": "--lexer",
+      "normalized": "--lexer",
+      "message": "undocumented CLI flag --lexer defined at rich/syntax.py:927",
+      "evidence": [
+        {
+          "file": "rich/syntax.py",
+          "line": 927
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "34508fa908898067",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/syntax.py",
+      "line_start": 934,
+      "line_end": 934,
+      "raw_text": "--padding",
+      "normalized": "--padding",
+      "message": "undocumented CLI flag --padding defined at rich/syntax.py:934",
+      "evidence": [
+        {
+          "file": "rich/syntax.py",
+          "line": 934
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b0df1778dbaba675",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "rich/syntax.py",
+      "line_start": 937,
+      "line_end": 937,
+      "raw_text": "--highlight-line",
+      "normalized": "--highlight-line",
+      "message": "undocumented CLI flag --highlight-line defined at rich/syntax.py:937",
+      "evidence": [
+        {
+          "file": "rich/syntax.py",
+          "line": 937
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

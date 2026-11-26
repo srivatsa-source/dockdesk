@@ -1,0 +1,1268 @@
+{
+  "group": "C",
+  "repo": "httpie/cli",
+  "branch": "master",
+  "sha": "5b604c37c6c67e18e7c3e9aee6c88a8c22b98345",
+  "clone_status": "cached",
+  "doc_files": 17,
+  "code_files": 185,
+  "files_scanned": 202,
+  "cold_seconds": 0.7115,
+  "warm_seconds": 0.5385,
+  "cold_peak_mb": 40.18,
+  "warm_peak_mb": 39.98,
+  "summary": {
+    "errors": 4,
+    "warnings": 0,
+    "doc_files": 17,
+    "total_claims": 201,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 0.7073
+  },
+  "findings": [
+    {
+      "id": "847a841e91b6f1d1",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/README.md",
+      "line_start": 2328,
+      "line_end": 2328,
+      "raw_text": "~/.config/httpie/config.json",
+      "normalized": "~/.config/httpie/config.json",
+      "message": "path `~/.config/httpie/config.json` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6a11617292d7ca8c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/README.md",
+      "line_start": 2337,
+      "line_end": 2337,
+      "raw_text": "HTTPIE_CONFIG_DIR=/tmp/httpie",
+      "normalized": "HTTPIE_CONFIG_DIR",
+      "message": "env var HTTPIE_CONFIG_DIR is not read in code (code reads HTTPIE_COMMAND at extras/profiling/benchmarks.py:101). did you mean HTTPIE_COMMAND?",
+      "evidence": [
+        {
+          "file": "extras/profiling/benchmarks.py",
+          "line": 101
+        }
+      ],
+      "suggestion": {
+        "file": "docs/README.md",
+        "line_start": 2337,
+        "line_end": 2337,
+        "old_text": "HTTPIE_CONFIG_DIR",
+        "new_text": "HTTPIE_COMMAND",
+        "description": "Replace `HTTPIE_CONFIG_DIR` with `HTTPIE_COMMAND`"
+      }
+    },
+    {
+      "id": "7d48a06779819083",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/packaging/snapcraft/README.md",
+      "line_start": 44,
+      "line_end": 44,
+      "raw_text": "SNAPCRAFT_BUILD_ENVIRONMENT_CPU=8",
+      "normalized": "SNAPCRAFT_BUILD_ENVIRONMENT_CPU",
+      "message": "env var SNAPCRAFT_BUILD_ENVIRONMENT_CPU is not read in code (env vars read in code e.g. at docs/contributors/fetch.py:259)",
+      "evidence": [
+        {
+          "file": "docs/contributors/fetch.py",
+          "line": 259
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9a10021d9f993eda",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/packaging/snapcraft/README.md",
+      "line_start": 45,
+      "line_end": 45,
+      "raw_text": "SNAPCRAFT_BUILD_ENVIRONMENT_MEMORY=16G",
+      "normalized": "SNAPCRAFT_BUILD_ENVIRONMENT_MEMORY",
+      "message": "env var SNAPCRAFT_BUILD_ENVIRONMENT_MEMORY is not read in code (env vars read in code e.g. at docs/contributors/fetch.py:259)",
+      "evidence": [
+        {
+          "file": "docs/contributors/fetch.py",
+          "line": 259
+        }
+      ],
+      "suggestion": null
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "ac89e89ebef54752",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/contributors/fetch.py",
+      "line_start": 36,
+      "line_end": 36,
+      "raw_text": "GITHUB_TOKEN",
+      "normalized": "GITHUB_TOKEN",
+      "message": "undocumented env var GITHUB_TOKEN read at docs/contributors/fetch.py:36",
+      "evidence": [
+        {
+          "file": "docs/contributors/fetch.py",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "221beddeb79a7def",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/contributors/fetch.py",
+      "line_start": 259,
+      "line_end": 259,
+      "raw_text": "DEBUG",
+      "normalized": "DEBUG",
+      "message": "undocumented env var DEBUG read at docs/contributors/fetch.py:259",
+      "evidence": [
+        {
+          "file": "docs/contributors/fetch.py",
+          "line": 259
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "300310f76729750f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "extras/profiling/benchmarks.py",
+      "line_start": 101,
+      "line_end": 101,
+      "raw_text": "HTTPIE_COMMAND",
+      "normalized": "HTTPIE_COMMAND",
+      "message": "undocumented env var HTTPIE_COMMAND read at extras/profiling/benchmarks.py:101",
+      "evidence": [
+        {
+          "file": "extras/profiling/benchmarks.py",
+          "line": 101
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dffbc501246df6d0",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "extras/profiling/run.py",
+      "line_start": 225,
+      "line_end": 225,
+      "raw_text": "--local-repo",
+      "normalized": "--local-repo",
+      "message": "undocumented CLI flag --local-repo defined at extras/profiling/run.py:225",
+      "evidence": [
+        {
+          "file": "extras/profiling/run.py",
+          "line": 225
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f383a2cce122d5c1",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "extras/profiling/run.py",
+      "line_start": 226,
+      "line_end": 226,
+      "raw_text": "--local-branch",
+      "normalized": "--local-branch",
+      "message": "undocumented CLI flag --local-branch defined at extras/profiling/run.py:226",
+      "evidence": [
+        {
+          "file": "extras/profiling/run.py",
+          "line": 226
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fb703acfbb75f9ee",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "extras/profiling/run.py",
+      "line_start": 227,
+      "line_end": 227,
+      "raw_text": "--target-repo",
+      "normalized": "--target-repo",
+      "message": "undocumented CLI flag --target-repo defined at extras/profiling/run.py:227",
+      "evidence": [
+        {
+          "file": "extras/profiling/run.py",
+          "line": 227
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "76abcb1963859940",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "extras/profiling/run.py",
+      "line_start": 228,
+      "line_end": 228,
+      "raw_text": "--target-branch",
+      "normalized": "--target-branch",
+      "message": "undocumented CLI flag --target-branch defined at extras/profiling/run.py:228",
+      "evidence": [
+        {
+          "file": "extras/profiling/run.py",
+          "line": 228
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "231e601a5f1a80d6",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "extras/profiling/run.py",
+      "line_start": 236,
+      "line_end": 236,
+      "raw_text": "--complex",
+      "normalized": "--complex",
+      "message": "undocumented CLI flag --complex defined at extras/profiling/run.py:236",
+      "evidence": [
+        {
+          "file": "extras/profiling/run.py",
+          "line": 236
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "332a7025249c27c1",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "extras/profiling/run.py",
+      "line_start": 241,
+      "line_end": 241,
+      "raw_text": "--local-bin",
+      "normalized": "--local-bin",
+      "message": "undocumented CLI flag --local-bin defined at extras/profiling/run.py:241",
+      "evidence": [
+        {
+          "file": "extras/profiling/run.py",
+          "line": 241
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "acd562d880d31188",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "extras/profiling/run.py",
+      "line_start": 246,
+      "line_end": 246,
+      "raw_text": "--file",
+      "normalized": "--file",
+      "message": "undocumented CLI flag --file defined at extras/profiling/run.py:246",
+      "evidence": [
+        {
+          "file": "extras/profiling/run.py",
+          "line": 246
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a1211ea71ec12f3c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "extras/profiling/run.py",
+      "line_start": 252,
+      "line_end": 252,
+      "raw_text": "--min-speed",
+      "normalized": "--min-speed",
+      "message": "undocumented CLI flag --min-speed defined at extras/profiling/run.py:252",
+      "evidence": [
+        {
+          "file": "extras/profiling/run.py",
+          "line": 252
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0b95b7eef88a894b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "extras/profiling/run.py",
+      "line_start": 257,
+      "line_end": 257,
+      "raw_text": "--debug",
+      "normalized": "--debug",
+      "message": "undocumented CLI flag --debug defined at extras/profiling/run.py:257",
+      "evidence": [
+        {
+          "file": "extras/profiling/run.py",
+          "line": 257
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fa27cb3b001e5d98",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "extras/scripts/generate_man_pages.py",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_text": "HTTPIE_BUILDING_MAN_PAGES",
+      "normalized": "HTTPIE_BUILDING_MAN_PAGES",
+      "message": "undocumented env var HTTPIE_BUILDING_MAN_PAGES read at extras/scripts/generate_man_pages.py:9",
+      "evidence": [
+        {
+          "file": "extras/scripts/generate_man_pages.py",
+          "line": 9
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5ce1e44119b15c26",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 153,
+      "line_end": 153,
+      "raw_text": "--json",
+      "normalized": "--json",
+      "message": "undocumented CLI flag --json defined at httpie/cli/definition.py:153",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 153
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ee20af772470d328",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 167,
+      "line_end": 167,
+      "raw_text": "--form",
+      "normalized": "--form",
+      "message": "undocumented CLI flag --form defined at httpie/cli/definition.py:167",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 167
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b484e4f0ff82fcb2",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 183,
+      "line_end": 183,
+      "raw_text": "--multipart",
+      "normalized": "--multipart",
+      "message": "undocumented CLI flag --multipart defined at httpie/cli/definition.py:183",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 183
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "90ca1842093dcaf3",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 200,
+      "line_end": 200,
+      "raw_text": "--raw",
+      "normalized": "--raw",
+      "message": "undocumented CLI flag --raw defined at httpie/cli/definition.py:200",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 200
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "be3955ac9b6aa855",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 227,
+      "line_end": 227,
+      "raw_text": "--compress",
+      "normalized": "--compress",
+      "message": "undocumented CLI flag --compress defined at httpie/cli/definition.py:227",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 227
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7d2daba66d543b13",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 320,
+      "line_end": 320,
+      "raw_text": "--no-unsorted",
+      "normalized": "--no-unsorted",
+      "message": "undocumented CLI flag --no-unsorted defined at httpie/cli/definition.py:320",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 320
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6bd534570de79b1f",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 323,
+      "line_end": 323,
+      "raw_text": "--no-sorted",
+      "normalized": "--no-sorted",
+      "message": "undocumented CLI flag --no-sorted defined at httpie/cli/definition.py:323",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 323
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8543a5d685441300",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 327,
+      "line_end": 327,
+      "raw_text": "--unsorted",
+      "normalized": "--unsorted",
+      "message": "undocumented CLI flag --unsorted defined at httpie/cli/definition.py:327",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 327
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6c555bf1a5219b9b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 338,
+      "line_end": 338,
+      "raw_text": "--sorted",
+      "normalized": "--sorted",
+      "message": "undocumented CLI flag --sorted defined at httpie/cli/definition.py:338",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 338
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5d5c1c3996a9379e",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 375,
+      "line_end": 375,
+      "raw_text": "--format-options",
+      "normalized": "--format-options",
+      "message": "undocumented CLI flag --format-options defined at httpie/cli/definition.py:375",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 375
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5ab426c086ec2661",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 407,
+      "line_end": 407,
+      "raw_text": "--print",
+      "normalized": "--print",
+      "message": "undocumented CLI flag --print defined at httpie/cli/definition.py:407",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 407
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6315cc44411fd003",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 429,
+      "line_end": 429,
+      "raw_text": "--headers",
+      "normalized": "--headers",
+      "message": "undocumented CLI flag --headers defined at httpie/cli/definition.py:429",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 429
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c14a6e6297dfbae7",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 441,
+      "line_end": 441,
+      "raw_text": "--meta",
+      "normalized": "--meta",
+      "message": "undocumented CLI flag --meta defined at httpie/cli/definition.py:441",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 441
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f4562dd2ed15f1ce",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 453,
+      "line_end": 453,
+      "raw_text": "--body",
+      "normalized": "--body",
+      "message": "undocumented CLI flag --body defined at httpie/cli/definition.py:453",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 453
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fe7e56a0e762baba",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 466,
+      "line_end": 466,
+      "raw_text": "--verbose",
+      "normalized": "--verbose",
+      "message": "undocumented CLI flag --verbose defined at httpie/cli/definition.py:466",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 466
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "94583f58e5bcbe1c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 483,
+      "line_end": 483,
+      "raw_text": "--all",
+      "normalized": "--all",
+      "message": "undocumented CLI flag --all defined at httpie/cli/definition.py:483",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 483
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "320409d4637e024c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 496,
+      "line_end": 496,
+      "raw_text": "--history-print",
+      "normalized": "--history-print",
+      "message": "undocumented CLI flag --history-print defined at httpie/cli/definition.py:496",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 496
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6b8d9ad033a06c39",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 503,
+      "line_end": 503,
+      "raw_text": "--stream",
+      "normalized": "--stream",
+      "message": "undocumented CLI flag --stream defined at httpie/cli/definition.py:503",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 503
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e112a585677b6380",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 523,
+      "line_end": 523,
+      "raw_text": "--output",
+      "normalized": "--output",
+      "message": "undocumented CLI flag --output defined at httpie/cli/definition.py:523",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 523
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0e56c55baa341686",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 538,
+      "line_end": 538,
+      "raw_text": "--download",
+      "normalized": "--download",
+      "message": "undocumented CLI flag --download defined at httpie/cli/definition.py:538",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 538
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a98a26d71b4b410c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 551,
+      "line_end": 551,
+      "raw_text": "--continue",
+      "normalized": "--continue",
+      "message": "undocumented CLI flag --continue defined at httpie/cli/definition.py:551",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 551
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "71284820edfbd18d",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 564,
+      "line_end": 564,
+      "raw_text": "--quiet",
+      "normalized": "--quiet",
+      "message": "undocumented CLI flag --quiet defined at httpie/cli/definition.py:564",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 564
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "56d661950bd0e820",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 608,
+      "line_end": 608,
+      "raw_text": "--session-read-only",
+      "normalized": "--session-read-only",
+      "message": "undocumented CLI flag --session-read-only defined at httpie/cli/definition.py:608",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 608
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a248505b0892f02a",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 671,
+      "line_end": 671,
+      "raw_text": "--auth",
+      "normalized": "--auth",
+      "message": "undocumented CLI flag --auth defined at httpie/cli/definition.py:671",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 671
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "25282c6d56b0d018",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 684,
+      "line_end": 684,
+      "raw_text": "--auth-type",
+      "normalized": "--auth-type",
+      "message": "undocumented CLI flag --auth-type defined at httpie/cli/definition.py:684",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 684
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1c2b7293d73a5d0c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 695,
+      "line_end": 695,
+      "raw_text": "--ignore-netrc",
+      "normalized": "--ignore-netrc",
+      "message": "undocumented CLI flag --ignore-netrc defined at httpie/cli/definition.py:695",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 695
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7a6bb955b1438363",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 714,
+      "line_end": 714,
+      "raw_text": "--proxy",
+      "normalized": "--proxy",
+      "message": "undocumented CLI flag --proxy defined at httpie/cli/definition.py:714",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 714
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e99345fdb89267c5",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 729,
+      "line_end": 729,
+      "raw_text": "--follow",
+      "normalized": "--follow",
+      "message": "undocumented CLI flag --follow defined at httpie/cli/definition.py:729",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 729
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0e4785b4b55024a6",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 737,
+      "line_end": 737,
+      "raw_text": "--max-redirects",
+      "normalized": "--max-redirects",
+      "message": "undocumented CLI flag --max-redirects defined at httpie/cli/definition.py:737",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 737
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5c1064e47f9fd481",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 757,
+      "line_end": 757,
+      "raw_text": "--timeout",
+      "normalized": "--timeout",
+      "message": "undocumented CLI flag --timeout defined at httpie/cli/definition.py:757",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 757
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f555b4d04d6266ba",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 790,
+      "line_end": 790,
+      "raw_text": "--path-as-is",
+      "normalized": "--path-as-is",
+      "message": "undocumented CLI flag --path-as-is defined at httpie/cli/definition.py:790",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 790
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5e27477bdf259bd0",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 812,
+      "line_end": 812,
+      "raw_text": "--verify",
+      "normalized": "--verify",
+      "message": "undocumented CLI flag --verify defined at httpie/cli/definition.py:812",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 812
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bfbf3a07425b4ea7",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 823,
+      "line_end": 823,
+      "raw_text": "--ssl",
+      "normalized": "--ssl",
+      "message": "undocumented CLI flag --ssl defined at httpie/cli/definition.py:823",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 823
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0bbf8d0c5337363c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 851,
+      "line_end": 851,
+      "raw_text": "--ciphers",
+      "normalized": "--ciphers",
+      "message": "undocumented CLI flag --ciphers defined at httpie/cli/definition.py:851",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 851
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ede200ac91aa7b85",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 862,
+      "line_end": 862,
+      "raw_text": "--cert",
+      "normalized": "--cert",
+      "message": "undocumented CLI flag --cert defined at httpie/cli/definition.py:862",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 862
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6bba657558250332",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 874,
+      "line_end": 874,
+      "raw_text": "--cert-key",
+      "normalized": "--cert-key",
+      "message": "undocumented CLI flag --cert-key defined at httpie/cli/definition.py:874",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 874
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "45cb42299c324ddb",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 886,
+      "line_end": 886,
+      "raw_text": "--cert-key-pass",
+      "normalized": "--cert-key-pass",
+      "message": "undocumented CLI flag --cert-key-pass defined at httpie/cli/definition.py:886",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 886
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d118d0f298b9bc66",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 916,
+      "line_end": 916,
+      "raw_text": "--manual",
+      "normalized": "--manual",
+      "message": "undocumented CLI flag --manual defined at httpie/cli/definition.py:916",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 916
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4d703e5dec54e07e",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 928,
+      "line_end": 928,
+      "raw_text": "--traceback",
+      "normalized": "--traceback",
+      "message": "undocumented CLI flag --traceback defined at httpie/cli/definition.py:928",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 928
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8ca41ecf4e4bcb94",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/cli/definition.py",
+      "line_start": 934,
+      "line_end": 934,
+      "raw_text": "--default-scheme",
+      "normalized": "--default-scheme",
+      "message": "undocumented CLI flag --default-scheme defined at httpie/cli/definition.py:934",
+      "evidence": [
+        {
+          "file": "httpie/cli/definition.py",
+          "line": 934
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "56d36dee08a54e0a",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/internal/daemon_runner.py",
+      "line_start": 33,
+      "line_end": 33,
+      "raw_text": "--daemon",
+      "normalized": "--daemon",
+      "message": "undocumented CLI flag --daemon defined at httpie/internal/daemon_runner.py:33",
+      "evidence": [
+        {
+          "file": "httpie/internal/daemon_runner.py",
+          "line": 33
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d48bc8fad47b3f1b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/output/ui/man_pages.py",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_text": "HTTPIE_NO_MAN_PAGES",
+      "normalized": "HTTPIE_NO_MAN_PAGES",
+      "message": "undocumented env var HTTPIE_NO_MAN_PAGES read at httpie/output/ui/man_pages.py:9",
+      "evidence": [
+        {
+          "file": "httpie/output/ui/man_pages.py",
+          "line": 9
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "28ca53a56e0302bb",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpie/uploads.py",
+      "line_start": 96,
+      "line_end": 96,
+      "raw_text": "HTTPIE_STDIN_READ_WARN_THRESHOLD",
+      "normalized": "HTTPIE_STDIN_READ_WARN_THRESHOLD",
+      "message": "undocumented env var HTTPIE_STDIN_READ_WARN_THRESHOLD read at httpie/uploads.py:96",
+      "evidence": [
+        {
+          "file": "httpie/uploads.py",
+          "line": 96
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1d30e63eab47ccdd",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tests/test_cli_utils.py",
+      "line_start": 14,
+      "line_end": 14,
+      "raw_text": "--option",
+      "normalized": "--option",
+      "message": "undocumented CLI flag --option defined at tests/test_cli_utils.py:14",
+      "evidence": [
+        {
+          "file": "tests/test_cli_utils.py",
+          "line": 14
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "357358508341655a",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tests/test_cli_utils.py",
+      "line_start": 21,
+      "line_end": 21,
+      "raw_text": "--lazy-option",
+      "normalized": "--lazy-option",
+      "message": "undocumented CLI flag --lazy-option defined at tests/test_cli_utils.py:21",
+      "evidence": [
+        {
+          "file": "tests/test_cli_utils.py",
+          "line": 21
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3953f7a83a9636c3",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tests/test_parser_schema.py",
+      "line_start": 15,
+      "line_end": 15,
+      "raw_text": "--opt-arg",
+      "normalized": "--opt-arg",
+      "message": "undocumented CLI flag --opt-arg defined at tests/test_parser_schema.py:15",
+      "evidence": [
+        {
+          "file": "tests/test_parser_schema.py",
+          "line": 15
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cfc64de253480805",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tests/test_parser_schema.py",
+      "line_start": 25,
+      "line_end": 25,
+      "raw_text": "--typed",
+      "normalized": "--typed",
+      "message": "undocumented CLI flag --typed defined at tests/test_parser_schema.py:25",
+      "evidence": [
+        {
+          "file": "tests/test_parser_schema.py",
+          "line": 25
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6efe6e280f80c82d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tests/utils/__init__.py",
+      "line_start": 34,
+      "line_end": 34,
+      "raw_text": "HTTPIE_TEST_WITH_PYOPENSSL",
+      "normalized": "HTTPIE_TEST_WITH_PYOPENSSL",
+      "message": "undocumented env var HTTPIE_TEST_WITH_PYOPENSSL read at tests/utils/__init__.py:34",
+      "evidence": [
+        {
+          "file": "tests/utils/__init__.py",
+          "line": 34
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

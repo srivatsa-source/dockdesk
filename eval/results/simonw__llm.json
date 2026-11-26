@@ -1,0 +1,4352 @@
+{
+  "group": "A",
+  "repo": "simonw/llm",
+  "branch": "main",
+  "sha": "46f0461d9b1ea9e898cac8a1d7333ab9bc6c8f7f",
+  "clone_status": "cached",
+  "doc_files": 30,
+  "code_files": 86,
+  "files_scanned": 116,
+  "cold_seconds": 1.9945,
+  "warm_seconds": 0.9994,
+  "cold_peak_mb": 44.82,
+  "warm_peak_mb": 44.86,
+  "summary": {
+    "errors": 185,
+    "warnings": 0,
+    "doc_files": 30,
+    "total_claims": 1307,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 1.9899
+  },
+  "findings": [
+    {
+      "id": "996465e8962603a8",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 75,
+      "line_end": 75,
+      "raw_text": "uvx llm openai endpoint http://localhost:1234/v1 -m google/gemma-4-12b \"What is the capital of France?\"",
+      "normalized": "llm openai",
+      "message": "`llm openai`: no such llm subcommand `openai`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "87914bc65db79e92",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 90,
+      "line_end": 90,
+      "raw_text": "llm keys set openai",
+      "normalized": "llm keys",
+      "message": "`llm keys`: no such llm subcommand `keys`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cb56c01e0c087385",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 93,
+      "line_end": 93,
+      "raw_text": "llm \"Ten fun names for a pet pelican\"",
+      "normalized": "llm Ten fun names for a pet pelican",
+      "message": "`llm Ten fun names for a pet pelican`: no such llm subcommand `Ten`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "09922d268eb0e08c",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 96,
+      "line_end": 96,
+      "raw_text": "llm \"extract text\" -a scanned-document.jpg",
+      "normalized": "llm extract text",
+      "message": "`llm extract text`: no such llm subcommand `extract`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "22a191f40ad2d346",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 113,
+      "line_end": 113,
+      "raw_text": "llm -m claude-sonnet-5 'Impress me with wild facts about turnips'",
+      "normalized": "llm claude-sonnet-5",
+      "message": "`llm claude-sonnet-5`: no such llm subcommand `claude-sonnet-5`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "370222ef06e1c714",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/aliases.md",
+      "line_start": 11,
+      "line_end": 11,
+      "raw_text": "llm aliases",
+      "normalized": "llm aliases",
+      "message": "`llm aliases`: no such llm subcommand `aliases`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1ecc0cd46472dc8d",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/aliases.md",
+      "line_start": 63,
+      "line_end": 63,
+      "raw_text": "llm -m luna 'An epic Greek-style saga about a cheesecake that builds a SQL database from scratch'",
+      "normalized": "llm luna",
+      "message": "`llm luna`: no such llm subcommand `luna`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7f842d628c30b018",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 16,
+      "line_end": 16,
+      "raw_text": "llm fragments list -q",
+      "normalized": "llm fragments",
+      "message": "`llm fragments`: no such llm subcommand `fragments`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "45fe95719335ab52",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 26,
+      "line_end": 26,
+      "raw_text": "llm logs",
+      "normalized": "llm logs",
+      "message": "`llm logs`: no such llm subcommand `logs`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "71f173cb4d2618d2",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 32,
+      "line_end": 32,
+      "raw_text": "llm templates list",
+      "normalized": "llm templates",
+      "message": "`llm templates`: no such llm subcommand `templates`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "273ea850146b79eb",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 34,
+      "line_end": 34,
+      "raw_text": "llm embed-models default --remove-default",
+      "normalized": "llm embed-models",
+      "message": "`llm embed-models`: no such llm subcommand `embed-models`. did you mean `embed-multi`?",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": {
+        "file": "docs/changelog.md",
+        "line_start": 34,
+        "line_end": 34,
+        "old_text": "embed-models",
+        "new_text": "embed-multi",
+        "description": "Replace `embed-models` with `embed-multi`"
+      }
+    },
+    {
+      "id": "01e09ca9cfb1c1a7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 42,
+      "line_end": 42,
+      "raw_text": "OPENAI_API_KEY",
+      "normalized": "OPENAI_API_KEY",
+      "message": "env var OPENAI_API_KEY is not read in code (code reads PYTEST_OPENAI_API_KEY at tests/test_openai_responses.py:17). did you mean PYTEST_OPENAI_API_KEY?",
+      "evidence": [
+        {
+          "file": "tests/test_openai_responses.py",
+          "line": 17
+        }
+      ],
+      "suggestion": {
+        "file": "docs/changelog.md",
+        "line_start": 42,
+        "line_end": 42,
+        "old_text": "OPENAI_API_KEY",
+        "new_text": "PYTEST_OPENAI_API_KEY",
+        "description": "Replace `OPENAI_API_KEY` with `PYTEST_OPENAI_API_KEY`"
+      }
+    },
+    {
+      "id": "229d417824eb966f",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 43,
+      "line_end": 43,
+      "raw_text": "llm openai endpoint URL --responses -o chat_completions 1",
+      "normalized": "llm openai",
+      "message": "`llm openai`: no such llm subcommand `openai`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "808cfe4bd7b9c55d",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 44,
+      "line_end": 44,
+      "raw_text": "llm \"Describe this image\" -a <(cat image.png)",
+      "normalized": "llm Describe this image",
+      "message": "`llm Describe this image`: no such llm subcommand `Describe`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1d13bdbe9033071e",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 92,
+      "line_end": 92,
+      "raw_text": "llm schemas list",
+      "normalized": "llm schemas",
+      "message": "`llm schemas`: no such llm subcommand `schemas`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6b0ad233fc6191c6",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 135,
+      "line_end": 135,
+      "raw_text": "llm prompt --schema",
+      "normalized": "--schema",
+      "message": "--schema not defined (llm/cli.py:2507 defines --schemas). did you mean --schemas?",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 2507
+        }
+      ],
+      "suggestion": {
+        "file": "docs/changelog.md",
+        "line_start": 135,
+        "line_end": 135,
+        "old_text": "--schema",
+        "new_text": "--schemas",
+        "description": "Replace `--schema` with `--schemas`"
+      }
+    },
+    {
+      "id": "55c519ee90b6bdc5",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 158,
+      "line_end": 158,
+      "raw_text": "llm aliases list",
+      "normalized": "llm aliases",
+      "message": "`llm aliases`: no such llm subcommand `aliases`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "268dfddb111ac56a",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 160,
+      "line_end": 160,
+      "raw_text": "llm tools -m MODEL",
+      "normalized": "llm tools",
+      "message": "`llm tools`: no such llm subcommand `tools`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "de938b90e8408dc2",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 192,
+      "line_end": 192,
+      "raw_text": "llm -m model --options",
+      "normalized": "llm model",
+      "message": "`llm model`: no such llm subcommand `model`. did you mean `models`?",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": {
+        "file": "docs/changelog.md",
+        "line_start": 192,
+        "line_end": 192,
+        "old_text": "model",
+        "new_text": "models",
+        "description": "Replace `model` with `models`"
+      }
+    },
+    {
+      "id": "222bef6b6349dee9",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 381,
+      "line_end": 381,
+      "raw_text": "requires Python 3.10 or higher",
+      "normalized": "python:>=3.10",
+      "message": "python 3.10 documented, but pyproject.toml:10 specifies `>=3.11`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 10
+        }
+      ],
+      "suggestion": {
+        "file": "docs/changelog.md",
+        "line_start": 381,
+        "line_end": 381,
+        "old_text": "3.10",
+        "new_text": "3.11",
+        "description": "Update python version to 3.11"
+      }
+    },
+    {
+      "id": "ad1a15e5ef94a3b8",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 382,
+      "line_end": 382,
+      "raw_text": "llm -f URL",
+      "normalized": "llm URL",
+      "message": "`llm URL`: no such llm subcommand `URL`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "838164403881dd08",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 393,
+      "line_end": 393,
+      "raw_text": "llm -m gpt5 -o reasoning_effort minimal --save gm",
+      "normalized": "llm gpt5",
+      "message": "`llm gpt5`: no such llm subcommand `gpt5`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a2e1fefc926b2ff8",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 465,
+      "line_end": 465,
+      "raw_text": "--cl",
+      "normalized": "--cl",
+      "message": "--cl not defined (llm/cli.py:701 defines --xl). did you mean --xl?",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 701
+        }
+      ],
+      "suggestion": {
+        "file": "docs/changelog.md",
+        "line_start": 465,
+        "line_end": 465,
+        "old_text": "--cl",
+        "new_text": "--xl",
+        "description": "Replace `--cl` with `--xl`"
+      }
+    },
+    {
+      "id": "1acb656381386bbf",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 470,
+      "line_end": 470,
+      "raw_text": "--tools-debug",
+      "normalized": "--tools-debug",
+      "message": "--tools-debug not defined (llm/cli.py:1824 defines --tools). did you mean --tools?",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 1824
+        }
+      ],
+      "suggestion": {
+        "file": "docs/changelog.md",
+        "line_start": 470,
+        "line_end": 470,
+        "old_text": "--tools-debug",
+        "new_text": "--tools",
+        "description": "Replace `--tools-debug` with `--tools`"
+      }
+    },
+    {
+      "id": "122653b9f5cf1a78",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 471,
+      "line_end": 471,
+      "raw_text": "LLM_TOOLS_DEBUG",
+      "normalized": "LLM_TOOLS_DEBUG",
+      "message": "env var LLM_TOOLS_DEBUG is not read in code (env vars read in code e.g. at llm/plugins.py:18)",
+      "evidence": [
+        {
+          "file": "llm/plugins.py",
+          "line": 18
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f7758a639fe417bd",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 491,
+      "line_end": 491,
+      "raw_text": "llm --functions '",
+      "normalized": "llm '",
+      "message": "`llm '`: no such llm subcommand `'`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4cc40d8011698b38",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 514,
+      "line_end": 514,
+      "raw_text": "llm -T multiply 'What is 34234 * 213345?'",
+      "normalized": "llm multiply",
+      "message": "`llm multiply`: no such llm subcommand `multiply`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2328859b639d4710",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 523,
+      "line_end": 523,
+      "raw_text": "LLM_EMBEDDING_MODEL",
+      "normalized": "LLM_EMBEDDING_MODEL",
+      "message": "env var LLM_EMBEDDING_MODEL is not read in code (env vars read in code e.g. at llm/plugins.py:18)",
+      "evidence": [
+        {
+          "file": "llm/plugins.py",
+          "line": 18
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8a4bc99797e8a9d6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 523,
+      "line_end": 523,
+      "raw_text": "LLM_MODEL",
+      "normalized": "LLM_MODEL",
+      "message": "env var LLM_MODEL is not read in code (env vars read in code e.g. at llm/plugins.py:18)",
+      "evidence": [
+        {
+          "file": "llm/plugins.py",
+          "line": 18
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "aa9dbce7136ed684",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 564,
+      "line_end": 564,
+      "raw_text": "llm -f docs: 'How do I save a new template?'",
+      "normalized": "llm docs:",
+      "message": "`llm docs:`: no such llm subcommand `docs:`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b8105147ba52c590",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 599,
+      "line_end": 599,
+      "raw_text": "llm -t $URL",
+      "normalized": "llm $URL",
+      "message": "`llm $URL`: no such llm subcommand `$URL`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "08751c3aa210fa43",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 601,
+      "line_end": 601,
+      "raw_text": "llm -t pelican-svg -m model_id",
+      "normalized": "llm pelican-svg",
+      "message": "`llm pelican-svg`: no such llm subcommand `pelican-svg`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2fc34a6f8e647f40",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 641,
+      "line_end": 641,
+      "raw_text": "llm --schema X --save template-name",
+      "normalized": "llm X",
+      "message": "`llm X`: no such llm subcommand `X`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b0fc4a70d9c03cd7",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 766,
+      "line_end": 766,
+      "raw_text": "llm -m gpt-4o \"describe this image\" -a https://static.simonwillison.net/static/2024/pelicans.jpg",
+      "normalized": "llm gpt-4o",
+      "message": "`llm gpt-4o`: no such llm subcommand `gpt-4o`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7d26675f4176dbf5",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 771,
+      "line_end": 771,
+      "raw_text": "llm -m gpt-4o-mini \"extract text\" -a image1.jpg -a image2.jpg",
+      "normalized": "llm gpt-4o-mini",
+      "message": "`llm gpt-4o-mini`: no such llm subcommand `gpt-4o-mini`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "719304dd8e1ded21",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 804,
+      "line_end": 804,
+      "raw_text": "llm keys set",
+      "normalized": "llm keys",
+      "message": "`llm keys`: no such llm subcommand `keys`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "de57e9a84d4f5283",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 810,
+      "line_end": 810,
+      "raw_text": "llm -m o1-mini \"prompt\"",
+      "normalized": "llm o1-mini",
+      "message": "`llm o1-mini`: no such llm subcommand `o1-mini`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6a8d968a6b69ed6a",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 810,
+      "line_end": 810,
+      "raw_text": "llm -m o1-preview \"prompt\"",
+      "normalized": "llm o1-preview",
+      "message": "`llm o1-preview`: no such llm subcommand `o1-preview`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e39b3cc138a3d202",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 1006,
+      "line_end": 1006,
+      "raw_text": "llm collections",
+      "normalized": "llm collections",
+      "message": "`llm collections`: no such llm subcommand `collections`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "75d9f94282d8ab4b",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 1006,
+      "line_end": 1006,
+      "raw_text": "llm embed-db",
+      "normalized": "llm embed-db",
+      "message": "`llm embed-db`: no such llm subcommand `embed-db`. did you mean `embed`?",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": {
+        "file": "docs/changelog.md",
+        "line_start": 1006,
+        "line_end": 1006,
+        "old_text": "embed-db",
+        "new_text": "embed",
+        "description": "Replace `embed-db` with `embed`"
+      }
+    },
+    {
+      "id": "893b3200eda874f3",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 1096,
+      "line_end": 1096,
+      "raw_text": "llm -m turbo 'An epic Greek-style saga about a cheesecake that builds a SQL database from scratch'",
+      "normalized": "llm turbo",
+      "message": "`llm turbo`: no such llm subcommand `turbo`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b5c0c55dc3a9af0a",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 1144,
+      "line_end": 1144,
+      "raw_text": "llm init-db",
+      "normalized": "llm init-db",
+      "message": "`llm init-db`: no such llm subcommand `init-db`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "211bc3fc9ec85238",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 1156,
+      "line_end": 1156,
+      "raw_text": "llm -m 4-32k",
+      "normalized": "llm 4-32k",
+      "message": "`llm 4-32k`: no such llm subcommand `4-32k`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e17697a09d45ee82",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 1158,
+      "line_end": 1158,
+      "raw_text": "LLM_KEYS_PATH",
+      "normalized": "LLM_KEYS_PATH",
+      "message": "env var LLM_KEYS_PATH is not read in code (code reads LLM_USER_PATH at llm/__init__.py:417). did you mean LLM_USER_PATH?",
+      "evidence": [
+        {
+          "file": "llm/__init__.py",
+          "line": 417
+        }
+      ],
+      "suggestion": {
+        "file": "docs/changelog.md",
+        "line_start": 1158,
+        "line_end": 1158,
+        "old_text": "LLM_KEYS_PATH",
+        "new_text": "LLM_USER_PATH",
+        "description": "Replace `LLM_KEYS_PATH` with `LLM_USER_PATH`"
+      }
+    },
+    {
+      "id": "30b85cc4a865cdc2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 1158,
+      "line_end": 1158,
+      "raw_text": "LLM_LOG_PATH",
+      "normalized": "LLM_LOG_PATH",
+      "message": "env var LLM_LOG_PATH is not read in code (code reads LLM_USER_PATH at llm/__init__.py:417). did you mean LLM_USER_PATH?",
+      "evidence": [
+        {
+          "file": "llm/__init__.py",
+          "line": 417
+        }
+      ],
+      "suggestion": {
+        "file": "docs/changelog.md",
+        "line_start": 1158,
+        "line_end": 1158,
+        "old_text": "LLM_LOG_PATH",
+        "new_text": "LLM_USER_PATH",
+        "description": "Replace `LLM_LOG_PATH` with `LLM_USER_PATH`"
+      }
+    },
+    {
+      "id": "938c86b1285662fd",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 1158,
+      "line_end": 1158,
+      "raw_text": "LLM_TEMPLATES_PATH",
+      "normalized": "LLM_TEMPLATES_PATH",
+      "message": "env var LLM_TEMPLATES_PATH is not read in code (code reads LLM_USER_PATH at llm/__init__.py:417). did you mean LLM_USER_PATH?",
+      "evidence": [
+        {
+          "file": "llm/__init__.py",
+          "line": 417
+        }
+      ],
+      "suggestion": {
+        "file": "docs/changelog.md",
+        "line_start": 1158,
+        "line_end": 1158,
+        "old_text": "LLM_TEMPLATES_PATH",
+        "new_text": "LLM_USER_PATH",
+        "description": "Replace `LLM_TEMPLATES_PATH` with `LLM_USER_PATH`"
+      }
+    },
+    {
+      "id": "d1522d8109b42126",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 1223,
+      "line_end": 1223,
+      "raw_text": "llm \"Pretend to be a witty gerbil, say hi briefly\"",
+      "normalized": "llm Pretend to be a witty gerbil, say hi briefly",
+      "message": "`llm Pretend to be a witty gerbil, say hi briefly`: no such llm subcommand `Pretend`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9e0a0cbcd4c7eb94",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 1227,
+      "line_end": 1227,
+      "raw_text": "llm \"What do you think of snacks?\" -c",
+      "normalized": "llm What do you think of snacks?",
+      "message": "`llm What do you think of snacks?`: no such llm subcommand `What`. did you mean `chat`?",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": {
+        "file": "docs/changelog.md",
+        "line_start": 1227,
+        "line_end": 1227,
+        "old_text": "What",
+        "new_text": "chat",
+        "description": "Replace `What` with `chat`"
+      }
+    },
+    {
+      "id": "9159f3a0c2aaba35",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 1279,
+      "line_end": 1279,
+      "raw_text": "llm chatgpt",
+      "normalized": "llm chatgpt",
+      "message": "`llm chatgpt`: no such llm subcommand `chatgpt`. did you mean `chat`?",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": {
+        "file": "docs/changelog.md",
+        "line_start": 1279,
+        "line_end": 1279,
+        "old_text": "chatgpt",
+        "new_text": "chat",
+        "description": "Replace `chatgpt` with `chat`"
+      }
+    },
+    {
+      "id": "8090c8f1b73b8d33",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 1280,
+      "line_end": 1280,
+      "raw_text": "--code",
+      "normalized": "--code",
+      "message": "--code not defined (llm/cli.py:600 defines --model). did you mean --model?",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 600
+        }
+      ],
+      "suggestion": {
+        "file": "docs/changelog.md",
+        "line_start": 1280,
+        "line_end": 1280,
+        "old_text": "--code",
+        "new_text": "--model",
+        "description": "Replace `--code` with `--model`"
+      }
+    },
+    {
+      "id": "f8e13ab76eb6c1ba",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/changelog.md",
+      "line_start": 1290,
+      "line_end": 1290,
+      "raw_text": "llm \"Python code to output factorial 10\" --code",
+      "normalized": "llm Python code to output factorial 10",
+      "message": "`llm Python code to output factorial 10`: no such llm subcommand `Python`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "011c27f683df0cc0",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/contributing.md",
+      "line_start": 22,
+      "line_end": 22,
+      "raw_text": "tests/__snapshots__/",
+      "normalized": "tests/__snapshots__/",
+      "message": "path `tests/__snapshots__/` does not exist",
+      "evidence": [
+        {
+          "file": "tests",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ccf1d41f0d0843b7",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/contributing.md",
+      "line_start": 30,
+      "line_end": 30,
+      "raw_text": "uv run llm -m 4o-mini 'three word slogan for an otter-run bakery'",
+      "normalized": "llm 4o-mini",
+      "message": "`llm 4o-mini`: no such llm subcommand `4o-mini`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "378d657efea0dec1",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/embeddings/cli.md",
+      "line_start": 18,
+      "line_end": 18,
+      "raw_text": "llm keys set openai",
+      "normalized": "llm keys",
+      "message": "`llm keys`: no such llm subcommand `keys`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f465677a0af96437",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/embeddings/cli.md",
+      "line_start": 36,
+      "line_end": 36,
+      "raw_text": "LLM_EMBEDDING_MODEL",
+      "normalized": "LLM_EMBEDDING_MODEL",
+      "message": "env var LLM_EMBEDDING_MODEL is not read in code (env vars read in code e.g. at llm/plugins.py:18)",
+      "evidence": [
+        {
+          "file": "llm/plugins.py",
+          "line": 18
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "399125bbb4644f15",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/embeddings/cli.md",
+      "line_start": 90,
+      "line_end": 90,
+      "raw_text": "llm embed-models default 3-small",
+      "normalized": "llm embed-models",
+      "message": "`llm embed-models`: no such llm subcommand `embed-models`. did you mean `embed-multi`?",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": {
+        "file": "docs/embeddings/cli.md",
+        "line_start": 90,
+        "line_end": 90,
+        "old_text": "embed-models",
+        "new_text": "embed-multi",
+        "description": "Replace `embed-models` with `embed-multi`"
+      }
+    },
+    {
+      "id": "3eddd3b6b23df878",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/embeddings/cli.md",
+      "line_start": 120,
+      "line_end": 120,
+      "raw_text": "llm collections path",
+      "normalized": "llm collections",
+      "message": "`llm collections`: no such llm subcommand `collections`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f910d0f63eb5b935",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/embeddings/python-api.md",
+      "line_start": 14,
+      "line_end": 14,
+      "raw_text": "llm keys set",
+      "normalized": "llm keys",
+      "message": "`llm keys`: no such llm subcommand `keys`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c342b54e2cd866a6",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/fragments.md",
+      "line_start": 44,
+      "line_end": 44,
+      "raw_text": "llm -f - 'extract the metadata' < setup.py",
+      "normalized": "llm extract the metadata",
+      "message": "`llm extract the metadata`: no such llm subcommand `extract`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "371a3ee9c5f6c9fc",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/fragments.md",
+      "line_start": 89,
+      "line_end": 89,
+      "raw_text": "llm fragments",
+      "normalized": "llm fragments",
+      "message": "`llm fragments`: no such llm subcommand `fragments`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "84190caa25e9dde7",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/fragments.md",
+      "line_start": 120,
+      "line_end": 120,
+      "raw_text": "llm -f 16b686067375182573e2aa16b5bfc1e64d48350232535d06444537e51f1fd60c 'Extract metadata'",
+      "normalized": "llm 16b686067375182573e2aa16b5bfc1e64d48350232535d06444537e51f1fd60c",
+      "message": "`llm 16b686067375182573e2aa16b5bfc1e64d48350232535d06444537e51f1fd60c`: no such llm subcommand `16b686067375182573e2aa16b5bfc1e64d48350232535d06444537e51f1fd60c`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d6677554280fb6b0",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/fragments.md",
+      "line_start": 142,
+      "line_end": 142,
+      "raw_text": "llm -f mydocs 'How do I access metadata?'",
+      "normalized": "llm mydocs",
+      "message": "`llm mydocs`: no such llm subcommand `mydocs`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d7f3ae954546494d",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/fragments.md",
+      "line_start": 152,
+      "line_end": 152,
+      "raw_text": "llm logs",
+      "normalized": "llm logs",
+      "message": "`llm logs`: no such llm subcommand `logs`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ab10b992f755d04e",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/help.md",
+      "line_start": 48,
+      "line_end": 48,
+      "raw_text": "LLM can run models from many different providers. Consult the plugin directory",
+      "normalized": "llm can",
+      "message": "`llm can`: no such llm subcommand `can`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d8ec1fbe28eb1958",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/help.md",
+      "line_start": 55,
+      "line_end": 55,
+      "raw_text": "llm keys set openai",
+      "normalized": "llm keys",
+      "message": "`llm keys`: no such llm subcommand `keys`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fd79e62cb51e14b7",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/help.md",
+      "line_start": 60,
+      "line_end": 60,
+      "raw_text": "llm 'Five outrageous names for a pet pelican'",
+      "normalized": "llm Five outrageous names for a pet pelican",
+      "message": "`llm Five outrageous names for a pet pelican`: no such llm subcommand `Five`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e6a7c24dbf2f62c4",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/help.md",
+      "line_start": 743,
+      "line_end": 743,
+      "raw_text": "llm aliases remove turbo",
+      "normalized": "llm aliases",
+      "message": "`llm aliases`: no such llm subcommand `aliases`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a5d702705fc02607",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/index.md",
+      "line_start": 44,
+      "line_end": 44,
+      "raw_text": "uvx llm openai endpoint http://localhost:1234/v1 -m google/gemma-4-12b \"What is the capital of France?\"",
+      "normalized": "llm openai",
+      "message": "`llm openai`: no such llm subcommand `openai`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "444bd110b042e5f9",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/index.md",
+      "line_start": 57,
+      "line_end": 57,
+      "raw_text": "llm keys set openai",
+      "normalized": "llm keys",
+      "message": "`llm keys`: no such llm subcommand `keys`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9ecc115d04b3375c",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/index.md",
+      "line_start": 60,
+      "line_end": 60,
+      "raw_text": "llm \"Ten fun names for a pet pelican\"",
+      "normalized": "llm Ten fun names for a pet pelican",
+      "message": "`llm Ten fun names for a pet pelican`: no such llm subcommand `Ten`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b857f54a500c2a04",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/index.md",
+      "line_start": 63,
+      "line_end": 63,
+      "raw_text": "llm \"extract text\" -a scanned-document.jpg",
+      "normalized": "llm extract text",
+      "message": "`llm extract text`: no such llm subcommand `extract`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d68385873778d662",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/index.md",
+      "line_start": 78,
+      "line_end": 78,
+      "raw_text": "llm -m claude-sonnet-5 'Impress me with wild facts about turnips'",
+      "normalized": "llm claude-sonnet-5",
+      "message": "`llm claude-sonnet-5`: no such llm subcommand `claude-sonnet-5`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "220cbe9cee83a335",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/logging.md",
+      "line_start": 6,
+      "line_end": 6,
+      "raw_text": "llm logs path",
+      "normalized": "llm logs",
+      "message": "`llm logs`: no such llm subcommand `logs`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c80d8a47931c89c5",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/logging.md",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_text": "llm 'Ten names for cheesecakes' -n",
+      "normalized": "llm Ten names for cheesecakes",
+      "message": "`llm Ten names for cheesecakes`: no such llm subcommand `Ten`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f052a9cec50aab1f",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/logging.md",
+      "line_start": 29,
+      "line_end": 29,
+      "raw_text": "llm 'Five ambitious names for a pet pterodactyl' --log",
+      "normalized": "llm Five ambitious names for a pet pterodactyl",
+      "message": "`llm Five ambitious names for a pet pterodactyl`: no such llm subcommand `Five`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "43f9f6087cabb7c7",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/logging.md",
+      "line_start": 229,
+      "line_end": 229,
+      "raw_text": "llm fragments show",
+      "normalized": "llm fragments",
+      "message": "`llm fragments`: no such llm subcommand `fragments`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ad3db1363bd42709",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/logging.md",
+      "line_start": 262,
+      "line_end": 262,
+      "raw_text": "llm logs --schema 'name, age int, bio'",
+      "normalized": "--schema",
+      "message": "--schema not defined (llm/cli.py:2507 defines --schemas). did you mean --schemas?",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 2507
+        }
+      ],
+      "suggestion": {
+        "file": "docs/logging.md",
+        "line_start": 262,
+        "line_end": 262,
+        "old_text": "--schema",
+        "new_text": "--schemas",
+        "description": "Replace `--schema` with `--schemas`"
+      }
+    },
+    {
+      "id": "cf69892520b61f35",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/openai-models.md",
+      "line_start": 16,
+      "line_end": 16,
+      "raw_text": "llm keys set openai",
+      "normalized": "llm keys",
+      "message": "`llm keys`: no such llm subcommand `keys`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "13e464b1dea90e86",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/openai-models.md",
+      "line_start": 91,
+      "line_end": 91,
+      "raw_text": "llm -m gpt-6-luna -T WebSearch 'Search the web for a positive news story from today'",
+      "normalized": "llm gpt-6-luna",
+      "message": "`llm gpt-6-luna`: no such llm subcommand `gpt-6-luna`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f9abb40f56e3fdf9",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/openai-models.md",
+      "line_start": 201,
+      "line_end": 201,
+      "raw_text": "llm embed-models",
+      "normalized": "llm embed-models",
+      "message": "`llm embed-models`: no such llm subcommand `embed-models`. did you mean `embed-multi`?",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": {
+        "file": "docs/openai-models.md",
+        "line_start": 201,
+        "line_end": 201,
+        "old_text": "embed-models",
+        "new_text": "embed-multi",
+        "description": "Replace `embed-models` with `embed-multi`"
+      }
+    },
+    {
+      "id": "b59dba10a1637bfb",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/openai-models.md",
+      "line_start": 241,
+      "line_end": 241,
+      "raw_text": "llm openai endpoint add",
+      "normalized": "llm openai",
+      "message": "`llm openai`: no such llm subcommand `openai`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5149ce39a357eb7a",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/openai-models.md",
+      "line_start": 300,
+      "line_end": 300,
+      "raw_text": "llm logs -n 1",
+      "normalized": "llm logs",
+      "message": "`llm logs`: no such llm subcommand `logs`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a92e28f701fcd4bf",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/other-models.md",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_text": "llm -m orca-mini-3b-gguf2-q4_0 'What is the capital of France?'",
+      "normalized": "llm orca-mini-3b-gguf2-q4_0",
+      "message": "`llm orca-mini-3b-gguf2-q4_0`: no such llm subcommand `orca-mini-3b-gguf2-q4-0`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dd399b13c1bac57d",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/other-models.md",
+      "line_start": 34,
+      "line_end": 34,
+      "raw_text": "llm openai endpoint",
+      "normalized": "llm openai",
+      "message": "`llm openai`: no such llm subcommand `openai`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "93274a48b4106be7",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/other-models.md",
+      "line_start": 42,
+      "line_end": 42,
+      "raw_text": "llm keys set",
+      "normalized": "llm keys",
+      "message": "`llm keys`: no such llm subcommand `keys`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "41f73b6d788dfe9b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/other-models.md",
+      "line_start": 91,
+      "line_end": 91,
+      "raw_text": "--schema",
+      "normalized": "--schema",
+      "message": "--schema not defined (llm/cli.py:2507 defines --schemas). did you mean --schemas?",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 2507
+        }
+      ],
+      "suggestion": {
+        "file": "docs/other-models.md",
+        "line_start": 91,
+        "line_end": 91,
+        "old_text": "--schema",
+        "new_text": "--schemas",
+        "description": "Replace `--schema` with `--schemas`"
+      }
+    },
+    {
+      "id": "10fdc6bf866c82d7",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/other-models.md",
+      "line_start": 161,
+      "line_end": 161,
+      "raw_text": "llm -m MODEL_ID",
+      "normalized": "llm MODEL_ID",
+      "message": "`llm MODEL_ID`: no such llm subcommand `MODEL-ID`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "58ffb08fac0a4e72",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/other-models.md",
+      "line_start": 181,
+      "line_end": 181,
+      "raw_text": "OPENAI_API_KEY",
+      "normalized": "OPENAI_API_KEY",
+      "message": "env var OPENAI_API_KEY is not read in code (code reads PYTEST_OPENAI_API_KEY at tests/test_openai_responses.py:17). did you mean PYTEST_OPENAI_API_KEY?",
+      "evidence": [
+        {
+          "file": "tests/test_openai_responses.py",
+          "line": 17
+        }
+      ],
+      "suggestion": {
+        "file": "docs/other-models.md",
+        "line_start": 181,
+        "line_end": 181,
+        "old_text": "OPENAI_API_KEY",
+        "new_text": "PYTEST_OPENAI_API_KEY",
+        "description": "Replace `OPENAI_API_KEY` with `PYTEST_OPENAI_API_KEY`"
+      }
+    },
+    {
+      "id": "74c5404f063d7805",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/other-models.md",
+      "line_start": 218,
+      "line_end": 218,
+      "raw_text": "llm -m orca-openai-compat 'What is the capital of France?'",
+      "normalized": "llm orca-openai-compat",
+      "message": "`llm orca-openai-compat`: no such llm subcommand `orca-openai-compat`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b9fd9a3ddf8be699",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/other-models.md",
+      "line_start": 222,
+      "line_end": 222,
+      "raw_text": "llm logs -n 1",
+      "normalized": "llm logs",
+      "message": "`llm logs`: no such llm subcommand `logs`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2ccb3d19ec0cde49",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/advanced-model-plugins.md",
+      "line_start": 8,
+      "line_end": 8,
+      "raw_text": "llm keys set",
+      "normalized": "llm keys",
+      "message": "`llm keys`: no such llm subcommand `keys`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d7337146dc61537b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/advanced-model-plugins.md",
+      "line_start": 41,
+      "line_end": 41,
+      "raw_text": "HOSTED_API_KEY",
+      "normalized": "HOSTED_API_KEY",
+      "message": "env var HOSTED_API_KEY is not read in code (env vars read in code e.g. at llm/plugins.py:18)",
+      "evidence": [
+        {
+          "file": "llm/plugins.py",
+          "line": 18
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2b8e2b9c59d31456",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/advanced-model-plugins.md",
+      "line_start": 136,
+      "line_end": 136,
+      "raw_text": "llm --cid ID",
+      "normalized": "llm ID",
+      "message": "`llm ID`: no such llm subcommand `ID`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4a677fb72554abc9",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/advanced-model-plugins.md",
+      "line_start": 261,
+      "line_end": 261,
+      "raw_text": "llm -a filename",
+      "normalized": "llm filename",
+      "message": "`llm filename`: no such llm subcommand `filename`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "be59911b1c1c5254",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/advanced-model-plugins.md",
+      "line_start": 327,
+      "line_end": 327,
+      "raw_text": "#structured-messages-streaming",
+      "normalized": "#structured-messages-streaming",
+      "message": "broken anchor `#structured-messages-streaming` in `docs/plugins/advanced-model-plugins.md`. did you mean `#structured-messages-and-streaming-events`?",
+      "evidence": [
+        {
+          "file": "docs/plugins/advanced-model-plugins.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/plugins/advanced-model-plugins.md",
+        "line_start": 327,
+        "line_end": 327,
+        "old_text": "#structured-messages-streaming",
+        "new_text": "#structured-messages-and-streaming-events",
+        "description": "Update broken anchor to `#structured-messages-and-streaming-events`"
+      }
+    },
+    {
+      "id": "e8ea735d018da204",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/advanced-model-plugins.md",
+      "line_start": 368,
+      "line_end": 368,
+      "raw_text": "#part-index-overrides",
+      "normalized": "#part-index-overrides",
+      "message": "broken anchor `#part-index-overrides` in `docs/plugins/advanced-model-plugins.md`",
+      "evidence": [
+        {
+          "file": "docs/plugins/advanced-model-plugins.md",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "07260ad590e77dd8",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/advanced-model-plugins.md",
+      "line_start": 739,
+      "line_end": 739,
+      "raw_text": "llm logs",
+      "normalized": "llm logs",
+      "message": "`llm logs`: no such llm subcommand `logs`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9499222020d1e619",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/directory.md",
+      "line_start": 69,
+      "line_end": 69,
+      "raw_text": "llm -f hn:43615912 'summary with illustrative direct quotes'",
+      "normalized": "llm hn:43615912",
+      "message": "`llm hn:43615912`: no such llm subcommand `hn:43615912`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2b44f16e4c936824",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/directory.md",
+      "line_start": 70,
+      "line_end": 70,
+      "raw_text": "llm -f pypi:ruff \"What flake8 plugins does ruff re-implement?\"",
+      "normalized": "llm pypi:ruff",
+      "message": "`llm pypi:ruff`: no such llm subcommand `pypi:ruff`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e20c97b16d105a82",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/directory.md",
+      "line_start": 90,
+      "line_end": 90,
+      "raw_text": "llm python",
+      "normalized": "llm python",
+      "message": "`llm python`: no such llm subcommand `python`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "12900d29178a53b9",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/directory.md",
+      "line_start": 91,
+      "line_end": 91,
+      "raw_text": "llm cluster",
+      "normalized": "llm cluster",
+      "message": "`llm cluster`: no such llm subcommand `cluster`. did you mean `clear`?",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": {
+        "file": "docs/plugins/directory.md",
+        "line_start": 91,
+        "line_end": 91,
+        "old_text": "cluster",
+        "new_text": "clear",
+        "description": "Replace `cluster` with `clear`"
+      }
+    },
+    {
+      "id": "f6980cbcc83df92c",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/installing-plugins.md",
+      "line_start": 30,
+      "line_end": 30,
+      "raw_text": "llm -m orca-mini-3b-gguf2-q4_0 'What is the capital of France?'",
+      "normalized": "llm orca-mini-3b-gguf2-q4_0",
+      "message": "`llm orca-mini-3b-gguf2-q4_0`: no such llm subcommand `orca-mini-3b-gguf2-q4-0`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "611119d20f6478a4",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/plugin-hooks.md",
+      "line_start": 13,
+      "line_end": 13,
+      "raw_text": "llm extra-command",
+      "normalized": "llm extra-command",
+      "message": "`llm extra-command`: no such llm subcommand `extra-command`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7fb17bfa87f996f2",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/plugin-hooks.md",
+      "line_start": 188,
+      "line_end": 188,
+      "raw_text": "llm -t prefix:name",
+      "normalized": "llm prefix:name",
+      "message": "`llm prefix:name`: no such llm subcommand `prefix:name`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "aca83e0feebed208",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/plugin-hooks.md",
+      "line_start": 193,
+      "line_end": 193,
+      "raw_text": "llm -t my-prefix:my-template",
+      "normalized": "llm my-prefix:my-template",
+      "message": "`llm my-prefix:my-template`: no such llm subcommand `my-prefix:my-template`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5361c7c8f2c7ff68",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/plugin-hooks.md",
+      "line_start": 238,
+      "line_end": 238,
+      "raw_text": "llm -f prefix:argument",
+      "normalized": "llm prefix:argument",
+      "message": "`llm prefix:argument`: no such llm subcommand `prefix:argument`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3cf0f7d0635a89c2",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/plugin-hooks.md",
+      "line_start": 290,
+      "line_end": 290,
+      "raw_text": "llm -f my-fragments:argument",
+      "normalized": "llm my-fragments:argument",
+      "message": "`llm my-fragments:argument`: no such llm subcommand `my-fragments:argument`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f3cb631509c89433",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/plugin-utilities.md",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_text": "llm keys set <help-keys-set>",
+      "normalized": "llm keys",
+      "message": "`llm keys`: no such llm subcommand `keys`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "edd8753bbbd0f6a3",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/tutorial-model-plugin.md",
+      "line_start": 100,
+      "line_end": 100,
+      "raw_text": "llm -m markov \"the cat sat on the mat\"",
+      "normalized": "llm markov",
+      "message": "`llm markov`: no such llm subcommand `markov`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "00e170c6378f4f99",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/tutorial-model-plugin.md",
+      "line_start": 294,
+      "line_end": 294,
+      "raw_text": "llm logs -n 1",
+      "normalized": "llm logs",
+      "message": "`llm logs`: no such llm subcommand `logs`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "10d54c7028ce9dc8",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/tutorial-model-plugin.md",
+      "line_start": 340,
+      "line_end": 340,
+      "raw_text": "llm -m 4o \"ten pet pelican names\" -o temperature 1.5",
+      "normalized": "llm 4o",
+      "message": "`llm 4o`: no such llm subcommand `4o`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ad8e3b863600daaa",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/plugins/tutorial-model-plugin.md",
+      "line_start": 597,
+      "line_end": 597,
+      "raw_text": "llm 'hi'",
+      "normalized": "llm hi",
+      "message": "`llm hi`: no such llm subcommand `hi`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "29fbacf2cd9c8b24",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/python-api.md",
+      "line_start": 31,
+      "line_end": 31,
+      "raw_text": "llm keys set openai",
+      "normalized": "llm keys",
+      "message": "`llm keys`: no such llm subcommand `keys`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7452ba837e2db75f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/python-api.md",
+      "line_start": 31,
+      "line_end": 31,
+      "raw_text": "OPENAI_API_KEY",
+      "normalized": "OPENAI_API_KEY",
+      "message": "env var OPENAI_API_KEY is not read in code (code reads PYTEST_OPENAI_API_KEY at tests/test_openai_responses.py:17). did you mean PYTEST_OPENAI_API_KEY?",
+      "evidence": [
+        {
+          "file": "tests/test_openai_responses.py",
+          "line": 17
+        }
+      ],
+      "suggestion": {
+        "file": "docs/python-api.md",
+        "line_start": 31,
+        "line_end": 31,
+        "old_text": "OPENAI_API_KEY",
+        "new_text": "PYTEST_OPENAI_API_KEY",
+        "description": "Replace `OPENAI_API_KEY` with `PYTEST_OPENAI_API_KEY`"
+      }
+    },
+    {
+      "id": "012168fe5833461d",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/python-api.md",
+      "line_start": 425,
+      "line_end": 425,
+      "raw_text": "llm tools",
+      "normalized": "llm tools",
+      "message": "`llm tools`: no such llm subcommand `tools`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1fbeecb70c255b01",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/schemas.md",
+      "line_start": 21,
+      "line_end": 21,
+      "raw_text": "llm --schema",
+      "normalized": "--schema",
+      "message": "--schema not defined (llm/cli.py:2507 defines --schemas). did you mean --schemas?",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 2507
+        }
+      ],
+      "suggestion": {
+        "file": "docs/schemas.md",
+        "line_start": 21,
+        "line_end": 21,
+        "old_text": "--schema",
+        "new_text": "--schemas",
+        "description": "Replace `--schema` with `--schemas`"
+      }
+    },
+    {
+      "id": "55719c8708403b7f",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/schemas.md",
+      "line_start": 23,
+      "line_end": 23,
+      "raw_text": "llm --schema 'name, age int, one_sentence_bio' 'invent a cool dog'",
+      "normalized": "llm name, age int, one_sentence_bio",
+      "message": "`llm name, age int, one_sentence_bio`: no such llm subcommand `name,`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2345de535d97c547",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/schemas.md",
+      "line_start": 145,
+      "line_end": 145,
+      "raw_text": "llm logs <logging-view>",
+      "normalized": "llm logs",
+      "message": "`llm logs`: no such llm subcommand `logs`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bb1aa29159d75b8d",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/schemas.md",
+      "line_start": 151,
+      "line_end": 151,
+      "raw_text": "llm schemas",
+      "normalized": "llm schemas",
+      "message": "`llm schemas`: no such llm subcommand `schemas`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "12dfa815098f3d28",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/schemas.md",
+      "line_start": 213,
+      "line_end": 213,
+      "raw_text": "llm --schema 3b7702e71da3dd791d9e17b76c88730e --system 'extract people mentioned in this article' --save people",
+      "normalized": "llm 3b7702e71da3dd791d9e17b76c88730e",
+      "message": "`llm 3b7702e71da3dd791d9e17b76c88730e`: no such llm subcommand `3b7702e71da3dd791d9e17b76c88730e`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b557459d4b616403",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/schemas.md",
+      "line_start": 219,
+      "line_end": 219,
+      "raw_text": "llm templates show people",
+      "normalized": "llm templates",
+      "message": "`llm templates`: no such llm subcommand `templates`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6ecc6a6c3f2bb947",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/schemas.md",
+      "line_start": 266,
+      "line_end": 266,
+      "raw_text": "llm -t people",
+      "normalized": "llm people",
+      "message": "`llm people`: no such llm subcommand `people`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f0b524667d8df815",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/schemas.md",
+      "line_start": 418,
+      "line_end": 418,
+      "raw_text": "llm --schema '{",
+      "normalized": "llm '{",
+      "message": "`llm '{`: no such llm subcommand `'{`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0c8c6d20793f113b",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/schemas.md",
+      "line_start": 525,
+      "line_end": 525,
+      "raw_text": "llm --schema t:dog 'invent a dog'",
+      "normalized": "llm t:dog",
+      "message": "`llm t:dog`: no such llm subcommand `t:dog`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bc644ad6ef65aad8",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/schemas.md",
+      "line_start": 546,
+      "line_end": 546,
+      "raw_text": "llm --schema-multi 'name, ten_word_bio' 'invent 3 cool dogs'",
+      "normalized": "llm name, ten_word_bio",
+      "message": "`llm name, ten_word_bio`: no such llm subcommand `name,`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "92ef8fc10c8488c4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/setup.md",
+      "line_start": 61,
+      "line_end": 61,
+      "raw_text": "OPENAI_API_KEY='sx-...'",
+      "normalized": "OPENAI_API_KEY",
+      "message": "env var OPENAI_API_KEY is not read in code (code reads PYTEST_OPENAI_API_KEY at tests/test_openai_responses.py:17). did you mean PYTEST_OPENAI_API_KEY?",
+      "evidence": [
+        {
+          "file": "tests/test_openai_responses.py",
+          "line": 17
+        }
+      ],
+      "suggestion": {
+        "file": "docs/setup.md",
+        "line_start": 61,
+        "line_end": 61,
+        "old_text": "OPENAI_API_KEY",
+        "new_text": "PYTEST_OPENAI_API_KEY",
+        "description": "Replace `OPENAI_API_KEY` with `PYTEST_OPENAI_API_KEY`"
+      }
+    },
+    {
+      "id": "f4caca49b826f2c2",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/setup.md",
+      "line_start": 62,
+      "line_end": 62,
+      "raw_text": "uvx llm 'fun facts about skunks'",
+      "normalized": "llm fun facts about skunks",
+      "message": "`llm fun facts about skunks`: no such llm subcommand `fun`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7fe3c490b9ba4033",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/setup.md",
+      "line_start": 68,
+      "line_end": 68,
+      "raw_text": "ANTHROPIC_API_KEY='...'",
+      "normalized": "ANTHROPIC_API_KEY",
+      "message": "env var ANTHROPIC_API_KEY is not read in code (code reads PYTEST_OPENAI_API_KEY at tests/test_openai_responses.py:17). did you mean PYTEST_OPENAI_API_KEY?",
+      "evidence": [
+        {
+          "file": "tests/test_openai_responses.py",
+          "line": 17
+        }
+      ],
+      "suggestion": {
+        "file": "docs/setup.md",
+        "line_start": 68,
+        "line_end": 68,
+        "old_text": "ANTHROPIC_API_KEY",
+        "new_text": "PYTEST_OPENAI_API_KEY",
+        "description": "Replace `ANTHROPIC_API_KEY` with `PYTEST_OPENAI_API_KEY`"
+      }
+    },
+    {
+      "id": "436e276fa2970ad3",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/setup.md",
+      "line_start": 73,
+      "line_end": 73,
+      "raw_text": "uvx llm keys set openai",
+      "normalized": "llm keys",
+      "message": "`llm keys`: no such llm subcommand `keys`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "294eaad246df7427",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/setup.md",
+      "line_start": 88,
+      "line_end": 88,
+      "raw_text": "llm python -m pip install --pre torch torchvision --index-url https://download.pytorch.org/whl/nightly/cpu",
+      "normalized": "llm python",
+      "message": "`llm python`: no such llm subcommand `python`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e98091ada96142ca",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/setup.md",
+      "line_start": 88,
+      "line_end": 88,
+      "raw_text": "llm python -m pip install --pre torch torchvision --index-url https://download.pytorch.org/whl/nightly/cpu",
+      "normalized": "--index-url",
+      "message": "--index-url not defined (CLI options defined at llm/default_plugins/openai_models.py:918)",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 918
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3720de79e918c576",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/setup.md",
+      "line_start": 126,
+      "line_end": 126,
+      "raw_text": "llm \"Five ludicrous names for a pet lobster\"",
+      "normalized": "llm Five ludicrous names for a pet lobster",
+      "message": "`llm Five ludicrous names for a pet lobster`: no such llm subcommand `Five`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9e6804dd5cf27f74",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/setup.md",
+      "line_start": 141,
+      "line_end": 141,
+      "raw_text": "~/.config/io.datasette.llm/keys.json",
+      "normalized": "~/.config/io.datasette.llm/keys.json",
+      "message": "path `~/.config/io.datasette.llm/keys.json` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d61c76be501235b0",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/setup.md",
+      "line_start": 148,
+      "line_end": 148,
+      "raw_text": "llm \"Five names for pet weasels\" --key sk-my-key-goes-here",
+      "normalized": "llm Five names for pet weasels",
+      "message": "`llm Five names for pet weasels`: no such llm subcommand `Five`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b2ab1d66387f3c06",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/setup.md",
+      "line_start": 157,
+      "line_end": 157,
+      "raw_text": "llm \"Five friendly names for a pet skunk\" --key personal",
+      "normalized": "llm Five friendly names for a pet skunk",
+      "message": "`llm Five friendly names for a pet skunk`: no such llm subcommand `Five`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d800360e26f191ad",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/setup.md",
+      "line_start": 170,
+      "line_end": 170,
+      "raw_text": "llm 'my prompt' --key $OPENAI_API_KEY",
+      "normalized": "llm my prompt",
+      "message": "`llm my prompt`: no such llm subcommand `my`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2ca9c368a1164b05",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/setup.md",
+      "line_start": 212,
+      "line_end": 212,
+      "raw_text": "llm logs off",
+      "normalized": "llm logs",
+      "message": "`llm logs`: no such llm subcommand `logs`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8fc0f0c400f99044",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/templates.md",
+      "line_start": 17,
+      "line_end": 17,
+      "raw_text": "llm '$input - summarize this' --save summarize",
+      "normalized": "llm $input - summarize this",
+      "message": "`llm $input - summarize this`: no such llm subcommand `$input`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "df546c4163c7493b",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/templates.md",
+      "line_start": 21,
+      "line_end": 21,
+      "raw_text": "llm 'Summarize the following: ' --save summarize",
+      "normalized": "llm Summarize the following: ",
+      "message": "`llm Summarize the following: `: no such llm subcommand `Summarize`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4417eb965dc625b5",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/templates.md",
+      "line_start": 25,
+      "line_end": 25,
+      "raw_text": "llm --system 'Summarize this' --save summarize",
+      "normalized": "llm Summarize this",
+      "message": "`llm Summarize this`: no such llm subcommand `Summarize`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "09ef3dc2ea7f55dd",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/templates.md",
+      "line_start": 34,
+      "line_end": 34,
+      "raw_text": "llm --system 'Speak in French' -o temperature 1.8 --save wild-french",
+      "normalized": "llm Speak in French",
+      "message": "`llm Speak in French`: no such llm subcommand `Speak`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "58d6abbd46758ae6",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/templates.md",
+      "line_start": 38,
+      "line_end": 38,
+      "raw_text": "llm --system 'Estimate the cost in $$ of this: $input' --save estimate",
+      "normalized": "llm Estimate the cost in $$ of this: $input",
+      "message": "`llm Estimate the cost in $$ of this: $input`: no such llm subcommand `Estimate`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e0b2506212b93cf5",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/templates.md",
+      "line_start": 42,
+      "line_end": 42,
+      "raw_text": "llm -T llm_time --system 'Always include the current time in the answer' --save time",
+      "normalized": "llm llm_time",
+      "message": "`llm llm_time`: no such llm subcommand `llm-time`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "34bbbe3601db5050",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/templates.md",
+      "line_start": 47,
+      "line_end": 47,
+      "raw_text": "llm -t reverse 'Hello, world!'",
+      "normalized": "llm reverse",
+      "message": "`llm reverse`: no such llm subcommand `reverse`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1101ed6a6147ed8c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/templates.md",
+      "line_start": 53,
+      "line_end": 53,
+      "raw_text": "llm --schema dog.schema.json 'invent a dog' --save dog",
+      "normalized": "--schema",
+      "message": "--schema not defined (llm/cli.py:2507 defines --schemas). did you mean --schemas?",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 2507
+        }
+      ],
+      "suggestion": {
+        "file": "docs/templates.md",
+        "line_start": 53,
+        "line_end": 53,
+        "old_text": "--schema",
+        "new_text": "--schemas",
+        "description": "Replace `--schema` with `--schemas`"
+      }
+    },
+    {
+      "id": "a2e2ce057aeed572",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/templates.md",
+      "line_start": 58,
+      "line_end": 58,
+      "raw_text": "llm --system 'write a Python function' --extract --save python-function",
+      "normalized": "llm write a Python function",
+      "message": "`llm write a Python function`: no such llm subcommand `write`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2e8300cb867beb30",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/templates.md",
+      "line_start": 59,
+      "line_end": 59,
+      "raw_text": "llm -t python-function 'calculate haversine distance between two points'",
+      "normalized": "llm python-function",
+      "message": "`llm python-function`: no such llm subcommand `python-function`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2ca5486ecb0cc3d4",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/templates.md",
+      "line_start": 91,
+      "line_end": 91,
+      "raw_text": "llm -t model-and-options -t summarize 'Text to summarize'",
+      "normalized": "llm model-and-options",
+      "message": "`llm model-and-options`: no such llm subcommand `model-and-options`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d46011fb889c7126",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/templates.md",
+      "line_start": 102,
+      "line_end": 102,
+      "raw_text": "llm templates",
+      "normalized": "llm templates",
+      "message": "`llm templates`: no such llm subcommand `templates`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c54edfe99b1b1e92",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/templates.md",
+      "line_start": 156,
+      "line_end": 156,
+      "raw_text": "llm -t steampunk",
+      "normalized": "llm steampunk",
+      "message": "`llm steampunk`: no such llm subcommand `steampunk`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e7ce76c4236f6faa",
+      "kind": "config_key",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/templates.md",
+      "line_start": 203,
+      "line_end": 208,
+      "raw_text": "name",
+      "normalized": "name",
+      "message": "config key `name` is never read by project config",
+      "evidence": [
+        {
+          "file": "docs/plugins/llm-markov/llm_markov.py",
+          "line": 42
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "473782cd957d2fe5",
+      "kind": "config_key",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/templates.md",
+      "line_start": 203,
+      "line_end": 208,
+      "raw_text": "options",
+      "normalized": "options",
+      "message": "config key `options` is never read by project config",
+      "evidence": [
+        {
+          "file": "docs/plugins/llm-markov/llm_markov.py",
+          "line": 42
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4d508ef01e0c92ad",
+      "kind": "config_key",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/templates.md",
+      "line_start": 203,
+      "line_end": 208,
+      "raw_text": "system",
+      "normalized": "system",
+      "message": "config key `system` is never read by project config",
+      "evidence": [
+        {
+          "file": "docs/plugins/llm-markov/llm_markov.py",
+          "line": 42
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4996b815cc6c5c60",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/templates.md",
+      "line_start": 272,
+      "line_end": 272,
+      "raw_text": "llm -t recipe -p ingredients 'sausages, milk' -p country Germany",
+      "normalized": "llm recipe",
+      "message": "`llm recipe`: no such llm subcommand `recipe`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "28ff3f8ca73bf4bb",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/templates.md",
+      "line_start": 301,
+      "line_end": 301,
+      "raw_text": "llm --system 'Summarize this text in the voice of $voice' --model gpt-4o -p voice GlaDOS --save summarize",
+      "normalized": "llm Summarize this text in the voice of $voice",
+      "message": "`llm Summarize this text in the voice of $voice`: no such llm subcommand `Summarize`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b78a16ce620bddf8",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/templates.md",
+      "line_start": 345,
+      "line_end": 345,
+      "raw_text": "llm -t template-name",
+      "normalized": "llm template-name",
+      "message": "`llm template-name`: no such llm subcommand `template-name`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "01917b88c0163626",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/templates.md",
+      "line_start": 355,
+      "line_end": 355,
+      "raw_text": "llm -t roast 'How are you today?'",
+      "normalized": "llm roast",
+      "message": "`llm roast`: no such llm subcommand `roast`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "015a0d0c00da5930",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/tools.md",
+      "line_start": 50,
+      "line_end": 50,
+      "raw_text": "llm --tool llm_version \"What version of LLM is this?\" --td",
+      "normalized": "llm llm_version",
+      "message": "`llm llm_version`: no such llm subcommand `llm-version`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7a9493df7590f63c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/tools.md",
+      "line_start": 50,
+      "line_end": 50,
+      "raw_text": "llm --tool llm_version \"What version of LLM is this?\" --td",
+      "normalized": "--td",
+      "message": "--td not defined (llm/default_plugins/openai_models.py:913 defines --id). did you mean --id?",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 913
+        }
+      ],
+      "suggestion": {
+        "file": "docs/tools.md",
+        "line_start": 50,
+        "line_end": 50,
+        "old_text": "--td",
+        "new_text": "--id",
+        "description": "Replace `--td` with `--id`"
+      }
+    },
+    {
+      "id": "1d3458a2c039bce0",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/tools.md",
+      "line_start": 98,
+      "line_end": 98,
+      "raw_text": "llm keys set api-name",
+      "normalized": "llm keys",
+      "message": "`llm keys`: no such llm subcommand `keys`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "36f474bb1ba8878d",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 4,
+      "line_end": 4,
+      "raw_text": "llm 'your prompt'",
+      "normalized": "llm your prompt",
+      "message": "`llm your prompt`: no such llm subcommand `your`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b527afadef78272a",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 15,
+      "line_end": 15,
+      "raw_text": "llm 'Ten names for cheesecakes'",
+      "normalized": "llm Ten names for cheesecakes",
+      "message": "`llm Ten names for cheesecakes`: no such llm subcommand `Ten`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7c1a1d9b45d3b2ea",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 32,
+      "line_end": 32,
+      "raw_text": "LLM_MODEL",
+      "normalized": "LLM_MODEL",
+      "message": "env var LLM_MODEL is not read in code (env vars read in code e.g. at llm/plugins.py:18)",
+      "evidence": [
+        {
+          "file": "llm/plugins.py",
+          "line": 18
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "65ae149ce6f7cfd0",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 73,
+      "line_end": 73,
+      "raw_text": "llm \"describe this image\" -a https://static.simonwillison.net/static/2024/pelicans.jpg",
+      "normalized": "llm describe this image",
+      "message": "`llm describe this image`: no such llm subcommand `describe`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "37efe1ec77dc0d31",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 77,
+      "line_end": 77,
+      "raw_text": "llm \"extract text\" -a image1.jpg -a image2.jpg",
+      "normalized": "llm extract text",
+      "message": "`llm extract text`: no such llm subcommand `extract`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9c9cd47795c0a788",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 93,
+      "line_end": 93,
+      "raw_text": "llm 'SQL to calculate total sales by month' --system 'You are an exaggerated sentient cheesecake that knows SQL and talks about cheesecake a lot'",
+      "normalized": "llm SQL to calculate total sales by month",
+      "message": "`llm SQL to calculate total sales by month`: no such llm subcommand `SQL`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "db695ad7db6ca32c",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 114,
+      "line_end": 114,
+      "raw_text": "llm -s 'write pytest tests for this code' --save pytest",
+      "normalized": "llm write pytest tests for this code",
+      "message": "`llm write pytest tests for this code`: no such llm subcommand `write`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c15f6ebaea0ebb13",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 128,
+      "line_end": 128,
+      "raw_text": "llm --functions '",
+      "normalized": "llm '",
+      "message": "`llm '`: no such llm subcommand `'`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6c7dfbbb9ed73b78",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 134,
+      "line_end": 134,
+      "raw_text": "LLM_TOOLS_DEBUG",
+      "normalized": "LLM_TOOLS_DEBUG",
+      "message": "env var LLM_TOOLS_DEBUG is not read in code (env vars read in code e.g. at llm/plugins.py:18)",
+      "evidence": [
+        {
+          "file": "llm/plugins.py",
+          "line": 18
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3fed54261df602ac",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 168,
+      "line_end": 168,
+      "raw_text": "llm --tool simple_eval \"4444 * 233423\" --td",
+      "normalized": "llm simple_eval",
+      "message": "`llm simple_eval`: no such llm subcommand `simple-eval`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8d958ffd46e33991",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 168,
+      "line_end": 168,
+      "raw_text": "llm --tool simple_eval \"4444 * 233423\" --td",
+      "normalized": "--td",
+      "message": "--td not defined (llm/default_plugins/openai_models.py:913 defines --id). did you mean --id?",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 913
+        }
+      ],
+      "suggestion": {
+        "file": "docs/usage.md",
+        "line_start": 168,
+        "line_end": 168,
+        "old_text": "--td",
+        "new_text": "--id",
+        "description": "Replace `--td` with `--id`"
+      }
+    },
+    {
+      "id": "856c33393013ce49",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 172,
+      "line_end": 172,
+      "raw_text": "llm tools",
+      "normalized": "llm tools",
+      "message": "`llm tools`: no such llm subcommand `tools`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2c00d14378f8e7a7",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 283,
+      "line_end": 283,
+      "raw_text": "llm logs -c",
+      "normalized": "llm logs",
+      "message": "`llm logs`: no such llm subcommand `logs`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "809b2d107281ec74",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 291,
+      "line_end": 291,
+      "raw_text": "llm 'Five names for a pet pelican' --json",
+      "normalized": "llm Five names for a pet pelican",
+      "message": "`llm Five names for a pet pelican`: no such llm subcommand `Five`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "00529daefce5f41e",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 338,
+      "line_end": 338,
+      "raw_text": "llm --schema '{",
+      "normalized": "llm '{",
+      "message": "`llm '{`: no such llm subcommand `'{`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bf740de37d3f2a31",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 338,
+      "line_end": 338,
+      "raw_text": "llm --schema '{",
+      "normalized": "--schema",
+      "message": "--schema not defined (llm/cli.py:2507 defines --schemas). did you mean --schemas?",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 2507
+        }
+      ],
+      "suggestion": {
+        "file": "docs/usage.md",
+        "line_start": 338,
+        "line_end": 338,
+        "old_text": "--schema",
+        "new_text": "--schemas",
+        "description": "Replace `--schema` with `--schemas`"
+      }
+    },
+    {
+      "id": "d724f411d8ca427f",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 361,
+      "line_end": 361,
+      "raw_text": "llm --schema 'name,bio' 'invent a dog'",
+      "normalized": "llm name,bio",
+      "message": "`llm name,bio`: no such llm subcommand `name,bio`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4cf7272f91d4e7ca",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 378,
+      "line_end": 378,
+      "raw_text": "llm -t dogs 'invent two dogs'",
+      "normalized": "llm dogs",
+      "message": "`llm dogs`: no such llm subcommand `dogs`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c695104303407b40",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 414,
+      "line_end": 414,
+      "raw_text": "llm fragments set",
+      "normalized": "llm fragments",
+      "message": "`llm fragments`: no such llm subcommand `fragments`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0ecdb49beacaaab3",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 418,
+      "line_end": 418,
+      "raw_text": "llm -f cli 'explain this code'",
+      "normalized": "llm cli",
+      "message": "`llm cli`: no such llm subcommand `cli`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f703363c81b641f9",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 441,
+      "line_end": 441,
+      "raw_text": "llm 'More names' -c",
+      "normalized": "llm More names",
+      "message": "`llm More names`: no such llm subcommand `More`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fb4040f213b640eb",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 459,
+      "line_end": 459,
+      "raw_text": "llm \"Tell me about my operating system: $(uname -a)\"",
+      "normalized": "llm Tell me about my operating system: $(uname -a)",
+      "message": "`llm Tell me about my operating system: $(uname -a)`: no such llm subcommand `Tell`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2818b0f8fbd3ea19",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 473,
+      "line_end": 473,
+      "raw_text": "llm -m my-completion-model 'Reasons to tame a wild beaver:'",
+      "normalized": "llm my-completion-model",
+      "message": "`llm my-completion-model`: no such llm subcommand `my-completion-model`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2b4b18ef502b276e",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 511,
+      "line_end": 511,
+      "raw_text": "llm --system 'You are a sentient cheesecake' -m gpt-6-luna --save cheesecake",
+      "normalized": "llm You are a sentient cheesecake",
+      "message": "`llm You are a sentient cheesecake`: no such llm subcommand `You`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "33c30c2152816779",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage.md",
+      "line_start": 1537,
+      "line_end": 1537,
+      "raw_text": "llm -m luna 'As many names for cheesecakes as you can think of, with detailed descriptions'",
+      "normalized": "llm luna",
+      "message": "`llm luna`: no such llm subcommand `luna`",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 904
+        }
+      ],
+      "suggestion": null
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "34eed41a6905fb20",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 601,
+      "line_end": 601,
+      "raw_text": "--database",
+      "normalized": "--database",
+      "message": "undocumented CLI flag --database defined at llm/cli.py:601",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 601
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2734b55a7a4afcc1",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 607,
+      "line_end": 607,
+      "raw_text": "--query",
+      "normalized": "--query",
+      "message": "undocumented CLI flag --query defined at llm/cli.py:607",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 607
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e01a4e4e16d0998a",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 614,
+      "line_end": 614,
+      "raw_text": "--attachment",
+      "normalized": "--attachment",
+      "message": "undocumented CLI flag --attachment defined at llm/cli.py:614",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 614
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bd83083074a4d9a9",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 632,
+      "line_end": 632,
+      "raw_text": "--option",
+      "normalized": "--option",
+      "message": "undocumented CLI flag --option defined at llm/cli.py:632",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 632
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "25797f6261eabb06",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 651,
+      "line_end": 651,
+      "raw_text": "--fragment",
+      "normalized": "--fragment",
+      "message": "undocumented CLI flag --fragment defined at llm/cli.py:651",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 651
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "101841f3aeefeaa8",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 658,
+      "line_end": 658,
+      "raw_text": "--system-fragment",
+      "normalized": "--system-fragment",
+      "message": "undocumented CLI flag --system-fragment defined at llm/cli.py:658",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 658
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2ca2d2ae93e796f1",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 681,
+      "line_end": 681,
+      "raw_text": "--hide-reasoning",
+      "normalized": "--hide-reasoning",
+      "message": "undocumented CLI flag --hide-reasoning defined at llm/cli.py:681",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 681
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d575f464e10d3cff",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 682,
+      "line_end": 682,
+      "raw_text": "--continue",
+      "normalized": "--continue",
+      "message": "undocumented CLI flag --continue defined at llm/cli.py:682",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 682
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "83acc7b4bec4f0c2",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 701,
+      "line_end": 701,
+      "raw_text": "--xl",
+      "normalized": "--xl",
+      "message": "undocumented CLI flag --xl defined at llm/cli.py:701",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 701
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "30733606c4a95717",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 1600,
+      "line_end": 1600,
+      "raw_text": "--value",
+      "normalized": "--value",
+      "message": "undocumented CLI flag --value defined at llm/cli.py:1600",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 1600
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b37673c1268ccfe3",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 1788,
+      "line_end": 1788,
+      "raw_text": "--count",
+      "normalized": "--count",
+      "message": "undocumented CLI flag --count defined at llm/cli.py:1788",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 1788
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "02e9fae3718baa8f",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 1795,
+      "line_end": 1795,
+      "raw_text": "--path",
+      "normalized": "--path",
+      "message": "undocumented CLI flag --path defined at llm/cli.py:1795",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 1795
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e0f0a97633984cdc",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 1835,
+      "line_end": 1835,
+      "raw_text": "--latest",
+      "normalized": "--latest",
+      "message": "undocumented CLI flag --latest defined at llm/cli.py:1835",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 1835
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a09d2f6211adb73b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 1851,
+      "line_end": 1851,
+      "raw_text": "--response",
+      "normalized": "--response",
+      "message": "undocumented CLI flag --response defined at llm/cli.py:1851",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 1851
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "35c00eb1da0ffb59",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 1860,
+      "line_end": 1860,
+      "raw_text": "--current",
+      "normalized": "--current",
+      "message": "undocumented CLI flag --current defined at llm/cli.py:1860",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 1860
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0b63c5956fc5f077",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 1875,
+      "line_end": 1875,
+      "raw_text": "--id-gte",
+      "normalized": "--id-gte",
+      "message": "undocumented CLI flag --id-gte defined at llm/cli.py:1875",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 1875
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2471612b04f2b2a9",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 2816,
+      "line_end": 2816,
+      "raw_text": "--multi",
+      "normalized": "--multi",
+      "message": "undocumented CLI flag --multi defined at llm/cli.py:2816",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 2816
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d4589fcd46c41154",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 3317,
+      "line_end": 3317,
+      "raw_text": "--upgrade",
+      "normalized": "--upgrade",
+      "message": "undocumented CLI flag --upgrade defined at llm/cli.py:3317",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 3317
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "914b7e964111f061",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 3360,
+      "line_end": 3360,
+      "raw_text": "--yes",
+      "normalized": "--yes",
+      "message": "undocumented CLI flag --yes defined at llm/cli.py:3360",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 3360
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dbe2e4d037b7c4d1",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 3370,
+      "line_end": 3370,
+      "raw_text": "--input",
+      "normalized": "--input",
+      "message": "undocumented CLI flag --input defined at llm/cli.py:3370",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 3370
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6139e84eaadc4609",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 3387,
+      "line_end": 3387,
+      "raw_text": "--content",
+      "normalized": "--content",
+      "message": "undocumented CLI flag --content defined at llm/cli.py:3387",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 3387
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "531ee66e2f39810c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 3586,
+      "line_end": 3586,
+      "raw_text": "--batch-size",
+      "normalized": "--batch-size",
+      "message": "undocumented CLI flag --batch-size defined at llm/cli.py:3586",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 3586
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f56f3bf7d90b227c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 3858,
+      "line_end": 3858,
+      "raw_text": "--number",
+      "normalized": "--number",
+      "message": "undocumented CLI flag --number defined at llm/cli.py:3858",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 3858
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d4f693f061975865",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/cli.py",
+      "line_start": 3861,
+      "line_end": 3861,
+      "raw_text": "--plain",
+      "normalized": "--plain",
+      "message": "undocumented CLI flag --plain defined at llm/cli.py:3861",
+      "evidence": [
+        {
+          "file": "llm/cli.py",
+          "line": 3861
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b26486c8f1df56e3",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/default_plugins/openai_models.py",
+      "line_start": 621,
+      "line_end": 621,
+      "raw_text": "--header",
+      "normalized": "--header",
+      "message": "undocumented CLI flag --header defined at llm/default_plugins/openai_models.py:621",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 621
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "30ae59bb0c8d6ede",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/default_plugins/openai_models.py",
+      "line_start": 943,
+      "line_end": 943,
+      "raw_text": "--completion",
+      "normalized": "--completion",
+      "message": "undocumented CLI flag --completion defined at llm/default_plugins/openai_models.py:943",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 943
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a9bd13eebc86ab3b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/default_plugins/openai_models.py",
+      "line_start": 949,
+      "line_end": 949,
+      "raw_text": "--supports-schema",
+      "normalized": "--supports-schema",
+      "message": "undocumented CLI flag --supports-schema defined at llm/default_plugins/openai_models.py:949",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 949
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "791a07c502889b72",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/default_plugins/openai_models.py",
+      "line_start": 953,
+      "line_end": 953,
+      "raw_text": "--audio",
+      "normalized": "--audio",
+      "message": "undocumented CLI flag --audio defined at llm/default_plugins/openai_models.py:953",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 953
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c13640206f7c9287",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/default_plugins/openai_models.py",
+      "line_start": 955,
+      "line_end": 955,
+      "raw_text": "--service-tier",
+      "normalized": "--service-tier",
+      "message": "undocumented CLI flag --service-tier defined at llm/default_plugins/openai_models.py:955",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 955
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ddfa3b080774d5fa",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/default_plugins/openai_models.py",
+      "line_start": 959,
+      "line_end": 959,
+      "raw_text": "--api-type",
+      "normalized": "--api-type",
+      "message": "undocumented CLI flag --api-type defined at llm/default_plugins/openai_models.py:959",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 959
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "54f8c8e565717c3a",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/default_plugins/openai_models.py",
+      "line_start": 960,
+      "line_end": 960,
+      "raw_text": "--api-version",
+      "normalized": "--api-version",
+      "message": "undocumented CLI flag --api-version defined at llm/default_plugins/openai_models.py:960",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 960
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9f90f282a9c68d24",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "llm/default_plugins/openai_models.py",
+      "line_start": 961,
+      "line_end": 961,
+      "raw_text": "--api-engine",
+      "normalized": "--api-engine",
+      "message": "undocumented CLI flag --api-engine defined at llm/default_plugins/openai_models.py:961",
+      "evidence": [
+        {
+          "file": "llm/default_plugins/openai_models.py",
+          "line": 961
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

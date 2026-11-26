@@ -8,6 +8,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Optional
 
+import pathspec
+
 from dockdesk.config import DockDeskConfig
 from dockdesk.discovery import ALWAYS_SKIP_DIRS, load_gitignore_spec
 from dockdesk.extract.claims import Claim, ClaimKind
@@ -86,6 +88,7 @@ def verify_claims(
     env_ignore = set(cfg.env_ignore)
 
     gitignore = load_gitignore_spec(index.root) if cfg.respect_gitignore else None
+    local_gitignore_cache: dict[Path, Optional[pathspec.GitIgnoreSpec]] = {}
     repo_basenames, all_rel_paths = _collect_repo_paths(index.root, cfg.respect_gitignore)
 
     block_keys_by_span: dict[tuple[str, int, int], set[str]] = {}
@@ -109,7 +112,9 @@ def verify_claims(
             continue
 
         if claim.kind == ClaimKind.FILE_PATH.value:
-            finding = verify_file_path(claim, index, repo_basenames, all_rel_paths, gitignore)
+            finding = verify_file_path(
+                claim, index, repo_basenames, all_rel_paths, gitignore, local_gitignore_cache
+            )
         elif claim.kind == ClaimKind.LINK.value:
             finding = verify_link(claim, index, all_rel_paths)
         elif claim.kind == ClaimKind.CLI_COMMAND.value:

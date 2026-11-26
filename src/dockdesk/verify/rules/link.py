@@ -29,6 +29,21 @@ def _get_slugs(target: Path, rel_key: str, index: FactIndex) -> set[str]:
     return slugs
 
 
+def _fast_close_link(clean: str, all_rel_paths: list[str]) -> list[str]:
+    if len(all_rel_paths) <= 400:
+        return difflib.get_close_matches(clean, all_rel_paths, n=1, cutoff=0.72)
+    ext = Path(clean).suffix
+    bname = Path(clean).name
+    min_len = max(1, int(len(clean) * 0.65))
+    max_len = int(len(clean) * 1.45) + 4
+    cands = [
+        p
+        for p in all_rel_paths
+        if min_len <= len(p) <= max_len and (not ext or p.endswith(ext) or Path(p).name == bname)
+    ][:400]
+    return difflib.get_close_matches(clean, cands, n=1, cutoff=0.72)
+
+
 def _strip_dot_slash(path_str: str) -> str:
     while path_str.startswith("./"):
         path_str = path_str[2:]
@@ -90,7 +105,7 @@ def verify_link(claim: Claim, index: FactIndex, all_rel_paths: list[str]) -> Fin
                 description=f"Update moved link target to `{new_p}`",
             )
         else:
-            close = difflib.get_close_matches(clean, all_rel_paths, n=1, cutoff=0.72)
+            close = _fast_close_link(clean, all_rel_paths)
             if close:
                 ev_path = close[0]
                 hint = f". did you mean `{close[0]}`?"

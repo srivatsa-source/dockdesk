@@ -1,0 +1,1103 @@
+{
+  "group": "D",
+  "repo": "srivatsa-source/dockdesk",
+  "branch": "main",
+  "sha": "e39e1dbaa4c6d4bf0f23bd95278ef6c08fd3afb1",
+  "clone_status": "cached",
+  "doc_files": 1,
+  "code_files": 49,
+  "files_scanned": 50,
+  "cold_seconds": 0.2529,
+  "warm_seconds": 0.2041,
+  "cold_peak_mb": 38.82,
+  "warm_peak_mb": 38.84,
+  "summary": {
+    "errors": 37,
+    "warnings": 0,
+    "doc_files": 1,
+    "total_claims": 97,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 0.2504
+  },
+  "findings": [
+    {
+      "id": "adc17f997fd3ef21",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 24,
+      "line_end": 24,
+      "raw_text": "#dashboard",
+      "normalized": "#dashboard",
+      "message": "broken anchor `#dashboard` in `README.md`",
+      "evidence": [
+        {
+          "file": "README.md",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6a6a3354c6f0b558",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 58,
+      "line_end": 58,
+      "raw_text": "dockdesk.yml",
+      "normalized": "dockdesk.yml",
+      "message": "path `dockdesk.yml` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "282a0944367a8a36",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 68,
+      "line_end": 68,
+      "raw_text": "dockdesk completion",
+      "normalized": "dockdesk completion",
+      "message": "`dockdesk completion`: no such dockdesk subcommand `completion`",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 384
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6082068aeb54a536",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 68,
+      "line_end": 68,
+      "raw_text": "dockdesk profile",
+      "normalized": "dockdesk profile",
+      "message": "`dockdesk profile`: no such dockdesk subcommand `profile`",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 384
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7153b3e2fc10c4b3",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 111,
+      "line_end": 111,
+      "raw_text": "dockdesk audit -w https://github.com/...",
+      "normalized": "dockdesk audit",
+      "message": "`dockdesk audit`: no such dockdesk subcommand `audit`",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 384
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2572e19384e8e574",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 227,
+      "line_end": 227,
+      "raw_text": "dockdesk/cli.py",
+      "normalized": "dockdesk/cli.py",
+      "message": "path `dockdesk/cli.py` does not exist. did you mean `src/dockdesk/cli.py`?",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "README.md",
+        "line_start": 227,
+        "line_end": 227,
+        "old_text": "dockdesk/cli.py",
+        "new_text": "src/dockdesk/cli.py",
+        "description": "Replace `dockdesk/cli.py` with `src/dockdesk/cli.py`"
+      }
+    },
+    {
+      "id": "634118a7bdbdcc7f",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 228,
+      "line_end": 228,
+      "raw_text": "dockdesk/discovery.py",
+      "normalized": "dockdesk/discovery.py",
+      "message": "path `dockdesk/discovery.py` does not exist. did you mean `src/dockdesk/discovery.py`?",
+      "evidence": [
+        {
+          "file": "src/dockdesk/discovery.py",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "README.md",
+        "line_start": 228,
+        "line_end": 228,
+        "old_text": "dockdesk/discovery.py",
+        "new_text": "src/dockdesk/discovery.py",
+        "description": "Replace `dockdesk/discovery.py` with `src/dockdesk/discovery.py`"
+      }
+    },
+    {
+      "id": "9b62d4ed65cdeae4",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 229,
+      "line_end": 229,
+      "raw_text": "dockdesk/rag.py",
+      "normalized": "dockdesk/rag.py",
+      "message": "path `dockdesk/rag.py` does not exist. did you mean `src/dockdesk/store.py`?",
+      "evidence": [
+        {
+          "file": "src/dockdesk/store.py",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "README.md",
+        "line_start": 229,
+        "line_end": 229,
+        "old_text": "dockdesk/rag.py",
+        "new_text": "src/dockdesk/store.py",
+        "description": "Replace `dockdesk/rag.py` with `src/dockdesk/store.py`"
+      }
+    },
+    {
+      "id": "898b8be3541700c2",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 230,
+      "line_end": 230,
+      "raw_text": "dockdesk/graph.py",
+      "normalized": "dockdesk/graph.py",
+      "message": "path `dockdesk/graph.py` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fc3d534653906cb1",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 231,
+      "line_end": 231,
+      "raw_text": "dockdesk/knowledge_graph.py",
+      "normalized": "dockdesk/knowledge_graph.py",
+      "message": "path `dockdesk/knowledge_graph.py` does not exist",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "337c52a7aa9c4e9e",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 232,
+      "line_end": 232,
+      "raw_text": "dockdesk/fixer.py",
+      "normalized": "dockdesk/fixer.py",
+      "message": "path `dockdesk/fixer.py` does not exist. did you mean `src/dockdesk/cli.py`?",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "README.md",
+        "line_start": 232,
+        "line_end": 232,
+        "old_text": "dockdesk/fixer.py",
+        "new_text": "src/dockdesk/cli.py",
+        "description": "Replace `dockdesk/fixer.py` with `src/dockdesk/cli.py`"
+      }
+    },
+    {
+      "id": "f212694ef8b2e2b6",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 251,
+      "line_end": 251,
+      "raw_text": "dockdesk init",
+      "normalized": "dockdesk init",
+      "message": "`dockdesk init`: no such dockdesk subcommand `init`",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 384
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6b6a8112dc69328a",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 257,
+      "line_end": 257,
+      "raw_text": "dockdesk report",
+      "normalized": "dockdesk report",
+      "message": "`dockdesk report`: no such dockdesk subcommand `report`",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 384
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "791bd2873b92392a",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 291,
+      "line_end": 291,
+      "raw_text": "dockdesk audit --auto-tune",
+      "normalized": "--auto-tune",
+      "message": "--auto-tune not defined (CLI options defined at src/dockdesk/cli.py:225)",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 225
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "824a2f548c960e4b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 294,
+      "line_end": 294,
+      "raw_text": "dockdesk audit --model codellama:7b",
+      "normalized": "--model",
+      "message": "--model not defined (CLI options defined at src/dockdesk/cli.py:225)",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 225
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "91905c49b2053658",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 297,
+      "line_end": 297,
+      "raw_text": "dockdesk audit -w https://github.com/pallets/flask --skip-rag --fast",
+      "normalized": "--fast",
+      "message": "--fast not defined (src/dockdesk/cli.py:192 defines --format). did you mean --format?",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 192
+        }
+      ],
+      "suggestion": {
+        "file": "README.md",
+        "line_start": 297,
+        "line_end": 297,
+        "old_text": "--fast",
+        "new_text": "--format",
+        "description": "Replace `--fast` with `--format`"
+      }
+    },
+    {
+      "id": "f348aff84b7b6fb1",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 297,
+      "line_end": 297,
+      "raw_text": "dockdesk audit -w https://github.com/pallets/flask --skip-rag --fast",
+      "normalized": "--skip-rag",
+      "message": "--skip-rag not defined (CLI options defined at src/dockdesk/cli.py:225)",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 225
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6af94d7d6b6d726d",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 300,
+      "line_end": 300,
+      "raw_text": "dockdesk audit --rotate-models",
+      "normalized": "--rotate-models",
+      "message": "--rotate-models not defined (CLI options defined at src/dockdesk/cli.py:225)",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 225
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "65da6545e20b5dab",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 303,
+      "line_end": 303,
+      "raw_text": "dockdesk list-models",
+      "normalized": "dockdesk list-models",
+      "message": "`dockdesk list-models`: no such dockdesk subcommand `list-models`",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 384
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "aea3f79f9b475c02",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 316,
+      "line_end": 316,
+      "raw_text": "dockdesk audit --auto-tune --fix",
+      "normalized": "--fix",
+      "message": "--fix not defined (src/dockdesk/cli.py:225 defines --config). did you mean --config?",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 225
+        }
+      ],
+      "suggestion": {
+        "file": "README.md",
+        "line_start": 316,
+        "line_end": 316,
+        "old_text": "--fix",
+        "new_text": "--config",
+        "description": "Replace `--fix` with `--config`"
+      }
+    },
+    {
+      "id": "b75fd798214cb11f",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 337,
+      "line_end": 337,
+      "raw_text": "--provider",
+      "normalized": "--provider",
+      "message": "--provider not defined (CLI options defined at src/dockdesk/cli.py:225)",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 225
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3cae41f3e326d3d1",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 342,
+      "line_end": 342,
+      "raw_text": "OPENAI_API_KEY",
+      "normalized": "OPENAI_API_KEY",
+      "message": "env var OPENAI_API_KEY is not read in code (env vars read in code e.g. at src/dockdesk/mcp_server.py:150)",
+      "evidence": [
+        {
+          "file": "src/dockdesk/mcp_server.py",
+          "line": 150
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "116ee68d9b3b47b9",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 343,
+      "line_end": 343,
+      "raw_text": "ANTHROPIC_API_KEY",
+      "normalized": "ANTHROPIC_API_KEY",
+      "message": "env var ANTHROPIC_API_KEY is not read in code (env vars read in code e.g. at src/dockdesk/mcp_server.py:150)",
+      "evidence": [
+        {
+          "file": "src/dockdesk/mcp_server.py",
+          "line": 150
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "675b82b7b11d0fca",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 408,
+      "line_end": 408,
+      "raw_text": ".github/workflows/dockdesk-example.yml",
+      "normalized": ".github/workflows/dockdesk-example.yml",
+      "message": "broken link `.github/workflows/dockdesk-example.yml`: target not found. did you mean `.github/workflows/ci.yml`?",
+      "evidence": [
+        {
+          "file": ".github/workflows/ci.yml",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "README.md",
+        "line_start": 408,
+        "line_end": 408,
+        "old_text": ".github/workflows/dockdesk-example.yml",
+        "new_text": ".github/workflows/ci.yml",
+        "description": "Replace link target with `.github/workflows/ci.yml`"
+      }
+    },
+    {
+      "id": "d9832c6ebce880ac",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 409,
+      "line_end": 409,
+      "raw_text": ".github/workflows/knowledge-graph.yml",
+      "normalized": ".github/workflows/knowledge-graph.yml",
+      "message": "broken link `.github/workflows/knowledge-graph.yml`: target not found. did you mean `.github/workflows/publish.yml`?",
+      "evidence": [
+        {
+          "file": ".github/workflows/publish.yml",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "README.md",
+        "line_start": 409,
+        "line_end": 409,
+        "old_text": ".github/workflows/knowledge-graph.yml",
+        "new_text": ".github/workflows/publish.yml",
+        "description": "Replace link target with `.github/workflows/publish.yml`"
+      }
+    },
+    {
+      "id": "3189a0f57bea0813",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 441,
+      "line_end": 441,
+      "raw_text": "DOCKDESK_MODEL",
+      "normalized": "DOCKDESK_MODEL",
+      "message": "env var DOCKDESK_MODEL is not read in code (code reads DOCKDESK_WORKSPACE at src/dockdesk/mcp_server.py:150). did you mean DOCKDESK_WORKSPACE?",
+      "evidence": [
+        {
+          "file": "src/dockdesk/mcp_server.py",
+          "line": 150
+        }
+      ],
+      "suggestion": {
+        "file": "README.md",
+        "line_start": 441,
+        "line_end": 441,
+        "old_text": "DOCKDESK_MODEL",
+        "new_text": "DOCKDESK_WORKSPACE",
+        "description": "Replace `DOCKDESK_MODEL` with `DOCKDESK_WORKSPACE`"
+      }
+    },
+    {
+      "id": "561473e5f2cab2b6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 442,
+      "line_end": 442,
+      "raw_text": "DOCKDESK_AUTO_FIX",
+      "normalized": "DOCKDESK_AUTO_FIX",
+      "message": "env var DOCKDESK_AUTO_FIX is not read in code (env vars read in code e.g. at src/dockdesk/mcp_server.py:150)",
+      "evidence": [
+        {
+          "file": "src/dockdesk/mcp_server.py",
+          "line": 150
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5c7b4651810e61ac",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 443,
+      "line_end": 443,
+      "raw_text": "DOCKDESK_FAIL_ON_RISK",
+      "normalized": "DOCKDESK_FAIL_ON_RISK",
+      "message": "env var DOCKDESK_FAIL_ON_RISK is not read in code (code reads DOCKDESK_WORKSPACE at src/dockdesk/mcp_server.py:150). did you mean DOCKDESK_WORKSPACE?",
+      "evidence": [
+        {
+          "file": "src/dockdesk/mcp_server.py",
+          "line": 150
+        }
+      ],
+      "suggestion": {
+        "file": "README.md",
+        "line_start": 443,
+        "line_end": 443,
+        "old_text": "DOCKDESK_FAIL_ON_RISK",
+        "new_text": "DOCKDESK_WORKSPACE",
+        "description": "Replace `DOCKDESK_FAIL_ON_RISK` with `DOCKDESK_WORKSPACE`"
+      }
+    },
+    {
+      "id": "30bbb82499e47fc8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 444,
+      "line_end": 444,
+      "raw_text": "OLLAMA_HOST",
+      "normalized": "OLLAMA_HOST",
+      "message": "env var OLLAMA_HOST is not read in code (env vars read in code e.g. at src/dockdesk/mcp_server.py:150)",
+      "evidence": [
+        {
+          "file": "src/dockdesk/mcp_server.py",
+          "line": 150
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1848ed13079ba9ec",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 445,
+      "line_end": 445,
+      "raw_text": "DOCKDESK_DISCORD_BOT_TOKEN",
+      "normalized": "DOCKDESK_DISCORD_BOT_TOKEN",
+      "message": "env var DOCKDESK_DISCORD_BOT_TOKEN is not read in code (env vars read in code e.g. at src/dockdesk/mcp_server.py:150)",
+      "evidence": [
+        {
+          "file": "src/dockdesk/mcp_server.py",
+          "line": 150
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "20933561ca263bc0",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 446,
+      "line_end": 446,
+      "raw_text": "DOCKDESK_DISCORD_BOT_GUILD_ID",
+      "normalized": "DOCKDESK_DISCORD_BOT_GUILD_ID",
+      "message": "env var DOCKDESK_DISCORD_BOT_GUILD_ID is not read in code (env vars read in code e.g. at src/dockdesk/mcp_server.py:150)",
+      "evidence": [
+        {
+          "file": "src/dockdesk/mcp_server.py",
+          "line": 150
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "de434ad786657893",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 447,
+      "line_end": 447,
+      "raw_text": "DOCKDESK_ROTATE_MODELS",
+      "normalized": "DOCKDESK_ROTATE_MODELS",
+      "message": "env var DOCKDESK_ROTATE_MODELS is not read in code (env vars read in code e.g. at src/dockdesk/mcp_server.py:150)",
+      "evidence": [
+        {
+          "file": "src/dockdesk/mcp_server.py",
+          "line": 150
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "22260bb1b775a2ec",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 512,
+      "line_end": 512,
+      "raw_text": "--legacy",
+      "normalized": "--legacy",
+      "message": "--legacy not defined (CLI options defined at src/dockdesk/cli.py:225)",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 225
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "428ce8ed8016b2a8",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 514,
+      "line_end": 514,
+      "raw_text": "dockdesk --legacy dashboard --open",
+      "normalized": "dockdesk dashboard",
+      "message": "`dockdesk dashboard`: no such dockdesk subcommand `dashboard`",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 384
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b1b753930f04e090",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 514,
+      "line_end": 514,
+      "raw_text": "dockdesk --legacy dashboard --open",
+      "normalized": "--open",
+      "message": "--open not defined (CLI options defined at src/dockdesk/cli.py:225)",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 225
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d876580cd78f8605",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 515,
+      "line_end": 515,
+      "raw_text": "dockdesk --legacy discord-bot",
+      "normalized": "dockdesk discord-bot",
+      "message": "`dockdesk discord-bot`: no such dockdesk subcommand `discord-bot`",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 384
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5efd5c40b36f5c15",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 516,
+      "line_end": 516,
+      "raw_text": "dockdesk --legacy tui",
+      "normalized": "dockdesk tui",
+      "message": "`dockdesk tui`: no such dockdesk subcommand `tui`",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 384
+        }
+      ],
+      "suggestion": null
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "601142ec32f28561",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/dockdesk/cli.py",
+      "line_start": 192,
+      "line_end": 192,
+      "raw_text": "--format",
+      "normalized": "--format",
+      "message": "undocumented CLI flag --format defined at src/dockdesk/cli.py:192",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 192
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b60d5c3f1733a473",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/dockdesk/cli.py",
+      "line_start": 200,
+      "line_end": 200,
+      "raw_text": "--strict",
+      "normalized": "--strict",
+      "message": "undocumented CLI flag --strict defined at src/dockdesk/cli.py:200",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 200
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2367b3157cf968f7",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/dockdesk/cli.py",
+      "line_start": 206,
+      "line_end": 206,
+      "raw_text": "--fail-on",
+      "normalized": "--fail-on",
+      "message": "undocumented CLI flag --fail-on defined at src/dockdesk/cli.py:206",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 206
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f216c5e778380f14",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/dockdesk/cli.py",
+      "line_start": 212,
+      "line_end": 212,
+      "raw_text": "--since",
+      "normalized": "--since",
+      "message": "undocumented CLI flag --since defined at src/dockdesk/cli.py:212",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 212
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9c3dc9b4c785af1a",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/dockdesk/cli.py",
+      "line_start": 213,
+      "line_end": 213,
+      "raw_text": "--staged",
+      "normalized": "--staged",
+      "message": "undocumented CLI flag --staged defined at src/dockdesk/cli.py:213",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 213
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ec9258d12aeea5ea",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/dockdesk/cli.py",
+      "line_start": 219,
+      "line_end": 219,
+      "raw_text": "--github-comment-out",
+      "normalized": "--github-comment-out",
+      "message": "undocumented CLI flag --github-comment-out defined at src/dockdesk/cli.py:219",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 219
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "635a4853c9d528df",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/dockdesk/cli.py",
+      "line_start": 225,
+      "line_end": 225,
+      "raw_text": "--config",
+      "normalized": "--config",
+      "message": "undocumented CLI flag --config defined at src/dockdesk/cli.py:225",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 225
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8a24df59c5e27fba",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/dockdesk/cli.py",
+      "line_start": 232,
+      "line_end": 232,
+      "raw_text": "--workspace",
+      "normalized": "--workspace",
+      "message": "undocumented CLI flag --workspace defined at src/dockdesk/cli.py:232",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 232
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7bfb062f7cddc653",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/dockdesk/cli.py",
+      "line_start": 239,
+      "line_end": 239,
+      "raw_text": "--no-ignore",
+      "normalized": "--no-ignore",
+      "message": "undocumented CLI flag --no-ignore defined at src/dockdesk/cli.py:239",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 239
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "43adb931908aac8d",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/dockdesk/cli.py",
+      "line_start": 240,
+      "line_end": 240,
+      "raw_text": "--no-baseline",
+      "normalized": "--no-baseline",
+      "message": "undocumented CLI flag --no-baseline defined at src/dockdesk/cli.py:240",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 240
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d876e0028bb647a9",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/dockdesk/cli.py",
+      "line_start": 311,
+      "line_end": 311,
+      "raw_text": "GITHUB_STEP_SUMMARY",
+      "normalized": "GITHUB_STEP_SUMMARY",
+      "message": "undocumented env var GITHUB_STEP_SUMMARY read at src/dockdesk/cli.py:311",
+      "evidence": [
+        {
+          "file": "src/dockdesk/cli.py",
+          "line": 311
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9acd9dbfd41d2eba",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/dockdesk/mcp_server.py",
+      "line_start": 150,
+      "line_end": 150,
+      "raw_text": "DOCKDESK_WORKSPACE",
+      "normalized": "DOCKDESK_WORKSPACE",
+      "message": "undocumented env var DOCKDESK_WORKSPACE read at src/dockdesk/mcp_server.py:150",
+      "evidence": [
+        {
+          "file": "src/dockdesk/mcp_server.py",
+          "line": 150
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8fbbd94a9c16f89b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/dockdesk/report/github.py",
+      "line_start": 152,
+      "line_end": 152,
+      "raw_text": "GITHUB_TOKEN",
+      "normalized": "GITHUB_TOKEN",
+      "message": "undocumented env var GITHUB_TOKEN read at src/dockdesk/report/github.py:152",
+      "evidence": [
+        {
+          "file": "src/dockdesk/report/github.py",
+          "line": 152
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5764597e2d8a06fe",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/dockdesk/report/github.py",
+      "line_start": 153,
+      "line_end": 153,
+      "raw_text": "GITHUB_REPOSITORY",
+      "normalized": "GITHUB_REPOSITORY",
+      "message": "undocumented env var GITHUB_REPOSITORY read at src/dockdesk/report/github.py:153",
+      "evidence": [
+        {
+          "file": "src/dockdesk/report/github.py",
+          "line": 153
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "134aafecf34602fc",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/dockdesk/report/github.py",
+      "line_start": 154,
+      "line_end": 154,
+      "raw_text": "GITHUB_EVENT_PATH",
+      "normalized": "GITHUB_EVENT_PATH",
+      "message": "undocumented env var GITHUB_EVENT_PATH read at src/dockdesk/report/github.py:154",
+      "evidence": [
+        {
+          "file": "src/dockdesk/report/github.py",
+          "line": 154
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "74ceee73399b9053",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/dockdesk/report/github.py",
+      "line_start": 155,
+      "line_end": 155,
+      "raw_text": "GITHUB_API_URL",
+      "normalized": "GITHUB_API_URL",
+      "message": "undocumented env var GITHUB_API_URL read at src/dockdesk/report/github.py:155",
+      "evidence": [
+        {
+          "file": "src/dockdesk/report/github.py",
+          "line": 155
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

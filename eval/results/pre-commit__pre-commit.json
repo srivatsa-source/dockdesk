@@ -1,0 +1,1527 @@
+{
+  "group": "C",
+  "repo": "pre-commit/pre-commit",
+  "branch": "main",
+  "sha": "ba5c4209a6d561b0dff5db24620778d2133d068e",
+  "clone_status": "cached",
+  "doc_files": 2,
+  "code_files": 174,
+  "files_scanned": 176,
+  "cold_seconds": 0.5039,
+  "warm_seconds": 0.3415,
+  "cold_peak_mb": 38.34,
+  "warm_peak_mb": 38.92,
+  "summary": {
+    "errors": 1,
+    "warnings": 0,
+    "doc_files": 2,
+    "total_claims": 4,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 0.5012
+  },
+  "findings": [
+    {
+      "id": "347c60b156649390",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "CONTRIBUTING.md",
+      "line_start": 47,
+      "line_end": 47,
+      "raw_text": "pre-commit install",
+      "normalized": "pre-commit install",
+      "message": "`pre-commit install`: no such pre-commit subcommand `install`",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/hazmat.py",
+          "line": 13
+        }
+      ],
+      "suggestion": null
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "5b9637a032f59773",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/color.py",
+      "line_start": 98,
+      "line_end": 98,
+      "raw_text": "TERM",
+      "normalized": "TERM",
+      "message": "undocumented env var TERM read at pre_commit/color.py:98",
+      "evidence": [
+        {
+          "file": "pre_commit/color.py",
+          "line": 98
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c3966ac2898cafcf",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/color.py",
+      "line_start": 104,
+      "line_end": 104,
+      "raw_text": "--color",
+      "normalized": "--color",
+      "message": "undocumented CLI flag --color defined at pre_commit/color.py:104",
+      "evidence": [
+        {
+          "file": "pre_commit/color.py",
+          "line": 104
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6461f6b5294da278",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/color.py",
+      "line_start": 105,
+      "line_end": 105,
+      "raw_text": "PRE_COMMIT_COLOR",
+      "normalized": "PRE_COMMIT_COLOR",
+      "message": "undocumented env var PRE_COMMIT_COLOR read at pre_commit/color.py:105",
+      "evidence": [
+        {
+          "file": "pre_commit/color.py",
+          "line": 105
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "52725f795ee28602",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/commands/hook_impl.py",
+      "line_start": 22,
+      "line_end": 22,
+      "raw_text": "PRE_COMMIT_RUNNING_LEGACY",
+      "normalized": "PRE_COMMIT_RUNNING_LEGACY",
+      "message": "undocumented env var PRE_COMMIT_RUNNING_LEGACY read at pre_commit/commands/hook_impl.py:22",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/hook_impl.py",
+          "line": 22
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a6ad014ab684416a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/commands/hook_impl.py",
+      "line_start": 55,
+      "line_end": 55,
+      "raw_text": "PRE_COMMIT_ALLOW_NO_CONFIG",
+      "normalized": "PRE_COMMIT_ALLOW_NO_CONFIG",
+      "message": "undocumented env var PRE_COMMIT_ALLOW_NO_CONFIG read at pre_commit/commands/hook_impl.py:55",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/hook_impl.py",
+          "line": 55
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8440dc68b0caff1d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/commands/run.py",
+      "line_start": 130,
+      "line_end": 130,
+      "raw_text": "SKIP",
+      "normalized": "SKIP",
+      "message": "undocumented env var SKIP read at pre_commit/commands/run.py:130",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/run.py",
+          "line": 130
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a34c7da245398377",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/commands/run.py",
+      "line_start": 371,
+      "line_end": 371,
+      "raw_text": "_PRE_COMMIT_SKIP_POST_CHECKOUT",
+      "normalized": "_PRE_COMMIT_SKIP_POST_CHECKOUT",
+      "message": "undocumented env var _PRE_COMMIT_SKIP_POST_CHECKOUT read at pre_commit/commands/run.py:371",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/run.py",
+          "line": 371
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "de3edc146e30367c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/commands/run.py",
+      "line_start": 378,
+      "line_end": 378,
+      "raw_text": "PRE_COMMIT_COMMIT_MSG_SOURCE",
+      "normalized": "PRE_COMMIT_COMMIT_MSG_SOURCE",
+      "message": "undocumented env var PRE_COMMIT_COMMIT_MSG_SOURCE read at pre_commit/commands/run.py:378",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/run.py",
+          "line": 378
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ba584204cfa56ff2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/commands/run.py",
+      "line_start": 383,
+      "line_end": 383,
+      "raw_text": "PRE_COMMIT_COMMIT_OBJECT_NAME",
+      "normalized": "PRE_COMMIT_COMMIT_OBJECT_NAME",
+      "message": "undocumented env var PRE_COMMIT_COMMIT_OBJECT_NAME read at pre_commit/commands/run.py:383",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/run.py",
+          "line": 383
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c5cd13031088394d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/commands/run.py",
+      "line_start": 388,
+      "line_end": 388,
+      "raw_text": "PRE_COMMIT_ORIGIN",
+      "normalized": "PRE_COMMIT_ORIGIN",
+      "message": "undocumented env var PRE_COMMIT_ORIGIN read at pre_commit/commands/run.py:388",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/run.py",
+          "line": 388
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d10e72c4c014bd61",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/commands/run.py",
+      "line_start": 389,
+      "line_end": 389,
+      "raw_text": "PRE_COMMIT_SOURCE",
+      "normalized": "PRE_COMMIT_SOURCE",
+      "message": "undocumented env var PRE_COMMIT_SOURCE read at pre_commit/commands/run.py:389",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/run.py",
+          "line": 389
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9730efd88170d605",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/commands/run.py",
+      "line_start": 391,
+      "line_end": 391,
+      "raw_text": "PRE_COMMIT_FROM_REF",
+      "normalized": "PRE_COMMIT_FROM_REF",
+      "message": "undocumented env var PRE_COMMIT_FROM_REF read at pre_commit/commands/run.py:391",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/run.py",
+          "line": 391
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4b8a80de6df325d7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/commands/run.py",
+      "line_start": 392,
+      "line_end": 392,
+      "raw_text": "PRE_COMMIT_TO_REF",
+      "normalized": "PRE_COMMIT_TO_REF",
+      "message": "undocumented env var PRE_COMMIT_TO_REF read at pre_commit/commands/run.py:392",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/run.py",
+          "line": 392
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4866e91b921bbae2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/commands/run.py",
+      "line_start": 395,
+      "line_end": 395,
+      "raw_text": "PRE_COMMIT_PRE_REBASE_UPSTREAM",
+      "normalized": "PRE_COMMIT_PRE_REBASE_UPSTREAM",
+      "message": "undocumented env var PRE_COMMIT_PRE_REBASE_UPSTREAM read at pre_commit/commands/run.py:395",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/run.py",
+          "line": 395
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c8e19ec979daeedc",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/commands/run.py",
+      "line_start": 396,
+      "line_end": 396,
+      "raw_text": "PRE_COMMIT_PRE_REBASE_BRANCH",
+      "normalized": "PRE_COMMIT_PRE_REBASE_BRANCH",
+      "message": "undocumented env var PRE_COMMIT_PRE_REBASE_BRANCH read at pre_commit/commands/run.py:396",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/run.py",
+          "line": 396
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bbee25616b5552f8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/commands/run.py",
+      "line_start": 402,
+      "line_end": 402,
+      "raw_text": "PRE_COMMIT_LOCAL_BRANCH",
+      "normalized": "PRE_COMMIT_LOCAL_BRANCH",
+      "message": "undocumented env var PRE_COMMIT_LOCAL_BRANCH read at pre_commit/commands/run.py:402",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/run.py",
+          "line": 402
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5b1f6f1da99ae53b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/commands/run.py",
+      "line_start": 403,
+      "line_end": 403,
+      "raw_text": "PRE_COMMIT_REMOTE_BRANCH",
+      "normalized": "PRE_COMMIT_REMOTE_BRANCH",
+      "message": "undocumented env var PRE_COMMIT_REMOTE_BRANCH read at pre_commit/commands/run.py:403",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/run.py",
+          "line": 403
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "59a700f9212a38ac",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/commands/run.py",
+      "line_start": 404,
+      "line_end": 404,
+      "raw_text": "PRE_COMMIT_REMOTE_NAME",
+      "normalized": "PRE_COMMIT_REMOTE_NAME",
+      "message": "undocumented env var PRE_COMMIT_REMOTE_NAME read at pre_commit/commands/run.py:404",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/run.py",
+          "line": 404
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "178ffa297d2c7201",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/commands/run.py",
+      "line_start": 405,
+      "line_end": 405,
+      "raw_text": "PRE_COMMIT_REMOTE_URL",
+      "normalized": "PRE_COMMIT_REMOTE_URL",
+      "message": "undocumented env var PRE_COMMIT_REMOTE_URL read at pre_commit/commands/run.py:405",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/run.py",
+          "line": 405
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "beb25f54cd9431a6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/commands/run.py",
+      "line_start": 408,
+      "line_end": 408,
+      "raw_text": "PRE_COMMIT_CHECKOUT_TYPE",
+      "normalized": "PRE_COMMIT_CHECKOUT_TYPE",
+      "message": "undocumented env var PRE_COMMIT_CHECKOUT_TYPE read at pre_commit/commands/run.py:408",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/run.py",
+          "line": 408
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0e0d3df9c9a01c24",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/commands/run.py",
+      "line_start": 411,
+      "line_end": 411,
+      "raw_text": "PRE_COMMIT_IS_SQUASH_MERGE",
+      "normalized": "PRE_COMMIT_IS_SQUASH_MERGE",
+      "message": "undocumented env var PRE_COMMIT_IS_SQUASH_MERGE read at pre_commit/commands/run.py:411",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/run.py",
+          "line": 411
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "17d17d50f0b17a69",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/commands/run.py",
+      "line_start": 414,
+      "line_end": 414,
+      "raw_text": "PRE_COMMIT_REWRITE_COMMAND",
+      "normalized": "PRE_COMMIT_REWRITE_COMMAND",
+      "message": "undocumented env var PRE_COMMIT_REWRITE_COMMAND read at pre_commit/commands/run.py:414",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/run.py",
+          "line": 414
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dad1a47df55416e6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/commands/run.py",
+      "line_start": 417,
+      "line_end": 417,
+      "raw_text": "PRE_COMMIT",
+      "normalized": "PRE_COMMIT",
+      "message": "undocumented env var PRE_COMMIT read at pre_commit/commands/run.py:417",
+      "evidence": [
+        {
+          "file": "pre_commit/commands/run.py",
+          "line": 417
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b2319272c88251a4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/lang_base.py",
+      "line_start": 136,
+      "line_end": 136,
+      "raw_text": "PRE_COMMIT_NO_CONCURRENCY",
+      "normalized": "PRE_COMMIT_NO_CONCURRENCY",
+      "message": "undocumented env var PRE_COMMIT_NO_CONCURRENCY read at pre_commit/lang_base.py:136",
+      "evidence": [
+        {
+          "file": "pre_commit/lang_base.py",
+          "line": 136
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7698fa894a095e77",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/lang_base.py",
+      "line_start": 140,
+      "line_end": 140,
+      "raw_text": "TRAVIS",
+      "normalized": "TRAVIS",
+      "message": "undocumented env var TRAVIS read at pre_commit/lang_base.py:140",
+      "evidence": [
+        {
+          "file": "pre_commit/lang_base.py",
+          "line": 140
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1b435801e587bd04",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/languages/conda.py",
+      "line_start": 51,
+      "line_end": 51,
+      "raw_text": "PRE_COMMIT_USE_MICROMAMBA",
+      "normalized": "PRE_COMMIT_USE_MICROMAMBA",
+      "message": "undocumented env var PRE_COMMIT_USE_MICROMAMBA read at pre_commit/languages/conda.py:51",
+      "evidence": [
+        {
+          "file": "pre_commit/languages/conda.py",
+          "line": 51
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b461dea20583a43e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/languages/conda.py",
+      "line_start": 53,
+      "line_end": 53,
+      "raw_text": "PRE_COMMIT_USE_MAMBA",
+      "normalized": "PRE_COMMIT_USE_MAMBA",
+      "message": "undocumented env var PRE_COMMIT_USE_MAMBA read at pre_commit/languages/conda.py:53",
+      "evidence": [
+        {
+          "file": "pre_commit/languages/conda.py",
+          "line": 53
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4400fe6d53893f87",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/languages/golang.py",
+      "line_start": 151,
+      "line_end": 151,
+      "raw_text": "PATH",
+      "normalized": "PATH",
+      "message": "undocumented env var PATH read at pre_commit/languages/golang.py:151",
+      "evidence": [
+        {
+          "file": "pre_commit/languages/golang.py",
+          "line": 151
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f65b8492b038a7bc",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/languages/pygrep.py",
+      "line_start": 112,
+      "line_end": 112,
+      "raw_text": "--ignore-case",
+      "normalized": "--ignore-case",
+      "message": "undocumented CLI flag --ignore-case defined at pre_commit/languages/pygrep.py:112",
+      "evidence": [
+        {
+          "file": "pre_commit/languages/pygrep.py",
+          "line": 112
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f170f95267d951dd",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/languages/pygrep.py",
+      "line_start": 113,
+      "line_end": 113,
+      "raw_text": "--multiline",
+      "normalized": "--multiline",
+      "message": "undocumented CLI flag --multiline defined at pre_commit/languages/pygrep.py:113",
+      "evidence": [
+        {
+          "file": "pre_commit/languages/pygrep.py",
+          "line": 113
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c4a7e45e90828c24",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/languages/pygrep.py",
+      "line_start": 114,
+      "line_end": 114,
+      "raw_text": "--negate",
+      "normalized": "--negate",
+      "message": "undocumented CLI flag --negate defined at pre_commit/languages/pygrep.py:114",
+      "evidence": [
+        {
+          "file": "pre_commit/languages/pygrep.py",
+          "line": 114
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2fd5e2be9acfea38",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/languages/r.py",
+      "line_start": 150,
+      "line_end": 150,
+      "raw_text": "R_HOME",
+      "normalized": "R_HOME",
+      "message": "undocumented env var R_HOME read at pre_commit/languages/r.py:150",
+      "evidence": [
+        {
+          "file": "pre_commit/languages/r.py",
+          "line": 150
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "34631c10aedcaa71",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 39,
+      "line_end": 39,
+      "raw_text": "__PYVENV_LAUNCHER__",
+      "normalized": "__PYVENV_LAUNCHER__",
+      "message": "undocumented env var __PYVENV_LAUNCHER__ read at pre_commit/main.py:39",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 39
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "38a979942558b40a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 42,
+      "line_end": 42,
+      "raw_text": "PYTHONEXECUTABLE",
+      "normalized": "PYTHONEXECUTABLE",
+      "message": "undocumented env var PYTHONEXECUTABLE read at pre_commit/main.py:42",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 42
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "954cb5369dc06367",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 51,
+      "line_end": 51,
+      "raw_text": "--config",
+      "normalized": "--config",
+      "message": "undocumented CLI flag --config defined at pre_commit/main.py:51",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 51
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "20b7bef426be0a20",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 58,
+      "line_end": 58,
+      "raw_text": "--hook-type",
+      "normalized": "--hook-type",
+      "message": "undocumented CLI flag --hook-type defined at pre_commit/main.py:58",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 58
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "51d816d3282ad54d",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 66,
+      "line_end": 66,
+      "raw_text": "--verbose",
+      "normalized": "--verbose",
+      "message": "undocumented CLI flag --verbose defined at pre_commit/main.py:66",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 66
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "74e72ef81df4b4c8",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 68,
+      "line_end": 68,
+      "raw_text": "--all-files",
+      "normalized": "--all-files",
+      "message": "undocumented CLI flag --all-files defined at pre_commit/main.py:68",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 68
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7cc3c2c1aade7c31",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 72,
+      "line_end": 72,
+      "raw_text": "--files",
+      "normalized": "--files",
+      "message": "undocumented CLI flag --files defined at pre_commit/main.py:72",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 72
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d2d1f2d5fb9abaf9",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 76,
+      "line_end": 76,
+      "raw_text": "--show-diff-on-failure",
+      "normalized": "--show-diff-on-failure",
+      "message": "undocumented CLI flag --show-diff-on-failure defined at pre_commit/main.py:76",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 76
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c5264384d47dbc79",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 80,
+      "line_end": 80,
+      "raw_text": "--fail-fast",
+      "normalized": "--fail-fast",
+      "message": "undocumented CLI flag --fail-fast defined at pre_commit/main.py:80",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 80
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6f0a53e16adbccc8",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 84,
+      "line_end": 84,
+      "raw_text": "--hook-stage",
+      "normalized": "--hook-stage",
+      "message": "undocumented CLI flag --hook-stage defined at pre_commit/main.py:84",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 84
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e321dfb7531b60d5",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 91,
+      "line_end": 91,
+      "raw_text": "--remote-branch",
+      "normalized": "--remote-branch",
+      "message": "undocumented CLI flag --remote-branch defined at pre_commit/main.py:91",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 91
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3c055d5dc7a1bc06",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 94,
+      "line_end": 94,
+      "raw_text": "--local-branch",
+      "normalized": "--local-branch",
+      "message": "undocumented CLI flag --local-branch defined at pre_commit/main.py:94",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 94
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "afa7dcb29ad2a892",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 97,
+      "line_end": 97,
+      "raw_text": "--from-ref",
+      "normalized": "--from-ref",
+      "message": "undocumented CLI flag --from-ref defined at pre_commit/main.py:97",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 97
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3d0a920fe2630bca",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 97,
+      "line_end": 97,
+      "raw_text": "--source",
+      "normalized": "--source",
+      "message": "undocumented CLI flag --source defined at pre_commit/main.py:97",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 97
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "86be80f0be3bfc59",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 108,
+      "line_end": 108,
+      "raw_text": "--origin",
+      "normalized": "--origin",
+      "message": "undocumented CLI flag --origin defined at pre_commit/main.py:108",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 108
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a557f7e08b45e1c5",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 108,
+      "line_end": 108,
+      "raw_text": "--to-ref",
+      "normalized": "--to-ref",
+      "message": "undocumented CLI flag --to-ref defined at pre_commit/main.py:108",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 108
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c63d1ccf79a2d782",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 118,
+      "line_end": 118,
+      "raw_text": "--pre-rebase-upstream",
+      "normalized": "--pre-rebase-upstream",
+      "message": "undocumented CLI flag --pre-rebase-upstream defined at pre_commit/main.py:118",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 118
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "29c27ceaa7b03f90",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 123,
+      "line_end": 123,
+      "raw_text": "--pre-rebase-branch",
+      "normalized": "--pre-rebase-branch",
+      "message": "undocumented CLI flag --pre-rebase-branch defined at pre_commit/main.py:123",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 123
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "edf6996f2fc1dc56",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 129,
+      "line_end": 129,
+      "raw_text": "--commit-msg-filename",
+      "normalized": "--commit-msg-filename",
+      "message": "undocumented CLI flag --commit-msg-filename defined at pre_commit/main.py:129",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 129
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3edcd4080a28e693",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 133,
+      "line_end": 133,
+      "raw_text": "--prepare-commit-message-source",
+      "normalized": "--prepare-commit-message-source",
+      "message": "undocumented CLI flag --prepare-commit-message-source defined at pre_commit/main.py:133",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 133
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "97b1cfdeab6add1c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 140,
+      "line_end": 140,
+      "raw_text": "--commit-object-name",
+      "normalized": "--commit-object-name",
+      "message": "undocumented CLI flag --commit-object-name defined at pre_commit/main.py:140",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 140
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "38015115ad5b6f00",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 147,
+      "line_end": 147,
+      "raw_text": "--remote-name",
+      "normalized": "--remote-name",
+      "message": "undocumented CLI flag --remote-name defined at pre_commit/main.py:147",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 147
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "45c8bf0e0ac9d27c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 150,
+      "line_end": 150,
+      "raw_text": "--remote-url",
+      "normalized": "--remote-url",
+      "message": "undocumented CLI flag --remote-url defined at pre_commit/main.py:150",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 150
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dbb4d9119a8d19a2",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 151,
+      "line_end": 151,
+      "raw_text": "--checkout-type",
+      "normalized": "--checkout-type",
+      "message": "undocumented CLI flag --checkout-type defined at pre_commit/main.py:151",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 151
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a07270920052f71e",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 159,
+      "line_end": 159,
+      "raw_text": "--is-squash-merge",
+      "normalized": "--is-squash-merge",
+      "message": "undocumented CLI flag --is-squash-merge defined at pre_commit/main.py:159",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 159
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5cb7098e96259ee6",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 166,
+      "line_end": 166,
+      "raw_text": "--rewrite-command",
+      "normalized": "--rewrite-command",
+      "message": "undocumented CLI flag --rewrite-command defined at pre_commit/main.py:166",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 166
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dc99a9d65e40b633",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 225,
+      "line_end": 225,
+      "raw_text": "--bleeding-edge",
+      "normalized": "--bleeding-edge",
+      "message": "undocumented CLI flag --bleeding-edge defined at pre_commit/main.py:225",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 225
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "72754b83db6e4103",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 232,
+      "line_end": 232,
+      "raw_text": "--freeze",
+      "normalized": "--freeze",
+      "message": "undocumented CLI flag --freeze defined at pre_commit/main.py:232",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 232
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1b20fb0c60847e17",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 236,
+      "line_end": 236,
+      "raw_text": "--repo",
+      "normalized": "--repo",
+      "message": "undocumented CLI flag --repo defined at pre_commit/main.py:236",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 236
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9bd962fc8deb58c5",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 240,
+      "line_end": 240,
+      "raw_text": "--jobs",
+      "normalized": "--jobs",
+      "message": "undocumented CLI flag --jobs defined at pre_commit/main.py:240",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 240
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b72366e039c3b26b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 265,
+      "line_end": 265,
+      "raw_text": "--no-allow-missing-config",
+      "normalized": "--no-allow-missing-config",
+      "message": "undocumented CLI flag --no-allow-missing-config defined at pre_commit/main.py:265",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 265
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "447dd8bbdf759553",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 275,
+      "line_end": 275,
+      "raw_text": "--overwrite",
+      "normalized": "--overwrite",
+      "message": "undocumented CLI flag --overwrite defined at pre_commit/main.py:275",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 275
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "05c1ed2cdd465163",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 279,
+      "line_end": 279,
+      "raw_text": "--install-hooks",
+      "normalized": "--install-hooks",
+      "message": "undocumented CLI flag --install-hooks defined at pre_commit/main.py:279",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 279
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "95db92c4fdd9abbc",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 287,
+      "line_end": 287,
+      "raw_text": "--allow-missing-config",
+      "normalized": "--allow-missing-config",
+      "message": "undocumented CLI flag --allow-missing-config defined at pre_commit/main.py:287",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 287
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5698f8e3abc720a8",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 325,
+      "line_end": 325,
+      "raw_text": "--ref",
+      "normalized": "--ref",
+      "message": "undocumented CLI flag --ref defined at pre_commit/main.py:325",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 325
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "398290e9afd950a0",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 325,
+      "line_end": 325,
+      "raw_text": "--rev",
+      "normalized": "--rev",
+      "message": "undocumented CLI flag --rev defined at pre_commit/main.py:325",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 325
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "273be61961145b2a",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 361,
+      "line_end": 361,
+      "raw_text": "--hook-dir",
+      "normalized": "--hook-dir",
+      "message": "undocumented CLI flag --hook-dir defined at pre_commit/main.py:361",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 361
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "652137fc762db20b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/main.py",
+      "line_start": 362,
+      "line_end": 362,
+      "raw_text": "--skip-on-missing-config",
+      "normalized": "--skip-on-missing-config",
+      "message": "undocumented CLI flag --skip-on-missing-config defined at pre_commit/main.py:362",
+      "evidence": [
+        {
+          "file": "pre_commit/main.py",
+          "line": 362
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e1d8f18db9bd179a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/parse_shebang.py",
+      "line_start": 32,
+      "line_end": 32,
+      "raw_text": "PATHEXT",
+      "normalized": "PATHEXT",
+      "message": "undocumented env var PATHEXT read at pre_commit/parse_shebang.py:32",
+      "evidence": [
+        {
+          "file": "pre_commit/parse_shebang.py",
+          "line": 32
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8a3e24619c57c81e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/store.py",
+      "line_start": 32,
+      "line_end": 32,
+      "raw_text": "PRE_COMMIT_HOME",
+      "normalized": "PRE_COMMIT_HOME",
+      "message": "undocumented env var PRE_COMMIT_HOME read at pre_commit/store.py:32",
+      "evidence": [
+        {
+          "file": "pre_commit/store.py",
+          "line": 32
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9e846a04e3536245",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "pre_commit/store.py",
+      "line_start": 33,
+      "line_end": 33,
+      "raw_text": "XDG_CACHE_HOME",
+      "normalized": "XDG_CACHE_HOME",
+      "message": "undocumented env var XDG_CACHE_HOME read at pre_commit/store.py:33",
+      "evidence": [
+        {
+          "file": "pre_commit/store.py",
+          "line": 33
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "96068b4b6b77bb27",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tests/commands/install_uninstall_test.py",
+      "line_start": 283,
+      "line_end": 283,
+      "raw_text": "GIT_AUTHOR_NAME",
+      "normalized": "GIT_AUTHOR_NAME",
+      "message": "undocumented env var GIT_AUTHOR_NAME read at tests/commands/install_uninstall_test.py:283",
+      "evidence": [
+        {
+          "file": "tests/commands/install_uninstall_test.py",
+          "line": 283
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b7d01d1d00bb87d8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tests/commands/install_uninstall_test.py",
+      "line_start": 284,
+      "line_end": 284,
+      "raw_text": "GIT_COMMITTER_NAME",
+      "normalized": "GIT_COMMITTER_NAME",
+      "message": "undocumented env var GIT_COMMITTER_NAME read at tests/commands/install_uninstall_test.py:284",
+      "evidence": [
+        {
+          "file": "tests/commands/install_uninstall_test.py",
+          "line": 284
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5ee811fd6f4ef998",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tests/commands/install_uninstall_test.py",
+      "line_start": 285,
+      "line_end": 285,
+      "raw_text": "GIT_AUTHOR_EMAIL",
+      "normalized": "GIT_AUTHOR_EMAIL",
+      "message": "undocumented env var GIT_AUTHOR_EMAIL read at tests/commands/install_uninstall_test.py:285",
+      "evidence": [
+        {
+          "file": "tests/commands/install_uninstall_test.py",
+          "line": 285
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ee46758a343c9865",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tests/commands/install_uninstall_test.py",
+      "line_start": 286,
+      "line_end": 286,
+      "raw_text": "GIT_COMMITTER_EMAIL",
+      "normalized": "GIT_COMMITTER_EMAIL",
+      "message": "undocumented env var GIT_COMMITTER_EMAIL read at tests/commands/install_uninstall_test.py:286",
+      "evidence": [
+        {
+          "file": "tests/commands/install_uninstall_test.py",
+          "line": 286
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "65f8e906ce33adea",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tests/commands/install_uninstall_test.py",
+      "line_start": 539,
+      "line_end": 539,
+      "raw_text": "SYSTEMROOT",
+      "normalized": "SYSTEMROOT",
+      "message": "undocumented env var SYSTEMROOT read at tests/commands/install_uninstall_test.py:539",
+      "evidence": [
+        {
+          "file": "tests/commands/install_uninstall_test.py",
+          "line": 539
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

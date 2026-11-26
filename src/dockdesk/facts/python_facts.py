@@ -9,9 +9,10 @@ from typing import Optional
 from tree_sitter import Node
 
 from dockdesk.facts.treesitter import (
-    iter_nodes,
+    collect_nodes,
+    language_for_path,
     node_text,
-    parse_source,
+    parse_bytes,
     sha256_bytes,
     strip_quotes,
 )
@@ -19,20 +20,50 @@ from dockdesk.models import Fact
 
 CONFIG_CLASS_RE = re.compile(r"(Config|Settings|Options|Schema)$")
 
+_PY_TRIGGERS = (
+    b"environ",
+    b"getenv",
+    b"add_argument",
+    b"add_parser",
+    b"ArgumentParser",
+    b"parse_known_args",
+    b".option",
+    b"version_option",
+    b".command",
+    b"typer",
+    b"Config",
+    b"Settings",
+    b"Options",
+    b"Schema",
+)
+
 
 def extract_python_facts(path: Path, rel_path: str) -> list[Fact]:
     """Extract env var reads, CLI flags/subcommands, and config keys from a Python file."""
-    parsed = parse_source(path)
-    if parsed is None:
+    lang = language_for_path(path)
+    if lang is None:
         return []
-    tree, data, _ = parsed
+    try:
+        data = path.read_bytes()
+    except OSError:
+        return []
+
+    if not any(tok in data for tok in _PY_TRIGGERS):
+        return []
+
+    tree = parse_bytes(data, lang)
+    if tree is None:
+        return []
     chash = sha256_bytes(data)
-    root = tree.root_node
+    nodes = collect_nodes(
+        tree.root_node,
+        {"call", "subscript", "comparison_operator", "decorated_definition", "class_definition"},
+    )
     facts: list[Fact] = []
 
-    _extract_env_reads(root, data, rel_path, chash, facts)
-    _extract_cli_definitions(root, data, rel_path, chash, facts)
-    _extract_config_classes(root, data, rel_path, chash, facts)
+    _extract_env_reads(nodes, data, rel_path, chash, facts)
+    _extract_cli_definitions(nodes, data, rel_path, chash, facts)
+    _extract_config_classes(nodes, data, rel_path, chash, facts)
     return facts
 
 
@@ -77,11 +108,13 @@ def _kwarg_value(call_node: Node, kw_name: str, data: bytes) -> Optional[str]:
 
 
 def _extract_env_reads(
-    root: Node, data: bytes, rel_path: str, chash: str, facts: list[Fact]
+    nodes: dict[str, list[Node]], data: bytes, rel_path: str, chash: str, facts: list[Fact]
 ) -> None:
+    if b"environ" not in data and b"getenv" not in data:
+        return
     seen: set[tuple[str, int]] = set()
 
-    for call in iter_nodes(root, {"call"}):
+    for call in nodes["call"]:
         func_node = call.child_by_field_name("function")
         func_txt = node_text(func_node, data)
         if func_txt in {
@@ -98,7 +131,7 @@ def _extract_env_reads(
                 seen.add((key, ln))
                 facts.append(Fact("env_var", key, func_txt, rel_path, ln, chash))
 
-    for sub in iter_nodes(root, {"subscript"}):
+    for sub in nodes["subscript"]:
         val_txt = node_text(sub.child_by_field_name("value"), data)
         if val_txt in {"os.environ", "environ"}:
             idx_node = sub.child_by_field_name("subscript")
@@ -109,7 +142,7 @@ def _extract_env_reads(
                     seen.add((key, ln))
                     facts.append(Fact("env_var", key, f"{val_txt}[]", rel_path, ln, chash))
 
-    for comp in iter_nodes(root, {"comparison_operator"}):
+    for comp in nodes["comparison_operator"]:
         named = comp.named_children
         if len(named) >= 2 and named[0].type == "string":
             rhs_txt = node_text(named[-1], data)
@@ -132,10 +165,9 @@ def _record_flag_tokens(
 
 
 def _extract_cli_definitions(
-    root: Node, data: bytes, rel_path: str, chash: str, facts: list[Fact]
+    nodes: dict[str, list[Node]], data: bytes, rel_path: str, chash: str, facts: list[Fact]
 ) -> None:
-    # Detect click / argparse / typer usage
-    for dec in iter_nodes(root, {"decorated_definition"}):
+    for dec in nodes["decorated_definition"]:
         defn = dec.child_by_field_name("definition")
         func_name = ""
         if defn is not None and defn.type == "function_definition":
@@ -175,16 +207,17 @@ def _extract_cli_definitions(
                             chash,
                         )
                     )
-                # Check context_settings={"ignore_unknown_options": True, ...}
                 ctx = _kwarg_value(call, "context_settings", data)
                 if ctx and ("ignore_unknown_options" in ctx or "allow_extra_args" in ctx):
                     facts.append(Fact("cli_allow_unknown", "*", fn, rel_path, ln, chash))
 
-        # Typer function parameter defaults: `foo: bool = typer.Option(..., "--flag")`
-        if has_command_dec and defn is not None:
+        if has_command_dec and defn is not None and b"typer" in data:
             params = defn.child_by_field_name("parameters")
             if params is not None:
-                for pnode in iter_nodes(params, {"typed_default_parameter", "default_parameter"}):
+                sub_nodes = collect_nodes(params, {"typed_default_parameter", "default_parameter"})
+                for pnode in (
+                    sub_nodes["typed_default_parameter"] + sub_nodes["default_parameter"]
+                ):
                     pval = pnode.child_by_field_name("value")
                     pname = node_text(pnode.child_by_field_name("name"), data)
                     if pval is not None and "typer.Option" in node_text(pval, data):
@@ -207,7 +240,7 @@ def _extract_cli_definitions(
                                 )
                             )
 
-    for call in iter_nodes(root, {"call"}):
+    for call in nodes["call"]:
         fn = node_text(call.child_by_field_name("function"), data)
         ln = call.start_point[0] + 1
 
@@ -237,10 +270,10 @@ def _extract_cli_definitions(
 
 
 def _extract_config_classes(
-    root: Node, data: bytes, rel_path: str, chash: str, facts: list[Fact]
+    nodes: dict[str, list[Node]], data: bytes, rel_path: str, chash: str, facts: list[Fact]
 ) -> None:
     """Extract config keys from Config/Settings/Options dataclasses, TypedDicts, and BaseModels."""
-    for cls in iter_nodes(root, {"class_definition"}):
+    for cls in nodes["class_definition"]:
         cls_name = node_text(cls.child_by_field_name("name"), data)
         if not CONFIG_CLASS_RE.search(cls_name):
             continue
