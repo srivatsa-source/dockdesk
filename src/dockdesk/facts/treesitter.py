@@ -1,0 +1,92 @@
+"""Tree-sitter parser registry and AST traversal helpers."""
+
+from __future__ import annotations
+
+import hashlib
+from pathlib import Path
+from typing import Iterator, Optional
+
+from tree_sitter import Node, Parser, Tree
+from tree_sitter_language_pack import SupportedLanguage, get_parser
+
+_PARSERS: dict[str, Parser] = {}
+
+EXTENSION_LANGUAGE: dict[str, SupportedLanguage] = {
+    ".py": "python",
+    ".pyi": "python",
+    ".js": "javascript",
+    ".jsx": "javascript",
+    ".mjs": "javascript",
+    ".cjs": "javascript",
+    ".ts": "typescript",
+    ".mts": "typescript",
+    ".cts": "typescript",
+    ".tsx": "tsx",
+}
+
+
+def language_for_path(path: Path) -> Optional[SupportedLanguage]:
+    """Return the tree-sitter language name for a source file path, or None."""
+    return EXTENSION_LANGUAGE.get(path.suffix.lower())
+
+
+def get_cached_parser(lang: SupportedLanguage) -> Parser:
+    """Return a cached tree-sitter Parser for the given language."""
+    parser = _PARSERS.get(lang)
+    if parser is None:
+        parser = get_parser(lang)
+        _PARSERS[lang] = parser
+    return parser
+
+
+def parse_source(path: Path) -> Optional[tuple[Tree, bytes, SupportedLanguage]]:
+    """Read and parse a source file with tree-sitter."""
+    lang = language_for_path(path)
+    if lang is None:
+        return None
+    try:
+        data = path.read_bytes()
+    except OSError:
+        return None
+    parser = get_cached_parser(lang)
+    tree = parser.parse(data)
+    return tree, data, lang
+
+
+def sha256_bytes(data: bytes) -> str:
+    """Compute a short content hash for a source file."""
+    return hashlib.sha256(data).hexdigest()[:16]
+
+
+def node_text(node: Optional[Node], source: bytes) -> str:
+    """Decode UTF-8 source text for a tree-sitter node."""
+    if node is None:
+        return ""
+    return source[node.start_byte:node.end_byte].decode("utf-8", errors="replace")
+
+
+def strip_quotes(text: str) -> str:
+    """Strip surrounding single, double, or backtick quotes from a string literal."""
+    if len(text) >= 2 and text[0] == text[-1] and text[0] in ("'", '"', "`"):
+        return text[1:-1]
+    for prefix in ("f", "r", "u", "b", "fr", "rf"):
+        if (
+            text.lower().startswith(prefix)
+            and len(text) >= len(prefix) + 2
+            and text[len(prefix)] == text[-1]
+            and text[len(prefix)] in ("'", '"')
+        ):
+            return text[len(prefix) + 1:-1]
+    return text
+
+
+def iter_nodes(root: Node, target_types: Optional[set[str]] = None) -> Iterator[Node]:
+    """Iterative depth-first traversal of a tree-sitter AST."""
+    stack: list[Node] = [root]
+    while stack:
+        node = stack.pop()
+        if target_types is None or node.type in target_types:
+            yield node
+        children = node.children
+        if children:
+            stack.extend(reversed(children))
