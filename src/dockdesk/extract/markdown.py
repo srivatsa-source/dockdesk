@@ -428,13 +428,21 @@ def _parse_cli_invocation(
         if cand in cli_names:
             matched_project_cli = cand
             arg_start = 2
-    elif head in {"uv", "poetry", "pipx"} and len(tokens) >= 3 and tokens[1] == "run":
-        cand = Path(tokens[2]).name.lower()
-        if cand in cli_names:
-            matched_project_cli = cand
-            arg_start = 3
-        elif cand == "poe" and len(tokens) >= 4 and not tokens[3].startswith("-"):
-            cli_command = f"poe {tokens[3]}"
+    elif head in {"uv", "poetry", "pipx", "pipenv"} and len(tokens) >= 2:
+        sub = tokens[1]
+        if head in {"uv", "poetry", "pipx"} and sub == "run" and len(tokens) >= 3:
+            cand = Path(tokens[2]).name.lower()
+            if cand in cli_names:
+                matched_project_cli = cand
+                arg_start = 3
+            elif cand == "poe" and len(tokens) >= 4 and not tokens[3].startswith("-"):
+                cli_command = f"poe {tokens[3]}"
+            elif head in {"uv", "poetry"} and not tokens[2].startswith("-"):
+                cli_command = f"{head} run {tokens[2]}"
+        elif head in {"uv", "poetry", "pipenv"} and sub in {
+            "install", "sync", "add", "lock", "run"
+        }:
+            cli_command = f"{head} {sub}"
     elif head in {"python", "python3", "py"} and len(tokens) >= 3 and tokens[1] == "-m":
         mod = tokens[2].split(".")[0].lower()
         if mod in cli_names:

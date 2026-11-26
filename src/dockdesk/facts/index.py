@@ -19,7 +19,8 @@ MANIFEST_NAMES = frozenset({
     "Cargo.toml", "go.mod", "Makefile", "makefile", "GNUmakefile",
     "justfile", "Justfile", "docker-compose.yml", "docker-compose.yaml",
     "compose.yml", "compose.yaml", ".nvmrc", ".node-version", ".python-version",
-    "schema.json",
+    "schema.json", "pnpm-lock.yaml", "package-lock.json", "yarn.lock",
+    "bun.lockb", "bun.lock", "uv.lock", "poetry.lock", "Pipfile.lock",
 })
 
 
@@ -96,6 +97,7 @@ class FactIndex:
     versions: dict[str, list[Fact]] = field(default_factory=dict)
     ci_versions: dict[str, list[Fact]] = field(default_factory=dict)
     config_keys: dict[str, list[Fact]] = field(default_factory=dict)
+    lockfiles: dict[str, list[Fact]] = field(default_factory=dict)
     git_renames: dict[str, str] = field(default_factory=dict)
     _markdown_headings_cache: dict[str, set[str]] = field(default_factory=dict)
 
@@ -186,3 +188,5 @@ class FactIndex:
             self.config_keys.setdefault(fact.name, []).append(fact)
             if "." in fact.name:
                 self.config_keys.setdefault(fact.name.split(".")[-1], []).append(fact)
+        elif fact.kind == "lockfile":
+            self.lockfiles.setdefault(fact.value, []).append(fact)

@@ -1,0 +1,228 @@
+"""Agent instruction file specific rules (lockfile match and git staleness)."""
+
+from __future__ import annotations
+
+import contextlib
+import subprocess
+from pathlib import Path
+from typing import Optional
+
+from dockdesk.extract.claims import Claim, ClaimKind
+from dockdesk.facts.index import FactIndex
+from dockdesk.models import EditSuggestion, Fact, Finding
+
+AGENT_BASENAMES = frozenset({
+    "AGENTS.md",
+    "CLAUDE.md",
+    "GEMINI.md",
+    ".cursorrules",
+    ".windsurfrules",
+})
+
+JS_MANAGERS = frozenset({"npm", "pnpm", "yarn", "bun"})
+PY_MANAGERS = frozenset({"uv", "poetry", "pipenv"})
+
+
+def is_agent_file(doc_path: str) -> bool:
+    """Return True if `doc_path` is an AI coding agent instruction file."""
+    p = Path(doc_path)
+    if p.name in AGENT_BASENAMES:
+        return True
+    norm = doc_path.replace("\\", "/")
+    if norm == ".github/copilot-instructions.md":
+        return True
+    return norm.startswith(".cursor/rules/") and norm.endswith(".mdc")
+
+
+def _unique_lockfile_manager(facts: list[Fact]) -> Optional[tuple[str, Fact]]:
+    managers = {f.name for f in facts}
+    if len(managers) != 1:
+        return None
+    mgr = next(iter(managers))
+    return mgr, facts[0]
+
+
+def verify_agent_lockfile(claim: Claim, index: FactIndex) -> Optional[Finding]:
+    """Verify package manager commands in agent files match the repository's lockfile."""
+    if not is_agent_file(claim.doc_path):
+        return None
+    parts = claim.normalized.split()
+    if not parts:
+        return None
+    head = parts[0].lower()
+
+    # Skip global installs (`npm install -g ...`, `npm create ...`)
+    raw_lower = claim.raw_text.lower()
+    if (
+        " -g " in raw_lower
+        or " --global " in raw_lower
+        or (len(parts) > 1 and parts[1] == "create")
+    ):
+        return None
+
+    eco = "js" if head in JS_MANAGERS else ("python" if head in PY_MANAGERS else "")
+    if not eco:
+        return None
+
+    unique = _unique_lockfile_manager(index.lockfiles.get(eco, []))
+    if unique is None:
+        return None
+    expected_mgr, lock_fact = unique
+    if head == expected_mgr:
+        return None
+
+    return Finding(
+        claim=claim,
+        status="BROKEN",
+        severity="error",
+        message=(
+            f"agent file uses `{head}`, but repository lockfile `{lock_fact.file}` "
+            f"uses `{expected_mgr}`"
+        ),
+        evidence=[(lock_fact.file, lock_fact.line)],
+        suggestion=EditSuggestion(
+            file=claim.doc_path,
+            line_start=claim.line_start,
+            line_end=claim.line_end,
+            old_text=head,
+            new_text=expected_mgr,
+            description=f"Replace `{head}` with `{expected_mgr}` to match `{lock_fact.file}`",
+        ),
+    )
+
+
+def _git_blame_line_timestamps(root: Path, rel_doc: str) -> dict[int, tuple[str, int]]:
+    """Return {1_based_line: (commit_sha, author_time)} for a tracked file."""
+    try:
+        proc = subprocess.run(
+            ["git", "blame", "--line-porcelain", rel_doc],
+            cwd=str(root),
+            capture_output=True,
+            text=True,
+            timeout=5.0,
+            check=False,
+        )
+    except (OSError, subprocess.SubprocessError):
+        return {}
+    if proc.returncode != 0:
+        return {}
+
+    result: dict[int, tuple[str, int]] = {}
+    commit_times: dict[str, int] = {}
+    cur_sha = ""
+    cur_line = 0
+
+    for line in proc.stdout.splitlines():
+        if (
+            len(line) >= 40
+            and line[40:41] == " "
+            and all(c in "0123456789abcdef" for c in line[:40])
+        ):
+            parts = line.split()
+            if len(parts) >= 3:
+                cur_sha = parts[0]
+                try:
+                    cur_line = int(parts[2])
+                except ValueError:
+                    cur_line = 0
+        elif line.startswith("author-time ") and cur_sha:
+            with contextlib.suppress(ValueError):
+                commit_times[cur_sha] = int(line.split(" ", 1)[1])
+        elif line.startswith("\t") and cur_sha and cur_line > 0:
+            ts = commit_times.get(cur_sha, 0)
+            if ts > 0:
+                result[cur_line] = (cur_sha, ts)
+            cur_sha = ""
+            cur_line = 0
+
+    return result
+
+
+def _git_last_commit_for_file(root: Path, rel_file: str) -> Optional[tuple[str, int]]:
+    try:
+        proc = subprocess.run(
+            ["git", "log", "-1", "--format=%H %ct", "--", rel_file],
+            cwd=str(root),
+            capture_output=True,
+            text=True,
+            timeout=3.0,
+            check=False,
+        )
+    except (OSError, subprocess.SubprocessError):
+        return None
+    if proc.returncode != 0 or not proc.stdout.strip():
+        return None
+    parts = proc.stdout.strip().split()
+    if len(parts) != 2:
+        return None
+    try:
+        return parts[0], int(parts[1])
+    except ValueError:
+        return None
+
+
+def find_agent_staleness_warnings(outcomes: list[Finding], index: FactIndex) -> list[Finding]:
+    """Warn when verified claims in agent files reference code changed in newer commits."""
+    if not (index.root / ".git").exists():
+        return []
+
+    agent_verified = [
+        f
+        for f in outcomes
+        if f.status == "VERIFIED" and f.evidence and is_agent_file(f.claim.doc_path)
+    ]
+    if not agent_verified:
+        return []
+
+    blame_cache: dict[str, dict[int, tuple[str, int]]] = {}
+    ev_cache: dict[str, Optional[tuple[str, int]]] = {}
+    warnings: list[Finding] = []
+
+    for f in agent_verified:
+        doc_path = f.claim.doc_path
+        if doc_path not in blame_cache:
+            blame_cache[doc_path] = _git_blame_line_timestamps(index.root, doc_path)
+        doc_meta = blame_cache[doc_path].get(f.claim.line_start)
+        if not doc_meta:
+            continue
+        doc_sha, doc_ts = doc_meta
+        if doc_sha.startswith("00000000"):
+            continue
+
+        for ev_file, ev_line in f.evidence:
+            if ev_file == doc_path or ev_file == ".":
+                continue
+            if ev_file not in ev_cache:
+                ev_cache[ev_file] = _git_last_commit_for_file(index.root, ev_file)
+            ev_meta = ev_cache[ev_file]
+            if not ev_meta:
+                continue
+            ev_sha, ev_ts = ev_meta
+            if ev_sha != doc_sha and ev_ts > doc_ts:
+                stale_claim = Claim.create(
+                    kind=ClaimKind.CLI_COMMAND.value
+                    if f.claim.kind == ClaimKind.CLI_COMMAND.value
+                    else f.claim.kind,
+                    doc_path=doc_path,
+                    line_start=f.claim.line_start,
+                    line_end=f.claim.line_end,
+                    raw_text=f.claim.raw_text,
+                    normalized=f.claim.normalized,
+                    confidence=0.8,
+                )
+                warnings.append(
+                    Finding(
+                        claim=stale_claim,
+                        status="BROKEN",
+                        severity="warning",
+                        message=(
+                            f"agent file claim `{f.claim.normalized}` may be stale: "
+                            f"`{ev_file}` changed more recently than "
+                            f"{doc_path}:{f.claim.line_start}"
+                        ),
+                        evidence=[(ev_file, ev_line)],
+                    )
+                )
+                break
+
+    return warnings

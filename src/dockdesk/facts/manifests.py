@@ -19,8 +19,24 @@ def _find_line(lines: list[str], needle: str, default: int = 1) -> int:
     return default
 
 
+LOCKFILE_MANAGERS: dict[str, tuple[str, str]] = {
+    "pnpm-lock.yaml": ("js", "pnpm"),
+    "yarn.lock": ("js", "yarn"),
+    "package-lock.json": ("js", "npm"),
+    "bun.lockb": ("js", "bun"),
+    "bun.lock": ("js", "bun"),
+    "uv.lock": ("python", "uv"),
+    "poetry.lock": ("python", "poetry"),
+    "Pipfile.lock": ("python", "pipenv"),
+}
+
+
 def extract_manifest_facts(path: Path, rel_path: str) -> list[Fact]:
     """Extract facts from a manifest, taskfile, lockfile, or workflow file."""
+    if path.name in LOCKFILE_MANAGERS:
+        eco, mgr = LOCKFILE_MANAGERS[path.name]
+        return [Fact("lockfile", mgr, eco, rel_path, 1, "lockfile")]
+
     try:
         raw_bytes = path.read_bytes()
     except OSError:

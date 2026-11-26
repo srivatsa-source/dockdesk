@@ -13,6 +13,10 @@ from dockdesk.discovery import ALWAYS_SKIP_DIRS, load_gitignore_spec
 from dockdesk.extract.claims import Claim, ClaimKind
 from dockdesk.facts.index import FactIndex
 from dockdesk.models import Finding
+from dockdesk.verify.rules.agent_file import (
+    find_agent_staleness_warnings,
+    verify_agent_lockfile,
+)
 from dockdesk.verify.rules.cli_command import verify_cli_command
 from dockdesk.verify.rules.cli_flag import verify_cli_flag
 from dockdesk.verify.rules.config_key import verify_config_key
@@ -28,6 +32,7 @@ class VerifyResult:
     """Complete result of verifying all claims in a repository."""
 
     findings: list[Finding]
+    all_outcomes: list[Finding]
     total_claims: int
     verified_count: int
     broken_count: int
@@ -108,7 +113,8 @@ def verify_claims(
         elif claim.kind == ClaimKind.LINK.value:
             finding = verify_link(claim, index, all_rel_paths)
         elif claim.kind == ClaimKind.CLI_COMMAND.value:
-            finding = verify_cli_command(claim, index)
+            lock_err = verify_agent_lockfile(claim, index)
+            finding = lock_err if lock_err is not None else verify_cli_command(claim, index)
         elif claim.kind == ClaimKind.CLI_FLAG.value:
             finding = verify_cli_flag(claim, index)
         elif claim.kind == ClaimKind.ENV_VAR.value:
@@ -121,6 +127,8 @@ def verify_claims(
             continue
 
         all_outcomes.append(finding)
+
+    all_outcomes.extend(find_agent_staleness_warnings(all_outcomes, index))
 
     if use_strict:
         all_outcomes.extend(find_undocumented_facts(claims, index, env_ignore))
@@ -152,6 +160,7 @@ def verify_claims(
 
     return VerifyResult(
         findings=visible,
+        all_outcomes=all_outcomes,
         total_claims=len(claims),
         verified_count=verified_count,
         broken_count=len(visible),

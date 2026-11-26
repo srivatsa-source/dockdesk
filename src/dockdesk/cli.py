@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import contextlib
+import os
 import sys
 import time
 from pathlib import Path
@@ -16,10 +18,19 @@ from dockdesk.discovery import Discovery
 from dockdesk.extract.claims import Claim
 from dockdesk.extract.markdown import extract_claims_from_file
 from dockdesk.facts.index import FactIndex
+from dockdesk.impact import (
+    changed_files_since,
+    compute_impact,
+    format_impact_json,
+    format_impact_terminal,
+    staged_files,
+)
 from dockdesk.models import FailOn, Finding
+from dockdesk.report.github import format_github_annotations, format_github_pr_comment
 from dockdesk.report.json_report import format_json
 from dockdesk.report.sarif import format_sarif
 from dockdesk.report.terminal import print_terminal
+from dockdesk.store import LinkStore
 from dockdesk.verify.engine import VerifyResult, verify_claims
 
 
@@ -48,24 +59,29 @@ def _find_repo_root(start: Path) -> Path:
     return cur
 
 
-def _run_check_pipeline(
-    paths: tuple[str, ...],
-    workspace: Optional[str],
-    config_path: Optional[str],
-    strict: Optional[bool],
-    no_ignore: bool,
-) -> tuple[Path, DockDeskConfig, list[Path], VerifyResult, float]:
-    t0 = time.perf_counter()
-
+def _resolve_root(paths: tuple[str, ...], workspace: Optional[str]) -> Path:
     if workspace:
         root = Path(workspace).resolve()
     elif paths:
         root = _find_repo_root(Path(paths[0]))
     else:
         root = Path(".").resolve()
-
     if not root.is_dir():
         raise click.ClickException(f"Workspace does not exist: {root}")
+    return root
+
+
+def _run_check_pipeline(
+    paths: tuple[str, ...],
+    workspace: Optional[str],
+    config_path: Optional[str],
+    strict: Optional[bool],
+    no_ignore: bool,
+    since: Optional[str] = None,
+    staged: bool = False,
+) -> tuple[Path, DockDeskConfig, list[Path], VerifyResult, float]:
+    t0 = time.perf_counter()
+    root = _resolve_root(paths, workspace)
 
     cfg_file = Path(config_path).resolve() if config_path else None
     if cfg_file is not None and not cfg_file.is_file():
@@ -97,6 +113,23 @@ def _run_check_pipeline(
                         selected.append(df)
         doc_files = sorted(selected)
 
+    changed: Optional[list[str]] = None
+    if staged:
+        changed = staged_files(root)
+    elif since:
+        changed = changed_files_since(root, since)
+
+    if changed is not None and not changed:
+        empty_res = VerifyResult(
+            findings=[],
+            all_outcomes=[],
+            total_claims=0,
+            verified_count=0,
+            broken_count=0,
+            unverifiable_count=0,
+        )
+        return root, cfg, doc_files, empty_res, time.perf_counter() - t0
+
     index = FactIndex.build(root, discovered.code_files, extra_cli_names=cfg.cli_names)
 
     claims: list[Claim] = []
@@ -104,6 +137,38 @@ def _run_check_pipeline(
         claims.extend(extract_claims_from_file(doc, root, cli_names=index.cli_names))
 
     result = verify_claims(claims, index, config=cfg, strict=strict)
+
+    # Persist claim <-> evidence links for impact queries and MCP
+    try:
+        scanned_rels: set[str] = set()
+        for doc in doc_files:
+            with contextlib.suppress(ValueError):
+                scanned_rels.add(doc.resolve().relative_to(root).as_posix())
+        with LinkStore(root) as store:
+            store.save_run(claims, result.all_outcomes, index, scanned_rels)
+    except OSError:
+        pass
+
+    if changed is not None:
+        impacted = compute_impact(claims, result.all_outcomes, index, changed)
+        impacted_ids = {item.claim.id for item in impacted}
+        changed_set = {p.lstrip("./") for p in changed}
+        scoped_findings = [
+            f
+            for f in result.findings
+            if f.claim.id in impacted_ids
+            or f.claim.doc_path in changed_set
+            or any(ef in changed_set for ef, _ in f.evidence)
+        ]
+        result = VerifyResult(
+            findings=scoped_findings,
+            all_outcomes=result.all_outcomes,
+            total_claims=len(impacted),
+            verified_count=result.verified_count,
+            broken_count=len(scoped_findings),
+            unverifiable_count=result.unverifiable_count,
+        )
+
     elapsed = time.perf_counter() - t0
     return root, cfg, doc_files, result, elapsed
 
@@ -127,7 +192,7 @@ def main() -> None:
 @click.option(
     "--format",
     "output_format",
-    type=click.Choice(["terminal", "json", "sarif"], case_sensitive=False),
+    type=click.Choice(["terminal", "json", "sarif", "github"], case_sensitive=False),
     default="terminal",
     show_default=True,
     help="Output format.",
@@ -143,6 +208,19 @@ def main() -> None:
     type=click.Choice(["error", "warning", "never"], case_sensitive=False),
     default=None,
     help="Severity threshold that triggers exit code 1 (default: error).",
+)
+@click.option("--since", default=None, help="Only check claims impacted since git REF.")
+@click.option(
+    "--staged",
+    is_flag=True,
+    default=False,
+    help="Only check claims impacted by staged files.",
+)
+@click.option(
+    "--github-comment-out",
+    type=click.Path(),
+    default=None,
+    help="Write PR comment markdown (with suggestion blocks) to PATH.",
 )
 @click.option(
     "--config",
@@ -170,6 +248,9 @@ def check(
     output_format: str,
     strict: bool,
     fail_on: Optional[str],
+    since: Optional[str],
+    staged: bool,
+    github_comment_out: Optional[str],
     config_path: Optional[str],
     workspace: Optional[str],
     no_ignore: bool,
@@ -183,6 +264,8 @@ def check(
             config_path=config_path,
             strict=True if strict else None,
             no_ignore=no_ignore,
+            since=since,
+            staged=staged,
         )
     except click.ClickException as exc:
         click.echo(f"error: {exc.message}", err=True)
@@ -213,6 +296,32 @@ def check(
         )
     elif fmt == "sarif":
         click.echo(format_sarif(findings))
+    elif fmt == "github":
+        annotations = format_github_annotations(findings)
+        if annotations:
+            click.echo(annotations)
+        comment_md = format_github_pr_comment(
+            findings,
+            doc_count=len(doc_files),
+            elapsed_seconds=elapsed,
+            root=root,
+        )
+        if github_comment_out:
+            Path(github_comment_out).write_text(comment_md + "\n", encoding="utf-8")
+        summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+        if summary_path:
+            try:
+                with open(summary_path, "a", encoding="utf-8") as fh:
+                    fh.write(comment_md + "\n")
+            except OSError:
+                pass
+        if not annotations:
+            print_terminal(
+                findings,
+                doc_count=len(doc_files),
+                elapsed_seconds=elapsed,
+                suppressed_baseline=suppressed,
+            )
     else:
         print_terminal(
             findings,
@@ -223,6 +332,53 @@ def check(
 
     effective_fail_on: Any = fail_on.lower() if fail_on else cfg.fail_on
     sys.exit(1 if _should_fail(findings, effective_fail_on) else 0)
+
+
+@main.command()
+@click.option("--since", required=True, help="Git ref to diff against (e.g. origin/main or HEAD).")
+@click.option(
+    "--format",
+    "output_format",
+    type=click.Choice(["terminal", "json"], case_sensitive=False),
+    default="terminal",
+    show_default=True,
+    help="Output format.",
+)
+@click.option(
+    "--workspace",
+    "-C",
+    type=click.Path(),
+    default=None,
+    help="Repository root directory.",
+)
+def impact(since: str, output_format: str, workspace: Optional[str]) -> None:
+    """List documentation claims impacted by changes since git REF."""
+    try:
+        root = _resolve_root((), workspace)
+        cfg = load_config(root)
+        changed = changed_files_since(root, since)
+        discovered = Discovery(
+            root_dir=root,
+            include_patterns=cfg.include or None,
+            exclude_patterns=cfg.exclude or None,
+            respect_gitignore=cfg.respect_gitignore,
+        ).discover()
+        index = FactIndex.build(root, discovered.code_files, extra_cli_names=cfg.cli_names)
+        claims: list[Claim] = []
+        for doc in discovered.doc_files:
+            claims.extend(extract_claims_from_file(doc, root, cli_names=index.cli_names))
+        result = verify_claims(claims, index, config=cfg)
+        items = compute_impact(claims, result.all_outcomes, index, changed)
+        if output_format.lower() == "json":
+            click.echo(format_impact_json(items, changed))
+        else:
+            click.echo(format_impact_terminal(items, changed))
+    except click.ClickException as exc:
+        click.echo(f"error: {exc.message}", err=True)
+        sys.exit(2)
+    except Exception as exc:  # pragma: no cover
+        click.echo(f"tool error: {exc}", err=True)
+        sys.exit(2)
 
 
 @main.command()
@@ -270,4 +426,24 @@ def baseline(
         sys.exit(2)
     except Exception as exc:  # pragma: no cover
         click.echo(f"tool error: {exc}", err=True)
+        sys.exit(2)
+
+
+@main.command()
+@click.option(
+    "--workspace",
+    "-C",
+    type=click.Path(),
+    default=".",
+    show_default=True,
+    help="Default workspace directory for MCP tool calls.",
+)
+def mcp(workspace: str) -> None:
+    """Start the DockDesk MCP server over stdio."""
+    try:
+        from dockdesk.mcp_server import serve_stdio
+
+        serve_stdio(workspace=workspace)
+    except RuntimeError as exc:
+        click.echo(f"error: {exc}", err=True)
         sys.exit(2)

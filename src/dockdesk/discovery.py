@@ -39,6 +39,14 @@ SPECIAL_CODE_FILES: frozenset[str] = frozenset({
     ".nvmrc",
     ".python-version",
     ".env.example",
+    "pnpm-lock.yaml",
+    "package-lock.json",
+    "yarn.lock",
+    "bun.lockb",
+    "bun.lock",
+    "uv.lock",
+    "poetry.lock",
+    "Pipfile.lock",
 })
 
 # Dot-directories that may contain agent instruction files or CI configs.

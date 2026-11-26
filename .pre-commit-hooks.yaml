@@ -1,0 +1,7 @@
+- id: dockdesk
+  name: dockdesk
+  description: Check claims in docs and agent instruction files against code
+  entry: dockdesk check --staged
+  language: python
+  pass_filenames: false
+  stages: [pre-commit]

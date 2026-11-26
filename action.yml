@@ -1,0 +1,105 @@
+name: 'DockDesk'
+description: 'A deterministic linter for the claims your docs and AGENTS.md make.'
+author: 'DockDesk'
+branding:
+  icon: 'check-circle'
+  color: 'blue'
+
+inputs:
+  paths:
+    description: 'Optional space-separated doc paths to check'
+    required: false
+    default: ''
+  strict:
+    description: 'Warn on undocumented CLI flags and env vars'
+    required: false
+    default: 'false'
+  fail-on:
+    description: 'Severity threshold to fail the check (error, warning, never)'
+    required: false
+    default: 'error'
+  since:
+    description: 'Optional git ref to scope checks to impacted claims'
+    required: false
+    default: ''
+  sarif-file:
+    description: 'Path to write SARIF 2.1.0 output'
+    required: false
+    default: 'dockdesk.sarif'
+  upload-sarif:
+    description: 'Upload SARIF results to GitHub Code Scanning'
+    required: false
+    default: 'true'
+  comment-on-pr:
+    description: 'Post or update a single PR comment with fix suggestions'
+    required: false
+    default: 'true'
+  github-token:
+    description: 'GitHub token for PR comments'
+    required: false
+    default: '${{ github.token }}'
+
+runs:
+  using: 'composite'
+  steps:
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+
+    - name: Install DockDesk
+      shell: bash
+      run: |
+        if [ -f "${{ github.action_path }}/pyproject.toml" ]; then
+          python -m pip install --quiet "${{ github.action_path }}"
+        else
+          python -m pip install --quiet dockdesk
+        fi
+
+    - name: Run DockDesk check
+      id: dockdesk
+      shell: bash
+      run: |
+        ARGS=(check --fail-on "${{ inputs.fail-on }}")
+        if [ "${{ inputs.strict }}" = "true" ]; then
+          ARGS+=(--strict)
+        fi
+        if [ -n "${{ inputs.since }}" ]; then
+          ARGS+=(--since "${{ inputs.since }}")
+        fi
+        if [ -n "${{ inputs.paths }}" ]; then
+          # shellcheck disable=SC2206
+          ARGS+=(${{ inputs.paths }})
+        fi
+
+        COMMENT_FILE="${RUNNER_TEMP:-/tmp}/dockdesk-pr-comment.md"
+        set +e
+        dockdesk "${ARGS[@]}" --format github --github-comment-out "$COMMENT_FILE"
+        EXIT_CODE=$?
+        set -e
+
+        if [ -n "${{ inputs.sarif-file }}" ]; then
+          dockdesk "${ARGS[@]}" --format sarif --fail-on never > "${{ inputs.sarif-file }}"
+        fi
+
+        echo "comment_file=$COMMENT_FILE" >> "$GITHUB_OUTPUT"
+        echo "exit_code=$EXIT_CODE" >> "$GITHUB_OUTPUT"
+
+    - name: Upsert PR comment
+      if: ${{ github.event_name == 'pull_request' && inputs.comment-on-pr == 'true' && inputs.github-token != '' }}
+      shell: bash
+      env:
+        GITHUB_TOKEN: ${{ inputs.github-token }}
+      run: |
+        python -m dockdesk.report.github "${{ steps.dockdesk.outputs.comment_file }}"
+
+    - name: Upload SARIF
+      if: ${{ always() && inputs.upload-sarif == 'true' && inputs.sarif-file != '' && hashFiles(inputs.sarif-file) != '' }}
+      uses: github/codeql-action/upload-sarif@v3
+      continue-on-error: true
+      with:
+        sarif_file: ${{ inputs.sarif-file }}
+
+    - name: Enforce exit status
+      shell: bash
+      run: exit "${{ steps.dockdesk.outputs.exit_code }}"
