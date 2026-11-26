@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import difflib
+import re
 from typing import Optional
 
 from dockdesk.extract.claims import Claim
@@ -15,6 +16,8 @@ THIRD_PARTY_BLOCK_KEYS = frozenset({
     "dependencies", "dev-dependencies", "build-system",
     "apiVersion", "kind", "metadata", "spec",
     "openapi", "paths", "components",
+    "jsonrpc", "$schema", "$defs", "definitions", "properties", "required",
+    "tools", "messages", "role", "content", "theme", "providers",
 })
 
 
@@ -44,15 +47,21 @@ def verify_config_key(
         )
 
     hint = str(claim.metadata.get("hint", "")).lower()
-    hint_matches_config = any(cf.lower() in hint for cf in explicit_config_files)
-    shares_project_key = bool(sibling_keys & set(index.config_keys.keys()))
+    hint_matches_config = (
+        "~/" not in hint
+        and "~\\" not in hint
+        and any(
+            re.search(rf"(?<![a-z0-9_.-]){re.escape(cf.lower())}(?![a-z0-9_.-])", hint)
+            for cf in explicit_config_files
+        )
+    )
 
-    if not (hint_matches_config or shares_project_key):
+    if not hint_matches_config:
         return Finding(
             claim=claim,
             status="UNVERIFIABLE",
             severity="info",
-            message="snippet does not match indexed project config",
+            message="snippet does not reference an explicit project config file",
         )
 
     key = claim.normalized

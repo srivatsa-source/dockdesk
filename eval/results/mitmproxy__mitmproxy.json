@@ -7,776 +7,20 @@
   "doc_files": 78,
   "code_files": 849,
   "files_scanned": 927,
-  "cold_seconds": 10.2888,
-  "warm_seconds": 1.7986,
-  "cold_peak_mb": 70.11,
-  "warm_peak_mb": 70.16,
+  "cold_seconds": 1.6025,
+  "warm_seconds": 1.3592,
+  "cold_peak_mb": 70.36,
+  "warm_peak_mb": 70.33,
   "summary": {
-    "errors": 33,
+    "errors": 0,
     "warnings": 0,
     "doc_files": 78,
-    "total_claims": 136,
+    "total_claims": 96,
     "suppressed_baseline": 0,
-    "elapsed_seconds": 10.2859
+    "elapsed_seconds": 1.5997
   },
-  "findings": [
-    {
-      "id": "52d8cce0d8430b93",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/_index.md",
-      "line_start": 81,
-      "line_end": 81,
-      "raw_text": "mitmdump -w outfile",
-      "normalized": "mitmdump outfile",
-      "message": "`mitmdump outfile`: no such mitmdump subcommand `outfile`. did you mean `export.file`?",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": {
-        "file": "docs/src/content/_index.md",
-        "line_start": 81,
-        "line_end": 81,
-        "old_text": "outfile",
-        "new_text": "export.file",
-        "description": "Replace `outfile` with `export.file`"
-      }
-    },
-    {
-      "id": "4f5c388ad8052c23",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/_index.md",
-      "line_start": 89,
-      "line_end": 89,
-      "raw_text": "mitmdump -nr infile -w outfile \"~m post\"",
-      "normalized": "mitmdump infile",
-      "message": "`mitmdump infile`: no such mitmdump subcommand `infile`",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "6c275e1826de72fd",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/_index.md",
-      "line_start": 108,
-      "line_end": 108,
-      "raw_text": "mitmdump -nC srcfile -w dstfile",
-      "normalized": "mitmdump srcfile",
-      "message": "`mitmdump srcfile`: no such mitmdump subcommand `srcfile`",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "12fd216ba340da03",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/concepts/certificates.md",
-      "line_start": 255,
-      "line_end": 255,
-      "raw_text": "mitmproxy --set request_client_cert=True --set client_certs=client-cert.pem",
-      "normalized": "mitmproxy request_client_cert=True",
-      "message": "`mitmproxy request_client_cert=True`: no such mitmproxy subcommand `request-client-cert=True`",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "541dddcf791b2b07",
-      "kind": "file_path",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/concepts/commands.md",
-      "line_start": 65,
-      "line_end": 65,
-      "raw_text": "~/.mitmproxy/keys.yaml",
-      "normalized": "~/.mitmproxy/keys.yaml",
-      "message": "path `~/.mitmproxy/keys.yaml` does not exist",
-      "evidence": [
-        {
-          "file": ".",
-          "line": 1
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "dab9443941382394",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/concepts/modes.md",
-      "line_start": 73,
-      "line_end": 73,
-      "raw_text": "mitmproxy --mode local # Intercept everything on this machine.",
-      "normalized": "mitmproxy local",
-      "message": "`mitmproxy local`: no such mitmproxy subcommand `local`",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "9c6934c8cb65cc1e",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/concepts/modes.md",
-      "line_start": 74,
-      "line_end": 74,
-      "raw_text": "mitmproxy --mode local:curl # Intercept cURL only.",
-      "normalized": "mitmproxy local:curl",
-      "message": "`mitmproxy local:curl`: no such mitmproxy subcommand `local:curl`",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "b2bce01c22ffccba",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/concepts/modes.md",
-      "line_start": 75,
-      "line_end": 75,
-      "raw_text": "mitmproxy --mode local:42 # Intercept PID 42 only.",
-      "normalized": "mitmproxy local:42",
-      "message": "`mitmproxy local:42`: no such mitmproxy subcommand `local:42`",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "efd510ff6c623c77",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/concepts/modes.md",
-      "line_start": 89,
-      "line_end": 89,
-      "raw_text": "mitmproxy --mode local:!curl # Intercept everything on this machine but cURL.",
-      "normalized": "mitmproxy local:!curl",
-      "message": "`mitmproxy local:!curl`: no such mitmproxy subcommand `local:!curl`",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "8726878594ba5ee2",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/concepts/modes.md",
-      "line_start": 95,
-      "line_end": 95,
-      "raw_text": "mitmproxy --mode local:curl,wget # Intercept cURL and wget only.",
-      "normalized": "mitmproxy local:curl,wget",
-      "message": "`mitmproxy local:curl,wget`: no such mitmproxy subcommand `local:curl,wget`",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "abaa9265b029e48a",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/concepts/modes.md",
-      "line_start": 96,
-      "line_end": 96,
-      "raw_text": "mitmproxy --mode local:!curl,!wget # Intercept everything but cURL and wget.",
-      "normalized": "mitmproxy local:!curl,!wget",
-      "message": "`mitmproxy local:!curl,!wget`: no such mitmproxy subcommand `local:!curl,!wget`",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "b5c990b669af72de",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/concepts/modes.md",
-      "line_start": 125,
-      "line_end": 125,
-      "raw_text": "mitmweb --mode wireguard",
-      "normalized": "mitmweb wireguard",
-      "message": "`mitmweb wireguard`: no such mitmweb subcommand `wireguard`",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "5f10bd607168753c",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/concepts/modes.md",
-      "line_start": 234,
-      "line_end": 234,
-      "raw_text": "mitmdump -p 443   --mode reverse:http://localhost:80/",
-      "normalized": "mitmdump 443",
-      "message": "`mitmdump 443`: no such mitmdump subcommand `443`",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "dcc72c3ceaf58dc2",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/concepts/modes.md",
-      "line_start": 295,
-      "line_end": 295,
-      "raw_text": "mitmdump --mode transparent",
-      "normalized": "mitmdump transparent",
-      "message": "`mitmdump transparent`: no such mitmdump subcommand `transparent`",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "3c8ac40e16da20ea",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/concepts/modes.md",
-      "line_start": 387,
-      "line_end": 387,
-      "raw_text": "sudo mitmdump --mode tun",
-      "normalized": "mitmdump tun",
-      "message": "`mitmdump tun`: no such mitmdump subcommand `tun`",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "e5fd5ebbebe9d104",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/concepts/modes.md",
-      "line_start": 398,
-      "line_end": 398,
-      "raw_text": "sudo mitmdump --mode tun:mitm-tun",
-      "normalized": "mitmdump tun:mitm-tun",
-      "message": "`mitmdump tun:mitm-tun`: no such mitmdump subcommand `tun:mitm-tun`",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "da592e3267f29017",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/concepts/modes.md",
-      "line_start": 435,
-      "line_end": 435,
-      "raw_text": "mitmdump --mode socks5",
-      "normalized": "mitmdump socks5",
-      "message": "`mitmdump socks5`: no such mitmdump subcommand `socks5`",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "8ca7dba8ff80df08",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/concepts/modes.md",
-      "line_start": 446,
-      "line_end": 446,
-      "raw_text": "mitmdump --mode dns",
-      "normalized": "mitmdump dns",
-      "message": "`mitmdump dns`: no such mitmdump subcommand `dns`",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "707edf49718a6ba2",
-      "kind": "file_path",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/concepts/options.md",
-      "line_start": 11,
-      "line_end": 11,
-      "raw_text": "~/.mitmproxy/config.yaml",
-      "normalized": "~/.mitmproxy/config.yaml",
-      "message": "path `~/.mitmproxy/config.yaml` does not exist",
-      "evidence": [
-        {
-          "file": ".",
-          "line": 1
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "b898fac2d9aba986",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/howto/transparent-vms.md",
-      "line_start": 113,
-      "line_end": 113,
-      "raw_text": "mitmproxy --mode transparent",
-      "normalized": "mitmproxy transparent",
-      "message": "`mitmproxy transparent`: no such mitmproxy subcommand `transparent`",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "a757f498ac744042",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/howto/transparent.md",
-      "line_start": 85,
-      "line_end": 85,
-      "raw_text": "mitmproxy --mode transparent --showhost",
-      "normalized": "mitmproxy transparent",
-      "message": "`mitmproxy transparent`: no such mitmproxy subcommand `transparent`",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "9c3f600f55c8d722",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/howto/transparent.md",
-      "line_start": 355,
-      "line_end": 355,
-      "raw_text": "CLIENT_NET=192.168.1.0/24",
-      "normalized": "CLIENT_NET",
-      "message": "env var CLIENT_NET is not read in code (code reads MSFT_CLIENT_SECRET at release/deploy-microsoft-store.py:47). did you mean MSFT_CLIENT_SECRET?",
-      "evidence": [
-        {
-          "file": "release/deploy-microsoft-store.py",
-          "line": 47
-        }
-      ],
-      "suggestion": {
-        "file": "docs/src/content/howto/transparent.md",
-        "line_start": 355,
-        "line_end": 355,
-        "old_text": "CLIENT_NET",
-        "new_text": "MSFT_CLIENT_SECRET",
-        "description": "Replace `CLIENT_NET` with `MSFT_CLIENT_SECRET`"
-      }
-    },
-    {
-      "id": "d10c2f706b9065af",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/howto/transparent.md",
-      "line_start": 356,
-      "line_end": 356,
-      "raw_text": "TABLE_ID=100",
-      "normalized": "TABLE_ID",
-      "message": "env var TABLE_ID is not read in code (env vars read in code e.g. at release/build.py:95)",
-      "evidence": [
-        {
-          "file": "release/build.py",
-          "line": 95
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "a06fad2cc06d121b",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/howto/transparent.md",
-      "line_start": 357,
-      "line_end": 357,
-      "raw_text": "MARK=1",
-      "normalized": "MARK",
-      "message": "env var MARK is not read in code (env vars read in code e.g. at release/build.py:95)",
-      "evidence": [
-        {
-          "file": "release/build.py",
-          "line": 95
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "8d498b5a5f739eed",
-      "kind": "file_path",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/overview/features.md",
-      "line_start": 97,
-      "line_end": 97,
-      "raw_text": "example.com/main.js",
-      "normalized": "example.com/main.js",
-      "message": "path `example.com/main.js` does not exist",
-      "evidence": [
-        {
-          "file": ".",
-          "line": 1
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "90ea301fa3c6f3d7",
-      "kind": "file_path",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/overview/features.md",
-      "line_start": 97,
-      "line_end": 97,
-      "raw_text": "|example.com/main.js|~/main-local.js",
-      "normalized": "|example.com/main.js|~/main-local.js",
-      "message": "path `|example.com/main.js|~/main-local.js` does not exist",
-      "evidence": [
-        {
-          "file": ".",
-          "line": 1
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "cfcec5e610d45186",
-      "kind": "file_path",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/overview/features.md",
-      "line_start": 97,
-      "line_end": 97,
-      "raw_text": "~/main-local.js",
-      "normalized": "~/main-local.js",
-      "message": "path `~/main-local.js` does not exist",
-      "evidence": [
-        {
-          "file": ".",
-          "line": 1
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "88380a375099a5c5",
-      "kind": "file_path",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/overview/features.md",
-      "line_start": 98,
-      "line_end": 98,
-      "raw_text": "example.com/static/foo/bar.css",
-      "normalized": "example.com/static/foo/bar.css",
-      "message": "path `example.com/static/foo/bar.css` does not exist",
-      "evidence": [
-        {
-          "file": ".",
-          "line": 1
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "a4adbbe0c6ef4915",
-      "kind": "file_path",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/overview/features.md",
-      "line_start": 98,
-      "line_end": 98,
-      "raw_text": "~/static/foo/bar.css",
-      "normalized": "~/static/foo/bar.css",
-      "message": "path `~/static/foo/bar.css` does not exist",
-      "evidence": [
-        {
-          "file": ".",
-          "line": 1
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "2d14a489bf56f64b",
-      "kind": "file_path",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/overview/features.md",
-      "line_start": 99,
-      "line_end": 99,
-      "raw_text": "~/static/bar.css",
-      "normalized": "~/static/bar.css",
-      "message": "path `~/static/bar.css` does not exist",
-      "evidence": [
-        {
-          "file": ".",
-          "line": 1
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "d59bf84f9fb7cd35",
-      "kind": "file_path",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/overview/features.md",
-      "line_start": 276,
-      "line_end": 276,
-      "raw_text": "~/useragent.txt",
-      "normalized": "~/useragent.txt",
-      "message": "path `~/useragent.txt` does not exist",
-      "evidence": [
-        {
-          "file": ".",
-          "line": 1
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "f9c6e565f4698b3c",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/tutorials/client-replay.md",
-      "line_start": 29,
-      "line_end": 29,
-      "raw_text": "mitmdump -w wireless-login",
-      "normalized": "mitmdump wireless-login",
-      "message": "`mitmdump wireless-login`: no such mitmdump subcommand `wireless-login`",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "ffd21a4c383b7bce",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "docs/src/content/tutorials/client-replay.md",
-      "line_start": 62,
-      "line_end": 62,
-      "raw_text": "mitmproxy -r wireless-login",
-      "normalized": "mitmproxy wireless-login",
-      "message": "`mitmproxy wireless-login`: no such mitmproxy subcommand `wireless-login`",
-      "evidence": [
-        {
-          "file": "examples/contrib/all_markers.py",
-          "line": 6
-        }
-      ],
-      "suggestion": null
-    }
-  ],
+  "findings": [],
   "strict_only_findings": [
-    {
-      "id": "85f34c6da1cc4630",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "docs/scripts/api-render.py",
-      "line_start": 11,
-      "line_end": 11,
-      "raw_text": "DOCS_ARCHIVE",
-      "normalized": "DOCS_ARCHIVE",
-      "message": "undocumented env var DOCS_ARCHIVE read at docs/scripts/api-render.py:11",
-      "evidence": [
-        {
-          "file": "docs/scripts/api-render.py",
-          "line": 11
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "806b6355fb8e7db9",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "examples/addons/io-write-flow-file.py",
-      "line_start": 23,
-      "line_end": 23,
-      "raw_text": "MITMPROXY_OUTFILE",
-      "normalized": "MITMPROXY_OUTFILE",
-      "message": "undocumented env var MITMPROXY_OUTFILE read at examples/addons/io-write-flow-file.py:23",
-      "evidence": [
-        {
-          "file": "examples/addons/io-write-flow-file.py",
-          "line": 23
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "48c3b884ccee3888",
-      "kind": "cli_flag",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "examples/contrib/mitmproxywrapper.py",
-      "line_start": 132,
-      "line_end": 132,
-      "raw_text": "--toggle",
-      "normalized": "--toggle",
-      "message": "undocumented CLI flag --toggle defined at examples/contrib/mitmproxywrapper.py:132",
-      "evidence": [
-        {
-          "file": "examples/contrib/mitmproxywrapper.py",
-          "line": 132
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "476a12acf2de4007",
-      "kind": "cli_flag",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "examples/contrib/mitmproxywrapper.py",
-      "line_start": 139,
-      "line_end": 139,
-      "raw_text": "--port",
-      "normalized": "--port",
-      "message": "undocumented CLI flag --port defined at examples/contrib/mitmproxywrapper.py:139",
-      "evidence": [
-        {
-          "file": "examples/contrib/mitmproxywrapper.py",
-          "line": 139
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "5cb9c244d2c4531b",
-      "kind": "cli_flag",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "examples/contrib/mitmproxywrapper.py",
-      "line_start": 146,
-      "line_end": 146,
-      "raw_text": "--port-random",
-      "normalized": "--port-random",
-      "message": "undocumented CLI flag --port-random defined at examples/contrib/mitmproxywrapper.py:146",
-      "evidence": [
-        {
-          "file": "examples/contrib/mitmproxywrapper.py",
-          "line": 146
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "cb2b2ff48fb352d2",
-      "kind": "cli_flag",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "examples/contrib/mitmproxywrapper.py",
-      "line_start": 152,
-      "line_end": 152,
-      "raw_text": "--web",
-      "normalized": "--web",
-      "message": "undocumented CLI flag --web defined at examples/contrib/mitmproxywrapper.py:152",
-      "evidence": [
-        {
-          "file": "examples/contrib/mitmproxywrapper.py",
-          "line": 152
-        }
-      ],
-      "suggestion": null
-    },
     {
       "id": "8e71f40c986f5323",
       "kind": "env_var",
@@ -792,25 +36,6 @@
         {
           "file": "mitmproxy/flowfilter.py",
           "line": 59
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "d33267da889a9138",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "mitmproxy/log.py",
-      "line_start": 73,
-      "line_end": 73,
-      "raw_text": "PYTEST_CURRENT_TEST",
-      "normalized": "PYTEST_CURRENT_TEST",
-      "message": "undocumented env var PYTEST_CURRENT_TEST read at mitmproxy/log.py:73",
-      "evidence": [
-        {
-          "file": "mitmproxy/log.py",
-          "line": 73
         }
       ],
       "suggestion": null
@@ -930,44 +155,6 @@
       "suggestion": null
     },
     {
-      "id": "9e952be7d5dcd121",
-      "kind": "cli_flag",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "mitmproxy/tools/cmdline.py",
-      "line_start": 11,
-      "line_end": 11,
-      "raw_text": "--options",
-      "normalized": "--options",
-      "message": "undocumented CLI flag --options defined at mitmproxy/tools/cmdline.py:11",
-      "evidence": [
-        {
-          "file": "mitmproxy/tools/cmdline.py",
-          "line": 11
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "397d32c50a528d22",
-      "kind": "cli_flag",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "mitmproxy/tools/cmdline.py",
-      "line_start": 16,
-      "line_end": 16,
-      "raw_text": "--commands",
-      "normalized": "--commands",
-      "message": "undocumented CLI flag --commands defined at mitmproxy/tools/cmdline.py:16",
-      "evidence": [
-        {
-          "file": "mitmproxy/tools/cmdline.py",
-          "line": 16
-        }
-      ],
-      "suggestion": null
-    },
-    {
       "id": "18fdf8d1d6e03107",
       "kind": "cli_flag",
       "status": "BROKEN",
@@ -1006,6 +193,709 @@
       "suggestion": null
     },
     {
+      "id": "ff45a217b0e6d0c4",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 50,
+      "line_end": 50,
+      "raw_text": "--anticache",
+      "normalized": "--anticache",
+      "message": "undocumented CLI flag --anticache defined at mitmproxy/tools/cmdline.py:50",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 50
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ab95cb02070796b0",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 52,
+      "line_end": 52,
+      "raw_text": "--show-ignored-hosts",
+      "normalized": "--show-ignored-hosts",
+      "message": "undocumented CLI flag --show-ignored-hosts defined at mitmproxy/tools/cmdline.py:52",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 52
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f6e40ad8822da0ff",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 53,
+      "line_end": 53,
+      "raw_text": "--rfile",
+      "normalized": "--rfile",
+      "message": "undocumented CLI flag --rfile defined at mitmproxy/tools/cmdline.py:53",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 53
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5593d115fcc38c85",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 54,
+      "line_end": 54,
+      "raw_text": "--scripts",
+      "normalized": "--scripts",
+      "message": "undocumented CLI flag --scripts defined at mitmproxy/tools/cmdline.py:54",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 54
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cd6db441d899ccad",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 55,
+      "line_end": 55,
+      "raw_text": "--stickycookie",
+      "normalized": "--stickycookie",
+      "message": "undocumented CLI flag --stickycookie defined at mitmproxy/tools/cmdline.py:55",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 55
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6587748626a83dea",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 56,
+      "line_end": 56,
+      "raw_text": "--stickyauth",
+      "normalized": "--stickyauth",
+      "message": "undocumented CLI flag --stickyauth defined at mitmproxy/tools/cmdline.py:56",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 56
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "80cdbff5bdd7f96e",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 57,
+      "line_end": 57,
+      "raw_text": "--save-stream-file",
+      "normalized": "--save-stream-file",
+      "message": "undocumented CLI flag --save-stream-file defined at mitmproxy/tools/cmdline.py:57",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 57
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8f39f75f887175df",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 58,
+      "line_end": 58,
+      "raw_text": "--anticomp",
+      "normalized": "--anticomp",
+      "message": "undocumented CLI flag --anticomp defined at mitmproxy/tools/cmdline.py:58",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 58
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3ad070de0118a352",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 63,
+      "line_end": 63,
+      "raw_text": "--listen-port",
+      "normalized": "--listen-port",
+      "message": "undocumented CLI flag --listen-port defined at mitmproxy/tools/cmdline.py:63",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 63
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "99b3075a7666da23",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 64,
+      "line_end": 64,
+      "raw_text": "--server",
+      "normalized": "--server",
+      "message": "undocumented CLI flag --server defined at mitmproxy/tools/cmdline.py:64",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 64
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "abb5cb7c02f0dc83",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 67,
+      "line_end": 67,
+      "raw_text": "--tcp-hosts",
+      "normalized": "--tcp-hosts",
+      "message": "undocumented CLI flag --tcp-hosts defined at mitmproxy/tools/cmdline.py:67",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 67
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dc525dd28d6ea797",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 68,
+      "line_end": 68,
+      "raw_text": "--upstream-auth",
+      "normalized": "--upstream-auth",
+      "message": "undocumented CLI flag --upstream-auth defined at mitmproxy/tools/cmdline.py:68",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 68
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a2f4d1d3261a5153",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 69,
+      "line_end": 69,
+      "raw_text": "--proxyauth",
+      "normalized": "--proxyauth",
+      "message": "undocumented CLI flag --proxyauth defined at mitmproxy/tools/cmdline.py:69",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 69
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1ce50aa8a50425ba",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 70,
+      "line_end": 70,
+      "raw_text": "--store-streamed-bodies",
+      "normalized": "--store-streamed-bodies",
+      "message": "undocumented CLI flag --store-streamed-bodies defined at mitmproxy/tools/cmdline.py:70",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 70
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fe34498f18eab37b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 71,
+      "line_end": 71,
+      "raw_text": "--rawtcp",
+      "normalized": "--rawtcp",
+      "message": "undocumented CLI flag --rawtcp defined at mitmproxy/tools/cmdline.py:71",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 71
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "14dd226e012b0968",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 72,
+      "line_end": 72,
+      "raw_text": "--http2",
+      "normalized": "--http2",
+      "message": "undocumented CLI flag --http2 defined at mitmproxy/tools/cmdline.py:72",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 72
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c76395088efa6213",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 77,
+      "line_end": 77,
+      "raw_text": "--cert-passphrase",
+      "normalized": "--cert-passphrase",
+      "message": "undocumented CLI flag --cert-passphrase defined at mitmproxy/tools/cmdline.py:77",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 77
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7ce7e743528f481f",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 78,
+      "line_end": 78,
+      "raw_text": "--ssl-insecure",
+      "normalized": "--ssl-insecure",
+      "message": "undocumented CLI flag --ssl-insecure defined at mitmproxy/tools/cmdline.py:78",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 78
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8cb6f202928bdae3",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 79,
+      "line_end": 79,
+      "raw_text": "--emudhra",
+      "normalized": "--emudhra",
+      "message": "undocumented CLI flag --emudhra defined at mitmproxy/tools/cmdline.py:79",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 79
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "221c985be0eecb84",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 80,
+      "line_end": 80,
+      "raw_text": "--emudhra-old",
+      "normalized": "--emudhra-old",
+      "message": "undocumented CLI flag --emudhra-old defined at mitmproxy/tools/cmdline.py:80",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 80
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0b624684c9593395",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 84,
+      "line_end": 84,
+      "raw_text": "--client-replay",
+      "normalized": "--client-replay",
+      "message": "undocumented CLI flag --client-replay defined at mitmproxy/tools/cmdline.py:84",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 84
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4e117c7d3fcf09e0",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 88,
+      "line_end": 88,
+      "raw_text": "--server-replay",
+      "normalized": "--server-replay",
+      "message": "undocumented CLI flag --server-replay defined at mitmproxy/tools/cmdline.py:88",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 88
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "60a318437df2b412",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 89,
+      "line_end": 89,
+      "raw_text": "--server-replay-kill-extra",
+      "normalized": "--server-replay-kill-extra",
+      "message": "undocumented CLI flag --server-replay-kill-extra defined at mitmproxy/tools/cmdline.py:89",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 89
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "51f7c73a6f433b8d",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 90,
+      "line_end": 90,
+      "raw_text": "--server-replay-extra",
+      "normalized": "--server-replay-extra",
+      "message": "undocumented CLI flag --server-replay-extra defined at mitmproxy/tools/cmdline.py:90",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 90
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "40b8b66ee657c4a7",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 91,
+      "line_end": 91,
+      "raw_text": "--server-replay-reuse",
+      "normalized": "--server-replay-reuse",
+      "message": "undocumented CLI flag --server-replay-reuse defined at mitmproxy/tools/cmdline.py:91",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 91
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c47d6d9f135ee434",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 92,
+      "line_end": 92,
+      "raw_text": "--server-replay-refresh",
+      "normalized": "--server-replay-refresh",
+      "message": "undocumented CLI flag --server-replay-refresh defined at mitmproxy/tools/cmdline.py:92",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 92
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "22c514cda04fea7a",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 96,
+      "line_end": 96,
+      "raw_text": "--map-remote",
+      "normalized": "--map-remote",
+      "message": "undocumented CLI flag --map-remote defined at mitmproxy/tools/cmdline.py:96",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 96
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8df081998539b080",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 100,
+      "line_end": 100,
+      "raw_text": "--map-local",
+      "normalized": "--map-local",
+      "message": "undocumented CLI flag --map-local defined at mitmproxy/tools/cmdline.py:100",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 100
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "51d81d505b62a569",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 108,
+      "line_end": 108,
+      "raw_text": "--modify-headers",
+      "normalized": "--modify-headers",
+      "message": "undocumented CLI flag --modify-headers defined at mitmproxy/tools/cmdline.py:108",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 108
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2d23403ffea0c71e",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 115,
+      "line_end": 115,
+      "raw_text": "--console-layout",
+      "normalized": "--console-layout",
+      "message": "undocumented CLI flag --console-layout defined at mitmproxy/tools/cmdline.py:115",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 115
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d7d06e949769b4c2",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 116,
+      "line_end": 116,
+      "raw_text": "--console-layout-headers",
+      "normalized": "--console-layout-headers",
+      "message": "undocumented CLI flag --console-layout-headers defined at mitmproxy/tools/cmdline.py:116",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 116
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "da496a69b30f2703",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 120,
+      "line_end": 120,
+      "raw_text": "--intercept",
+      "normalized": "--intercept",
+      "message": "undocumented CLI flag --intercept defined at mitmproxy/tools/cmdline.py:120",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 120
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "24a81d158d4d008d",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 121,
+      "line_end": 121,
+      "raw_text": "--view-filter",
+      "normalized": "--view-filter",
+      "message": "undocumented CLI flag --view-filter defined at mitmproxy/tools/cmdline.py:121",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 121
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8981989c12a390ab",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 129,
+      "line_end": 129,
+      "raw_text": "--flow-detail",
+      "normalized": "--flow-detail",
+      "message": "undocumented CLI flag --flow-detail defined at mitmproxy/tools/cmdline.py:129",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 129
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e5e25cd91d4edb0a",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 145,
+      "line_end": 145,
+      "raw_text": "--web-open-browser",
+      "normalized": "--web-open-browser",
+      "message": "undocumented CLI flag --web-open-browser defined at mitmproxy/tools/cmdline.py:145",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 145
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "25a852fa6dd99699",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 146,
+      "line_end": 146,
+      "raw_text": "--web-port",
+      "normalized": "--web-port",
+      "message": "undocumented CLI flag --web-port defined at mitmproxy/tools/cmdline.py:146",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 146
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c7437aa51e5b9b1e",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mitmproxy/tools/cmdline.py",
+      "line_start": 147,
+      "line_end": 147,
+      "raw_text": "--web-host",
+      "normalized": "--web-host",
+      "message": "undocumented CLI flag --web-host defined at mitmproxy/tools/cmdline.py:147",
+      "evidence": [
+        {
+          "file": "mitmproxy/tools/cmdline.py",
+          "line": 147
+        }
+      ],
+      "suggestion": null
+    },
+    {
       "id": "5701936cac97d18f",
       "kind": "env_var",
       "status": "BROKEN",
@@ -1025,44 +915,6 @@
       "suggestion": null
     },
     {
-      "id": "06cdd7e42c4885b3",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "mitmproxy/tools/console/master.py",
-      "line_start": 117,
-      "line_end": 117,
-      "raw_text": "EDITOR",
-      "normalized": "EDITOR",
-      "message": "undocumented env var EDITOR read at mitmproxy/tools/console/master.py:117",
-      "evidence": [
-        {
-          "file": "mitmproxy/tools/console/master.py",
-          "line": 117
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "f48b89669fcb39a9",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "mitmproxy/tools/console/master.py",
-      "line_start": 173,
-      "line_end": 173,
-      "raw_text": "PAGER",
-      "normalized": "PAGER",
-      "message": "undocumented env var PAGER read at mitmproxy/tools/console/master.py:173",
-      "evidence": [
-        {
-          "file": "mitmproxy/tools/console/master.py",
-          "line": 173
-        }
-      ],
-      "suggestion": null
-    },
-    {
       "id": "756356726ce6b0d6",
       "kind": "env_var",
       "status": "BROKEN",
@@ -1077,519 +929,6 @@
         {
           "file": "mitmproxy/utils/debug.py",
           "line": 110
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "59908f6414cc7bc8",
-      "kind": "cli_flag",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "release/build.py",
-      "line_start": 27,
-      "line_end": 27,
-      "raw_text": "--dirty",
-      "normalized": "--dirty",
-      "message": "undocumented CLI flag --dirty defined at release/build.py:27",
-      "evidence": [
-        {
-          "file": "release/build.py",
-          "line": 27
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "903a08267c055d04",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "release/build.py",
-      "line_start": 55,
-      "line_end": 55,
-      "raw_text": "GITHUB_REF",
-      "normalized": "GITHUB_REF",
-      "message": "undocumented env var GITHUB_REF read at release/build.py:55",
-      "evidence": [
-        {
-          "file": "release/build.py",
-          "line": 55
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "0087c18588fb2a87",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "release/build.py",
-      "line_start": 95,
-      "line_end": 95,
-      "raw_text": "BUILD_VERSION",
-      "normalized": "BUILD_VERSION",
-      "message": "undocumented env var BUILD_VERSION read at release/build.py:95",
-      "evidence": [
-        {
-          "file": "release/build.py",
-          "line": 95
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "cae608ca87036794",
-      "kind": "cli_flag",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "release/build.py",
-      "line_start": 154,
-      "line_end": 154,
-      "raw_text": "--keychain",
-      "normalized": "--keychain",
-      "message": "undocumented CLI flag --keychain defined at release/build.py:154",
-      "evidence": [
-        {
-          "file": "release/build.py",
-          "line": 154
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "99ce3345f401a94b",
-      "kind": "cli_flag",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "release/build.py",
-      "line_start": 155,
-      "line_end": 155,
-      "raw_text": "--team-id",
-      "normalized": "--team-id",
-      "message": "undocumented CLI flag --team-id defined at release/build.py:155",
-      "evidence": [
-        {
-          "file": "release/build.py",
-          "line": 155
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "496013d268bf97b4",
-      "kind": "cli_flag",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "release/build.py",
-      "line_start": 156,
-      "line_end": 156,
-      "raw_text": "--apple-id",
-      "normalized": "--apple-id",
-      "message": "undocumented CLI flag --apple-id defined at release/build.py:156",
-      "evidence": [
-        {
-          "file": "release/build.py",
-          "line": 156
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "77bbc6df45d7bb1a",
-      "kind": "cli_flag",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "release/build.py",
-      "line_start": 157,
-      "line_end": 157,
-      "raw_text": "--password",
-      "normalized": "--password",
-      "message": "undocumented CLI flag --password defined at release/build.py:157",
-      "evidence": [
-        {
-          "file": "release/build.py",
-          "line": 157
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "705fdf63d89510b8",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "release/build.py",
-      "line_start": 273,
-      "line_end": 273,
-      "raw_text": "ProgramFiles(x86)",
-      "normalized": "ProgramFiles(x86)",
-      "message": "undocumented env var ProgramFiles(x86) read at release/build.py:273",
-      "evidence": [
-        {
-          "file": "release/build.py",
-          "line": 273
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "52839cb8ebaee5d8",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "release/build.py",
-      "line_start": 305,
-      "line_end": 305,
-      "raw_text": "CI_BUILD_KEY",
-      "normalized": "CI_BUILD_KEY",
-      "message": "undocumented env var CI_BUILD_KEY read at release/build.py:305",
-      "evidence": [
-        {
-          "file": "release/build.py",
-          "line": 305
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "65e32f925500569c",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "release/deploy-microsoft-store.py",
-      "line_start": 28,
-      "line_end": 28,
-      "raw_text": "MSFT_APP_ID",
-      "normalized": "MSFT_APP_ID",
-      "message": "undocumented env var MSFT_APP_ID read at release/deploy-microsoft-store.py:28",
-      "evidence": [
-        {
-          "file": "release/deploy-microsoft-store.py",
-          "line": 28
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "9df31bf1343aab75",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "release/deploy-microsoft-store.py",
-      "line_start": 33,
-      "line_end": 33,
-      "raw_text": "MSFT_APP_FLIGHT",
-      "normalized": "MSFT_APP_FLIGHT",
-      "message": "undocumented env var MSFT_APP_FLIGHT read at release/deploy-microsoft-store.py:33",
-      "evidence": [
-        {
-          "file": "release/deploy-microsoft-store.py",
-          "line": 33
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "6bebbec83ee340a4",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "release/deploy-microsoft-store.py",
-      "line_start": 37,
-      "line_end": 37,
-      "raw_text": "MSFT_TENANT_ID",
-      "normalized": "MSFT_TENANT_ID",
-      "message": "undocumented env var MSFT_TENANT_ID read at release/deploy-microsoft-store.py:37",
-      "evidence": [
-        {
-          "file": "release/deploy-microsoft-store.py",
-          "line": 37
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "1741a2c7f52c5a3d",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "release/deploy-microsoft-store.py",
-      "line_start": 42,
-      "line_end": 42,
-      "raw_text": "MSFT_CLIENT_ID",
-      "normalized": "MSFT_CLIENT_ID",
-      "message": "undocumented env var MSFT_CLIENT_ID read at release/deploy-microsoft-store.py:42",
-      "evidence": [
-        {
-          "file": "release/deploy-microsoft-store.py",
-          "line": 42
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "c3fdf4651520fc4b",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "release/deploy-microsoft-store.py",
-      "line_start": 47,
-      "line_end": 47,
-      "raw_text": "MSFT_CLIENT_SECRET",
-      "normalized": "MSFT_CLIENT_SECRET",
-      "message": "undocumented env var MSFT_CLIENT_SECRET read at release/deploy-microsoft-store.py:47",
-      "evidence": [
-        {
-          "file": "release/deploy-microsoft-store.py",
-          "line": 47
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "ce788896ad14eaa1",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "release/deploy-microsoft-store.py",
-      "line_start": 102,
-      "line_end": 102,
-      "raw_text": "CI",
-      "normalized": "CI",
-      "message": "undocumented env var CI read at release/deploy-microsoft-store.py:102",
-      "evidence": [
-        {
-          "file": "release/deploy-microsoft-store.py",
-          "line": 102
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "e5daa7b1b40291ca",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "release/deploy.py",
-      "line_start": 55,
-      "line_end": 55,
-      "raw_text": "R2_ACCOUNT_ID",
-      "normalized": "R2_ACCOUNT_ID",
-      "message": "undocumented env var R2_ACCOUNT_ID read at release/deploy.py:55",
-      "evidence": [
-        {
-          "file": "release/deploy.py",
-          "line": 55
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "eb87a402d0d0bc79",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "release/deploy.py",
-      "line_start": 64,
-      "line_end": 64,
-      "raw_text": "R2_ACCESS_KEY_ID",
-      "normalized": "R2_ACCESS_KEY_ID",
-      "message": "undocumented env var R2_ACCESS_KEY_ID read at release/deploy.py:64",
-      "evidence": [
-        {
-          "file": "release/deploy.py",
-          "line": 64
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "c8b3e6b9a7011683",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "release/deploy.py",
-      "line_start": 65,
-      "line_end": 65,
-      "raw_text": "R2_SECRET_ACCESS_KEY",
-      "normalized": "R2_SECRET_ACCESS_KEY",
-      "message": "undocumented env var R2_SECRET_ACCESS_KEY read at release/deploy.py:65",
-      "evidence": [
-        {
-          "file": "release/deploy.py",
-          "line": 65
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "92217928c0c407ef",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "release/release.py",
-      "line_start": 44,
-      "line_end": 44,
-      "raw_text": "GITHUB_REPOSITORY",
-      "normalized": "GITHUB_REPOSITORY",
-      "message": "undocumented env var GITHUB_REPOSITORY read at release/release.py:44",
-      "evidence": [
-        {
-          "file": "release/release.py",
-          "line": 44
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "cd54cacf5df904a9",
-      "kind": "cli_flag",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "test/helper_tools/dumperview.py",
-      "line_start": 37,
-      "line_end": 37,
-      "raw_text": "--level",
-      "normalized": "--level",
-      "message": "undocumented CLI flag --level defined at test/helper_tools/dumperview.py:37",
-      "evidence": [
-        {
-          "file": "test/helper_tools/dumperview.py",
-          "line": 37
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "341edab806e9c5d9",
-      "kind": "cli_flag",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "test/helper_tools/gen_sample_flows.py",
-      "line_start": 235,
-      "line_end": 235,
-      "raw_text": "--out",
-      "normalized": "--out",
-      "message": "undocumented CLI flag --out defined at test/helper_tools/gen_sample_flows.py:235",
-      "evidence": [
-        {
-          "file": "test/helper_tools/gen_sample_flows.py",
-          "line": 235
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "2c3c2cf1eddbdfdf",
-      "kind": "cli_flag",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "test/helper_tools/gen_sample_flows.py",
-      "line_start": 242,
-      "line_end": 242,
-      "raw_text": "--upload",
-      "normalized": "--upload",
-      "message": "undocumented CLI flag --upload defined at test/helper_tools/gen_sample_flows.py:242",
-      "evidence": [
-        {
-          "file": "test/helper_tools/gen_sample_flows.py",
-          "line": 242
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "0864b05f8229447b",
-      "kind": "cli_flag",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "test/helper_tools/gen_sample_flows.py",
-      "line_start": 247,
-      "line_end": 247,
-      "raw_text": "--token",
-      "normalized": "--token",
-      "message": "undocumented CLI flag --token defined at test/helper_tools/gen_sample_flows.py:247",
-      "evidence": [
-        {
-          "file": "test/helper_tools/gen_sample_flows.py",
-          "line": 247
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "c3f9917466e4f685",
-      "kind": "cli_flag",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "test/helper_tools/gen_sample_flows.py",
-      "line_start": 248,
-      "line_end": 248,
-      "raw_text": "--web-url",
-      "normalized": "--web-url",
-      "message": "undocumented CLI flag --web-url defined at test/helper_tools/gen_sample_flows.py:248",
-      "evidence": [
-        {
-          "file": "test/helper_tools/gen_sample_flows.py",
-          "line": 248
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "127a3b5b034c4898",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "test/mitmproxy/proxy/conftest.py",
-      "line_start": 29,
-      "line_end": 29,
-      "raw_text": "HYPOTHESIS_PROFILE",
-      "normalized": "HYPOTHESIS_PROFILE",
-      "message": "undocumented env var HYPOTHESIS_PROFILE read at test/mitmproxy/proxy/conftest.py:29",
-      "evidence": [
-        {
-          "file": "test/mitmproxy/proxy/conftest.py",
-          "line": 29
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "1264cdec58b20b3d",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "web/setup-global-jest.js",
-      "line_start": 2,
-      "line_end": 2,
-      "raw_text": "TZ",
-      "normalized": "TZ",
-      "message": "undocumented env var TZ read at web/setup-global-jest.js:2",
-      "evidence": [
-        {
-          "file": "web/setup-global-jest.js",
-          "line": 2
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "1a77aad94ae35314",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "web/src/js/ducks/store.ts",
-      "line_start": 39,
-      "line_end": 39,
-      "raw_text": "NODE_ENV",
-      "normalized": "NODE_ENV",
-      "message": "undocumented env var NODE_ENV read at web/src/js/ducks/store.ts:39",
-      "evidence": [
-        {
-          "file": "web/src/js/ducks/store.ts",
-          "line": 39
         }
       ],
       "suggestion": null

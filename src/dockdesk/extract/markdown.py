@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import re
 import shlex
+import unicodedata
 from pathlib import Path
 from typing import Any, Optional
 
@@ -18,8 +19,12 @@ _MD = MarkdownIt("commonmark").enable("table")
 
 IGNORE_FILE_RE = re.compile(r"<!--\s*dockdesk-ignore-file\s*-->")
 IGNORE_NEXT_RE = re.compile(r"<!--\s*dockdesk-ignore\s*-->")
-HTML_ANCHOR_RE = re.compile(r"""<a\s+[^>]*(?:id|name)=["']([^"']+)["']""", re.IGNORECASE)
+HTML_ANCHOR_RE = re.compile(
+    r"""<(?:a|span|div|section|h[1-6])\s+[^>]*(?:id|name)=["']([^"']+)["']""",
+    re.IGNORECASE,
+)
 CUSTOM_HEADING_ID_RE = re.compile(r"\s*\{#([A-Za-z0-9_-]+)\}\s*$")
+MYST_TARGET_RE = re.compile(r"^\(([A-Za-z0-9_-]+)\)=\s*$", re.MULTILINE)
 
 SHELL_LANGS = frozenset({
     "bash", "sh", "shell", "zsh", "console", "terminal",
@@ -37,19 +42,31 @@ KNOWN_RUNNERS = frozenset({
 # flagged as project env vars when seen in general prose.
 COMMON_NON_PROJECT_ENV_VARS = frozenset({
     "PATH", "HOME", "USER", "SHELL", "TERM", "EDITOR", "VISUAL", "PWD", "OLDPWD",
-    "TMPDIR", "TEMP", "TMP", "LANG", "LC_ALL", "LC_CTYPE", "TZ", "CI", "TTY",
+    "TMPDIR", "TEMP", "TMP", "LANG", "LC_ALL", "LC_COLLATE", "LC_CTYPE", "LC_MESSAGES",
+    "LC_MONETARY", "LC_NUMERIC", "LC_TIME", "TZ", "CI", "TTY",
+    "NO_COLOR", "FORCE_COLOR", "CLICOLOR", "CLICOLOR_FORCE",
     "DISPLAY", "HOSTNAME", "LOGNAME", "PAGER", "MANPATH", "PS1", "PS2",
     "XDG_CONFIG_HOME", "XDG_DATA_HOME", "XDG_CACHE_HOME", "XDG_STATE_HOME",
     "HTTP_PROXY", "HTTPS_PROXY", "NO_PROXY", "ALL_PROXY",
     "SSL_CERT_FILE", "SSL_CERT_DIR", "REQUESTS_CA_BUNDLE", "CURL_CA_BUNDLE",
+    "NODE_EXTRA_CA_CERTS",
     "PYTHONPATH", "PYTHONHOME", "PYTHONUNBUFFERED", "PYTHONDONTWRITEBYTECODE",
+    "PYTHONEXECUTABLE", "PYTHONIOENCODING", "PYTHONWARNINGS",
+    "PATHEXT", "SYSTEMROOT", "SystemRoot", "COMSPEC", "WINDIR", "HOMEPATH",
+    "USERPROFILE", "APPDATA", "LOCALAPPDATA",
     "VIRTUAL_ENV", "CONDA_DEFAULT_ENV", "PIP_INDEX_URL", "PIP_EXTRA_INDEX_URL",
     "UV_CACHE_DIR", "UV_PYTHON", "NODE_ENV", "NODE_OPTIONS", "NPM_TOKEN",
     "CARGO_HOME", "RUSTUP_HOME", "GOPATH", "GOROOT", "GOBIN", "CGO_ENABLED",
     "GITHUB_TOKEN", "GH_TOKEN", "GITHUB_SHA", "GITHUB_REF", "GITHUB_WORKSPACE",
     "GITHUB_REPOSITORY", "GITHUB_ACTIONS", "GITHUB_EVENT_NAME", "GITHUB_OUTPUT",
-    "GITHUB_ENV", "GITHUB_PATH", "RUNNER_OS", "RUNNER_ARCH",
+    "GITHUB_ENV", "GITHUB_PATH", "GITHUB_ACTOR", "GITHUB_RUN_ID", "GITHUB_RUN_NUMBER",
+    "GITHUB_HEAD_REF", "GITHUB_BASE_REF", "GITHUB_SERVER_URL", "GITHUB_API_URL",
+    "GITHUB_EVENT_PATH", "GITHUB_WORKFLOW", "GITHUB_JOB", "GITHUB_ACTION",
+    "GITHUB_STEP_SUMMARY", "GITHUB_STATE", "RUNNER_OS", "RUNNER_ARCH", "CI_COMMIT_SHA",
     "AWS_ACCESS_KEY_ID", "AWS_SECRET_ACCESS_KEY", "AWS_DEFAULT_REGION", "AWS_REGION",
+    "AWS_ROLE_ARN", "AWS_WEB_IDENTITY_TOKEN_FILE", "AWS_SESSION_TOKEN", "AWS_PROFILE",
+    "DOCKER_HOST", "VERCEL", "VERCEL_ENV", "VERCEL_URL", "VERCEL_REGION",
+    "SNAPCRAFT_BUILD_ENVIRONMENT_CPU", "SNAPCRAFT_BUILD_ENVIRONMENT_MEMORY",
     "UTF_8", "ISO_8601", "RFC_3339", "ASCII_ONLY",
     "HTTP_OK", "HTTP_NOT_FOUND", "HTTP_INTERNAL_SERVER_ERROR",
     "SIGKILL", "SIGTERM", "SIGINT", "SIGHUP", "SIGQUIT",
@@ -108,6 +125,7 @@ KNOWN_EXACT_FILENAMES = frozenset({
 })
 IGNORED_PATH_PREFIXES = (
     "http://", "https://", "//", "mailto:", "tel:", "javascript:", "data:",
+    "~/", "~\\", "example.com/", "example.org/", "localhost/",
     "/dev/", "/tmp/", "/usr/", "/etc/", "/var/", "/bin/", "/proc/", "/opt/",
     "/api/", "/v1/", "/v2/", "/v3/",
     "application/", "text/", "image/", "audio/", "video/", "font/", "multipart/",
@@ -116,12 +134,40 @@ IGNORED_PATH_PREFIXES = (
     ".pytest_cache/", ".mypy_cache/", ".ruff_cache/", ".dockdesk/", "target/",
     "coverage/", ".next/", ".nuxt/", "out/",
 )
-PLACEHOLDER_SUBSTRINGS = ("<", ">", "{", "}", "*", "?", "$", "...", "path/to/", "your-", "my-")
+PLACEHOLDER_SUBSTRINGS = (
+    "<", ">", "{", "}", "*", "?", "$", "...", "path/to/", "your-", "your_", "my-", "my_",
+)
 PLACEHOLDER_FILENAMES = frozenset({
     "foo.py", "bar.py", "example.py",
     "foo.js", "bar.js", "example.js", "example.json", "example.yaml", "example.yml",
     "file.py", "file.txt", "output.txt", "input.txt", "config.example.json",
 })
+_CHANGELOG_FILE_RE = re.compile(
+    r"^(?:changelog|changes|history|releases|release[-_]notes)\b", re.I
+)
+_ENV_NEGATION_OR_ERR_RE = re.compile(
+    r"\b(?:there is no|does not exist|no such|was removed|"
+    r"been removed|raises?|throws?|error code)\b",
+    re.I,
+)
+_TUTORIAL_PATH_LINE_RE = re.compile(
+    r"(?:\b(?:create(?:\s+an?|\s+the)?(?:\s+new)?\s+file|create\s+`|"
+    r"create\s+or\s+edit|create\s+or\s+update|add\s+a\s+(?:new\s+)?file|"
+    r"add\s+the\s+following|add\s+a\s+\w+\s+at|replace\s+`|write\s+`|reads\s+`|"
+    r"new\s+file|save\s+(?:it\s+)?(?:as|to)|write\s+(?:this\s+|the\s+following\s+)?to|"
+    r"generat(?:e|es|ed|ing)\s+`|into\s+`|logged\s+under|for\s+example|e\.g\.|"
+    r"zum\s+beispiel|erstelle\s+`|kreirajte\s+`|crea\s+`|crie\s+`|legg\s+til|"
+    r"in\s+place\s+of\b|python\s+port\s+of|ts-sdk\s+equivalent|js\s+equivalent|"
+    r"would\s+point\s+at\s+nothing|outside\s+the\s+repo|your\s+root\s+`)\b|"
+    r"oluştur|добавьте|作成)",
+    re.I,
+)
+_PATTERN_EXAMPLE_LINE_RE = re.compile(
+    r"(?:\*\.[a-z0-9]+|\{[+a-z_][a-z0-9_]*\}|run-XX|\bno match\b)",
+    re.I,
+)
+_PKG_RUNNER_RE = re.compile(r"\b(?:uv|pip|pipx|poetry|npm|pnpm|yarn|bun)\b", re.I)
+_PKG_RUNNER_FLAGS = frozenset({"--with", "--frozen", "--editable", "--upgrade"})
 
 
 def github_slug(heading_text: str) -> str:
@@ -129,7 +175,7 @@ def github_slug(heading_text: str) -> str:
     cleaned = CUSTOM_HEADING_ID_RE.sub("", heading_text).strip().lower()
     out: list[str] = []
     for ch in cleaned:
-        if ch.isalnum() or ch in ("_", "-"):
+        if ch.isalnum() or ch in ("_", "-") or unicodedata.category(ch).startswith("M"):
             out.append(ch)
         elif ch == " ":
             out.append("-")
@@ -142,6 +188,8 @@ def extract_heading_slugs(content: str) -> set[str]:
     counts: dict[str, int] = {}
 
     for match in HTML_ANCHOR_RE.finditer(content):
+        slugs.add(match.group(1).lower())
+    for match in MYST_TARGET_RE.finditer(content):
         slugs.add(match.group(1).lower())
 
     tokens = _MD.parse(content)
@@ -244,7 +292,7 @@ def _looks_like_file_path(token: str) -> bool:
         return False
     if any(ph in lower for ph in PLACEHOLDER_SUBSTRINGS):
         return False
-    if "://" in s or "=" in s or "(" in s or ")" in s or "," in s:
+    if "://" in s or "=" in s or "(" in s or ")" in s or "," in s or "|" in s:
         return False
     if s in KNOWN_EXACT_FILENAMES:
         return True
@@ -349,26 +397,32 @@ def _extract_env_from_shell_segment(
                     )
         return None
 
-    # Leading inline env assignments: FOO=1 BAR=2 mycmd ...
+    # Leading inline env assignments passed to a command: FOO=1 BAR=2 mycmd ...
     tokens = cmd.split()
     idx = 0
+    pending: list[tuple[str, str]] = []
     while idx < len(tokens) and "=" in tokens[idx] and not tokens[idx].startswith("-"):
         name = tokens[idx].split("=", 1)[0]
         if ENV_VAR_RE.match(name) and name not in COMMON_NON_PROJECT_ENV_VARS:
-            claims.append(
-                Claim.create(
-                    kind=ClaimKind.ENV_VAR.value,
-                    doc_path=doc_path,
-                    line_start=ln,
-                    line_end=ln,
-                    raw_text=tokens[idx],
-                    normalized=name,
-                    confidence=0.9,
-                    metadata={"context": "shell_export"},
-                )
-            )
+            pending.append((name, tokens[idx]))
         idx += 1
-    return " ".join(tokens[idx:]) if idx < len(tokens) else None
+    if idx >= len(tokens):
+        # Standalone `SERVER_PID=$!` sets a script var, not an env var.
+        return None
+    for name, raw_assign in pending:
+        claims.append(
+            Claim.create(
+                kind=ClaimKind.ENV_VAR.value,
+                doc_path=doc_path,
+                line_start=ln,
+                line_end=ln,
+                raw_text=raw_assign,
+                normalized=name,
+                confidence=0.9,
+                metadata={"context": "shell_export"},
+            )
+        )
+    return " ".join(tokens[idx:])
 
 
 def _parse_cli_invocation(
@@ -397,14 +451,17 @@ def _parse_cli_invocation(
 
     if head in {"npm", "pnpm", "yarn", "bun"} and len(tokens) >= 2:
         sub = tokens[1]
+        ph = ("<", ">", "{", "}", "*", "?")
         if sub == "run" and len(tokens) >= 3 and not tokens[2].startswith("-"):
-            cli_command = f"{head} run {tokens[2]}"
-        elif not sub.startswith("-"):
+            target = tokens[2]
+            if not any(ch in target for ch in ph):
+                cli_command = f"{head} run {target}"
+        elif not sub.startswith("-") and not any(ch in sub for ch in ph):
             cli_command = f"{head} {sub}"
     elif head in {"make", "just", "poe"} and len(tokens) >= 2:
-        target = next((t for t in tokens[1:] if not t.startswith("-") and "=" not in t), None)
-        if target and not any(ch in target for ch in ("<", ">", "[", "]", "*")):
-            cli_command = f"{head} {target}"
+        mk_target = next((t for t in tokens[1:] if not t.startswith("-") and "=" not in t), None)
+        if mk_target and not any(ch in mk_target for ch in ("<", ">", "[", "]", "*")):
+            cli_command = f"{head} {mk_target}"
     elif head == "docker" and len(tokens) >= 4 and tokens[1] == "compose":
         if tokens[2] in {"up", "run", "exec", "build", "logs", "restart", "stop", "start"}:
             svc = next((t for t in tokens[3:] if not t.startswith("-")), None)
@@ -420,8 +477,9 @@ def _parse_cli_invocation(
             cli_command = f"docker compose {tokens[1]} {svc}"
 
     # Check project's own CLI invocations: `<cli>`, `uvx <cli>`, `pipx run <cli>`, `python -m <cli>`
+    raw_head = Path(tokens[0]).name
     arg_start = 1
-    if head in cli_names:
+    if head in cli_names and (raw_head == head or raw_head.islower()):
         matched_project_cli = head
     elif head in {"uvx", "npx"} and len(tokens) >= 2:
         cand = Path(tokens[1]).name.lower().split("@")[0]
@@ -451,22 +509,35 @@ def _parse_cli_invocation(
 
     flags: list[str] = []
     if matched_project_cli is not None:
-        pos_args = [t for t in tokens[arg_start:] if not t.startswith("-")]
-        if (
-            pos_args
-            and cli_command is None
-            and "." not in pos_args[0]
-            and "/" not in pos_args[0]
-            and not any(ch in pos_args[0] for ch in ("<", ">", "[", "]", "*"))
-        ):
-            cli_command = f"{matched_project_cli} {pos_args[0]}"
-        for tok in tokens[arg_start:]:
-            if tok == "--":
-                break
-            if tok.startswith("--") and len(tok) > 2:
-                flag_name = tok.split("=", 1)[0]
-                if re.match(r"^--[a-zA-Z0-9][a-zA-Z0-9_-]*$", flag_name):
-                    flags.append(flag_name)
+        if arg_start < len(tokens):
+            first_arg = tokens[arg_start]
+            rest_tokens = tokens[arg_start:]
+            forwarded_cmd = bool(
+                rest_tokens
+                and rest_tokens[0]
+                in {"python", "python3", "py", "pip", "pip3", "uv", "exec", "sh", "bash"}
+            )
+            # Only treat the immediate first argument as a subcommand when it is a clean
+            # single identifier (never a flag value, quoted prompt, or forwarded runner).
+            if (
+                cli_command is None
+                and not forwarded_cmd
+                and not first_arg.startswith("-")
+                and re.match(r"^[a-zA-Z][a-zA-Z0-9_-]{0,39}$", first_arg)
+            ):
+                cli_command = f"{matched_project_cli} {first_arg}"
+        else:
+            forwarded_cmd = False
+            rest_tokens = []
+
+        if not forwarded_cmd:
+            for tok in rest_tokens:
+                if tok == "--":
+                    break
+                if tok.startswith("--") and len(tok) > 2:
+                    flag_name = tok.split("=", 1)[0]
+                    if re.match(r"^--[a-zA-Z0-9][a-zA-Z0-9_-]*$", flag_name):
+                        flags.append(flag_name)
 
     return cli_command, matched_project_cli, flags
 
@@ -545,8 +616,32 @@ def _extract_versions_from_text(
             op = (m.group(1) or "").strip()
             ver = m.group(2)
             plus = bool(m.group(3))
-            # Only emit when there's an explicit requirement/range signal
-            if not (op or plus or "require" in lower or "version" in lower or "minimum" in lower):
+            before = lower[max(0, m.start() - 28):m.start()]
+            after = lower[m.end():min(len(lower), m.end() + 36)]
+            matched_lower = m.group(0).lower()
+            if re.search(
+                r"\b(?:below|under|before|older than|earlier than|"
+                r"not supported|no longer supported|unsupported|drop(?:ped)?|previous|"
+                r"included (?:in|with)|added in|introduced in|shipped (?:in|with))\b",
+                before,
+            ) or re.search(
+                r"\b(?:and earlier|and older|or earlier|or older|not supported|"
+                r"is no longer supported|are no longer supported|no longer supported|"
+                r"are not supported|is not supported|deprecated|eol|"
+                r"end[- ]of[- ]life|dropped)\b",
+                after,
+            ):
+                continue
+            local_has_req = (
+                "require" in matched_lower
+                or "require" in before
+                or "minimum" in before
+                or "at least" in before
+                or "version" in matched_lower
+                or "version" in before
+            )
+            # Only emit when there's a local requirement/range signal
+            if not (op or plus or local_has_req):
                 continue
             spec = f"=={ver}" if op == "==" else f">={ver}"
             claims.append(
@@ -593,6 +688,7 @@ def extract_claims_from_file(
         return []
 
     known_clis = {c.lower() for c in (cli_names or set())}
+    is_changelog = bool(_CHANGELOG_FILE_RE.match(doc_path.name))
     claims: list[Claim] = []
 
     if doc_path.suffix.lower() == ".rst":
@@ -601,16 +697,11 @@ def extract_claims_from_file(
 
     tokens = _MD.parse(content)
     current_heading = ""
-    in_table = False
 
     i = 0
     while i < len(tokens):
         tok = tokens[i]
-        if tok.type == "table_open":
-            in_table = True
-        elif tok.type == "table_close":
-            in_table = False
-        elif tok.type == "heading_open" and i + 1 < len(tokens):
+        if tok.type == "heading_open" and i + 1 < len(tokens):
             current_heading = _inline_plain_text(tokens[i + 1])
 
         if tok.type in ("fence", "code_block"):
@@ -627,9 +718,16 @@ def extract_claims_from_file(
 
             raw_info = (tok.info or "").strip()
             lang = raw_info.split()[0].lower().split("{", 1)[0] if raw_info else ""
-            prev_line = lines[block_start - 2].strip() if block_start >= 2 else ""
+            prev_line = next(
+                (
+                    lines[pidx].strip()
+                    for pidx in range(block_start - 2, max(-1, block_start - 5), -1)
+                    if 0 <= pidx < len(lines) and lines[pidx].strip()
+                ),
+                "",
+            )
 
-            if lang in DOTENV_LANGS or ".env" in prev_line.lower():
+            if (not is_changelog) and (lang in DOTENV_LANGS or ".env" in prev_line.lower()):
                 for offset, line_txt in enumerate(tok.content.splitlines()):
                     ln = content_start + offset
                     if _is_suppressed(ignored_lines, ln, ln):
@@ -653,8 +751,12 @@ def extract_claims_from_file(
                                 metadata={"context": "dotenv", "heading": current_heading},
                             )
                         )
-            elif lang in SHELL_LANGS or (
-                lang == "" and any(ln.lstrip().startswith("$ ") for ln in tok.content.splitlines())
+            elif (not is_changelog) and (
+                lang in SHELL_LANGS
+                or (
+                    lang == ""
+                    and any(ln.lstrip().startswith("$ ") for ln in tok.content.splitlines())
+                )
             ):
                 for ln, seg in _parse_shell_segments(tok.content, content_start):
                     if _is_suppressed(ignored_lines, ln, ln):
@@ -689,7 +791,7 @@ def extract_claims_from_file(
                                 metadata={"cli": matched_cli or "", "heading": current_heading},
                             )
                         )
-            elif lang in CONFIG_LANGS:
+            elif (not is_changelog) and lang in CONFIG_LANGS:
                 # Record preceding line and heading as config hint
                 hint = f"{current_heading} {prev_line}".strip()
                 keys = _extract_config_keys(lang, tok.content)
@@ -783,7 +885,7 @@ def extract_claims_from_file(
                     code_txt = child.content.strip()
                     if not code_txt:
                         continue
-                    if " " in code_txt:
+                    if (not is_changelog) and " " in code_txt:
                         cli_cmd, matched_cli, flags = _parse_cli_invocation(code_txt, known_clis)
                         if cli_cmd:
                             claims.append(
@@ -815,8 +917,10 @@ def extract_claims_from_file(
                             continue
 
                     # Standalone `--flag` in inline code near a known CLI name
-                    if code_txt.startswith("--") and re.match(
-                        r"^--[a-zA-Z0-9][a-zA-Z0-9_-]*(?:=.*)?$", code_txt
+                    if (
+                        (not is_changelog)
+                        and code_txt.startswith("--")
+                        and re.match(r"^--[a-zA-Z0-9][a-zA-Z0-9_-]*(?:=.*)?$", code_txt)
                     ):
                         matched_on_line = next(
                             (
@@ -829,6 +933,11 @@ def extract_claims_from_file(
                         )
                         if matched_on_line:
                             flag_name = code_txt.split("=", 1)[0]
+                            if (
+                                flag_name in _PKG_RUNNER_FLAGS
+                                and _PKG_RUNNER_RE.search(line_text)
+                            ):
+                                continue
                             claims.append(
                                 Claim.create(
                                     kind=ClaimKind.CLI_FLAG.value,
@@ -845,14 +954,15 @@ def extract_claims_from_file(
 
                     # UPPER_SNAKE env var in inline code
                     if (
-                        "_" in code_txt
+                        (not is_changelog)
+                        and "_" in code_txt
                         and ENV_VAR_RE.match(code_txt)
                         and code_txt not in COMMON_NON_PROJECT_ENV_VARS
+                        and not _ENV_NEGATION_OR_ERR_RE.search(line_text)
                     ):
                         has_env_ctx = bool(
                             ENV_CONTEXT_RE.search(line_text)
                             or ENV_CONTEXT_RE.search(current_heading)
-                            or in_table
                         )
                         claims.append(
                             Claim.create(
@@ -872,7 +982,12 @@ def extract_claims_from_file(
                         )
                         continue
 
-                    if not in_link and _looks_like_file_path(code_txt):
+                    if (
+                        not in_link
+                        and _looks_like_file_path(code_txt)
+                        and not _PATTERN_EXAMPLE_LINE_RE.search(line_text)
+                    ):
+                        tutorial_hint = bool(_TUTORIAL_PATH_LINE_RE.search(line_text))
                         claims.append(
                             Claim.create(
                                 kind=ClaimKind.FILE_PATH.value,
@@ -882,10 +997,13 @@ def extract_claims_from_file(
                                 raw_text=code_txt,
                                 normalized=_strip_dot_slash(code_txt),
                                 confidence=0.9,
-                                metadata={"heading": current_heading},
+                                metadata={
+                                    "heading": current_heading,
+                                    "tutorial_hint": tutorial_hint,
+                                },
                             )
                         )
-                elif child.type == "text":
+                elif child.type == "text" and not is_changelog:
                     _extract_versions_from_text(child.content, rel_doc, cur_line, claims)
 
         i += 1

@@ -15,6 +15,9 @@ NPM_BUILTINS = frozenset({
     "version", "audit", "outdated", "update", "upgrade", "up", "uninstall", "remove", "rm",
     "add", "link", "unlink", "config", "cache", "login", "whoami", "help",
     "create", "dlx", "info", "why", "check", "prune", "dedupe", "rebuild",
+    "pkg", "store", "patch", "licenses", "env", "setup", "self-update", "eval", "repl", "pm",
+    "view", "show", "search", "bugs", "docs", "repo", "dist-tag", "access", "owner", "token",
+    "team",
 })
 
 
@@ -90,6 +93,22 @@ def verify_cli_command(claim: Claim, index: FactIndex) -> Finding:
             return Finding(
                 claim=claim, status="VERIFIED", severity="info", message=f"builtin {head} command"
             )
+        if not explicit_run and script_name in index.js_bins:
+            facts = index.js_bins[script_name]
+            return Finding(
+                claim=claim,
+                status="VERIFIED",
+                severity="info",
+                message=f"package binary `{script_name}` declared in {facts[0].file}",
+                evidence=[(facts[0].file, facts[0].line)],
+            )
+        if script_name.endswith((".ts", ".mts", ".cts", ".js", ".mjs", ".cjs", ".sh")):
+            return Finding(
+                claim=claim,
+                status="UNVERIFIABLE",
+                severity="info",
+                message=f"direct script file execution `{script_name}`",
+            )
         return _verify_against_map(
             claim, "package.json script", script_name, index.scripts, "package.json"
         )
@@ -143,6 +162,13 @@ def verify_cli_command(claim: Claim, index: FactIndex) -> Finding:
                 message="no subcommands indexed",
             )
         sub = parts[1].replace("_", "-")
+        if sub not in index.cli_subcommands and index.has_dynamic_cli:
+            return Finding(
+                claim=claim,
+                status="UNVERIFIABLE",
+                severity="info",
+                message=f"{head} uses dynamic/plugin subcommand registration",
+            )
         return _verify_against_map(claim, f"{head} subcommand", sub, index.cli_subcommands, ".")
 
     return Finding(claim=claim, status="UNVERIFIABLE", severity="info", message="unknown runner")

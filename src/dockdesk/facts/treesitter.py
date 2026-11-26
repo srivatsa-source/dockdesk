@@ -111,3 +111,30 @@ def collect_nodes(root: Node, target_types: set[str]) -> dict[str, list[Node]]:
         if children:
             stack.extend(reversed(children))
     return found
+
+
+NON_PRODUCT_DIRS = frozenset({
+    "test",
+    "tests",
+    "__tests__",
+    "spec",
+    "examples",
+    "example",
+    "samples",
+    "fixtures",
+    "fixture",
+    "conformance",
+    "e2e",
+    ".github",
+    "script",
+    "scripts",
+    "extras",
+    "release",
+    "benchmarks",
+})
+
+
+def is_non_product_path(rel_path: str) -> bool:
+    """Return True when `rel_path` lives under tests, examples, CI, or helper scripts."""
+    parts = [p.lower() for p in Path(rel_path.replace("\\", "/")).parts[:-1]]
+    return any(seg in NON_PRODUCT_DIRS for seg in parts)

@@ -118,6 +118,18 @@ def _extract_package_json(
         ln = _find_line(lines, '"node"')
         facts.append(Fact("version", "node", str(engines["node"]), rel_path, ln, chash))
 
+    for dep_section in ("dependencies", "devDependencies"):
+        deps = data.get(dep_section)
+        if isinstance(deps, dict):
+            for pkg in deps:
+                pkg_s = str(pkg).strip()
+                if not pkg_s:
+                    continue
+                base = pkg_s.split("/")[-1]
+                facts.append(Fact("script_bin", base, pkg_s, rel_path, 1, chash))
+                if base != pkg_s:
+                    facts.append(Fact("script_bin", pkg_s, pkg_s, rel_path, 1, chash))
+
 
 def _extract_pyproject(
     text: str, lines: list[str], rel_path: str, chash: str, facts: list[Fact]

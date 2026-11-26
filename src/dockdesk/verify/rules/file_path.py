@@ -20,24 +20,47 @@ BARE_ENTRYPOINT_NAMES = frozenset({
 })
 
 
+_GENERIC_STEMS = frozenset({
+    "skill", "readme", "index", "main", "app", "cli", "config", "settings", "types", "__init__",
+})
+
+
 def _fast_close_path(clean: str, all_rel_paths: list[str]) -> list[str]:
     """Pre-filter repo paths by extension and length before running difflib."""
-    if len(all_rel_paths) <= 400:
-        return difflib.get_close_matches(clean, all_rel_paths, n=1, cutoff=0.72)
-    ext = Path(clean).suffix
     bname = Path(clean).name
-    min_len = max(1, int(len(clean) * 0.65))
-    max_len = int(len(clean) * 1.45) + 4
-    cands = [
-        p
-        for p in all_rel_paths
-        if min_len <= len(p) <= max_len and (not ext or p.endswith(ext) or Path(p).name == bname)
-    ]
-    if len(cands) > 400:
-        # Prioritize exact basename matches, then same-prefix paths
-        same_base = [p for p in cands if Path(p).name == bname]
-        cands = same_base if same_base else cands[:400]
-    return difflib.get_close_matches(clean, cands, n=1, cutoff=0.72)
+    if len(all_rel_paths) <= 400:
+        matches = difflib.get_close_matches(clean, all_rel_paths, n=1, cutoff=0.78)
+    else:
+        ext = Path(clean).suffix
+        min_len = max(1, int(len(clean) * 0.65))
+        max_len = int(len(clean) * 1.45) + 4
+        cands = [
+            p
+            for p in all_rel_paths
+            if min_len <= len(p) <= max_len
+            and (not ext or p.endswith(ext) or Path(p).name == bname)
+        ]
+        if len(cands) > 400:
+            # Prioritize exact basename matches, then same-prefix paths
+            same_base = [p for p in cands if Path(p).name == bname]
+            cands = same_base if same_base else cands[:400]
+        matches = difflib.get_close_matches(clean, cands, n=1, cutoff=0.78)
+    if matches:
+        clean_p = Path(clean)
+        match_p = Path(matches[0])
+        stem_a = clean_p.stem
+        stem_b = match_p.stem
+        if stem_a and stem_b:
+            stem_ratio = difflib.SequenceMatcher(None, stem_a, stem_b).ratio()
+            if stem_ratio < 0.60:
+                return []
+            if stem_a.lower() in _GENERIC_STEMS and clean_p.parent.name and match_p.parent.name:
+                parent_ratio = difflib.SequenceMatcher(
+                    None, clean_p.parent.name, match_p.parent.name
+                ).ratio()
+                if parent_ratio < 0.65:
+                    return []
+    return matches
 
 
 def verify_file_path(
@@ -99,6 +122,25 @@ def verify_file_path(
                 evidence=[(rel, 1)],
             )
 
+    # Monorepo / package-relative subpaths (e.g. `runtime/process.py`, `extensions/memory/`)
+    if "/" in clean or is_dir_claim:
+        suffix = f"/{clean}"
+        if is_dir_claim:
+            matched = next(
+                (p for p in all_rel_paths if p.startswith(f"{clean}/") or f"{suffix}/" in p),
+                None,
+            )
+        else:
+            matched = next((p for p in all_rel_paths if p == clean or p.endswith(suffix)), None)
+        if matched is not None:
+            return Finding(
+                claim=claim,
+                status="VERIFIED",
+                severity="info",
+                message=f"path `{norm}` matches `{matched}`",
+                evidence=[(matched, 1)],
+            )
+
     # Single filename without '/': check if a unique or matching file exists in repo
     if "/" not in clean and clean in repo_basenames:
         matches = repo_basenames[clean]
@@ -129,26 +171,22 @@ def verify_file_path(
             ),
         )
 
-    # Fuzzy close match against repo paths or basenames
-    suggestion: Optional[EditSuggestion] = None
-    hint_msg = ""
-    close = _fast_close_path(clean, all_rel_paths)
-    if not close and "/" not in clean and clean not in BARE_ENTRYPOINT_NAMES:
-        base_keys = list(repo_basenames.keys())
-        if len(base_keys) > 400:
-            ext = Path(clean).suffix
-            base_keys = [k for k in base_keys if not ext or k.endswith(ext)][:400]
-        close_base = difflib.get_close_matches(clean, base_keys, n=1, cutoff=0.80)
-        if close_base:
-            close = [repo_basenames[close_base[0]][0]]
+    if claim.metadata.get("tutorial_hint") or clean.startswith("../") or "__snapshots__" in clean:
+        return Finding(
+            claim=claim,
+            status="UNVERIFIABLE",
+            severity="info",
+            message=f"path `{norm}` appears in tutorial or relative example context",
+        )
 
-    # Bare single filenames (e.g. `hello.py`, `launch.json`) without `/` that are not
-    # known manifest/config files, git-renamed, or close typos are usually tutorial examples.
+    # Bare single filenames/dirs without `/` that are not known manifest files or git-renamed
+    # are usually tutorial/example names; never fuzzy-flag them against unrelated repo files.
     if (
         "/" not in clean
-        and not close
-        and clean not in KNOWN_EXACT_FILENAMES
-        and clean not in ROOT_MANIFEST_EXTRAS
+        and (
+            is_dir_claim
+            or (clean not in KNOWN_EXACT_FILENAMES and clean not in ROOT_MANIFEST_EXTRAS)
+        )
     ):
         return Finding(
             claim=claim,
@@ -156,6 +194,12 @@ def verify_file_path(
             severity="info",
             message=f"bare filename `{norm}` is not a repo-qualified path",
         )
+
+    # Fuzzy close match against repo paths (never match directory claims against files)
+    suggestion: Optional[EditSuggestion] = None
+    hint_msg = ""
+    close: list[str] = _fast_close_path(clean, all_rel_paths) if not is_dir_claim else []
+
     if close:
         target = close[0]
         hint_msg = f". did you mean `{target}`?"
@@ -170,7 +214,22 @@ def verify_file_path(
         evidence_path = target
     else:
         parent = Path(clean).parent.as_posix()
-        evidence_path = parent if parent != "." and (index.root / parent).exists() else "."
+        parent_exists = parent != "." and (index.root / parent).is_dir()
+        first_seg = clean.split("/", 1)[0]
+        known_project_root = first_seg in index.package_names or first_seg in index.cli_names
+        is_dot_dir = first_seg.startswith(".")
+
+        if parent_exists and not is_dot_dir:
+            evidence_path = parent
+        elif known_project_root:
+            evidence_path = "."
+        else:
+            return Finding(
+                claim=claim,
+                status="UNVERIFIABLE",
+                severity="info",
+                message=f"path `{norm}` has no matching parent directory or rename history in repo",
+            )
 
     return Finding(
         claim=claim,

@@ -83,7 +83,10 @@ class FactIndex:
     cli_names: set[str] = field(default_factory=set)
     package_names: set[str] = field(default_factory=set)
     cli_allow_unknown: bool = False
+    has_dynamic_cli: bool = False
+    has_dynamic_env: bool = False
     scripts: dict[str, list[Fact]] = field(default_factory=dict)
+    js_bins: dict[str, list[Fact]] = field(default_factory=dict)
     has_package_json: bool = False
     make_targets: dict[str, list[Fact]] = field(default_factory=dict)
     has_makefile: bool = False
@@ -167,8 +170,14 @@ class FactIndex:
                 self.package_names.add(fact.name.split("/")[-1])
         elif fact.kind == "cli_allow_unknown":
             self.cli_allow_unknown = True
+        elif fact.kind == "dynamic_cli":
+            self.has_dynamic_cli = True
+        elif fact.kind == "dynamic_env":
+            self.has_dynamic_env = True
         elif fact.kind == "script":
             self.scripts.setdefault(fact.name, []).append(fact)
+        elif fact.kind == "script_bin":
+            self.js_bins.setdefault(fact.name, []).append(fact)
         elif fact.kind == "make_target":
             self.make_targets.setdefault(fact.name, []).append(fact)
         elif fact.kind == "make_wildcard":

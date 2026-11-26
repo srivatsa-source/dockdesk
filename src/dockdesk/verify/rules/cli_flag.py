@@ -7,6 +7,7 @@ from typing import Optional
 
 from dockdesk.extract.claims import Claim
 from dockdesk.facts.index import FactIndex
+from dockdesk.facts.treesitter import is_non_product_path
 from dockdesk.models import EditSuggestion, Finding
 
 
@@ -42,7 +43,15 @@ def verify_cli_flag(claim: Claim, index: FactIndex) -> Finding:
         )
 
     all_flags = sorted(index.cli_flags.keys())
-    close = difflib.get_close_matches(flag, all_flags, n=1, cutoff=0.6)
+    cutoff = 0.78 if index.has_dynamic_cli else 0.72
+    close = difflib.get_close_matches(flag, all_flags, n=1, cutoff=cutoff)
+    if (index.has_dynamic_cli or is_non_product_path(claim.doc_path)) and not close:
+        return Finding(
+            claim=claim,
+            status="UNVERIFIABLE",
+            severity="info",
+            message=f"{flag} skipped because CLI uses dynamic/example definitions",
+        )
     hint = ""
     suggestion: Optional[EditSuggestion] = None
     if close:

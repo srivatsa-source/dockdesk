@@ -9,6 +9,7 @@ from tree_sitter import Node
 
 from dockdesk.facts.treesitter import (
     collect_nodes,
+    is_non_product_path,
     language_for_path,
     node_text,
     parse_bytes,
@@ -17,12 +18,14 @@ from dockdesk.facts.treesitter import (
 )
 from dockdesk.models import Fact
 
-CONFIG_TYPE_RE = re.compile(r"(Config|Settings|Options|Schema)$")
+CONFIG_TYPE_RE = re.compile(r"(Config|Settings)$")
 LONG_FLAG_RE = re.compile(r"--([a-zA-Z0-9][a-zA-Z0-9_-]*)")
 
 _JS_TRIGGERS = (
     b"process.env",
     b"import.meta.env",
+    b"environmentVariable",
+    b"envVar",
     b".option",
     b".requiredOption",
     b".options",
@@ -32,8 +35,6 @@ _JS_TRIGGERS = (
     b"parseArgs",
     b"Config",
     b"Settings",
-    b"Options",
-    b"Schema",
 )
 
 
@@ -47,7 +48,13 @@ def extract_js_facts(path: Path, rel_path: str) -> list[Fact]:
     except OSError:
         return []
 
-    if not any(tok in data for tok in _JS_TRIGGERS):
+    non_product = is_non_product_path(rel_path)
+    triggers = (
+        (b"process.env", b"import.meta.env", b"environmentVariable", b"envVar")
+        if non_product
+        else _JS_TRIGGERS
+    )
+    if not any(tok in data for tok in triggers):
         return []
 
     tree = parse_bytes(data, lang)
@@ -60,6 +67,7 @@ def extract_js_facts(path: Path, rel_path: str) -> list[Fact]:
             "member_expression",
             "subscript_expression",
             "variable_declarator",
+            "pair",
             "call_expression",
             "interface_declaration",
             "type_alias_declaration",
@@ -67,18 +75,58 @@ def extract_js_facts(path: Path, rel_path: str) -> list[Fact]:
     )
     facts: list[Fact] = []
 
-    _extract_js_env_reads(nodes, data, rel_path, chash, facts)
-    _extract_js_cli(nodes, data, rel_path, chash, facts)
-    _extract_ts_config_keys(nodes, data, rel_path, chash, facts)
+    _extract_js_env_reads(nodes, data, rel_path, chash, facts, non_product)
+    if not non_product:
+        _extract_js_cli(nodes, data, rel_path, chash, facts)
+        _extract_ts_config_keys(nodes, data, rel_path, chash, facts)
     return facts
 
 
+_ENV_PROP_KEYS = frozenset({
+    "environmentVariableName",
+    "environmentVariable",
+    "envVar",
+    "envVariable",
+    "apiKeyEnvVar",
+})
+
+
 def _extract_js_env_reads(
-    nodes: dict[str, list[Node]], data: bytes, rel_path: str, chash: str, facts: list[Fact]
+    nodes: dict[str, list[Node]],
+    data: bytes,
+    rel_path: str,
+    chash: str,
+    facts: list[Fact],
+    non_product: bool,
 ) -> None:
+    seen: set[tuple[str, int]] = set()
+
+    for pair in nodes["pair"]:
+        k = strip_quotes(node_text(pair.child_by_field_name("key"), data))
+        vnode = pair.child_by_field_name("value")
+        if k in _ENV_PROP_KEYS and vnode is not None and vnode.type == "string":
+            key = strip_quotes(node_text(vnode, data))
+            ln = pair.start_point[0] + 1
+            if key and key.isidentifier() and (key, ln) not in seen:
+                seen.add((key, ln))
+                facts.append(Fact("env_var", key, f"prop:{k}", rel_path, ln, chash))
+
     if b"process.env" not in data and b"import.meta.env" not in data:
         return
-    seen: set[tuple[str, int]] = set()
+
+    const_strings: dict[str, str] = {}
+    for decl in nodes["variable_declarator"]:
+        name_node = decl.child_by_field_name("name")
+        val_node = decl.child_by_field_name("value")
+        if (
+            name_node is not None
+            and name_node.type == "identifier"
+            and val_node is not None
+            and val_node.type in ("string", "template_string")
+        ):
+            v = strip_quotes(node_text(val_node, data))
+            if v:
+                const_strings[node_text(name_node, data)] = v
 
     for member in nodes["member_expression"]:
         obj_txt = node_text(member.child_by_field_name("object"), data)
@@ -94,12 +142,17 @@ def _extract_js_env_reads(
         obj_txt = node_text(sub.child_by_field_name("object"), data)
         if obj_txt in ("process.env", "import.meta.env"):
             idx = sub.child_by_field_name("index")
+            ln = sub.start_point[0] + 1
+            key = ""
             if idx is not None and idx.type == "string":
                 key = strip_quotes(node_text(idx, data))
-                ln = sub.start_point[0] + 1
-                if key and (key, ln) not in seen:
-                    seen.add((key, ln))
-                    facts.append(Fact("env_var", key, f"{obj_txt}[]", rel_path, ln, chash))
+            elif idx is not None and idx.type == "identifier":
+                key = const_strings.get(node_text(idx, data), "")
+            if key and (key, ln) not in seen:
+                seen.add((key, ln))
+                facts.append(Fact("env_var", key, f"{obj_txt}[]", rel_path, ln, chash))
+            elif not key and not non_product:
+                facts.append(Fact("dynamic_env", rel_path, f"{obj_txt}[]", rel_path, ln, chash))
 
     for decl in nodes["variable_declarator"]:
         val_txt = node_text(decl.child_by_field_name("value"), data)
@@ -146,15 +199,20 @@ def _extract_js_cli(
         ln = call.start_point[0] + 1
 
         method = fn_txt.rsplit(".", 1)[-1] if "." in fn_txt else fn_txt
-        if method == "version":
-            facts.append(Fact("cli_flag", "--version", "commander", rel_path, ln, chash))
-            continue
         if method == "allowUnknownOption":
             facts.append(Fact("cli_allow_unknown", "*", "commander", rel_path, ln, chash))
             continue
 
         named_args = args_node.named_children
         if not named_args:
+            continue
+
+        if (
+            method == "version"
+            and "." in fn_txt
+            and named_args[0].type in ("string", "template_string")
+        ):
+            facts.append(Fact("cli_flag", "--version", "commander", rel_path, ln, chash))
             continue
 
         if method in ("option", "requiredOption"):
@@ -173,11 +231,16 @@ def _extract_js_cli(
                     k = strip_quotes(node_text(pair.child_by_field_name("key"), data))
                     if k and re.match(r"^[a-zA-Z0-9_-]+$", k):
                         facts.append(Fact("cli_flag", f"--{k}", "yargs", rel_path, ln, chash))
-        elif method == "command" and named_args[0].type in ("string", "template_string"):
-            spec = strip_quotes(node_text(named_args[0], data)).strip()
-            cmd = spec.split()[0] if spec else ""
-            if cmd and not cmd.startswith(("<", "[", "-")):
-                facts.append(Fact("cli_subcommand", cmd, "commander/yargs", rel_path, ln, chash))
+        elif method == "command":
+            if named_args[0].type in ("string", "template_string"):
+                spec = strip_quotes(node_text(named_args[0], data)).strip()
+                cmd = spec.split()[0] if spec else ""
+                if cmd and not cmd.startswith(("<", "[", "-")):
+                    facts.append(
+                        Fact("cli_subcommand", cmd, "commander/yargs", rel_path, ln, chash)
+                    )
+            else:
+                facts.append(Fact("dynamic_cli", rel_path, "js:command", rel_path, ln, chash))
         elif method == "parseArgs" and named_args[0].type == "object":
             for pair in named_args[0].named_children:
                 if pair.type == "pair":

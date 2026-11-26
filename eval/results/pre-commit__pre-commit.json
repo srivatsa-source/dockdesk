@@ -7,59 +7,20 @@
   "doc_files": 2,
   "code_files": 174,
   "files_scanned": 176,
-  "cold_seconds": 0.5039,
-  "warm_seconds": 0.3415,
-  "cold_peak_mb": 38.34,
-  "warm_peak_mb": 38.92,
+  "cold_seconds": 0.2787,
+  "warm_seconds": 0.2536,
+  "cold_peak_mb": 38.64,
+  "warm_peak_mb": 38.48,
   "summary": {
-    "errors": 1,
+    "errors": 0,
     "warnings": 0,
     "doc_files": 2,
     "total_claims": 4,
     "suppressed_baseline": 0,
-    "elapsed_seconds": 0.5012
+    "elapsed_seconds": 0.2768
   },
-  "findings": [
-    {
-      "id": "347c60b156649390",
-      "kind": "cli_command",
-      "status": "BROKEN",
-      "severity": "error",
-      "doc_path": "CONTRIBUTING.md",
-      "line_start": 47,
-      "line_end": 47,
-      "raw_text": "pre-commit install",
-      "normalized": "pre-commit install",
-      "message": "`pre-commit install`: no such pre-commit subcommand `install`",
-      "evidence": [
-        {
-          "file": "pre_commit/commands/hazmat.py",
-          "line": 13
-        }
-      ],
-      "suggestion": null
-    }
-  ],
+  "findings": [],
   "strict_only_findings": [
-    {
-      "id": "5b9637a032f59773",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "pre_commit/color.py",
-      "line_start": 98,
-      "line_end": 98,
-      "raw_text": "TERM",
-      "normalized": "TERM",
-      "message": "undocumented env var TERM read at pre_commit/color.py:98",
-      "evidence": [
-        {
-          "file": "pre_commit/color.py",
-          "line": 98
-        }
-      ],
-      "suggestion": null
-    },
     {
       "id": "c3966ac2898cafcf",
       "kind": "cli_flag",
@@ -555,25 +516,6 @@
       "suggestion": null
     },
     {
-      "id": "4400fe6d53893f87",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "pre_commit/languages/golang.py",
-      "line_start": 151,
-      "line_end": 151,
-      "raw_text": "PATH",
-      "normalized": "PATH",
-      "message": "undocumented env var PATH read at pre_commit/languages/golang.py:151",
-      "evidence": [
-        {
-          "file": "pre_commit/languages/golang.py",
-          "line": 151
-        }
-      ],
-      "suggestion": null
-    },
-    {
       "id": "f65b8492b038a7bc",
       "kind": "cli_flag",
       "status": "BROKEN",
@@ -664,25 +606,6 @@
         {
           "file": "pre_commit/main.py",
           "line": 39
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "38a979942558b40a",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "pre_commit/main.py",
-      "line_start": 42,
-      "line_end": 42,
-      "raw_text": "PYTHONEXECUTABLE",
-      "normalized": "PYTHONEXECUTABLE",
-      "message": "undocumented env var PYTHONEXECUTABLE read at pre_commit/main.py:42",
-      "evidence": [
-        {
-          "file": "pre_commit/main.py",
-          "line": 42
         }
       ],
       "suggestion": null
@@ -1372,25 +1295,6 @@
       "suggestion": null
     },
     {
-      "id": "e1d8f18db9bd179a",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "pre_commit/parse_shebang.py",
-      "line_start": 32,
-      "line_end": 32,
-      "raw_text": "PATHEXT",
-      "normalized": "PATHEXT",
-      "message": "undocumented env var PATHEXT read at pre_commit/parse_shebang.py:32",
-      "evidence": [
-        {
-          "file": "pre_commit/parse_shebang.py",
-          "line": 32
-        }
-      ],
-      "suggestion": null
-    },
-    {
       "id": "8a3e24619c57c81e",
       "kind": "env_var",
       "status": "BROKEN",
@@ -1405,120 +1309,6 @@
         {
           "file": "pre_commit/store.py",
           "line": 32
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "9e846a04e3536245",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "pre_commit/store.py",
-      "line_start": 33,
-      "line_end": 33,
-      "raw_text": "XDG_CACHE_HOME",
-      "normalized": "XDG_CACHE_HOME",
-      "message": "undocumented env var XDG_CACHE_HOME read at pre_commit/store.py:33",
-      "evidence": [
-        {
-          "file": "pre_commit/store.py",
-          "line": 33
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "96068b4b6b77bb27",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "tests/commands/install_uninstall_test.py",
-      "line_start": 283,
-      "line_end": 283,
-      "raw_text": "GIT_AUTHOR_NAME",
-      "normalized": "GIT_AUTHOR_NAME",
-      "message": "undocumented env var GIT_AUTHOR_NAME read at tests/commands/install_uninstall_test.py:283",
-      "evidence": [
-        {
-          "file": "tests/commands/install_uninstall_test.py",
-          "line": 283
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "b7d01d1d00bb87d8",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "tests/commands/install_uninstall_test.py",
-      "line_start": 284,
-      "line_end": 284,
-      "raw_text": "GIT_COMMITTER_NAME",
-      "normalized": "GIT_COMMITTER_NAME",
-      "message": "undocumented env var GIT_COMMITTER_NAME read at tests/commands/install_uninstall_test.py:284",
-      "evidence": [
-        {
-          "file": "tests/commands/install_uninstall_test.py",
-          "line": 284
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "5ee811fd6f4ef998",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "tests/commands/install_uninstall_test.py",
-      "line_start": 285,
-      "line_end": 285,
-      "raw_text": "GIT_AUTHOR_EMAIL",
-      "normalized": "GIT_AUTHOR_EMAIL",
-      "message": "undocumented env var GIT_AUTHOR_EMAIL read at tests/commands/install_uninstall_test.py:285",
-      "evidence": [
-        {
-          "file": "tests/commands/install_uninstall_test.py",
-          "line": 285
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "ee46758a343c9865",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "tests/commands/install_uninstall_test.py",
-      "line_start": 286,
-      "line_end": 286,
-      "raw_text": "GIT_COMMITTER_EMAIL",
-      "normalized": "GIT_COMMITTER_EMAIL",
-      "message": "undocumented env var GIT_COMMITTER_EMAIL read at tests/commands/install_uninstall_test.py:286",
-      "evidence": [
-        {
-          "file": "tests/commands/install_uninstall_test.py",
-          "line": 286
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "65f8e906ce33adea",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "tests/commands/install_uninstall_test.py",
-      "line_start": 539,
-      "line_end": 539,
-      "raw_text": "SYSTEMROOT",
-      "normalized": "SYSTEMROOT",
-      "message": "undocumented env var SYSTEMROOT read at tests/commands/install_uninstall_test.py:539",
-      "evidence": [
-        {
-          "file": "tests/commands/install_uninstall_test.py",
-          "line": 539
         }
       ],
       "suggestion": null

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+from pathlib import Path
 from typing import Optional
 
 from dockdesk.extract.claims import Claim
@@ -33,6 +34,45 @@ def _extract_min_constraint(spec: str) -> Optional[tuple[str, tuple[int, ...], s
     return None
 
 
+_DEV_PIN_FILES = frozenset({".python-version", ".nvmrc", ".node-version"})
+_DOC_SITE_DIR_NAMES = frozenset({"site", "docs", "website", "web"})
+
+
+def _select_relevant_manifests(
+    manifest_facts: list[Fact], doc_path: str, doc_op: str
+) -> list[Fact]:
+    non_pins = [f for f in manifest_facts if Path(f.file).name not in _DEV_PIN_FILES]
+    candidates = non_pins if non_pins else ([f for f in manifest_facts] if doc_op == "==" else [])
+    if not candidates:
+        return []
+
+    # In monorepos with multiple manifests, prefer the nearest ancestor manifest for doc_path,
+    # excluding doc-site package manifests (e.g. `services/site/package.json`) when the doc
+    # describes the main project rather than the docs site itself.
+    doc_parts = Path(doc_path.replace("\\", "/")).parts[:-1]
+    product_cands = [
+        f
+        for f in candidates
+        if not any(
+            seg.lower() in _DOC_SITE_DIR_NAMES
+            for seg in Path(f.file.replace("\\", "/")).parts[:-1]
+        )
+    ]
+    pool = product_cands if product_cands else candidates
+    scored: list[tuple[int, Fact]] = []
+    for fact in pool:
+        man_parts = Path(fact.file.replace("\\", "/")).parts[:-1]
+        if len(man_parts) <= len(doc_parts) and doc_parts[: len(man_parts)] == man_parts:
+            scored.append((len(man_parts), fact))
+    if scored:
+        best_depth = max(d for d, _ in scored)
+        return [f for d, f in scored if d == best_depth]
+    # No ancestor manifest matches `doc_path`; only fall back to shallow top-level/1-deep
+    # manifests so isolated subpackages (e.g. `packages/data/app/package.json`) don't speak
+    # for the whole repo.
+    return [f for f in pool if len(Path(f.file.replace("\\", "/")).parts) <= 2]
+
+
 def verify_version(claim: Claim, index: FactIndex) -> Finding:
     """Verify a documented runtime version requirement against manifests."""
     if ":" not in claim.normalized:
@@ -57,7 +97,17 @@ def verify_version(claim: Claim, index: FactIndex) -> Finding:
         )
     doc_op, doc_tup, doc_raw = doc_parsed
 
-    for fact in manifest_facts:
+    relevant = _select_relevant_manifests(manifest_facts, claim.doc_path, doc_op)
+    if not relevant:
+        return Finding(
+            claim=claim,
+            status="UNVERIFIABLE",
+            severity="info",
+            message=f"only dev pin files define {runtime} version",
+        )
+
+    major_only = "." not in doc_raw
+    for fact in relevant:
         man_parsed = _extract_min_constraint(fact.value)
         if man_parsed is None:
             continue
@@ -65,7 +115,8 @@ def verify_version(claim: Claim, index: FactIndex) -> Finding:
 
         # Conflict if manifest requires >= M and doc claims D < M,
         # or if manifest is exact pin == M and doc claims different major == D.
-        conflict = (man_op in (">=", "==") and doc_tup[:2] < man_tup[:2]) or (
+        cmp_len = 1 if major_only else 2
+        conflict = (man_op in (">=", "==") and doc_tup[:cmp_len] < man_tup[:cmp_len]) or (
             man_op == "==" and doc_op == "==" and doc_tup[0] != man_tup[0]
         )
 

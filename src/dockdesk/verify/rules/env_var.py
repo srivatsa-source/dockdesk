@@ -7,7 +7,93 @@ from typing import Optional
 
 from dockdesk.extract.claims import Claim
 from dockdesk.facts.index import FactIndex
+from dockdesk.facts.treesitter import is_non_product_path
 from dockdesk.models import EditSuggestion, Finding
+
+_COMMON_ENV_SUFFIXES = (
+    "_ACCESS_TOKEN",
+    "_API_KEY",
+    "_AUTH_TOKEN",
+    "_BASE_URL",
+    "_CLIENT_ID",
+    "_CLIENT_SECRET",
+    "_ENDPOINT_URL",
+    "_PRIVATE_KEY",
+    "_PUBLIC_KEY",
+    "_REST_TOKEN",
+    "_REST_URL",
+    "_SECRET_KEY",
+    "_SECRET",
+    "_TOKEN",
+    "_URL",
+    "_URI",
+    "_KEY",
+    "_HOST",
+    "_PORT",
+    "_PATH",
+    "_DIR",
+    "_MODE",
+    "_MODEL",
+    "_BIN",
+    "_CONFIG",
+    "_TIMEOUT",
+)
+_FRAMEWORK_ENV_PREFIXES = ("NUXT_", "NEXT_PUBLIC_", "VITE_", "EXPO_PUBLIC_", "REACT_APP_")
+
+
+def _close_env_match(name: str, all_env: list[str], index: FactIndex) -> list[str]:
+    cutoff = 0.84 if index.has_dynamic_env else 0.78
+    close = difflib.get_close_matches(name, all_env, n=1, cutoff=cutoff)
+    if close:
+        best = close[0]
+        if any(name == f"{pfx}{best}" for pfx in _FRAMEWORK_ENV_PREFIXES):
+            close = []
+        # Reject cross-provider / cross-feature matches sharing only a prefix or generic suffix.
+        if close:
+            parts_a = name.split("_")
+            parts_b = best.split("_")
+            common_pref = 0
+            for a_tok, b_tok in zip(parts_a, parts_b):
+                if a_tok == b_tok:
+                    common_pref += 1
+                else:
+                    break
+            if common_pref >= 1 and (len(parts_a) > common_pref or len(parts_b) > common_pref):
+                if len(parts_a) != len(parts_b):
+                    close = []
+                else:
+                    tail_a = "_".join(parts_a[common_pref:])
+                    tail_b = "_".join(parts_b[common_pref:])
+                    if difflib.SequenceMatcher(None, tail_a, tail_b).ratio() < 0.78:
+                        close = []
+        if close:
+            for suf in _COMMON_ENV_SUFFIXES:
+                if name.endswith(suf) and best.endswith(suf):
+                    stem_a = name[: -len(suf)]
+                    stem_b = best[: -len(suf)]
+                    if stem_a and stem_b:
+                        ratio = difflib.SequenceMatcher(None, stem_a, stem_b).ratio()
+                        if ratio < 0.74:
+                            close = []
+                    break
+        if (
+            close
+            and index.has_dynamic_env
+            and all(is_non_product_path(f.file) for f in index.env_vars[close[0]])
+        ):
+            close = []
+    if not close:
+        # Match missing service prefix (e.g. API_KEY -> OPENAI_API_KEY), only against product code
+        suffix_matches = [
+            k
+            for k in all_env
+            if k.endswith(f"_{name}")
+            and not any(k.startswith(pfx) for pfx in ("PYTEST_", "TEST_"))
+            and any(not is_non_product_path(f.file) for f in index.env_vars[k])
+        ]
+        if suffix_matches:
+            close = [suffix_matches[0]]
+    return close
 
 
 def verify_env_var(claim: Claim, index: FactIndex, env_ignore: set[str]) -> Finding:
@@ -37,12 +123,7 @@ def verify_env_var(claim: Claim, index: FactIndex, env_ignore: set[str]) -> Find
         )
 
     all_env = sorted(index.env_vars.keys())
-    close = difflib.get_close_matches(name, all_env, n=1, cutoff=0.6)
-    if not close:
-        # Also match suffix/prefix containment like API_KEY -> OPENAI_API_KEY
-        suffix_matches = [k for k in all_env if k.endswith(f"_{name}") or name.endswith(f"_{k}")]
-        if suffix_matches:
-            close = [suffix_matches[0]]
+    close = _close_env_match(name, all_env, index)
 
     ctx = claim.metadata.get("context", "")
     has_env_ctx = bool(claim.metadata.get("has_env_context"))
@@ -55,6 +136,16 @@ def verify_env_var(claim: Claim, index: FactIndex, env_ignore: set[str]) -> Find
             status="UNVERIFIABLE",
             severity="info",
             message="inline uppercase identifier without explicit env context",
+        )
+
+    # When code reads env vars dynamically (e.g. helper functions or BaseSettings) and
+    # no close-match typo was found, absence from static literals is inconclusive.
+    if index.has_dynamic_env and not close:
+        return Finding(
+            claim=claim,
+            status="UNVERIFIABLE",
+            severity="info",
+            message="repository uses dynamic env var lookups",
         )
 
     suggestion: Optional[EditSuggestion] = None
