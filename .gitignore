@@ -1,24 +1,22 @@
-.venv/
-venv/
+# Python
 __pycache__/
-*.pyc
-audit_report.md
-.env
-legacy/
-
-# Packaging
+*.py[cod]
+*$py.class
 *.egg-info/
 dist/
 build/
 .eggs/
+.venv/
+venv/
+env/
 
-# DockDesk runtime outputs
-.dockdesk_cache.db
-.dockdesk_cache/
-merkle_snapshot.json
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 
-# Dashboard
-dashboard/node_modules/
-dashboard/dist/
-dashboard/public/dashboard_data.json
-dashboard_data.json
+# DockDesk local state
+.dockdesk/
+.env
