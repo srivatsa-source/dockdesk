@@ -952,18 +952,22 @@ def extract_claims_from_file(
                             )
                             continue
 
-                    # UPPER_SNAKE env var in inline code
+                    # UPPER_SNAKE env var in inline code (including `$ENV_VAR` in env context)
+                    has_dollar_prefix = code_txt.startswith("$") and len(code_txt) > 1
+                    env_cand = code_txt[1:] if has_dollar_prefix else code_txt
                     if (
                         (not is_changelog)
-                        and "_" in code_txt
-                        and ENV_VAR_RE.match(code_txt)
-                        and code_txt not in COMMON_NON_PROJECT_ENV_VARS
+                        and "_" in env_cand
+                        and ENV_VAR_RE.match(env_cand)
+                        and env_cand not in COMMON_NON_PROJECT_ENV_VARS
                         and not _ENV_NEGATION_OR_ERR_RE.search(line_text)
                     ):
                         has_env_ctx = bool(
                             ENV_CONTEXT_RE.search(line_text)
                             or ENV_CONTEXT_RE.search(current_heading)
                         )
+                        if has_dollar_prefix and not has_env_ctx:
+                            continue
                         claims.append(
                             Claim.create(
                                 kind=ClaimKind.ENV_VAR.value,
@@ -971,7 +975,7 @@ def extract_claims_from_file(
                                 line_start=cur_line,
                                 line_end=cur_line,
                                 raw_text=code_txt,
-                                normalized=code_txt,
+                                normalized=env_cand,
                                 confidence=0.9 if has_env_ctx else 0.7,
                                 metadata={
                                     "context": "inline",

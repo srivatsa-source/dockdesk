@@ -312,4 +312,20 @@ def test_generic_filename_parent_mismatch_and_deep_subpackage_version(tmp_path: 
     assert res.findings == []
 
 
+def test_dollar_prefixed_env_var_requires_env_context(tmp_path: Path) -> None:
+    (tmp_path / "app.py").write_text(
+        "import os\nos.getenv('APP_CONFIG_DIR')\n", encoding="utf-8"
+    )
+    (tmp_path / "README.md").write_text(
+        "Set the `$APP_CONFIG_DIR` environment variable.\n"
+        "Or set the `$APP_CONFIG_PATH` environment variable.\n"
+        "Shell note: `$SHELL_TMP_VAR` without context is ignored.\n",
+        encoding="utf-8",
+    )
+    res = _run_repo(tmp_path)
+    broken = {(f.claim.kind, f.claim.normalized) for f in res.findings}
+    assert broken == {("env_var", "APP_CONFIG_PATH")}
+
+
+
 
