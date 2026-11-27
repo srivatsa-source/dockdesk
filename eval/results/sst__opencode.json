@@ -5,19 +5,19 @@
   "sha": "dc390b6a040ed9ea241599f25f51ddfd8a61734e",
   "clone_status": "cached",
   "doc_files": 747,
-  "code_files": 10037,
-  "files_scanned": 10784,
-  "cold_seconds": 27.9027,
-  "warm_seconds": 27.39,
-  "cold_peak_mb": 182.04,
-  "warm_peak_mb": 182.1,
+  "code_files": 10038,
+  "files_scanned": 10785,
+  "cold_seconds": 26.4637,
+  "warm_seconds": 6.7888,
+  "cold_peak_mb": 216.91,
+  "warm_peak_mb": 111.31,
   "summary": {
     "errors": 103,
     "warnings": 0,
     "doc_files": 747,
     "total_claims": 27616,
     "suppressed_baseline": 0,
-    "elapsed_seconds": 27.8792
+    "elapsed_seconds": 26.4347
   },
   "findings": [
     {

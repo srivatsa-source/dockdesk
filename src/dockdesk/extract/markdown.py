@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import re
 import shlex
+import threading
 import unicodedata
 from pathlib import Path
 from typing import Any, Optional
@@ -15,7 +16,15 @@ from markdown_it.token import Token
 from dockdesk._compat import tomllib
 from dockdesk.extract.claims import Claim, ClaimKind
 
-_MD = MarkdownIt("commonmark").enable("table")
+_MD_TLS = threading.local()
+
+
+def _get_md() -> MarkdownIt:
+    md: Optional[MarkdownIt] = getattr(_MD_TLS, "md", None)
+    if md is None:
+        md = MarkdownIt("commonmark").enable("table")
+        _MD_TLS.md = md
+    return md
 
 IGNORE_FILE_RE = re.compile(r"<!--\s*dockdesk-ignore-file\s*-->")
 IGNORE_NEXT_RE = re.compile(r"<!--\s*dockdesk-ignore\s*-->")
@@ -72,6 +81,7 @@ COMMON_NON_PROJECT_ENV_VARS = frozenset({
     "SIGKILL", "SIGTERM", "SIGINT", "SIGHUP", "SIGQUIT",
     "ENOENT", "EACCES", "EEXIST", "EINVAL", "EPERM", "EADDRINUSE",
     "TRUE", "FALSE", "NULL", "NONE", "DEFAULT", "UNKNOWN",
+    "ENV_VAR", "VAR_NAME",
     "YOUR_API_KEY", "YOUR_TOKEN", "MY_VAR", "FOO_BAR", "EXAMPLE_VAR", "TEST_VAR",
 })
 
@@ -151,15 +161,17 @@ _ENV_NEGATION_OR_ERR_RE = re.compile(
     re.I,
 )
 _TUTORIAL_PATH_LINE_RE = re.compile(
-    r"(?:\b(?:create(?:\s+an?|\s+the)?(?:\s+new)?\s+file|create\s+`|"
+    r"(?:\b(?:create(?:\s+an?|\s+the)?(?:\s+new)?\s+file(?:\s+in)?|create\s+`|"
     r"create\s+or\s+edit|create\s+or\s+update|add\s+a\s+(?:new\s+)?file|"
+    r"for\s+a\s+new\s+\w+\s+.*?\bcreate\b|"
     r"add\s+the\s+following|add\s+a\s+\w+\s+at|replace\s+`|write\s+`|reads\s+`|"
     r"new\s+file|save\s+(?:it\s+)?(?:as|to)|write\s+(?:this\s+|the\s+following\s+)?to|"
+    r"(?:is|are)\s+written\s+to|one-time\s+deps|"
     r"generat(?:e|es|ed|ing)\s+`|into\s+`|logged\s+under|for\s+example|e\.g\.|"
     r"zum\s+beispiel|erstelle\s+`|kreirajte\s+`|crea\s+`|crie\s+`|legg\s+til|"
     r"in\s+place\s+of\b|python\s+port\s+of|ts-sdk\s+equivalent|js\s+equivalent|"
     r"would\s+point\s+at\s+nothing|outside\s+the\s+repo|your\s+root\s+`)\b|"
-    r"oluştur|добавьте|作成)",
+    r"\"[^\"]*\b(?:is\s+defined\s+in|are\s+in)\s+`|oluştur|добавьте|作成)",
     re.I,
 )
 _PATTERN_EXAMPLE_LINE_RE = re.compile(
@@ -192,7 +204,7 @@ def extract_heading_slugs(content: str) -> set[str]:
     for match in MYST_TARGET_RE.finditer(content):
         slugs.add(match.group(1).lower())
 
-    tokens = _MD.parse(content)
+    tokens = _get_md().parse(content)
     i = 0
     while i < len(tokens):
         tok = tokens[i]
@@ -332,6 +344,27 @@ def _looks_like_file_path(token: str) -> bool:
     return bool(stem) and not stem.isdigit()
 
 
+def _strip_shell_comment(cmd: str) -> str:
+    """Strip an unquoted `# ...` comment from a shell command string."""
+    in_single = False
+    in_double = False
+    escaped = False
+    for idx, ch in enumerate(cmd):
+        if escaped:
+            escaped = False
+            continue
+        if ch == "\\" and not in_single:
+            escaped = True
+            continue
+        if ch == "'" and not in_double:
+            in_single = not in_single
+        elif ch == '"' and not in_single:
+            in_double = not in_double
+        elif ch == "#" and not in_single and not in_double and (idx == 0 or cmd[idx - 1].isspace()):
+            return cmd[:idx].strip()
+    return cmd
+
+
 def _parse_shell_segments(block_text: str, start_line: int) -> list[tuple[int, str]]:
     """Split a shell block into (1-based line, command) segments, handling continuations."""
     raw_lines = block_text.splitlines()
@@ -363,11 +396,12 @@ def _parse_shell_segments(block_text: str, start_line: int) -> list[tuple[int, s
             if line_cmd.startswith(prefix):
                 line_cmd = line_cmd[len(prefix):].strip()
                 break
+        line_cmd = _strip_shell_comment(line_cmd)
         if not line_cmd or line_cmd.startswith("#"):
             continue
         # Split chained commands conservatively outside quotes
         for part in re.split(r"\s*(?:&&|\|\||;)\s*", line_cmd):
-            part = part.strip()
+            part = _strip_shell_comment(part.strip())
             if part:
                 segments.append((ln, part))
     return segments
@@ -381,7 +415,10 @@ def _extract_env_from_shell_segment(
         rest = cmd[7:].strip()
         for part in rest.split():
             if "=" in part:
-                name = part.split("=", 1)[0].strip()
+                name, val = part.split("=", 1)
+                name = name.strip()
+                if val.startswith(("$()", "$(", "`")):
+                    continue
                 if ENV_VAR_RE.match(name) and name not in COMMON_NON_PROJECT_ENV_VARS:
                     claims.append(
                         Claim.create(
@@ -402,13 +439,20 @@ def _extract_env_from_shell_segment(
     idx = 0
     pending: list[tuple[str, str]] = []
     while idx < len(tokens) and "=" in tokens[idx] and not tokens[idx].startswith("-"):
-        name = tokens[idx].split("=", 1)[0]
+        name, val = tokens[idx].split("=", 1)
+        if val.startswith(("$(", "`")):
+            # Shell variable capture (`OUTPUT=$(node ...)`) is script-local, not a command prefix.
+            return None
         if ENV_VAR_RE.match(name) and name not in COMMON_NON_PROJECT_ENV_VARS:
             pending.append((name, tokens[idx]))
         idx += 1
     if idx >= len(tokens):
         # Standalone `SERVER_PID=$!` sets a script var, not an env var.
         return None
+    target_cmd = tokens[idx]
+    if target_cmd.endswith(".sh") or Path(target_cmd).name in {"sh", "bash", "zsh"}:
+        # Env vars passed to a shell script are consumed by the script, not app ASTs.
+        return " ".join(tokens[idx:])
     for name, raw_assign in pending:
         claims.append(
             Claim.create(
@@ -452,6 +496,8 @@ def _parse_cli_invocation(
     if head in {"npm", "pnpm", "yarn", "bun"} and len(tokens) >= 2:
         sub = tokens[1]
         ph = ("<", ">", "{", "}", "*", "?")
+        if sub in {"WARN", "ERR!", "notice", "http"}:
+            return None, None, []
         if sub == "run" and len(tokens) >= 3 and not tokens[2].startswith("-"):
             target = tokens[2]
             if not any(ch in target for ch in ph):
@@ -662,6 +708,34 @@ def _extract_versions_from_text(
             )
 
 
+_HUGO_SHORTCODE_PATH_RE = re.compile(
+    r"""\{\{<\s*(?:example|readfile)\b[^>]*\b(?:src|file)=["']([^"']+)["']""",
+    re.IGNORECASE,
+)
+
+
+def _extract_hugo_shortcodes(lines: list[str], rel_doc: str, claims: list[Claim]) -> None:
+    """Extract repo-relative `src=` / `file=` paths from Hugo shortcodes."""
+    for ln, line in enumerate(lines, start=1):
+        for m in _HUGO_SHORTCODE_PATH_RE.finditer(line):
+            raw_p = m.group(1).strip()
+            if not raw_p or raw_p.startswith(("/", "http://", "https://")):
+                continue
+            if _looks_like_file_path(raw_p):
+                claims.append(
+                    Claim.create(
+                        kind=ClaimKind.FILE_PATH.value,
+                        doc_path=rel_doc,
+                        line_start=ln,
+                        line_end=ln,
+                        raw_text=raw_p,
+                        normalized=_strip_dot_slash(raw_p),
+                        confidence=0.9,
+                        metadata={"context": "hugo_shortcode", "tutorial_hint": False},
+                    )
+                )
+
+
 def extract_claims_from_file(
     doc_path: Path,
     repo_root: Path,
@@ -692,10 +766,15 @@ def extract_claims_from_file(
     claims: list[Claim] = []
 
     if doc_path.suffix.lower() == ".rst":
-        _extract_rst_claims(lines, rel_doc, known_clis, ignored_lines, claims)
+        _extract_rst_claims(
+            lines, rel_doc, known_clis, ignored_lines, claims, is_changelog=is_changelog
+        )
         return claims
 
-    tokens = _MD.parse(content)
+    if not is_changelog and "{{<" in content:
+        _extract_hugo_shortcodes(lines, rel_doc, claims)
+
+    tokens = _get_md().parse(content)
     current_heading = ""
 
     i = 0
@@ -758,39 +837,15 @@ def extract_claims_from_file(
                     and any(ln.lstrip().startswith("$ ") for ln in tok.content.splitlines())
                 )
             ):
-                for ln, seg in _parse_shell_segments(tok.content, content_start):
-                    if _is_suppressed(ignored_lines, ln, ln):
-                        continue
-                    rem = _extract_env_from_shell_segment(seg, rel_doc, ln, claims)
-                    if not rem:
-                        continue
-                    cli_cmd, matched_cli, flags = _parse_cli_invocation(rem, known_clis)
-                    if cli_cmd:
-                        claims.append(
-                            Claim.create(
-                                kind=ClaimKind.CLI_COMMAND.value,
-                                doc_path=rel_doc,
-                                line_start=ln,
-                                line_end=ln,
-                                raw_text=rem,
-                                normalized=cli_cmd,
-                                confidence=0.95,
-                                metadata={"cli": matched_cli or "", "heading": current_heading},
-                            )
-                        )
-                    for fl in flags:
-                        claims.append(
-                            Claim.create(
-                                kind=ClaimKind.CLI_FLAG.value,
-                                doc_path=rel_doc,
-                                line_start=ln,
-                                line_end=ln,
-                                raw_text=rem,
-                                normalized=fl,
-                                confidence=0.95,
-                                metadata={"cli": matched_cli or "", "heading": current_heading},
-                            )
-                        )
+                _extract_shell_block_claims(
+                    tok.content,
+                    content_start,
+                    rel_doc,
+                    known_clis,
+                    ignored_lines,
+                    claims,
+                    heading=current_heading,
+                )
             elif (not is_changelog) and lang in CONFIG_LANGS:
                 # Record preceding line and heading as config hint
                 hint = f"{current_heading} {prev_line}".strip()
@@ -991,7 +1046,11 @@ def extract_claims_from_file(
                         and _looks_like_file_path(code_txt)
                         and not _PATTERN_EXAMPLE_LINE_RE.search(line_text)
                     ):
-                        tutorial_hint = bool(_TUTORIAL_PATH_LINE_RE.search(line_text))
+                        prev_line_text = lines[cur_line - 2] if cur_line >= 2 else ""
+                        tutorial_hint = bool(
+                            _TUTORIAL_PATH_LINE_RE.search(line_text)
+                            or _TUTORIAL_PATH_LINE_RE.search(f"{prev_line_text} {line_text}")
+                        )
                         claims.append(
                             Claim.create(
                                 kind=ClaimKind.FILE_PATH.value,
@@ -1015,12 +1074,108 @@ def extract_claims_from_file(
     return claims
 
 
+def _extract_shell_block_claims(
+    block_text: str,
+    content_start: int,
+    rel_doc: str,
+    known_clis: set[str],
+    ignored_lines: set[int],
+    claims: list[Claim],
+    heading: str = "",
+) -> None:
+    for ln, seg in _parse_shell_segments(block_text, content_start):
+        if _is_suppressed(ignored_lines, ln, ln):
+            continue
+        rem = _extract_env_from_shell_segment(seg, rel_doc, ln, claims)
+        if not rem:
+            continue
+        cli_cmd, matched_cli, flags = _parse_cli_invocation(rem, known_clis)
+        if cli_cmd:
+            claims.append(
+                Claim.create(
+                    kind=ClaimKind.CLI_COMMAND.value,
+                    doc_path=rel_doc,
+                    line_start=ln,
+                    line_end=ln,
+                    raw_text=rem,
+                    normalized=cli_cmd,
+                    confidence=0.95,
+                    metadata={"cli": matched_cli or "", "heading": heading},
+                )
+            )
+        for fl in flags:
+            claims.append(
+                Claim.create(
+                    kind=ClaimKind.CLI_FLAG.value,
+                    doc_path=rel_doc,
+                    line_start=ln,
+                    line_end=ln,
+                    raw_text=rem,
+                    normalized=fl,
+                    confidence=0.95,
+                    metadata={"cli": matched_cli or "", "heading": heading},
+                )
+            )
+
+
+def _iter_rst_literal_blocks(lines: list[str]) -> list[tuple[str, int, str]]:
+    """Collect `(lang, start_line, text)` for RST `.. code-block::` and `::` literal blocks."""
+    blocks: list[tuple[str, int, str]] = []
+    n = len(lines)
+    i = 0
+    while i < n:
+        stripped = lines[i].strip()
+        lang = ""
+        is_block_intro = False
+        m_cb = re.match(r"^\.\.\s+code(?:-block)?::\s*([A-Za-z0-9_+-]*)\s*$", stripped, re.I)
+        if m_cb:
+            lang = m_cb.group(1).lower()
+            is_block_intro = True
+        elif stripped.endswith("::") and not stripped.startswith(".. "):
+            is_block_intro = True
+
+        if not is_block_intro:
+            i += 1
+            continue
+
+        j = i + 1
+        # Skip directive options (`:linenos:`, etc.) and blank lines before indented body
+        while j < n and (not lines[j].strip() or lines[j].lstrip().startswith(":")):
+            j += 1
+        if j >= n:
+            break
+        first_indent = len(lines[j]) - len(lines[j].lstrip(" \t"))
+        if first_indent == 0:
+            i += 1
+            continue
+        body_start = j + 1
+        body_lines: list[str] = []
+        while j < n:
+            raw = lines[j]
+            if not raw.strip():
+                body_lines.append("")
+                j += 1
+                continue
+            ind = len(raw) - len(raw.lstrip(" \t"))
+            if ind < first_indent:
+                break
+            body_lines.append(raw[first_indent:] if len(raw) >= first_indent else raw.lstrip())
+            j += 1
+        block_txt = "\n".join(body_lines).rstrip("\n")
+        if block_txt.strip():
+            blocks.append((lang, body_start, block_txt))
+        i = j
+    return blocks
+
+
 def _extract_rst_claims(
     lines: list[str],
     rel_doc: str,
     known_clis: set[str],
     ignored_lines: set[int],
     claims: list[Claim],
+    *,
+    is_changelog: bool = False,
 ) -> None:
     """Best-effort claim extraction for reStructuredText documents."""
     rst_code_re = re.compile(r"``([^`]+)``")
@@ -1029,21 +1184,30 @@ def _extract_rst_claims(
     for ln, line in enumerate(lines, start=1):
         if _is_suppressed(ignored_lines, ln, ln):
             continue
-        _extract_versions_from_text(line, rel_doc, ln, claims)
+        if not is_changelog:
+            _extract_versions_from_text(line, rel_doc, ln, claims)
         for m in rst_link_re.finditer(line):
             href = m.group(1).strip()
-            if href and not href.startswith(("http://", "https://", "mailto:")):
-                claims.append(
-                    Claim.create(
-                        kind=ClaimKind.LINK.value,
-                        doc_path=rel_doc,
-                        line_start=ln,
-                        line_end=ln,
-                        raw_text=href,
-                        normalized=href,
-                        confidence=0.85,
-                    )
+            # Skip RST named hyperlink targets like `<contrib_>` (`.. _contrib: https://...`)
+            if (
+                not href
+                or href.endswith("_")
+                or href.startswith(("http://", "https://", "mailto:"))
+            ):
+                continue
+            claims.append(
+                Claim.create(
+                    kind=ClaimKind.LINK.value,
+                    doc_path=rel_doc,
+                    line_start=ln,
+                    line_end=ln,
+                    raw_text=href,
+                    normalized=href,
+                    confidence=0.85,
                 )
+            )
+        if is_changelog:
+            continue
         for m in rst_code_re.finditer(line):
             code_txt = m.group(1).strip()
             if " " in code_txt:
@@ -1074,15 +1238,91 @@ def _extract_rst_claims(
                             metadata={"cli": matched_cli or ""},
                         )
                     )
-            elif _looks_like_file_path(code_txt):
+            else:
+                if code_txt.startswith("--") and len(code_txt) > 2:
+                    matched_on_line = next(
+                        (
+                            c
+                            for c in known_clis
+                            if re.search(rf"\b{re.escape(c)}\b", line, re.IGNORECASE)
+                        ),
+                        None,
+                    )
+                    if matched_on_line and not _PKG_RUNNER_RE.search(line):
+                        claims.append(
+                            Claim.create(
+                                kind=ClaimKind.CLI_FLAG.value,
+                                doc_path=rel_doc,
+                                line_start=ln,
+                                line_end=ln,
+                                raw_text=code_txt,
+                                normalized=code_txt.split("=", 1)[0],
+                                confidence=0.85,
+                                metadata={"cli": matched_on_line},
+                            )
+                        )
+                        continue
+                has_dollar = code_txt.startswith("$") and len(code_txt) > 1
+                env_cand = code_txt[1:] if has_dollar else code_txt
+                if (
+                    "_" in env_cand
+                    and ENV_VAR_RE.match(env_cand)
+                    and env_cand not in COMMON_NON_PROJECT_ENV_VARS
+                    and not _ENV_NEGATION_OR_ERR_RE.search(line)
+                ):
+                    has_env_ctx = bool(ENV_CONTEXT_RE.search(line))
+                    if not (has_dollar and not has_env_ctx):
+                        claims.append(
+                            Claim.create(
+                                kind=ClaimKind.ENV_VAR.value,
+                                doc_path=rel_doc,
+                                line_start=ln,
+                                line_end=ln,
+                                raw_text=code_txt,
+                                normalized=env_cand,
+                                confidence=0.85 if has_env_ctx else 0.7,
+                                metadata={"context": "inline", "has_env_context": has_env_ctx},
+                            )
+                        )
+                        continue
+                if _looks_like_file_path(code_txt) and not _PATTERN_EXAMPLE_LINE_RE.search(line):
+                    claims.append(
+                        Claim.create(
+                            kind=ClaimKind.FILE_PATH.value,
+                            doc_path=rel_doc,
+                            line_start=ln,
+                            line_end=ln,
+                            raw_text=code_txt,
+                            normalized=_strip_dot_slash(code_txt),
+                            confidence=0.85,
+                            metadata={"tutorial_hint": bool(_TUTORIAL_PATH_LINE_RE.search(line))},
+                        )
+                    )
+
+    if is_changelog:
+        return
+    for lang, bstart, btxt in _iter_rst_literal_blocks(lines):
+        if _is_suppressed(ignored_lines, bstart, bstart):
+            continue
+        if lang in SHELL_LANGS or (
+            lang == ""
+            and any(
+                ln_txt.lstrip().startswith(("$ ", "python ", "pip ", "uv ", "make "))
+                for ln_txt in btxt.splitlines()
+            )
+        ):
+            _extract_shell_block_claims(btxt, bstart, rel_doc, known_clis, ignored_lines, claims)
+        elif lang in CONFIG_LANGS:
+            for key in _extract_config_keys(lang, btxt):
                 claims.append(
                     Claim.create(
-                        kind=ClaimKind.FILE_PATH.value,
+                        kind=ClaimKind.CONFIG_KEY.value,
                         doc_path=rel_doc,
-                        line_start=ln,
-                        line_end=ln,
-                        raw_text=code_txt,
-                        normalized=_strip_dot_slash(code_txt),
-                        confidence=0.85,
+                        line_start=bstart,
+                        line_end=bstart,
+                        raw_text=key,
+                        normalized=key,
+                        confidence=0.8,
+                        metadata={"lang": lang, "hint": ""},
                     )
                 )

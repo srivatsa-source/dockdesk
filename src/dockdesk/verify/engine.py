@@ -80,6 +80,7 @@ def verify_claims(
     index: FactIndex,
     config: Optional[DockDeskConfig] = None,
     strict: Optional[bool] = None,
+    precomputed_paths: Optional[tuple[str, ...] | list[str]] = None,
 ) -> VerifyResult:
     """Run all deterministic rules against extracted claims and return sorted findings."""
     cfg = config or DockDeskConfig()
@@ -89,7 +90,27 @@ def verify_claims(
 
     gitignore = load_gitignore_spec(index.root) if cfg.respect_gitignore else None
     local_gitignore_cache: dict[Path, Optional[pathspec.GitIgnoreSpec]] = {}
-    repo_basenames, all_rel_paths = _collect_repo_paths(index.root, cfg.respect_gitignore)
+    if precomputed_paths is not None:
+        all_rel_paths = list(precomputed_paths)
+        repo_basenames: dict[str, list[str]] = {}
+        for rel_posix in all_rel_paths:
+            fname = rel_posix.rsplit("/", 1)[-1]
+            repo_basenames.setdefault(fname, []).append(rel_posix)
+    else:
+        repo_basenames, all_rel_paths = _collect_repo_paths(index.root, cfg.respect_gitignore)
+
+    all_rel_set = set(all_rel_paths)
+    seen_dirs: set[str] = set()
+    dir_tail_map: dict[str, list[str]] = {}
+    for rel_posix in all_rel_paths:
+        pos = rel_posix.find("/")
+        while pos != -1:
+            d = rel_posix[:pos]
+            if d not in seen_dirs:
+                seen_dirs.add(d)
+                last_seg = d.rsplit("/", 1)[-1]
+                dir_tail_map.setdefault(last_seg, []).append(d)
+            pos = rel_posix.find("/", pos + 1)
 
     block_keys_by_span: dict[tuple[str, int, int], set[str]] = {}
     for c in claims:
@@ -113,7 +134,14 @@ def verify_claims(
 
         if claim.kind == ClaimKind.FILE_PATH.value:
             finding = verify_file_path(
-                claim, index, repo_basenames, all_rel_paths, gitignore, local_gitignore_cache
+                claim,
+                index,
+                repo_basenames,
+                all_rel_paths,
+                gitignore,
+                local_gitignore_cache,
+                all_rel_set,
+                dir_tail_map,
             )
         elif claim.kind == ClaimKind.LINK.value:
             finding = verify_link(claim, index, all_rel_paths)

@@ -2,7 +2,10 @@
 
 from __future__ import annotations
 
+import hashlib
+import os
 import subprocess
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Optional
@@ -103,25 +106,35 @@ class FactIndex:
     lockfiles: dict[str, list[Fact]] = field(default_factory=dict)
     git_renames: dict[str, str] = field(default_factory=dict)
     _markdown_headings_cache: dict[str, set[str]] = field(default_factory=dict)
+    _new_cache_entries: list[tuple[str, int, int, str, str, list[Fact]]] = field(
+        default_factory=list
+    )
 
     @classmethod
-    def build(
+    def build_manifests(
         cls,
         root: Path,
         code_files: list[Path],
         extra_cli_names: Optional[list[str]] = None,
     ) -> FactIndex:
-        """Build a FactIndex from discovered repository code and manifest files."""
+        """Build manifest-only facts fast to seed CLI and package names before doc extraction."""
         idx = cls(root=root.resolve())
         for name in extra_cli_names or []:
             if name.strip():
                 idx.cli_names.add(name.strip().lower())
 
-        for path in code_files:
+        def _rel(p: Path) -> str:
             try:
-                rel_posix = path.resolve().relative_to(idx.root).as_posix()
+                return p.relative_to(idx.root).as_posix()
             except ValueError:
-                rel_posix = path.as_posix()
+                try:
+                    return p.resolve().relative_to(idx.root).as_posix()
+                except ValueError:
+                    return p.as_posix()
+
+        manifest_items: list[tuple[Path, str]] = []
+        for path in code_files:
+            rel_posix = _rel(path)
 
             lower_name = path.name.lower()
             if path.name == "package.json":
@@ -135,18 +148,115 @@ class FactIndex:
             ):
                 idx.has_compose = True
 
-            file_facts: list[Fact] = []
             if _is_manifest(path, rel_posix):
-                file_facts.extend(extract_manifest_facts(path, rel_posix))
-            if path.suffix.lower() in PYTHON_EXTS:
-                file_facts.extend(extract_python_facts(path, rel_posix))
-            elif path.suffix.lower() in JS_EXTS:
-                file_facts.extend(extract_js_facts(path, rel_posix))
+                manifest_items.append((path, rel_posix))
 
-            for fact in file_facts:
+        if len(manifest_items) > 8:
+            with ThreadPoolExecutor(max_workers=min(8, os.cpu_count() or 4)) as pool:
+                for file_facts in pool.map(
+                    lambda item: extract_manifest_facts(item[0], item[1]), manifest_items
+                ):
+                    for fact in file_facts:
+                        idx.add_fact(fact)
+        else:
+            for path, rel_posix in manifest_items:
+                for fact in extract_manifest_facts(path, rel_posix):
+                    idx.add_fact(fact)
+
+        return idx
+
+    @classmethod
+    def build(
+        cls,
+        root: Path,
+        code_files: list[Path],
+        extra_cli_names: Optional[list[str]] = None,
+        *,
+        active_kinds: Optional[frozenset[str]] = None,
+        env_tokens: Optional[tuple[bytes, ...]] = None,
+        skip_git_renames: bool = False,
+        cached_facts: Optional[dict[str, tuple[int, int, str, str, list[Fact]]]] = None,
+        manifest_index: Optional[FactIndex] = None,
+        cached_renames: Optional[dict[str, str]] = None,
+    ) -> FactIndex:
+        """Build a FactIndex from discovered repository code and manifest files."""
+        if manifest_index is not None:
+            idx = manifest_index
+        else:
+            idx = cls.build_manifests(root, code_files, extra_cli_names=extra_cli_names)
+
+        if active_kinds is None and env_tokens is None:
+            scope = "full"
+        else:
+            kind_str = "+".join(sorted(active_kinds)) if active_kinds else "none"
+            if env_tokens is not None:
+                sig = hashlib.sha256(b"|".join(sorted(env_tokens))).hexdigest()[:8]
+                scope = f"{kind_str}:{sig}"
+            else:
+                scope = kind_str
+
+        cache = cached_facts or {}
+        pending: list[tuple[Path, str, int, int]] = []
+
+        for path in code_files:
+            sfx = path.suffix.lower()
+            if sfx not in PYTHON_EXTS and sfx not in JS_EXTS:
+                continue
+            try:
+                rel_posix = path.relative_to(idx.root).as_posix()
+            except ValueError:
+                try:
+                    rel_posix = path.resolve().relative_to(idx.root).as_posix()
+                except ValueError:
+                    rel_posix = path.as_posix()
+            try:
+                st = path.stat()
+                mtime_ns = st.st_mtime_ns
+                file_size = st.st_size
+            except OSError:
+                continue
+
+            cached = cache.get(rel_posix)
+            if cached is not None:
+                c_mtime, c_size, _c_hash, c_scope, c_facts = cached
+                if c_mtime == mtime_ns and c_size == file_size and (
+                    c_scope == "full" or c_scope == scope
+                ):
+                    for fact in c_facts:
+                        idx.add_fact(fact)
+                    continue
+            pending.append((path, rel_posix, mtime_ns, file_size))
+
+        def _parse_one(
+            item: tuple[Path, str, int, int],
+        ) -> tuple[str, int, int, str, list[Fact]]:
+            p, rel, mt, sz = item
+            if p.suffix.lower() in PYTHON_EXTS:
+                ff = extract_python_facts(
+                    p, rel, active_kinds=active_kinds, env_tokens=env_tokens
+                )
+            else:
+                ff = extract_js_facts(
+                    p, rel, active_kinds=active_kinds, env_tokens=env_tokens
+                )
+            ch = ff[0].content_hash if ff else ""
+            return rel, mt, sz, ch, ff
+
+        if len(pending) > 8:
+            with ThreadPoolExecutor(max_workers=min(8, os.cpu_count() or 4)) as pool:
+                parsed_results = list(pool.map(_parse_one, pending))
+        else:
+            parsed_results = [_parse_one(item) for item in pending]
+
+        for rel, mt, sz, ch, ff in parsed_results:
+            for fact in ff:
                 idx.add_fact(fact)
+            idx._new_cache_entries.append((rel, mt, sz, ch, scope, ff))
 
-        idx.git_renames = _load_git_renames(idx.root)
+        if not skip_git_renames:
+            idx.git_renames = (
+                cached_renames if cached_renames is not None else _load_git_renames(idx.root)
+            )
         return idx
 
     def add_fact(self, fact: Fact) -> None:

@@ -1,0 +1,51 @@
+{
+  "group": "Go",
+  "repo": "charmbracelet/glow",
+  "branch": "main",
+  "sha": "8b0600fa445535b9c53194c0d4f7fe3cf700ef3e",
+  "clone_status": "cached",
+  "doc_files": 1,
+  "code_files": 46,
+  "files_scanned": 47,
+  "cold_seconds": 0.1492,
+  "warm_seconds": 0.0148,
+  "cold_peak_mb": 35.54,
+  "warm_peak_mb": 34.73,
+  "summary": {
+    "errors": 1,
+    "warnings": 0,
+    "doc_files": 1,
+    "total_claims": 9,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 0.1471
+  },
+  "findings": [
+    {
+      "id": "d5486494fd1525fc",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 113,
+      "line_end": 113,
+      "raw_text": "requires Go 1.21+",
+      "normalized": "go:>=1.21",
+      "message": "go 1.21 documented, but go.mod:3 specifies `1.26.7`",
+      "evidence": [
+        {
+          "file": "go.mod",
+          "line": 3
+        }
+      ],
+      "suggestion": {
+        "file": "README.md",
+        "line_start": 113,
+        "line_end": 113,
+        "old_text": "1.21",
+        "new_text": "1.26.7",
+        "description": "Update go version to 1.26.7"
+      }
+    }
+  ],
+  "strict_only_findings": []
+}

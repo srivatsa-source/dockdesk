@@ -1,0 +1,82 @@
+{
+  "group": "Python",
+  "repo": "simonw/datasette",
+  "branch": "main",
+  "sha": "b3f89cabe211650764db570dbebee9d9228864d4",
+  "clone_status": "cached",
+  "doc_files": 38,
+  "code_files": 253,
+  "files_scanned": 291,
+  "cold_seconds": 2.2079,
+  "warm_seconds": 0.1039,
+  "cold_peak_mb": 103.16,
+  "warm_peak_mb": 37.33,
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "doc_files": 38,
+    "total_claims": 1377,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 2.2012
+  },
+  "findings": [],
+  "strict_only_findings": [
+    {
+      "id": "f77332c03fc7c620",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "datasette/cli.py",
+      "line_start": 245,
+      "line_end": 245,
+      "raw_text": "DATASETTE_PUBLISH_SECRET",
+      "normalized": "DATASETTE_PUBLISH_SECRET",
+      "message": "undocumented env var DATASETTE_PUBLISH_SECRET read at datasette/cli.py:245",
+      "evidence": [
+        {
+          "file": "datasette/cli.py",
+          "line": 245
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f2b84e004f0dab1b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "datasette/publish/heroku.py",
+      "line_start": 36,
+      "line_end": 36,
+      "raw_text": "--tar option to pass to Heroku, e.g. --tar=",
+      "normalized": "--tar option to pass to Heroku, e.g. --tar=",
+      "message": "undocumented CLI flag --tar option to pass to Heroku, e.g. --tar= defined at datasette/publish/heroku.py:36",
+      "evidence": [
+        {
+          "file": "datasette/publish/heroku.py",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "897c5179373e965a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/conf.py",
+      "line_start": 40,
+      "line_end": 40,
+      "raw_text": "DISABLE_SPHINX_INLINE_TABS",
+      "normalized": "DISABLE_SPHINX_INLINE_TABS",
+      "message": "undocumented env var DISABLE_SPHINX_INLINE_TABS read at docs/conf.py:40",
+      "evidence": [
+        {
+          "file": "docs/conf.py",
+          "line": 40
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

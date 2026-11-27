@@ -1,0 +1,253 @@
+{
+  "group": "Python",
+  "repo": "pallets/flask",
+  "branch": "main",
+  "sha": "49943b5a94413a530761350f04e896f76e8d620e",
+  "clone_status": "cached",
+  "doc_files": 81,
+  "code_files": 100,
+  "files_scanned": 181,
+  "cold_seconds": 0.755,
+  "warm_seconds": 0.0523,
+  "cold_peak_mb": 43.13,
+  "warm_peak_mb": 35.5,
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "doc_files": 81,
+    "total_claims": 210,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 0.7522
+  },
+  "findings": [],
+  "strict_only_findings": [
+    {
+      "id": "0cfe351233224bc4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/flask/app.py",
+      "line_start": 706,
+      "line_end": 706,
+      "raw_text": "FLASK_RUN_FROM_CLI",
+      "normalized": "FLASK_RUN_FROM_CLI",
+      "message": "undocumented env var FLASK_RUN_FROM_CLI read at src/flask/app.py:706",
+      "evidence": [
+        {
+          "file": "src/flask/app.py",
+          "line": 706
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8ecb6ecefe23adfd",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/flask/app.py",
+      "line_start": 1668,
+      "line_end": 1668,
+      "raw_text": "werkzeug.debug.preserve_context",
+      "normalized": "werkzeug.debug.preserve_context",
+      "message": "undocumented env var werkzeug.debug.preserve_context read at src/flask/app.py:1668",
+      "evidence": [
+        {
+          "file": "src/flask/app.py",
+          "line": 1668
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "346c10ca943e1fb3",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/flask/cli.py",
+      "line_start": 485,
+      "line_end": 485,
+      "raw_text": "--no-debug",
+      "normalized": "--no-debug",
+      "message": "undocumented CLI flag --no-debug defined at src/flask/cli.py:485",
+      "evidence": [
+        {
+          "file": "src/flask/cli.py",
+          "line": 485
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0d9950e0c930c4de",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/flask/cli.py",
+      "line_start": 884,
+      "line_end": 884,
+      "raw_text": "--cert",
+      "normalized": "--cert",
+      "message": "undocumented CLI flag --cert defined at src/flask/cli.py:884",
+      "evidence": [
+        {
+          "file": "src/flask/cli.py",
+          "line": 884
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0abb9f209bd0d354",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/flask/cli.py",
+      "line_start": 890,
+      "line_end": 890,
+      "raw_text": "--key",
+      "normalized": "--key",
+      "message": "undocumented CLI flag --key defined at src/flask/cli.py:890",
+      "evidence": [
+        {
+          "file": "src/flask/cli.py",
+          "line": 890
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "023fef3adc68a58d",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/flask/cli.py",
+      "line_start": 897,
+      "line_end": 897,
+      "raw_text": "--reload",
+      "normalized": "--reload",
+      "message": "undocumented CLI flag --reload defined at src/flask/cli.py:897",
+      "evidence": [
+        {
+          "file": "src/flask/cli.py",
+          "line": 897
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "daa63ffeb16cfd0c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/flask/cli.py",
+      "line_start": 903,
+      "line_end": 903,
+      "raw_text": "--debugger",
+      "normalized": "--debugger",
+      "message": "undocumented CLI flag --debugger defined at src/flask/cli.py:903",
+      "evidence": [
+        {
+          "file": "src/flask/cli.py",
+          "line": 903
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8c0acd82daaa2787",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/flask/cli.py",
+      "line_start": 909,
+      "line_end": 909,
+      "raw_text": "--with-threads",
+      "normalized": "--with-threads",
+      "message": "undocumented CLI flag --with-threads defined at src/flask/cli.py:909",
+      "evidence": [
+        {
+          "file": "src/flask/cli.py",
+          "line": 909
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "557e321245e12891",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/flask/cli.py",
+      "line_start": 909,
+      "line_end": 909,
+      "raw_text": "--without-threads",
+      "normalized": "--without-threads",
+      "message": "undocumented CLI flag --without-threads defined at src/flask/cli.py:909",
+      "evidence": [
+        {
+          "file": "src/flask/cli.py",
+          "line": 909
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1fb368f6472f71b2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/flask/cli.py",
+      "line_start": 1019,
+      "line_end": 1019,
+      "raw_text": "PYTHONSTARTUP",
+      "normalized": "PYTHONSTARTUP",
+      "message": "undocumented env var PYTHONSTARTUP read at src/flask/cli.py:1019",
+      "evidence": [
+        {
+          "file": "src/flask/cli.py",
+          "line": 1019
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4f13fc33adbcadd1",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/flask/cli.py",
+      "line_start": 1048,
+      "line_end": 1048,
+      "raw_text": "--sort",
+      "normalized": "--sort",
+      "message": "undocumented CLI flag --sort defined at src/flask/cli.py:1048",
+      "evidence": [
+        {
+          "file": "src/flask/cli.py",
+          "line": 1048
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "665a456a43b889a1",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/flask/cli.py",
+      "line_start": 1058,
+      "line_end": 1058,
+      "raw_text": "--all-methods",
+      "normalized": "--all-methods",
+      "message": "undocumented CLI flag --all-methods defined at src/flask/cli.py:1058",
+      "evidence": [
+        {
+          "file": "src/flask/cli.py",
+          "line": 1058
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

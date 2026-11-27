@@ -1,0 +1,44 @@
+{
+  "group": "JS/TS",
+  "repo": "honojs/hono",
+  "branch": "main",
+  "sha": "717dc17cb80bff270ddc557614fe3c3e1b916a1f",
+  "clone_status": "cached",
+  "doc_files": 17,
+  "code_files": 525,
+  "files_scanned": 542,
+  "cold_seconds": 2.2,
+  "warm_seconds": 0.1771,
+  "cold_peak_mb": 51.04,
+  "warm_peak_mb": 36.26,
+  "summary": {
+    "errors": 1,
+    "warnings": 0,
+    "doc_files": 17,
+    "total_claims": 39,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 2.1964
+  },
+  "findings": [
+    {
+      "id": "24e4465f7565536c",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/MAINTAINING.md",
+      "line_start": 43,
+      "line_end": 43,
+      "raw_text": "npm stage publish",
+      "normalized": "npm stage",
+      "message": "`npm stage`: no such package.json script `stage`",
+      "evidence": [
+        {
+          "file": "benchmarks/routers/package.json",
+          "line": 6
+        }
+      ],
+      "suggestion": null
+    }
+  ],
+  "strict_only_findings": []
+}

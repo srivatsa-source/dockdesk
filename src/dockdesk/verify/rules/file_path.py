@@ -70,6 +70,8 @@ def verify_file_path(
     all_rel_paths: list[str],
     gitignore: Optional[pathspec.GitIgnoreSpec] = None,
     local_gitignore_cache: Optional[dict[Path, Optional[pathspec.GitIgnoreSpec]]] = None,
+    all_rel_set: Optional[set[str]] = None,
+    dir_tail_map: Optional[dict[str, list[str]]] = None,
 ) -> Finding:
     """Verify that a documented file or directory path exists in the repository."""
     norm = claim.normalized.strip()
@@ -126,12 +128,33 @@ def verify_file_path(
     if "/" in clean or is_dir_claim:
         suffix = f"/{clean}"
         if is_dir_claim:
-            matched = next(
-                (p for p in all_rel_paths if p.startswith(f"{clean}/") or f"{suffix}/" in p),
-                None,
-            )
+            if dir_tail_map is not None:
+                last_seg = clean.rsplit("/", 1)[-1]
+                matched = next(
+                    (
+                        d
+                        for d in dir_tail_map.get(last_seg, ())
+                        if d == clean or d.endswith(suffix)
+                    ),
+                    None,
+                )
+            else:
+                matched = next(
+                    (p for p in all_rel_paths if p.startswith(f"{clean}/") or f"{suffix}/" in p),
+                    None,
+                )
         else:
-            matched = next((p for p in all_rel_paths if p == clean or p.endswith(suffix)), None)
+            bname = clean.rsplit("/", 1)[-1]
+            if all_rel_set is not None and clean in all_rel_set:
+                matched = clean
+            elif repo_basenames:
+                matched = next(
+                    (p for p in repo_basenames.get(bname, ()) if p.endswith(suffix)), None
+                )
+            else:
+                matched = next(
+                    (p for p in all_rel_paths if p == clean or p.endswith(suffix)), None
+                )
         if matched is not None:
             return Finding(
                 claim=claim,

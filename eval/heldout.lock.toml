@@ -1,0 +1,57 @@
+generated = "2026-11-27"
+
+[[repos]]
+group = "Python"
+repo = "simonw/datasette"
+branch = "main"
+sha = "b3f89cabe211650764db570dbebee9d9228864d4"
+date = "2026-11-27"
+
+[[repos]]
+group = "Python"
+repo = "pallets/flask"
+branch = "main"
+sha = "49943b5a94413a530761350f04e896f76e8d620e"
+date = "2026-11-27"
+
+[[repos]]
+group = "JS/TS"
+repo = "google-gemini/gemini-cli"
+branch = "main"
+sha = "60f8082b14ffa7f10b608270232f3f57b5abbec8"
+date = "2026-11-27"
+
+[[repos]]
+group = "JS/TS"
+repo = "cline/cline"
+branch = "main"
+sha = "cbc7d1419a74464c622117a740fdfe87a5e0a7b2"
+date = "2026-11-27"
+
+[[repos]]
+group = "JS/TS"
+repo = "honojs/hono"
+branch = "main"
+sha = "717dc17cb80bff270ddc557614fe3c3e1b916a1f"
+date = "2026-11-27"
+
+[[repos]]
+group = "Go"
+repo = "cli/cli"
+branch = "trunk"
+sha = "aec38089147ae38264668843fa6126022c56a0e4"
+date = "2026-11-27"
+
+[[repos]]
+group = "Go"
+repo = "charmbracelet/glow"
+branch = "main"
+sha = "8b0600fa445535b9c53194c0d4f7fe3cf700ef3e"
+date = "2026-11-27"
+
+[[repos]]
+group = "Go"
+repo = "goreleaser/goreleaser"
+branch = "main"
+sha = "aafac3888c6ab78b5d10bc0014d7b311ba5aa944"
+date = "2026-11-27"

@@ -2,10 +2,12 @@
 
 from __future__ import annotations
 
-import contextlib
+import hashlib
+import json
 import os
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any, Optional
 
@@ -130,24 +132,152 @@ def _run_check_pipeline(
         )
         return root, cfg, doc_files, empty_res, time.perf_counter() - t0
 
-    index = FactIndex.build(root, discovered.code_files, extra_cli_names=cfg.cli_names)
+    def _git_head_token(repo_root: Path) -> str:
+        head_file = repo_root / ".git" / "HEAD"
+        try:
+            head_txt = head_file.read_text(encoding="utf-8", errors="ignore").strip()
+            if head_txt.startswith("ref: "):
+                ref_path = repo_root / ".git" / head_txt[5:].strip()
+                if ref_path.is_file():
+                    return ref_path.read_text(encoding="utf-8", errors="ignore").strip()
+            return head_txt
+        except OSError:
+            return ""
+
+    def _rel_doc_posix(doc: Path) -> str:
+        try:
+            return doc.relative_to(root).as_posix()
+        except ValueError:
+            try:
+                return doc.resolve().relative_to(root).as_posix()
+            except ValueError:
+                return doc.as_posix()
+
+    use_strict = cfg.strict if strict is None else strict
+    manifest_idx = FactIndex.build_manifests(
+        root, discovered.code_files, extra_cli_names=cfg.cli_names
+    )
+    cli_sig = hashlib.sha256(
+        "|".join(sorted(manifest_idx.cli_names)).encode("utf-8")
+    ).hexdigest()[:12]
+
+    store: Optional[LinkStore] = None
+    cached_facts = None
+    cached_doc_claims: dict[str, tuple[int, int, str, list[Claim]]] = {}
+    cached_renames: Optional[dict[str, str]] = None
+    head_tok = _git_head_token(root)
+    try:
+        store = LinkStore(root)
+        cached_facts = store.load_file_facts()
+        cached_doc_claims = store.load_doc_claims()
+        if head_tok:
+            raw_renames = store.load_meta(f"git_renames:{head_tok}")
+            if raw_renames is not None:
+                cached_renames = json.loads(raw_renames)
+    except (OSError, json.JSONDecodeError):
+        store = None
 
     claims: list[Claim] = []
+    uncached_docs: list[tuple[Path, str, int, int]] = []
     for doc in doc_files:
-        claims.extend(extract_claims_from_file(doc, root, cli_names=index.cli_names))
+        rel_doc = _rel_doc_posix(doc)
+        try:
+            st = doc.stat()
+            mt, sz = st.st_mtime_ns, st.st_size
+        except OSError:
+            uncached_docs.append((doc, rel_doc, 0, 0))
+            continue
+        hit = cached_doc_claims.get(rel_doc)
+        if hit is not None and hit[0] == mt and hit[1] == sz and hit[2] == cli_sig:
+            claims.extend(hit[3])
+        else:
+            uncached_docs.append((doc, rel_doc, mt, sz))
 
-    result = verify_claims(claims, index, config=cfg, strict=strict)
+    new_doc_entries: list[tuple[str, int, int, str, list[Claim]]] = []
+    if len(uncached_docs) > 8:
+        with ThreadPoolExecutor(max_workers=min(8, os.cpu_count() or 4)) as pool:
+            doc_claim_lists = list(
+                pool.map(
+                    lambda item: extract_claims_from_file(
+                        item[0], root, cli_names=manifest_idx.cli_names
+                    ),
+                    uncached_docs,
+                )
+            )
+        for (_, rel_doc, mt, sz), dc in zip(uncached_docs, doc_claim_lists):
+            claims.extend(dc)
+            if mt:
+                new_doc_entries.append((rel_doc, mt, sz, cli_sig, dc))
+    else:
+        for doc, rel_doc, mt, sz in uncached_docs:
+            dc = extract_claims_from_file(doc, root, cli_names=manifest_idx.cli_names)
+            claims.extend(dc)
+            if mt:
+                new_doc_entries.append((rel_doc, mt, sz, cli_sig, dc))
 
-    # Persist claim <-> evidence links for impact queries and MCP
-    try:
-        scanned_rels: set[str] = set()
-        for doc in doc_files:
-            with contextlib.suppress(ValueError):
-                scanned_rels.add(doc.resolve().relative_to(root).as_posix())
-        with LinkStore(root) as store:
-            store.save_run(claims, result.all_outcomes, index, scanned_rels)
-    except OSError:
-        pass
+    if use_strict:
+        active_kinds: Optional[frozenset[str]] = None
+        env_tokens: Optional[tuple[bytes, ...]] = None
+        skip_git_renames = False
+    else:
+        kinds_set: set[str] = set()
+        env_tok_set: set[bytes] = set()
+        has_file_path = False
+        for c in claims:
+            if c.kind == "env_var":
+                kinds_set.add("env")
+                norm_u = c.normalized.strip()
+                if norm_u:
+                    env_tok_set.add(norm_u.encode("utf-8", errors="ignore"))
+                    for seg in norm_u.split("_"):
+                        if len(seg) >= 4:
+                            env_tok_set.add(seg.encode("utf-8", errors="ignore"))
+            elif c.kind in ("cli_flag", "cli_command"):
+                kinds_set.add("cli")
+            elif c.kind == "config_key":
+                kinds_set.add("cfg")
+            elif c.kind == "file_path":
+                has_file_path = True
+        active_kinds = frozenset(kinds_set)
+        env_tokens = tuple(sorted(env_tok_set)) if "env" in kinds_set else ()
+        skip_git_renames = not has_file_path
+
+    index = FactIndex.build(
+        root,
+        discovered.code_files,
+        extra_cli_names=cfg.cli_names,
+        active_kinds=active_kinds,
+        env_tokens=env_tokens,
+        skip_git_renames=skip_git_renames,
+        cached_facts=cached_facts,
+        manifest_index=manifest_idx,
+        cached_renames=cached_renames,
+    )
+
+    result = verify_claims(
+        claims,
+        index,
+        config=cfg,
+        strict=use_strict,
+        precomputed_paths=discovered.all_rel_paths,
+    )
+
+    # Persist claim <-> evidence links and caches for warm runs and impact queries
+    if store is not None:
+        try:
+            scanned_rels = {_rel_doc_posix(doc) for doc in doc_files}
+            if index._new_cache_entries:
+                store.save_file_facts(index._new_cache_entries)
+            if new_doc_entries:
+                store.save_doc_claims(new_doc_entries)
+            if not skip_git_renames and cached_renames is None and head_tok:
+                store.save_meta(f"git_renames:{head_tok}", json.dumps(index.git_renames))
+            if new_doc_entries or index._new_cache_entries:
+                store.save_run(claims, result.all_outcomes, index, scanned_rels)
+        except OSError:
+            pass
+        finally:
+            store.close()
 
     if changed is not None:
         impacted = compute_impact(claims, result.all_outcomes, index, changed)

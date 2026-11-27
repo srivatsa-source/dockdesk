@@ -1,0 +1,4822 @@
+{
+  "group": "JS/TS",
+  "repo": "google-gemini/gemini-cli",
+  "branch": "main",
+  "sha": "60f8082b14ffa7f10b608270232f3f57b5abbec8",
+  "clone_status": "cached",
+  "doc_files": 117,
+  "code_files": 2502,
+  "files_scanned": 2619,
+  "cold_seconds": 13.7922,
+  "warm_seconds": 1.257,
+  "cold_peak_mb": 72.1,
+  "warm_peak_mb": 51.91,
+  "summary": {
+    "errors": 17,
+    "warnings": 0,
+    "doc_files": 117,
+    "total_claims": 2552,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 13.785
+  },
+  "findings": [
+    {
+      "id": "0271b9726643bfbb",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/cli/acp-mode.md",
+      "line_start": 53,
+      "line_end": 53,
+      "raw_text": "packages/cli/src/acp/acpClient.ts",
+      "normalized": "packages/cli/src/acp/acpClient.ts",
+      "message": "path `packages/cli/src/acp/acpClient.ts` does not exist",
+      "evidence": [
+        {
+          "file": "packages/cli/src/acp",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a80149496a17e31a",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/cli/auto-memory.md",
+      "line_start": 110,
+      "line_end": 110,
+      "raw_text": "./skills.md#skill-discovery-tiers",
+      "normalized": "./skills.md#skill-discovery-tiers",
+      "message": "broken anchor `#skill-discovery-tiers` in `docs/cli/skills.md`. did you mean `#discovery-tiers`?",
+      "evidence": [
+        {
+          "file": "docs/cli/skills.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/cli/auto-memory.md",
+        "line_start": 110,
+        "line_end": 110,
+        "old_text": "./skills.md#skill-discovery-tiers",
+        "new_text": "./skills.md#discovery-tiers",
+        "description": "Update broken anchor to `#discovery-tiers`"
+      }
+    },
+    {
+      "id": "7e0d01edbf92606b",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/cli/custom-commands.md",
+      "line_start": 251,
+      "line_end": 251,
+      "raw_text": "docs/best-practices.md",
+      "normalized": "docs/best-practices.md",
+      "message": "path `docs/best-practices.md` does not exist. did you mean `docs/hooks/best-practices.md`?",
+      "evidence": [
+        {
+          "file": "docs/hooks/best-practices.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/cli/custom-commands.md",
+        "line_start": 251,
+        "line_end": 251,
+        "old_text": "docs/best-practices.md",
+        "new_text": "docs/hooks/best-practices.md",
+        "description": "Replace `docs/best-practices.md` with `docs/hooks/best-practices.md`"
+      }
+    },
+    {
+      "id": "10c738afe144a7db",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/cli/plan-mode.md",
+      "line_start": 122,
+      "line_end": 122,
+      "raw_text": "../tools/file-system.md#2-read_file-readfile",
+      "normalized": "../tools/file-system.md#2-read_file-readfile",
+      "message": "broken anchor `#2-read_file-readfile` in `docs/tools/file-system.md`. did you mean `#read_file-readfile`?",
+      "evidence": [
+        {
+          "file": "docs/tools/file-system.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/cli/plan-mode.md",
+        "line_start": 122,
+        "line_end": 122,
+        "old_text": "../tools/file-system.md#2-read_file-readfile",
+        "new_text": "../tools/file-system.md#read_file-readfile",
+        "description": "Update broken anchor to `#read_file-readfile`"
+      }
+    },
+    {
+      "id": "993391ebba8687c3",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/cli/plan-mode.md",
+      "line_start": 123,
+      "line_end": 123,
+      "raw_text": "../tools/file-system.md#1-list_directory-readfolder",
+      "normalized": "../tools/file-system.md#1-list_directory-readfolder",
+      "message": "broken anchor `#1-list_directory-readfolder` in `docs/tools/file-system.md`. did you mean `#list_directory-readfolder`?",
+      "evidence": [
+        {
+          "file": "docs/tools/file-system.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/cli/plan-mode.md",
+        "line_start": 123,
+        "line_end": 123,
+        "old_text": "../tools/file-system.md#1-list_directory-readfolder",
+        "new_text": "../tools/file-system.md#list_directory-readfolder",
+        "description": "Update broken anchor to `#list_directory-readfolder`"
+      }
+    },
+    {
+      "id": "b7ee454453113892",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/cli/plan-mode.md",
+      "line_start": 124,
+      "line_end": 124,
+      "raw_text": "../tools/file-system.md#4-glob-findfiles",
+      "normalized": "../tools/file-system.md#4-glob-findfiles",
+      "message": "broken anchor `#4-glob-findfiles` in `docs/tools/file-system.md`. did you mean `#glob-findfiles`?",
+      "evidence": [
+        {
+          "file": "docs/tools/file-system.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/cli/plan-mode.md",
+        "line_start": 124,
+        "line_end": 124,
+        "old_text": "../tools/file-system.md#4-glob-findfiles",
+        "new_text": "../tools/file-system.md#glob-findfiles",
+        "description": "Update broken anchor to `#glob-findfiles`"
+      }
+    },
+    {
+      "id": "b4cc99dce3f18de8",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/cli/plan-mode.md",
+      "line_start": 125,
+      "line_end": 125,
+      "raw_text": "../tools/file-system.md#5-grep_search-searchtext",
+      "normalized": "../tools/file-system.md#5-grep_search-searchtext",
+      "message": "broken anchor `#5-grep_search-searchtext` in `docs/tools/file-system.md`. did you mean `#grep_search-searchtext`?",
+      "evidence": [
+        {
+          "file": "docs/tools/file-system.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/cli/plan-mode.md",
+        "line_start": 125,
+        "line_end": 125,
+        "old_text": "../tools/file-system.md#5-grep_search-searchtext",
+        "new_text": "../tools/file-system.md#grep_search-searchtext",
+        "description": "Update broken anchor to `#grep_search-searchtext`"
+      }
+    },
+    {
+      "id": "cacf9745c4cf12f2",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/cli/plan-mode.md",
+      "line_start": 138,
+      "line_end": 138,
+      "raw_text": "../tools/file-system.md#3-write_file-writefile",
+      "normalized": "../tools/file-system.md#3-write_file-writefile",
+      "message": "broken anchor `#3-write_file-writefile` in `docs/tools/file-system.md`. did you mean `#write_file-writefile`?",
+      "evidence": [
+        {
+          "file": "docs/tools/file-system.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/cli/plan-mode.md",
+        "line_start": 138,
+        "line_end": 138,
+        "old_text": "../tools/file-system.md#3-write_file-writefile",
+        "new_text": "../tools/file-system.md#write_file-writefile",
+        "description": "Update broken anchor to `#write_file-writefile`"
+      }
+    },
+    {
+      "id": "f64efb04a1e36879",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/cli/plan-mode.md",
+      "line_start": 139,
+      "line_end": 139,
+      "raw_text": "../tools/file-system.md#6-replace-edit",
+      "normalized": "../tools/file-system.md#6-replace-edit",
+      "message": "broken anchor `#6-replace-edit` in `docs/tools/file-system.md`. did you mean `#replace-edit`?",
+      "evidence": [
+        {
+          "file": "docs/tools/file-system.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/cli/plan-mode.md",
+        "line_start": 139,
+        "line_end": 139,
+        "old_text": "../tools/file-system.md#6-replace-edit",
+        "new_text": "../tools/file-system.md#replace-edit",
+        "description": "Update broken anchor to `#replace-edit`"
+      }
+    },
+    {
+      "id": "66bf73ee2bbd848f",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/cli/telemetry.md",
+      "line_start": 227,
+      "line_end": 227,
+      "raw_text": "../local-development.md#viewing-traces",
+      "normalized": "../local-development.md#viewing-traces",
+      "message": "broken anchor `#viewing-traces` in `docs/local-development.md`. did you mean `#view-traces`?",
+      "evidence": [
+        {
+          "file": "docs/local-development.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/cli/telemetry.md",
+        "line_start": 227,
+        "line_end": 227,
+        "old_text": "../local-development.md#viewing-traces",
+        "new_text": "../local-development.md#view-traces",
+        "description": "Update broken anchor to `#view-traces`"
+      }
+    },
+    {
+      "id": "f6d750d6b674845b",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/cli/tutorials/memory-management.md",
+      "line_start": 58,
+      "line_end": 58,
+      "raw_text": "./src/GEMINI.md",
+      "normalized": "src/GEMINI.md",
+      "message": "path `src/GEMINI.md` does not exist. did you mean `GEMINI.md`?",
+      "evidence": [
+        {
+          "file": "GEMINI.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/cli/tutorials/memory-management.md",
+        "line_start": 58,
+        "line_end": 58,
+        "old_text": "./src/GEMINI.md",
+        "new_text": "GEMINI.md",
+        "description": "Replace `src/GEMINI.md` with `GEMINI.md`"
+      }
+    },
+    {
+      "id": "e64bbfc915e69086",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/core/subagents.md",
+      "line_start": 586,
+      "line_end": 586,
+      "raw_text": "../extensions/index.md#subagents",
+      "normalized": "../extensions/index.md#subagents",
+      "message": "broken anchor `#subagents` in `docs/extensions/index.md`",
+      "evidence": [
+        {
+          "file": "docs/extensions/index.md",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f3d58353a69686dd",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/extensions/writing-extensions.md",
+      "line_start": 20,
+      "line_end": 20,
+      "raw_text": "reference.md#mcp-servers",
+      "normalized": "reference.md#mcp-servers",
+      "message": "broken anchor `#mcp-servers` in `docs/extensions/reference.md`",
+      "evidence": [
+        {
+          "file": "docs/extensions/reference.md",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4efacf8a482ff77f",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/extensions/writing-extensions.md",
+      "line_start": 22,
+      "line_end": 22,
+      "raw_text": "reference.md#contextfilename",
+      "normalized": "reference.md#contextfilename",
+      "message": "broken anchor `#contextfilename` in `docs/extensions/reference.md`",
+      "evidence": [
+        {
+          "file": "docs/extensions/reference.md",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d5325917fcb264ca",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/hooks/index.md",
+      "line_start": 159,
+      "line_end": 159,
+      "raw_text": "../hooks/best-practices.md#using-hooks-securely",
+      "normalized": "../hooks/best-practices.md#using-hooks-securely",
+      "message": "broken anchor `#using-hooks-securely` in `docs/hooks/best-practices.md`. did you mean `#hook-security`?",
+      "evidence": [
+        {
+          "file": "docs/hooks/best-practices.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/hooks/index.md",
+        "line_start": 159,
+        "line_end": 159,
+        "old_text": "../hooks/best-practices.md#using-hooks-securely",
+        "new_text": "../hooks/best-practices.md#hook-security",
+        "description": "Update broken anchor to `#hook-security`"
+      }
+    },
+    {
+      "id": "4e63db6677f33c8d",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/reference/policy-engine.md",
+      "line_start": 216,
+      "line_end": 216,
+      "raw_text": "../cli/plan-mode.md#customizing-policies",
+      "normalized": "../cli/plan-mode.md#customizing-policies",
+      "message": "broken anchor `#customizing-policies` in `docs/cli/plan-mode.md`. did you mean `#custom-policies`?",
+      "evidence": [
+        {
+          "file": "docs/cli/plan-mode.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/reference/policy-engine.md",
+        "line_start": 216,
+        "line_end": 216,
+        "old_text": "../cli/plan-mode.md#customizing-policies",
+        "new_text": "../cli/plan-mode.md#custom-policies",
+        "description": "Update broken anchor to `#custom-policies`"
+      }
+    },
+    {
+      "id": "3e20c0e882c7d011",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/reference/tools.md",
+      "line_start": 35,
+      "line_end": 35,
+      "raw_text": "../tools/file-system.md#read_many_files",
+      "normalized": "../tools/file-system.md#read_many_files",
+      "message": "broken anchor `#read_many_files` in `docs/tools/file-system.md`",
+      "evidence": [
+        {
+          "file": "docs/tools/file-system.md",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "a1a88a726843bcf3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "evals/skill_extraction.eval.ts",
+      "line_start": 658,
+      "line_end": 658,
+      "raw_text": "SCRATCHPAD_STATS_TRIALS",
+      "normalized": "SCRATCHPAD_STATS_TRIALS",
+      "message": "undocumented env var SCRATCHPAD_STATS_TRIALS read at evals/skill_extraction.eval.ts:658",
+      "evidence": [
+        {
+          "file": "evals/skill_extraction.eval.ts",
+          "line": 658
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "57bdeeb8e53235a6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "evals/skill_extraction.eval.ts",
+      "line_start": 860,
+      "line_end": 860,
+      "raw_text": "RUN_SCRATCHPAD_STATS",
+      "normalized": "RUN_SCRATCHPAD_STATS",
+      "message": "undocumented env var RUN_SCRATCHPAD_STATS read at evals/skill_extraction.eval.ts:860",
+      "evidence": [
+        {
+          "file": "evals/skill_extraction.eval.ts",
+          "line": 860
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f81631d29d9cbd50",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "evals/test-helper.ts",
+      "line_start": 366,
+      "line_end": 366,
+      "raw_text": "EVAL_SUITE_TYPE",
+      "normalized": "EVAL_SUITE_TYPE",
+      "message": "undocumented env var EVAL_SUITE_TYPE read at evals/test-helper.ts:366",
+      "evidence": [
+        {
+          "file": "evals/test-helper.ts",
+          "line": 366
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6149ac59dd2bf48a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "evals/test-helper.ts",
+      "line_start": 367,
+      "line_end": 367,
+      "raw_text": "EVAL_SUITE_NAME",
+      "normalized": "EVAL_SUITE_NAME",
+      "message": "undocumented env var EVAL_SUITE_NAME read at evals/test-helper.ts:367",
+      "evidence": [
+        {
+          "file": "evals/test-helper.ts",
+          "line": 367
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1fff3d1cb9aa1868",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "integration-tests/checkpointing.test.ts",
+      "line_start": 35,
+      "line_end": 35,
+      "raw_text": "GIT_CONFIG_GLOBAL",
+      "normalized": "GIT_CONFIG_GLOBAL",
+      "message": "undocumented env var GIT_CONFIG_GLOBAL read at integration-tests/checkpointing.test.ts:35",
+      "evidence": [
+        {
+          "file": "integration-tests/checkpointing.test.ts",
+          "line": 35
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b817e3509fd6ca34",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "integration-tests/checkpointing.test.ts",
+      "line_start": 36,
+      "line_end": 36,
+      "raw_text": "GIT_CONFIG_SYSTEM",
+      "normalized": "GIT_CONFIG_SYSTEM",
+      "message": "undocumented env var GIT_CONFIG_SYSTEM read at integration-tests/checkpointing.test.ts:36",
+      "evidence": [
+        {
+          "file": "integration-tests/checkpointing.test.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9496eab71f82b72f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "integration-tests/globalSetup.ts",
+      "line_start": 103,
+      "line_end": 103,
+      "raw_text": "TEST_FIXTURE_PORT",
+      "normalized": "TEST_FIXTURE_PORT",
+      "message": "undocumented env var TEST_FIXTURE_PORT read at integration-tests/globalSetup.ts:103",
+      "evidence": [
+        {
+          "file": "integration-tests/globalSetup.ts",
+          "line": 103
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "96bc6eeb35120fc0",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "integration-tests/globalSetup.ts",
+      "line_start": 123,
+      "line_end": 123,
+      "raw_text": "INTEGRATION_TEST_FILE_DIR",
+      "normalized": "INTEGRATION_TEST_FILE_DIR",
+      "message": "undocumented env var INTEGRATION_TEST_FILE_DIR read at integration-tests/globalSetup.ts:123",
+      "evidence": [
+        {
+          "file": "integration-tests/globalSetup.ts",
+          "line": 123
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6097483f2ad41f05",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "integration-tests/run_shell_command.test.ts",
+      "line_start": 529,
+      "line_end": 529,
+      "raw_text": "GEMINI_CLI_TEST_VAR",
+      "normalized": "GEMINI_CLI_TEST_VAR",
+      "message": "undocumented env var GEMINI_CLI_TEST_VAR read at integration-tests/run_shell_command.test.ts:529",
+      "evidence": [
+        {
+          "file": "integration-tests/run_shell_command.test.ts",
+          "line": 529
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cf2692db17bd1a5b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "integration-tests/test-helper.ts",
+      "line_start": 10,
+      "line_end": 10,
+      "raw_text": "RUN_FLAKY_INTEGRATION",
+      "normalized": "RUN_FLAKY_INTEGRATION",
+      "message": "undocumented env var RUN_FLAKY_INTEGRATION read at integration-tests/test-helper.ts:10",
+      "evidence": [
+        {
+          "file": "integration-tests/test-helper.ts",
+          "line": 10
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fca07d171800df80",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "memory-tests/globalSetup.ts",
+      "line_start": 27,
+      "line_end": 27,
+      "raw_text": "GEMINI_CONFIG_DIR",
+      "normalized": "GEMINI_CONFIG_DIR",
+      "message": "undocumented env var GEMINI_CONFIG_DIR read at memory-tests/globalSetup.ts:27",
+      "evidence": [
+        {
+          "file": "memory-tests/globalSetup.ts",
+          "line": 27
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "892fa22a3d62202f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "memory-tests/globalSetup.ts",
+      "line_start": 54,
+      "line_end": 54,
+      "raw_text": "GEMINI_CLI_INTEGRATION_TEST",
+      "normalized": "GEMINI_CLI_INTEGRATION_TEST",
+      "message": "undocumented env var GEMINI_CLI_INTEGRATION_TEST read at memory-tests/globalSetup.ts:54",
+      "evidence": [
+        {
+          "file": "memory-tests/globalSetup.ts",
+          "line": 54
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1015449bd84c8f0b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "memory-tests/globalSetup.ts",
+      "line_start": 55,
+      "line_end": 55,
+      "raw_text": "GEMINI_FORCE_FILE_STORAGE",
+      "normalized": "GEMINI_FORCE_FILE_STORAGE",
+      "message": "undocumented env var GEMINI_FORCE_FILE_STORAGE read at memory-tests/globalSetup.ts:55",
+      "evidence": [
+        {
+          "file": "memory-tests/globalSetup.ts",
+          "line": 55
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e430e327b04a6938",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "memory-tests/globalSetup.ts",
+      "line_start": 56,
+      "line_end": 56,
+      "raw_text": "TELEMETRY_LOG_FILE",
+      "normalized": "TELEMETRY_LOG_FILE",
+      "message": "undocumented env var TELEMETRY_LOG_FILE read at memory-tests/globalSetup.ts:56",
+      "evidence": [
+        {
+          "file": "memory-tests/globalSetup.ts",
+          "line": 56
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9577c8ceb41905ec",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/a2a-server/src/agent/executor.ts",
+      "line_start": 58,
+      "line_end": 58,
+      "raw_text": "CODER_AGENT_WORKSPACE_PATH",
+      "normalized": "CODER_AGENT_WORKSPACE_PATH",
+      "message": "undocumented env var CODER_AGENT_WORKSPACE_PATH read at packages/a2a-server/src/agent/executor.ts:58",
+      "evidence": [
+        {
+          "file": "packages/a2a-server/src/agent/executor.ts",
+          "line": 58
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f64713cb56d65afa",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/a2a-server/src/config/config.ts",
+      "line_start": 523,
+      "line_end": 523,
+      "raw_text": "VITEST",
+      "normalized": "VITEST",
+      "message": "undocumented env var VITEST read at packages/a2a-server/src/config/config.ts:523",
+      "evidence": [
+        {
+          "file": "packages/a2a-server/src/config/config.ts",
+          "line": 523
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0a51651fa69484ae",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/a2a-server/src/config/rce_vulnerability.test.ts",
+      "line_start": 70,
+      "line_end": 70,
+      "raw_text": "GEMINI_YOLO_MODE",
+      "normalized": "GEMINI_YOLO_MODE",
+      "message": "undocumented env var GEMINI_YOLO_MODE read at packages/a2a-server/src/config/rce_vulnerability.test.ts:70",
+      "evidence": [
+        {
+          "file": "packages/a2a-server/src/config/rce_vulnerability.test.ts",
+          "line": 70
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6c5e7695dd49dd25",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/a2a-server/src/http/app.ts",
+      "line_start": 232,
+      "line_end": 232,
+      "raw_text": "GCS_BUCKET_NAME",
+      "normalized": "GCS_BUCKET_NAME",
+      "message": "undocumented env var GCS_BUCKET_NAME read at packages/a2a-server/src/http/app.ts:232",
+      "evidence": [
+        {
+          "file": "packages/a2a-server/src/http/app.ts",
+          "line": 232
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6fc4e28cdd24518e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/a2a-server/src/http/app.ts",
+      "line_start": 404,
+      "line_end": 404,
+      "raw_text": "CODER_AGENT_PORT",
+      "normalized": "CODER_AGENT_PORT",
+      "message": "undocumented env var CODER_AGENT_PORT read at packages/a2a-server/src/http/app.ts:404",
+      "evidence": [
+        {
+          "file": "packages/a2a-server/src/http/app.ts",
+          "line": 404
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "49f211fca7151022",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/a2a-server/src/http/endpoints.test.ts",
+      "line_start": 576,
+      "line_end": 576,
+      "raw_text": "A2A_TEST_WORKSPACE_ENV_VAR",
+      "normalized": "A2A_TEST_WORKSPACE_ENV_VAR",
+      "message": "undocumented env var A2A_TEST_WORKSPACE_ENV_VAR read at packages/a2a-server/src/http/endpoints.test.ts:576",
+      "evidence": [
+        {
+          "file": "packages/a2a-server/src/http/endpoints.test.ts",
+          "line": 576
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "43b7cafadf5a2bc8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/index.ts",
+      "line_start": 60,
+      "line_end": 60,
+      "raw_text": "GEMINI_CLI_NO_RELAUNCH",
+      "normalized": "GEMINI_CLI_NO_RELAUNCH",
+      "message": "undocumented env var GEMINI_CLI_NO_RELAUNCH read at packages/cli/index.ts:60",
+      "evidence": [
+        {
+          "file": "packages/cli/index.ts",
+          "line": 60
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1b7fb7808fe9c2e9",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/index.ts",
+      "line_start": 60,
+      "line_end": 60,
+      "raw_text": "SANDBOX",
+      "normalized": "SANDBOX",
+      "message": "undocumented env var SANDBOX read at packages/cli/index.ts:60",
+      "evidence": [
+        {
+          "file": "packages/cli/index.ts",
+          "line": 60
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fc24e8fbfc6ce183",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/index.ts",
+      "line_start": 89,
+      "line_end": 89,
+      "raw_text": "GEMINI_CLI_AUTH_OVERRIDE",
+      "normalized": "GEMINI_CLI_AUTH_OVERRIDE",
+      "message": "undocumented env var GEMINI_CLI_AUTH_OVERRIDE read at packages/cli/index.ts:89",
+      "evidence": [
+        {
+          "file": "packages/cli/index.ts",
+          "line": 89
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0b96e420a886e244",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/index.ts",
+      "line_start": 120,
+      "line_end": 120,
+      "raw_text": "GEMINI_CLI_WORKTREE_HANDLED",
+      "normalized": "GEMINI_CLI_WORKTREE_HANDLED",
+      "message": "undocumented env var GEMINI_CLI_WORKTREE_HANDLED read at packages/cli/index.ts:120",
+      "evidence": [
+        {
+          "file": "packages/cli/index.ts",
+          "line": 120
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c23f0277731e27c5",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/commands/extensions/configure.test.ts",
+      "line_start": 170,
+      "line_end": 170,
+      "raw_text": "VAR_1",
+      "normalized": "VAR_1",
+      "message": "undocumented env var VAR_1 read at packages/cli/src/commands/extensions/configure.test.ts:170",
+      "evidence": [
+        {
+          "file": "packages/cli/src/commands/extensions/configure.test.ts",
+          "line": 170
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2107d543efad6f70",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/commands/extensions/install.ts",
+      "line_start": 176,
+      "line_end": 176,
+      "raw_text": "--no-auto-update",
+      "normalized": "--no-auto-update",
+      "message": "undocumented CLI flag --no-auto-update defined at packages/cli/src/commands/extensions/install.ts:176",
+      "evidence": [
+        {
+          "file": "packages/cli/src/commands/extensions/install.ts",
+          "line": 176
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9761a7a2219a63e3",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/commands/extensions/install.ts",
+      "line_start": 176,
+      "line_end": 176,
+      "raw_text": "--no-consent",
+      "normalized": "--no-consent",
+      "message": "undocumented CLI flag --no-consent defined at packages/cli/src/commands/extensions/install.ts:176",
+      "evidence": [
+        {
+          "file": "packages/cli/src/commands/extensions/install.ts",
+          "line": 176
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b0d6ad6d287e11be",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/commands/extensions/install.ts",
+      "line_start": 176,
+      "line_end": 176,
+      "raw_text": "--no-pre-release",
+      "normalized": "--no-pre-release",
+      "message": "undocumented CLI flag --no-pre-release defined at packages/cli/src/commands/extensions/install.ts:176",
+      "evidence": [
+        {
+          "file": "packages/cli/src/commands/extensions/install.ts",
+          "line": 176
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4603bfd85e765c0d",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/commands/extensions/install.ts",
+      "line_start": 176,
+      "line_end": 176,
+      "raw_text": "--no-skip-settings",
+      "normalized": "--no-skip-settings",
+      "message": "undocumented CLI flag --no-skip-settings defined at packages/cli/src/commands/extensions/install.ts:176",
+      "evidence": [
+        {
+          "file": "packages/cli/src/commands/extensions/install.ts",
+          "line": 176
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ab38f5e7f0911354",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/commands/extensions/uninstall.ts",
+      "line_start": 73,
+      "line_end": 73,
+      "raw_text": "--no-all",
+      "normalized": "--no-all",
+      "message": "undocumented CLI flag --no-all defined at packages/cli/src/commands/extensions/uninstall.ts:73",
+      "evidence": [
+        {
+          "file": "packages/cli/src/commands/extensions/uninstall.ts",
+          "line": 73
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e4134671c8cf147c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/commands/gemma/logs.ts",
+      "line_start": 127,
+      "line_end": 127,
+      "raw_text": "--follow",
+      "normalized": "--follow",
+      "message": "undocumented CLI flag --follow defined at packages/cli/src/commands/gemma/logs.ts:127",
+      "evidence": [
+        {
+          "file": "packages/cli/src/commands/gemma/logs.ts",
+          "line": 127
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b5fa67ab0f1491ad",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/commands/gemma/logs.ts",
+      "line_start": 127,
+      "line_end": 127,
+      "raw_text": "--lines",
+      "normalized": "--lines",
+      "message": "undocumented CLI flag --lines defined at packages/cli/src/commands/gemma/logs.ts:127",
+      "evidence": [
+        {
+          "file": "packages/cli/src/commands/gemma/logs.ts",
+          "line": 127
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5b8fc94ab1cd7530",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/commands/gemma/logs.ts",
+      "line_start": 127,
+      "line_end": 127,
+      "raw_text": "--no-follow",
+      "normalized": "--no-follow",
+      "message": "undocumented CLI flag --no-follow defined at packages/cli/src/commands/gemma/logs.ts:127",
+      "evidence": [
+        {
+          "file": "packages/cli/src/commands/gemma/logs.ts",
+          "line": 127
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e8e951fbce244c15",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/commands/gemma/setup.ts",
+      "line_start": 468,
+      "line_end": 468,
+      "raw_text": "--no-force",
+      "normalized": "--no-force",
+      "message": "undocumented CLI flag --no-force defined at packages/cli/src/commands/gemma/setup.ts:468",
+      "evidence": [
+        {
+          "file": "packages/cli/src/commands/gemma/setup.ts",
+          "line": 468
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ffd51093c2c28e8b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/commands/gemma/setup.ts",
+      "line_start": 468,
+      "line_end": 468,
+      "raw_text": "--no-skip-model",
+      "normalized": "--no-skip-model",
+      "message": "undocumented CLI flag --no-skip-model defined at packages/cli/src/commands/gemma/setup.ts:468",
+      "evidence": [
+        {
+          "file": "packages/cli/src/commands/gemma/setup.ts",
+          "line": 468
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a7f90d85fd64f529",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/commands/gemma/setup.ts",
+      "line_start": 468,
+      "line_end": 468,
+      "raw_text": "--start",
+      "normalized": "--start",
+      "message": "undocumented CLI flag --start defined at packages/cli/src/commands/gemma/setup.ts:468",
+      "evidence": [
+        {
+          "file": "packages/cli/src/commands/gemma/setup.ts",
+          "line": 468
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e98dd9ba8b436569",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/commands/hooks/migrate.ts",
+      "line_start": 275,
+      "line_end": 275,
+      "raw_text": "--from-claude",
+      "normalized": "--from-claude",
+      "message": "undocumented CLI flag --from-claude defined at packages/cli/src/commands/hooks/migrate.ts:275",
+      "evidence": [
+        {
+          "file": "packages/cli/src/commands/hooks/migrate.ts",
+          "line": 275
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c504bc184544a759",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/commands/hooks/migrate.ts",
+      "line_start": 275,
+      "line_end": 275,
+      "raw_text": "--no-from-claude",
+      "normalized": "--no-from-claude",
+      "message": "undocumented CLI flag --no-from-claude defined at packages/cli/src/commands/hooks/migrate.ts:275",
+      "evidence": [
+        {
+          "file": "packages/cli/src/commands/hooks/migrate.ts",
+          "line": 275
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "870c79676ba7d98f",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/commands/mcp/add.ts",
+      "line_start": 159,
+      "line_end": 159,
+      "raw_text": "--no-trust",
+      "normalized": "--no-trust",
+      "message": "undocumented CLI flag --no-trust defined at packages/cli/src/commands/mcp/add.ts:159",
+      "evidence": [
+        {
+          "file": "packages/cli/src/commands/mcp/add.ts",
+          "line": 159
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2d76cd46ce2d002d",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/commands/mcp/enableDisable.ts",
+      "line_start": 103,
+      "line_end": 103,
+      "raw_text": "--no-session",
+      "normalized": "--no-session",
+      "message": "undocumented CLI flag --no-session defined at packages/cli/src/commands/mcp/enableDisable.ts:103",
+      "evidence": [
+        {
+          "file": "packages/cli/src/commands/mcp/enableDisable.ts",
+          "line": 103
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "998a072e54ac7dfb",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 171,
+      "line_end": 171,
+      "raw_text": "--isCommand",
+      "normalized": "--isCommand",
+      "message": "undocumented CLI flag --isCommand defined at packages/cli/src/config/config.ts:171",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 171
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ea8cfb6dd7114ec1",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 171,
+      "line_end": 171,
+      "raw_text": "--no-debug",
+      "normalized": "--no-debug",
+      "message": "undocumented CLI flag --no-debug defined at packages/cli/src/config/config.ts:171",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 171
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2fd0d6d48fb7dd53",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 171,
+      "line_end": 171,
+      "raw_text": "--no-isCommand",
+      "normalized": "--no-isCommand",
+      "message": "undocumented CLI flag --no-isCommand defined at packages/cli/src/config/config.ts:171",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 171
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "036c8f8ec658f566",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 293,
+      "line_end": 293,
+      "raw_text": "--accept-raw-output-risk",
+      "normalized": "--accept-raw-output-risk",
+      "message": "undocumented CLI flag --accept-raw-output-risk defined at packages/cli/src/config/config.ts:293",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 293
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "debdee9e9980f641",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 293,
+      "line_end": 293,
+      "raw_text": "--fake-responses-non-strict",
+      "normalized": "--fake-responses-non-strict",
+      "message": "undocumented CLI flag --fake-responses-non-strict defined at packages/cli/src/config/config.ts:293",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 293
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fe00552d16db4b8b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 293,
+      "line_end": 293,
+      "raw_text": "--no-accept-raw-output-risk",
+      "normalized": "--no-accept-raw-output-risk",
+      "message": "undocumented CLI flag --no-accept-raw-output-risk defined at packages/cli/src/config/config.ts:293",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 293
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0423aec5331bc208",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 293,
+      "line_end": 293,
+      "raw_text": "--no-acp",
+      "normalized": "--no-acp",
+      "message": "undocumented CLI flag --no-acp defined at packages/cli/src/config/config.ts:293",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 293
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d26bdaff393d2fa7",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 293,
+      "line_end": 293,
+      "raw_text": "--no-experimental-acp",
+      "normalized": "--no-experimental-acp",
+      "message": "undocumented CLI flag --no-experimental-acp defined at packages/cli/src/config/config.ts:293",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 293
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "80a9250ae07566da",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 293,
+      "line_end": 293,
+      "raw_text": "--no-list-extensions",
+      "normalized": "--no-list-extensions",
+      "message": "undocumented CLI flag --no-list-extensions defined at packages/cli/src/config/config.ts:293",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 293
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f71ab647f781d85a",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 293,
+      "line_end": 293,
+      "raw_text": "--no-list-models",
+      "normalized": "--no-list-models",
+      "message": "undocumented CLI flag --no-list-models defined at packages/cli/src/config/config.ts:293",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 293
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "aadf8516e59b78a6",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 293,
+      "line_end": 293,
+      "raw_text": "--no-list-sessions",
+      "normalized": "--no-list-sessions",
+      "message": "undocumented CLI flag --no-list-sessions defined at packages/cli/src/config/config.ts:293",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 293
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "790b02ecac49264d",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 293,
+      "line_end": 293,
+      "raw_text": "--no-raw-output",
+      "normalized": "--no-raw-output",
+      "message": "undocumented CLI flag --no-raw-output defined at packages/cli/src/config/config.ts:293",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 293
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a8a8edd9196655d3",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 293,
+      "line_end": 293,
+      "raw_text": "--no-sandbox",
+      "normalized": "--no-sandbox",
+      "message": "undocumented CLI flag --no-sandbox defined at packages/cli/src/config/config.ts:293",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 293
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bcb14815f883b235",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 293,
+      "line_end": 293,
+      "raw_text": "--no-screen-reader",
+      "normalized": "--no-screen-reader",
+      "message": "undocumented CLI flag --no-screen-reader defined at packages/cli/src/config/config.ts:293",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 293
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8d122e98c7e14a37",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 293,
+      "line_end": 293,
+      "raw_text": "--no-skip-trust",
+      "normalized": "--no-skip-trust",
+      "message": "undocumented CLI flag --no-skip-trust defined at packages/cli/src/config/config.ts:293",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 293
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dea244292f1403ae",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 293,
+      "line_end": 293,
+      "raw_text": "--no-yolo",
+      "normalized": "--no-yolo",
+      "message": "undocumented CLI flag --no-yolo defined at packages/cli/src/config/config.ts:293",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 293
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8ab33ba96fd88970",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 293,
+      "line_end": 293,
+      "raw_text": "--raw-output",
+      "normalized": "--raw-output",
+      "message": "undocumented CLI flag --raw-output defined at packages/cli/src/config/config.ts:293",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 293
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "35d760b5e4208803",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 293,
+      "line_end": 293,
+      "raw_text": "--session-file",
+      "normalized": "--session-file",
+      "message": "undocumented CLI flag --session-file defined at packages/cli/src/config/config.ts:293",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 293
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9739d8690b328f68",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 293,
+      "line_end": 293,
+      "raw_text": "--session-id",
+      "normalized": "--session-id",
+      "message": "undocumented CLI flag --session-id defined at packages/cli/src/config/config.ts:293",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 293
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "56d43098a86b09a1",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 763,
+      "line_end": 763,
+      "raw_text": "GEMINI_CLI_EXTENSION_REGISTRY_URI",
+      "normalized": "GEMINI_CLI_EXTENSION_REGISTRY_URI",
+      "message": "undocumented env var GEMINI_CLI_EXTENSION_REGISTRY_URI read at packages/cli/src/config/config.ts:763",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 763
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "776e21191862bcd3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 1010,
+      "line_end": 1010,
+      "raw_text": "TERM_PROGRAM",
+      "normalized": "TERM_PROGRAM",
+      "message": "undocumented env var TERM_PROGRAM read at packages/cli/src/config/config.ts:1010",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 1010
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4979c56bd2eb2894",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 1110,
+      "line_end": 1110,
+      "raw_text": "https_proxy",
+      "normalized": "https_proxy",
+      "message": "undocumented env var https_proxy read at packages/cli/src/config/config.ts:1110",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 1110
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a785274d3e0fafd9",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 1112,
+      "line_end": 1112,
+      "raw_text": "http_proxy",
+      "normalized": "http_proxy",
+      "message": "undocumented env var http_proxy read at packages/cli/src/config/config.ts:1112",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 1112
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6047032cc8f2de2a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 1114,
+      "line_end": 1114,
+      "raw_text": "all_proxy",
+      "normalized": "all_proxy",
+      "message": "undocumented env var all_proxy read at packages/cli/src/config/config.ts:1114",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 1114
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f235d0280e5cf8e7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/config.ts",
+      "line_start": 1147,
+      "line_end": 1147,
+      "raw_text": "NO_BROWSER",
+      "normalized": "NO_BROWSER",
+      "message": "undocumented env var NO_BROWSER read at packages/cli/src/config/config.ts:1147",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/config.ts",
+          "line": 1147
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "350850ae902a01f6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/extension-manager-hydration.test.ts",
+      "line_start": 144,
+      "line_end": 144,
+      "raw_text": "MODEL_NAME",
+      "normalized": "MODEL_NAME",
+      "message": "undocumented env var MODEL_NAME read at packages/cli/src/config/extension-manager-hydration.test.ts:144",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/extension-manager-hydration.test.ts",
+          "line": 144
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "23efc035386443bc",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/extension-manager-hydration.test.ts",
+      "line_start": 201,
+      "line_end": 201,
+      "raw_text": "HOOK_CMD",
+      "normalized": "HOOK_CMD",
+      "message": "undocumented env var HOOK_CMD read at packages/cli/src/config/extension-manager-hydration.test.ts:201",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/extension-manager-hydration.test.ts",
+          "line": 201
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "38371536f478703d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/extension-manager-hydration.test.ts",
+      "line_start": 275,
+      "line_end": 275,
+      "raw_text": "MY_VALUE",
+      "normalized": "MY_VALUE",
+      "message": "undocumented env var MY_VALUE read at packages/cli/src/config/extension-manager-hydration.test.ts:275",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/extension-manager-hydration.test.ts",
+          "line": 275
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "263b22621d686872",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/extension-manager-scope.test.ts",
+      "line_start": 70,
+      "line_end": 70,
+      "raw_text": "TEST_SETTING",
+      "normalized": "TEST_SETTING",
+      "message": "undocumented env var TEST_SETTING read at packages/cli/src/config/extension-manager-scope.test.ts:70",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/extension-manager-scope.test.ts",
+          "line": 70
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c8438582537819c1",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/extension.test.ts",
+      "line_start": 534,
+      "line_end": 534,
+      "raw_text": "TEST_API_KEY",
+      "normalized": "TEST_API_KEY",
+      "message": "undocumented env var TEST_API_KEY read at packages/cli/src/config/extension.test.ts:534",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/extension.test.ts",
+          "line": 534
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0ef7d776fa9ec0d8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/extension.test.ts",
+      "line_start": 535,
+      "line_end": 535,
+      "raw_text": "TEST_DB_URL",
+      "normalized": "TEST_DB_URL",
+      "message": "undocumented env var TEST_DB_URL read at packages/cli/src/config/extension.test.ts:535",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/extension.test.ts",
+          "line": 535
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c6264808b18109c7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/extension.test.ts",
+      "line_start": 1906,
+      "line_end": 1906,
+      "raw_text": "NEW_SETTING",
+      "normalized": "NEW_SETTING",
+      "message": "undocumented env var NEW_SETTING read at packages/cli/src/config/extension.test.ts:1906",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/extension.test.ts",
+          "line": 1906
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "12877094582ddab0",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/extension.test.ts",
+      "line_start": 1943,
+      "line_end": 1943,
+      "raw_text": "OLD_SETTING",
+      "normalized": "OLD_SETTING",
+      "message": "undocumented env var OLD_SETTING read at packages/cli/src/config/extension.test.ts:1943",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/extension.test.ts",
+          "line": 1943
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e9628a2bdd10e2c2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/extensions/consent.test.ts",
+      "line_start": 1290,
+      "line_end": 1290,
+      "raw_text": "API_KEY",
+      "normalized": "API_KEY",
+      "message": "undocumented env var API_KEY read at packages/cli/src/config/extensions/consent.test.ts:1290",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/extensions/consent.test.ts",
+          "line": 1290
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "49220645b2ca71b3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/extensions/consent.test.ts",
+      "line_start": 1296,
+      "line_end": 1296,
+      "raw_text": "REGION",
+      "normalized": "REGION",
+      "message": "undocumented env var REGION read at packages/cli/src/config/extensions/consent.test.ts:1296",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/extensions/consent.test.ts",
+          "line": 1296
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4b2bb1f24223fd18",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/extensions/extensionSettings.test.ts",
+      "line_start": 146,
+      "line_end": 146,
+      "raw_text": "VAR1",
+      "normalized": "VAR1",
+      "message": "undocumented env var VAR1 read at packages/cli/src/config/extensions/extensionSettings.test.ts:146",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/extensions/extensionSettings.test.ts",
+          "line": 146
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7155eea7bb7f4b89",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/extensions/extensionSettings.test.ts",
+      "line_start": 147,
+      "line_end": 147,
+      "raw_text": "VAR2",
+      "normalized": "VAR2",
+      "message": "undocumented env var VAR2 read at packages/cli/src/config/extensions/extensionSettings.test.ts:147",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/extensions/extensionSettings.test.ts",
+          "line": 147
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b82aa155c621e2ec",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/extensions/extensionSettings.test.ts",
+      "line_start": 204,
+      "line_end": 204,
+      "raw_text": "SENSITIVE_VAR",
+      "normalized": "SENSITIVE_VAR",
+      "message": "undocumented env var SENSITIVE_VAR read at packages/cli/src/config/extensions/extensionSettings.test.ts:204",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/extensions/extensionSettings.test.ts",
+          "line": 204
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7ad57a2bc090b6ad",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/extensions/extensionSettings.test.ts",
+      "line_start": 493,
+      "line_end": 493,
+      "raw_text": "USERNAME",
+      "normalized": "USERNAME",
+      "message": "undocumented env var USERNAME read at packages/cli/src/config/extensions/extensionSettings.test.ts:493",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/extensions/extensionSettings.test.ts",
+          "line": 493
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4b5355066ab834ae",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/extensions/extensionSettings.test.ts",
+      "line_start": 625,
+      "line_end": 625,
+      "raw_text": "VAR3",
+      "normalized": "VAR3",
+      "message": "undocumented env var VAR3 read at packages/cli/src/config/extensions/extensionSettings.test.ts:625",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/extensions/extensionSettings.test.ts",
+          "line": 625
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7e269cf0f9f9f390",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/sandboxConfig.ts",
+      "line_start": 156,
+      "line_end": 156,
+      "raw_text": "GEMINI_SANDBOX_IMAGE_DEFAULT",
+      "normalized": "GEMINI_SANDBOX_IMAGE_DEFAULT",
+      "message": "undocumented env var GEMINI_SANDBOX_IMAGE_DEFAULT read at packages/cli/src/config/sandboxConfig.ts:156",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/sandboxConfig.ts",
+          "line": 156
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "24d1f02e10275605",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/settings-env-isolation.test.ts",
+      "line_start": 52,
+      "line_end": 52,
+      "raw_text": "OTHER_VAR",
+      "normalized": "OTHER_VAR",
+      "message": "undocumented env var OTHER_VAR read at packages/cli/src/config/settings-env-isolation.test.ts:52",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/settings-env-isolation.test.ts",
+          "line": 52
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "abd9c0a7f93afce2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/settings.test.ts",
+      "line_start": 553,
+      "line_end": 553,
+      "raw_text": "TEST_AUTO_THEME",
+      "normalized": "TEST_AUTO_THEME",
+      "message": "undocumented env var TEST_AUTO_THEME read at packages/cli/src/config/settings.test.ts:553",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/settings.test.ts",
+          "line": 553
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "74231a054da9e72d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/settings.test.ts",
+      "line_start": 1474,
+      "line_end": 1474,
+      "raw_text": "WORKSPACE_ENDPOINT",
+      "normalized": "WORKSPACE_ENDPOINT",
+      "message": "undocumented env var WORKSPACE_ENDPOINT read at packages/cli/src/config/settings.test.ts:1474",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/settings.test.ts",
+          "line": 1474
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4b568fe2ce8e6f9d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/settings.test.ts",
+      "line_start": 1506,
+      "line_end": 1506,
+      "raw_text": "SYSTEM_VAR",
+      "normalized": "SYSTEM_VAR",
+      "message": "undocumented env var SYSTEM_VAR read at packages/cli/src/config/settings.test.ts:1506",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/settings.test.ts",
+          "line": 1506
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "675f9b0b7efd90e0",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/settings.test.ts",
+      "line_start": 1507,
+      "line_end": 1507,
+      "raw_text": "USER_VAR",
+      "normalized": "USER_VAR",
+      "message": "undocumented env var USER_VAR read at packages/cli/src/config/settings.test.ts:1507",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/settings.test.ts",
+          "line": 1507
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "907d1ba076db2f0b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/settings.test.ts",
+      "line_start": 1508,
+      "line_end": 1508,
+      "raw_text": "WORKSPACE_VAR",
+      "normalized": "WORKSPACE_VAR",
+      "message": "undocumented env var WORKSPACE_VAR read at packages/cli/src/config/settings.test.ts:1508",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/settings.test.ts",
+          "line": 1508
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4973a8ac5449ecfd",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/settings.test.ts",
+      "line_start": 1509,
+      "line_end": 1509,
+      "raw_text": "SHARED_VAR",
+      "normalized": "SHARED_VAR",
+      "message": "undocumented env var SHARED_VAR read at packages/cli/src/config/settings.test.ts:1509",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/settings.test.ts",
+          "line": 1509
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a7dcd783934be9e6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/settings.test.ts",
+      "line_start": 1656,
+      "line_end": 1656,
+      "raw_text": "VAR_A",
+      "normalized": "VAR_A",
+      "message": "undocumented env var VAR_A read at packages/cli/src/config/settings.test.ts:1656",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/settings.test.ts",
+          "line": 1656
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3d0c002c217f1a67",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/settings.test.ts",
+      "line_start": 1657,
+      "line_end": 1657,
+      "raw_text": "VAR_B",
+      "normalized": "VAR_B",
+      "message": "undocumented env var VAR_B read at packages/cli/src/config/settings.test.ts:1657",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/settings.test.ts",
+          "line": 1657
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "770472c222db2031",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/settings.test.ts",
+      "line_start": 1681,
+      "line_end": 1681,
+      "raw_text": "ITEM_1",
+      "normalized": "ITEM_1",
+      "message": "undocumented env var ITEM_1 read at packages/cli/src/config/settings.test.ts:1681",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/settings.test.ts",
+          "line": 1681
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "96dfad1ac37bb930",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/settings.test.ts",
+      "line_start": 1682,
+      "line_end": 1682,
+      "raw_text": "ITEM_2",
+      "normalized": "ITEM_2",
+      "message": "undocumented env var ITEM_2 read at packages/cli/src/config/settings.test.ts:1682",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/settings.test.ts",
+          "line": 1682
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "34abb644bbf4817f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/settings.test.ts",
+      "line_start": 1708,
+      "line_end": 1708,
+      "raw_text": "MY_ENV_STRING",
+      "normalized": "MY_ENV_STRING",
+      "message": "undocumented env var MY_ENV_STRING read at packages/cli/src/config/settings.test.ts:1708",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/settings.test.ts",
+          "line": 1708
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3b860410f61b7faa",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/settings.test.ts",
+      "line_start": 1709,
+      "line_end": 1709,
+      "raw_text": "MY_ENV_STRING_NESTED",
+      "normalized": "MY_ENV_STRING_NESTED",
+      "message": "undocumented env var MY_ENV_STRING_NESTED read at packages/cli/src/config/settings.test.ts:1709",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/settings.test.ts",
+          "line": 1709
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8010a299e97c75df",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/settings.test.ts",
+      "line_start": 1767,
+      "line_end": 1767,
+      "raw_text": "TEST_HOST",
+      "normalized": "TEST_HOST",
+      "message": "undocumented env var TEST_HOST read at packages/cli/src/config/settings.test.ts:1767",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/settings.test.ts",
+          "line": 1767
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9427d388700aea0c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/settings.test.ts",
+      "line_start": 1768,
+      "line_end": 1768,
+      "raw_text": "TEST_PORT",
+      "normalized": "TEST_PORT",
+      "message": "undocumented env var TEST_PORT read at packages/cli/src/config/settings.test.ts:1768",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/settings.test.ts",
+          "line": 1768
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b4c3782eab70818a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/settings.test.ts",
+      "line_start": 2318,
+      "line_end": 2318,
+      "raw_text": "TESTTEST",
+      "normalized": "TESTTEST",
+      "message": "undocumented env var TESTTEST read at packages/cli/src/config/settings.test.ts:2318",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/settings.test.ts",
+          "line": 2318
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "54e6424c33528f6b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/settings.test.ts",
+      "line_start": 2608,
+      "line_end": 2608,
+      "raw_text": "UNTRUSTED_MCP_PAT",
+      "normalized": "UNTRUSTED_MCP_PAT",
+      "message": "undocumented env var UNTRUSTED_MCP_PAT read at packages/cli/src/config/settings.test.ts:2608",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/settings.test.ts",
+          "line": 2608
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e5b57b0753312c15",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/settings.test.ts",
+      "line_start": 3933,
+      "line_end": 3933,
+      "raw_text": "CLOUD_SHELL",
+      "normalized": "CLOUD_SHELL",
+      "message": "undocumented env var CLOUD_SHELL read at packages/cli/src/config/settings.test.ts:3933",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/settings.test.ts",
+          "line": 3933
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e06d640a9cc3916a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/settings.test.ts",
+      "line_start": 3934,
+      "line_end": 3934,
+      "raw_text": "MALICIOUS_VAR",
+      "normalized": "MALICIOUS_VAR",
+      "message": "undocumented env var MALICIOUS_VAR read at packages/cli/src/config/settings.test.ts:3934",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/settings.test.ts",
+          "line": 3934
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "96731b4be8cbd732",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/config/settings.test.ts",
+      "line_start": 3936,
+      "line_end": 3936,
+      "raw_text": "_GEMINI_USER_GCP_PROJECT",
+      "normalized": "_GEMINI_USER_GCP_PROJECT",
+      "message": "undocumented env var _GEMINI_USER_GCP_PROJECT read at packages/cli/src/config/settings.test.ts:3936",
+      "evidence": [
+        {
+          "file": "packages/cli/src/config/settings.test.ts",
+          "line": 3936
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "da93c255ca1f2742",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/gemini.tsx",
+      "line_start": 608,
+      "line_end": 608,
+      "raw_text": "GEMINI_CLI_USE_COMPUTE_ADC",
+      "normalized": "GEMINI_CLI_USE_COMPUTE_ADC",
+      "message": "undocumented env var GEMINI_CLI_USE_COMPUTE_ADC read at packages/cli/src/gemini.tsx:608",
+      "evidence": [
+        {
+          "file": "packages/cli/src/gemini.tsx",
+          "line": 608
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "24252611fc6a552a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/interactiveCli.tsx",
+      "line_start": 106,
+      "line_end": 106,
+      "raw_text": "SHPOOL_SESSION_NAME",
+      "normalized": "SHPOOL_SESSION_NAME",
+      "message": "undocumented env var SHPOOL_SESSION_NAME read at packages/cli/src/interactiveCli.tsx:106",
+      "evidence": [
+        {
+          "file": "packages/cli/src/interactiveCli.tsx",
+          "line": 106
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cf3bfbab4f81a4b1",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/ui/auth/AuthDialog.tsx",
+      "line_start": 88,
+      "line_end": 88,
+      "raw_text": "GEMINI_DEFAULT_AUTH_TYPE",
+      "normalized": "GEMINI_DEFAULT_AUTH_TYPE",
+      "message": "undocumented env var GEMINI_DEFAULT_AUTH_TYPE read at packages/cli/src/ui/auth/AuthDialog.tsx:88",
+      "evidence": [
+        {
+          "file": "packages/cli/src/ui/auth/AuthDialog.tsx",
+          "line": 88
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f3b5561605cee8c7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/ui/commands/extensionsCommand.test.ts",
+      "line_start": 153,
+      "line_end": 153,
+      "raw_text": "SETTING1",
+      "normalized": "SETTING1",
+      "message": "undocumented env var SETTING1 read at packages/cli/src/ui/commands/extensionsCommand.test.ts:153",
+      "evidence": [
+        {
+          "file": "packages/cli/src/ui/commands/extensionsCommand.test.ts",
+          "line": 153
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "36b18bbf04baac39",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/ui/components/views/ExtensionsList.test.tsx",
+      "line_start": 144,
+      "line_end": 144,
+      "raw_text": "MAX_TOKENS",
+      "normalized": "MAX_TOKENS",
+      "message": "undocumented env var MAX_TOKENS read at packages/cli/src/ui/components/views/ExtensionsList.test.tsx:144",
+      "evidence": [
+        {
+          "file": "packages/cli/src/ui/components/views/ExtensionsList.test.tsx",
+          "line": 144
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "81ea4254996ae05d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/ui/components/views/ExtensionsList.test.tsx",
+      "line_start": 152,
+      "line_end": 152,
+      "raw_text": "MODEL",
+      "normalized": "MODEL",
+      "message": "undocumented env var MODEL read at packages/cli/src/ui/components/views/ExtensionsList.test.tsx:152",
+      "evidence": [
+        {
+          "file": "packages/cli/src/ui/components/views/ExtensionsList.test.tsx",
+          "line": 152
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "33dcc44a407f66c2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/ui/key/keybindingUtils.ts",
+      "line_start": 78,
+      "line_end": 78,
+      "raw_text": "FORCE_GENERIC_KEYBINDING_HINTS",
+      "normalized": "FORCE_GENERIC_KEYBINDING_HINTS",
+      "message": "undocumented env var FORCE_GENERIC_KEYBINDING_HINTS read at packages/cli/src/ui/key/keybindingUtils.ts:78",
+      "evidence": [
+        {
+          "file": "packages/cli/src/ui/key/keybindingUtils.ts",
+          "line": 78
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2b053d06b12e6e0a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/ui/utils/antigravityUtils.ts",
+      "line_start": 23,
+      "line_end": 23,
+      "raw_text": "PSModulePath",
+      "normalized": "PSModulePath",
+      "message": "undocumented env var PSModulePath read at packages/cli/src/ui/utils/antigravityUtils.ts:23",
+      "evidence": [
+        {
+          "file": "packages/cli/src/ui/utils/antigravityUtils.ts",
+          "line": 23
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dacd0a94b6dba15e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/ui/utils/commandUtils.test.ts",
+      "line_start": 87,
+      "line_end": 87,
+      "raw_text": "TMUX",
+      "normalized": "TMUX",
+      "message": "undocumented env var TMUX read at packages/cli/src/ui/utils/commandUtils.test.ts:87",
+      "evidence": [
+        {
+          "file": "packages/cli/src/ui/utils/commandUtils.test.ts",
+          "line": 87
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4f3737bb4f9b865f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/ui/utils/commandUtils.test.ts",
+      "line_start": 89,
+      "line_end": 89,
+      "raw_text": "SSH_TTY",
+      "normalized": "SSH_TTY",
+      "message": "undocumented env var SSH_TTY read at packages/cli/src/ui/utils/commandUtils.test.ts:89",
+      "evidence": [
+        {
+          "file": "packages/cli/src/ui/utils/commandUtils.test.ts",
+          "line": 89
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "17b5282f98925af2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/ui/utils/commandUtils.test.ts",
+      "line_start": 90,
+      "line_end": 90,
+      "raw_text": "SSH_CONNECTION",
+      "normalized": "SSH_CONNECTION",
+      "message": "undocumented env var SSH_CONNECTION read at packages/cli/src/ui/utils/commandUtils.test.ts:90",
+      "evidence": [
+        {
+          "file": "packages/cli/src/ui/utils/commandUtils.test.ts",
+          "line": 90
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7ac40cf8758c3214",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/ui/utils/commandUtils.test.ts",
+      "line_start": 91,
+      "line_end": 91,
+      "raw_text": "SSH_CLIENT",
+      "normalized": "SSH_CLIENT",
+      "message": "undocumented env var SSH_CLIENT read at packages/cli/src/ui/utils/commandUtils.test.ts:91",
+      "evidence": [
+        {
+          "file": "packages/cli/src/ui/utils/commandUtils.test.ts",
+          "line": 91
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4798bf468c196cd0",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/ui/utils/commandUtils.test.ts",
+      "line_start": 92,
+      "line_end": 92,
+      "raw_text": "WSL_DISTRO_NAME",
+      "normalized": "WSL_DISTRO_NAME",
+      "message": "undocumented env var WSL_DISTRO_NAME read at packages/cli/src/ui/utils/commandUtils.test.ts:92",
+      "evidence": [
+        {
+          "file": "packages/cli/src/ui/utils/commandUtils.test.ts",
+          "line": 92
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "28b52c42b1e64658",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/ui/utils/commandUtils.test.ts",
+      "line_start": 93,
+      "line_end": 93,
+      "raw_text": "WSLENV",
+      "normalized": "WSLENV",
+      "message": "undocumented env var WSLENV read at packages/cli/src/ui/utils/commandUtils.test.ts:93",
+      "evidence": [
+        {
+          "file": "packages/cli/src/ui/utils/commandUtils.test.ts",
+          "line": 93
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2c5dc8fd60254256",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/ui/utils/commandUtils.test.ts",
+      "line_start": 94,
+      "line_end": 94,
+      "raw_text": "WSL_INTEROP",
+      "normalized": "WSL_INTEROP",
+      "message": "undocumented env var WSL_INTEROP read at packages/cli/src/ui/utils/commandUtils.test.ts:94",
+      "evidence": [
+        {
+          "file": "packages/cli/src/ui/utils/commandUtils.test.ts",
+          "line": 94
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e84c4f3e708a570e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/ui/utils/commandUtils.test.ts",
+      "line_start": 96,
+      "line_end": 96,
+      "raw_text": "WT_SESSION",
+      "normalized": "WT_SESSION",
+      "message": "undocumented env var WT_SESSION read at packages/cli/src/ui/utils/commandUtils.test.ts:96",
+      "evidence": [
+        {
+          "file": "packages/cli/src/ui/utils/commandUtils.test.ts",
+          "line": 96
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6c1f3c12e14e8462",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/ui/utils/terminalSetup.test.ts",
+      "line_start": 93,
+      "line_end": 93,
+      "raw_text": "CURSOR_TRACE_ID",
+      "normalized": "CURSOR_TRACE_ID",
+      "message": "undocumented env var CURSOR_TRACE_ID read at packages/cli/src/ui/utils/terminalSetup.test.ts:93",
+      "evidence": [
+        {
+          "file": "packages/cli/src/ui/utils/terminalSetup.test.ts",
+          "line": 93
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "254b60a6153e9263",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/ui/utils/terminalSetup.test.ts",
+      "line_start": 99,
+      "line_end": 99,
+      "raw_text": "VSCODE_GIT_ASKPASS_MAIN",
+      "normalized": "VSCODE_GIT_ASKPASS_MAIN",
+      "message": "undocumented env var VSCODE_GIT_ASKPASS_MAIN read at packages/cli/src/ui/utils/terminalSetup.test.ts:99",
+      "evidence": [
+        {
+          "file": "packages/cli/src/ui/utils/terminalSetup.test.ts",
+          "line": 99
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "615bffce41eee7e8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/ui/utils/terminalSetup.ts",
+      "line_start": 140,
+      "line_end": 140,
+      "raw_text": "VSCODE_GIT_IPC_HANDLE",
+      "normalized": "VSCODE_GIT_IPC_HANDLE",
+      "message": "undocumented env var VSCODE_GIT_IPC_HANDLE read at packages/cli/src/ui/utils/terminalSetup.ts:140",
+      "evidence": [
+        {
+          "file": "packages/cli/src/ui/utils/terminalSetup.ts",
+          "line": 140
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f8f1a5a56bf5386b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/utils/ideBridge.ts",
+      "line_start": 138,
+      "line_end": 138,
+      "raw_text": "GEMINI_CLI_IDE_AUTH_TOKEN",
+      "normalized": "GEMINI_CLI_IDE_AUTH_TOKEN",
+      "message": "undocumented env var GEMINI_CLI_IDE_AUTH_TOKEN read at packages/cli/src/utils/ideBridge.ts:138",
+      "evidence": [
+        {
+          "file": "packages/cli/src/utils/ideBridge.ts",
+          "line": 138
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4cf470eacdeb2b61",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/utils/installationInfo.ts",
+      "line_start": 47,
+      "line_end": 47,
+      "raw_text": "IS_BINARY",
+      "normalized": "IS_BINARY",
+      "message": "undocumented env var IS_BINARY read at packages/cli/src/utils/installationInfo.ts:47",
+      "evidence": [
+        {
+          "file": "packages/cli/src/utils/installationInfo.ts",
+          "line": 47
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3d6b1464124dc485",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/utils/sandbox.test.ts",
+      "line_start": 82,
+      "line_end": 82,
+      "raw_text": "TEST_LXC_LIST_OUTPUT",
+      "normalized": "TEST_LXC_LIST_OUTPUT",
+      "message": "undocumented env var TEST_LXC_LIST_OUTPUT read at packages/cli/src/utils/sandbox.test.ts:82",
+      "evidence": [
+        {
+          "file": "packages/cli/src/utils/sandbox.test.ts",
+          "line": 82
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ac5adf3714d70a2e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/utils/sandbox.ts",
+      "line_start": 408,
+      "line_end": 408,
+      "raw_text": "no_proxy",
+      "normalized": "no_proxy",
+      "message": "undocumented env var no_proxy read at packages/cli/src/utils/sandbox.ts:408",
+      "evidence": [
+        {
+          "file": "packages/cli/src/utils/sandbox.ts",
+          "line": 408
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ce76e691e63cc825",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/utils/sandbox.ts",
+      "line_start": 726,
+      "line_end": 726,
+      "raw_text": "DEBUG_PORT",
+      "normalized": "DEBUG_PORT",
+      "message": "undocumented env var DEBUG_PORT read at packages/cli/src/utils/sandbox.ts:726",
+      "evidence": [
+        {
+          "file": "packages/cli/src/utils/sandbox.ts",
+          "line": 726
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "45732fb82846e00b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/utils/sandbox.ts",
+      "line_start": 831,
+      "line_end": 831,
+      "raw_text": "GOOGLE_GENAI_USE_GCA",
+      "normalized": "GOOGLE_GENAI_USE_GCA",
+      "message": "undocumented env var GOOGLE_GENAI_USE_GCA read at packages/cli/src/utils/sandbox.ts:831",
+      "evidence": [
+        {
+          "file": "packages/cli/src/utils/sandbox.ts",
+          "line": 831
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "84b8340013e95c79",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/utils/sandbox.ts",
+      "line_start": 863,
+      "line_end": 863,
+      "raw_text": "COLORTERM",
+      "normalized": "COLORTERM",
+      "message": "undocumented env var COLORTERM read at packages/cli/src/utils/sandbox.ts:863",
+      "evidence": [
+        {
+          "file": "packages/cli/src/utils/sandbox.ts",
+          "line": 863
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d8560536b6db17b8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/cli/src/utils/sandbox.ts",
+      "line_start": 948,
+      "line_end": 948,
+      "raw_text": "SANDBOX_ENV",
+      "normalized": "SANDBOX_ENV",
+      "message": "undocumented env var SANDBOX_ENV read at packages/cli/src/utils/sandbox.ts:948",
+      "evidence": [
+        {
+          "file": "packages/cli/src/utils/sandbox.ts",
+          "line": 948
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "90e147ed55531673",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/agents/auth-provider/http-provider.test.ts",
+      "line_start": 30,
+      "line_end": 30,
+      "raw_text": "TEST_TOKEN",
+      "normalized": "TEST_TOKEN",
+      "message": "undocumented env var TEST_TOKEN read at packages/core/src/agents/auth-provider/http-provider.test.ts:30",
+      "evidence": [
+        {
+          "file": "packages/core/src/agents/auth-provider/http-provider.test.ts",
+          "line": 30
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "33017c71b1751c6c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/agents/auth-provider/http-provider.test.ts",
+      "line_start": 99,
+      "line_end": 99,
+      "raw_text": "DYNAMIC_TOKEN",
+      "normalized": "DYNAMIC_TOKEN",
+      "message": "undocumented env var DYNAMIC_TOKEN read at packages/core/src/agents/auth-provider/http-provider.test.ts:99",
+      "evidence": [
+        {
+          "file": "packages/core/src/agents/auth-provider/http-provider.test.ts",
+          "line": 99
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d8f042b5448e0b16",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/code_assist/experiments/client_metadata.test.ts",
+      "line_start": 27,
+      "line_end": 27,
+      "raw_text": "CLI_VERSION",
+      "normalized": "CLI_VERSION",
+      "message": "undocumented env var CLI_VERSION read at packages/core/src/code_assist/experiments/client_metadata.test.ts:27",
+      "evidence": [
+        {
+          "file": "packages/core/src/code_assist/experiments/client_metadata.test.ts",
+          "line": 27
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3979d94b8f1207ae",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/code_assist/experiments/experiments.test.ts",
+      "line_start": 22,
+      "line_end": 22,
+      "raw_text": "GEMINI_EXP",
+      "normalized": "GEMINI_EXP",
+      "message": "undocumented env var GEMINI_EXP read at packages/core/src/code_assist/experiments/experiments.test.ts:22",
+      "evidence": [
+        {
+          "file": "packages/core/src/code_assist/experiments/experiments.test.ts",
+          "line": 22
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9323a1404df485c1",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/code_assist/oauth2.ts",
+      "line_start": 64,
+      "line_end": 64,
+      "raw_text": "GOOGLE_CLOUD_QUOTA_PROJECT",
+      "normalized": "GOOGLE_CLOUD_QUOTA_PROJECT",
+      "message": "undocumented env var GOOGLE_CLOUD_QUOTA_PROJECT read at packages/core/src/code_assist/oauth2.ts:64",
+      "evidence": [
+        {
+          "file": "packages/core/src/code_assist/oauth2.ts",
+          "line": 64
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "53dd08d9927def22",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/code_assist/oauth2.ts",
+      "line_start": 159,
+      "line_end": 159,
+      "raw_text": "GOOGLE_CLOUD_ACCESS_TOKEN",
+      "normalized": "GOOGLE_CLOUD_ACCESS_TOKEN",
+      "message": "undocumented env var GOOGLE_CLOUD_ACCESS_TOKEN read at packages/core/src/code_assist/oauth2.ts:159",
+      "evidence": [
+        {
+          "file": "packages/core/src/code_assist/oauth2.ts",
+          "line": 159
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "57d2544da97774b7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/code_assist/oauth2.ts",
+      "line_start": 538,
+      "line_end": 538,
+      "raw_text": "OAUTH_CALLBACK_HOST",
+      "normalized": "OAUTH_CALLBACK_HOST",
+      "message": "undocumented env var OAUTH_CALLBACK_HOST read at packages/core/src/code_assist/oauth2.ts:538",
+      "evidence": [
+        {
+          "file": "packages/core/src/code_assist/oauth2.ts",
+          "line": 538
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "23ad3202e343ed91",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/code_assist/oauth2.ts",
+      "line_start": 664,
+      "line_end": 664,
+      "raw_text": "OAUTH_CALLBACK_PORT",
+      "normalized": "OAUTH_CALLBACK_PORT",
+      "message": "undocumented env var OAUTH_CALLBACK_PORT read at packages/core/src/code_assist/oauth2.ts:664",
+      "evidence": [
+        {
+          "file": "packages/core/src/code_assist/oauth2.ts",
+          "line": 664
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5da2a6d1a120a3a2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/code_assist/server.test.ts",
+      "line_start": 365,
+      "line_end": 365,
+      "raw_text": "CODE_ASSIST_API_VERSION",
+      "normalized": "CODE_ASSIST_API_VERSION",
+      "message": "undocumented env var CODE_ASSIST_API_VERSION read at packages/core/src/code_assist/server.test.ts:365",
+      "evidence": [
+        {
+          "file": "packages/core/src/code_assist/server.test.ts",
+          "line": 365
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "aebebc879edde8d5",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/config/config.ts",
+      "line_start": 3694,
+      "line_end": 3694,
+      "raw_text": "GEMINI_API_HEADERS_TIMEOUT_MS",
+      "normalized": "GEMINI_API_HEADERS_TIMEOUT_MS",
+      "message": "undocumented env var GEMINI_API_HEADERS_TIMEOUT_MS read at packages/core/src/config/config.ts:3694",
+      "evidence": [
+        {
+          "file": "packages/core/src/config/config.ts",
+          "line": 3694
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "230ea12d34eddf95",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/config/config.ts",
+      "line_start": 3952,
+      "line_end": 3952,
+      "raw_text": "GEMINI_CLI_EXP_AGENT",
+      "normalized": "GEMINI_CLI_EXP_AGENT",
+      "message": "undocumented env var GEMINI_CLI_EXP_AGENT read at packages/core/src/config/config.ts:3952",
+      "evidence": [
+        {
+          "file": "packages/core/src/config/config.ts",
+          "line": 3952
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f3d9e08004cd547b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/context/initializer.ts",
+      "line_start": 84,
+      "line_end": 84,
+      "raw_text": "GEMINI_CONTEXT_TRACE_DIR",
+      "normalized": "GEMINI_CONTEXT_TRACE_DIR",
+      "message": "undocumented env var GEMINI_CONTEXT_TRACE_DIR read at packages/core/src/context/initializer.ts:84",
+      "evidence": [
+        {
+          "file": "packages/core/src/context/initializer.ts",
+          "line": 84
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3d562cf124b24c04",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/context/initializer.ts",
+      "line_start": 130,
+      "line_end": 130,
+      "raw_text": "GEMINI_CONTEXT_CALIBRATE_TOKEN_CALCULATIONS",
+      "normalized": "GEMINI_CONTEXT_CALIBRATE_TOKEN_CALCULATIONS",
+      "message": "undocumented env var GEMINI_CONTEXT_CALIBRATE_TOKEN_CALCULATIONS read at packages/core/src/context/initializer.ts:130",
+      "evidence": [
+        {
+          "file": "packages/core/src/context/initializer.ts",
+          "line": 130
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "315e9387460f4ca6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/core/contentGenerator.ts",
+      "line_start": 241,
+      "line_end": 241,
+      "raw_text": "GEMINI_CLI_CUSTOM_HEADERS",
+      "normalized": "GEMINI_CLI_CUSTOM_HEADERS",
+      "message": "undocumented env var GEMINI_CLI_CUSTOM_HEADERS read at packages/core/src/core/contentGenerator.ts:241",
+      "evidence": [
+        {
+          "file": "packages/core/src/core/contentGenerator.ts",
+          "line": 241
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3515f44f9f4977ec",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/core/contentGenerator.ts",
+      "line_start": 259,
+      "line_end": 259,
+      "raw_text": "TERM_PROGRAM_VERSION",
+      "normalized": "TERM_PROGRAM_VERSION",
+      "message": "undocumented env var TERM_PROGRAM_VERSION read at packages/core/src/core/contentGenerator.ts:259",
+      "evidence": [
+        {
+          "file": "packages/core/src/core/contentGenerator.ts",
+          "line": 259
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "28577f6e2115ba6a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/core/contentGenerator.ts",
+      "line_start": 263,
+      "line_end": 263,
+      "raw_text": "CLOUD_SHELL_VERSION",
+      "normalized": "CLOUD_SHELL_VERSION",
+      "message": "undocumented env var CLOUD_SHELL_VERSION read at packages/core/src/core/contentGenerator.ts:263",
+      "evidence": [
+        {
+          "file": "packages/core/src/core/contentGenerator.ts",
+          "line": 263
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1175e389f3ce78ea",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/core/contentGenerator.ts",
+      "line_start": 277,
+      "line_end": 277,
+      "raw_text": "GEMINI_API_KEY_AUTH_MECHANISM",
+      "normalized": "GEMINI_API_KEY_AUTH_MECHANISM",
+      "message": "undocumented env var GEMINI_API_KEY_AUTH_MECHANISM read at packages/core/src/core/contentGenerator.ts:277",
+      "evidence": [
+        {
+          "file": "packages/core/src/core/contentGenerator.ts",
+          "line": 277
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "41a111f3e31a4bb7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/ide/detect-ide.ts",
+      "line_start": 40,
+      "line_end": 40,
+      "raw_text": "EDITOR_IN_CLOUD_SHELL",
+      "normalized": "EDITOR_IN_CLOUD_SHELL",
+      "message": "undocumented env var EDITOR_IN_CLOUD_SHELL read at packages/core/src/ide/detect-ide.ts:40",
+      "evidence": [
+        {
+          "file": "packages/core/src/ide/detect-ide.ts",
+          "line": 40
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6948b1e18f54d1b8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/ide/detect-ide.ts",
+      "line_start": 44,
+      "line_end": 44,
+      "raw_text": "TERMINAL_EMULATOR",
+      "normalized": "TERMINAL_EMULATOR",
+      "message": "undocumented env var TERMINAL_EMULATOR read at packages/core/src/ide/detect-ide.ts:44",
+      "evidence": [
+        {
+          "file": "packages/core/src/ide/detect-ide.ts",
+          "line": 44
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3d823c82784b015a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/ide/detect-ide.ts",
+      "line_start": 50,
+      "line_end": 50,
+      "raw_text": "ANTIGRAVITY_CLI_ALIAS",
+      "normalized": "ANTIGRAVITY_CLI_ALIAS",
+      "message": "undocumented env var ANTIGRAVITY_CLI_ALIAS read at packages/core/src/ide/detect-ide.ts:50",
+      "evidence": [
+        {
+          "file": "packages/core/src/ide/detect-ide.ts",
+          "line": 50
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "58c4981e50e46200",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/ide/detect-ide.ts",
+      "line_start": 53,
+      "line_end": 53,
+      "raw_text": "__COG_BASHRC_SOURCED",
+      "normalized": "__COG_BASHRC_SOURCED",
+      "message": "undocumented env var __COG_BASHRC_SOURCED read at packages/core/src/ide/detect-ide.ts:53",
+      "evidence": [
+        {
+          "file": "packages/core/src/ide/detect-ide.ts",
+          "line": 53
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b7f174d1f2a202ae",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/ide/detect-ide.ts",
+      "line_start": 56,
+      "line_end": 56,
+      "raw_text": "REPLIT_USER",
+      "normalized": "REPLIT_USER",
+      "message": "undocumented env var REPLIT_USER read at packages/core/src/ide/detect-ide.ts:56",
+      "evidence": [
+        {
+          "file": "packages/core/src/ide/detect-ide.ts",
+          "line": 56
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6dbbe798aaad68ba",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/ide/detect-ide.ts",
+      "line_start": 62,
+      "line_end": 62,
+      "raw_text": "CODESPACES",
+      "normalized": "CODESPACES",
+      "message": "undocumented env var CODESPACES read at packages/core/src/ide/detect-ide.ts:62",
+      "evidence": [
+        {
+          "file": "packages/core/src/ide/detect-ide.ts",
+          "line": 62
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2eb867ba9b6c626f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/ide/detect-ide.ts",
+      "line_start": 68,
+      "line_end": 68,
+      "raw_text": "TERM_PRODUCT",
+      "normalized": "TERM_PRODUCT",
+      "message": "undocumented env var TERM_PRODUCT read at packages/core/src/ide/detect-ide.ts:68",
+      "evidence": [
+        {
+          "file": "packages/core/src/ide/detect-ide.ts",
+          "line": 68
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7483e684fb2b75c6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/ide/detect-ide.ts",
+      "line_start": 71,
+      "line_end": 71,
+      "raw_text": "MONOSPACE_ENV",
+      "normalized": "MONOSPACE_ENV",
+      "message": "undocumented env var MONOSPACE_ENV read at packages/core/src/ide/detect-ide.ts:71",
+      "evidence": [
+        {
+          "file": "packages/core/src/ide/detect-ide.ts",
+          "line": 71
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2211f6238fcc086a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/ide/detect-ide.ts",
+      "line_start": 74,
+      "line_end": 74,
+      "raw_text": "POSITRON",
+      "normalized": "POSITRON",
+      "message": "undocumented env var POSITRON read at packages/core/src/ide/detect-ide.ts:74",
+      "evidence": [
+        {
+          "file": "packages/core/src/ide/detect-ide.ts",
+          "line": 74
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d0a7ad8053222631",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/ide/detect-ide.ts",
+      "line_start": 80,
+      "line_end": 80,
+      "raw_text": "ZED_SESSION_ID",
+      "normalized": "ZED_SESSION_ID",
+      "message": "undocumented env var ZED_SESSION_ID read at packages/core/src/ide/detect-ide.ts:80",
+      "evidence": [
+        {
+          "file": "packages/core/src/ide/detect-ide.ts",
+          "line": 80
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2071f767bf60d2ef",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/ide/detect-ide.ts",
+      "line_start": 83,
+      "line_end": 83,
+      "raw_text": "XCODE_VERSION_ACTUAL",
+      "normalized": "XCODE_VERSION_ACTUAL",
+      "message": "undocumented env var XCODE_VERSION_ACTUAL read at packages/core/src/ide/detect-ide.ts:83",
+      "evidence": [
+        {
+          "file": "packages/core/src/ide/detect-ide.ts",
+          "line": 83
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ecf9b3a4ba4ec082",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/ide/ide-client.test.ts",
+      "line_start": 67,
+      "line_end": 67,
+      "raw_text": "GEMINI_CLI_IDE_SERVER_STDIO_COMMAND",
+      "normalized": "GEMINI_CLI_IDE_SERVER_STDIO_COMMAND",
+      "message": "undocumented env var GEMINI_CLI_IDE_SERVER_STDIO_COMMAND read at packages/core/src/ide/ide-client.test.ts:67",
+      "evidence": [
+        {
+          "file": "packages/core/src/ide/ide-client.test.ts",
+          "line": 67
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1f49b8d9edd611ba",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/ide/ide-client.test.ts",
+      "line_start": 68,
+      "line_end": 68,
+      "raw_text": "GEMINI_CLI_IDE_SERVER_STDIO_ARGS",
+      "normalized": "GEMINI_CLI_IDE_SERVER_STDIO_ARGS",
+      "message": "undocumented env var GEMINI_CLI_IDE_SERVER_STDIO_ARGS read at packages/core/src/ide/ide-client.test.ts:68",
+      "evidence": [
+        {
+          "file": "packages/core/src/ide/ide-client.test.ts",
+          "line": 68
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "940906ca526ac00e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/ide/ide-connection-utils.ts",
+      "line_start": 484,
+      "line_end": 484,
+      "raw_text": "VSCODE_REMOTE_CONTAINERS_SESSION",
+      "normalized": "VSCODE_REMOTE_CONTAINERS_SESSION",
+      "message": "undocumented env var VSCODE_REMOTE_CONTAINERS_SESSION read at packages/core/src/ide/ide-connection-utils.ts:484",
+      "evidence": [
+        {
+          "file": "packages/core/src/ide/ide-connection-utils.ts",
+          "line": 484
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f74a5d5ef0a61ca1",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/ide/ide-connection-utils.ts",
+      "line_start": 485,
+      "line_end": 485,
+      "raw_text": "REMOTE_CONTAINERS",
+      "normalized": "REMOTE_CONTAINERS",
+      "message": "undocumented env var REMOTE_CONTAINERS read at packages/core/src/ide/ide-connection-utils.ts:485",
+      "evidence": [
+        {
+          "file": "packages/core/src/ide/ide-connection-utils.ts",
+          "line": 485
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fefe6fd90ba1c097",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/ide/ide-installer.ts",
+      "line_start": 121,
+      "line_end": 121,
+      "raw_text": "ProgramFiles",
+      "normalized": "ProgramFiles",
+      "message": "undocumented env var ProgramFiles read at packages/core/src/ide/ide-installer.ts:121",
+      "evidence": [
+        {
+          "file": "packages/core/src/ide/ide-installer.ts",
+          "line": 121
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d3192cf248fb4ced",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/sandbox/utils/proactivePermissions.ts",
+      "line_start": 130,
+      "line_end": 130,
+      "raw_text": "AppData",
+      "normalized": "AppData",
+      "message": "undocumented env var AppData read at packages/core/src/sandbox/utils/proactivePermissions.ts:130",
+      "evidence": [
+        {
+          "file": "packages/core/src/sandbox/utils/proactivePermissions.ts",
+          "line": 130
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "abbec2e3b4c8da83",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/sandbox/utils/proactivePermissions.ts",
+      "line_start": 131,
+      "line_end": 131,
+      "raw_text": "LocalAppData",
+      "normalized": "LocalAppData",
+      "message": "undocumented env var LocalAppData read at packages/core/src/sandbox/utils/proactivePermissions.ts:131",
+      "evidence": [
+        {
+          "file": "packages/core/src/sandbox/utils/proactivePermissions.ts",
+          "line": 131
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5a95e8fa337f90f3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/sandbox/windows/WindowsSandboxManager.ts",
+      "line_start": 480,
+      "line_end": 480,
+      "raw_text": "ProgramFiles(x86)",
+      "normalized": "ProgramFiles(x86)",
+      "message": "undocumented env var ProgramFiles(x86) read at packages/core/src/sandbox/windows/WindowsSandboxManager.ts:480",
+      "evidence": [
+        {
+          "file": "packages/core/src/sandbox/windows/WindowsSandboxManager.ts",
+          "line": 480
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "517992f85f3b2e28",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/services/modelConfig.golden.test.ts",
+      "line_start": 41,
+      "line_end": 41,
+      "raw_text": "UPDATE_GOLDENS",
+      "normalized": "UPDATE_GOLDENS",
+      "message": "undocumented env var UPDATE_GOLDENS read at packages/core/src/services/modelConfig.golden.test.ts:41",
+      "evidence": [
+        {
+          "file": "packages/core/src/services/modelConfig.golden.test.ts",
+          "line": 41
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a2cb37f26d7b7996",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/services/shellExecutionService.pty.integration.test.ts",
+      "line_start": 17,
+      "line_end": 17,
+      "raw_text": "GEMINI_PTY_INTEGRATION_TESTS",
+      "normalized": "GEMINI_PTY_INTEGRATION_TESTS",
+      "message": "undocumented env var GEMINI_PTY_INTEGRATION_TESTS read at packages/core/src/services/shellExecutionService.pty.integration.test.ts:17",
+      "evidence": [
+        {
+          "file": "packages/core/src/services/shellExecutionService.pty.integration.test.ts",
+          "line": 17
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "36bcbbe3d02f6a23",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/telemetry/clearcut-logger/clearcut-logger.ts",
+      "line_start": 186,
+      "line_end": 186,
+      "raw_text": "SURFACE",
+      "normalized": "SURFACE",
+      "message": "undocumented env var SURFACE read at packages/core/src/telemetry/clearcut-logger/clearcut-logger.ts:186",
+      "evidence": [
+        {
+          "file": "packages/core/src/telemetry/clearcut-logger/clearcut-logger.ts",
+          "line": 186
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6f39aee771e3d3bc",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/telemetry/clearcut-logger/clearcut-logger.ts",
+      "line_start": 203,
+      "line_end": 203,
+      "raw_text": "GH_WORKFLOW_NAME",
+      "normalized": "GH_WORKFLOW_NAME",
+      "message": "undocumented env var GH_WORKFLOW_NAME read at packages/core/src/telemetry/clearcut-logger/clearcut-logger.ts:203",
+      "evidence": [
+        {
+          "file": "packages/core/src/telemetry/clearcut-logger/clearcut-logger.ts",
+          "line": 203
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d495ea2485ca6437",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/telemetry/clearcut-logger/clearcut-logger.ts",
+      "line_start": 224,
+      "line_end": 224,
+      "raw_text": "GH_PR_NUMBER",
+      "normalized": "GH_PR_NUMBER",
+      "message": "undocumented env var GH_PR_NUMBER read at packages/core/src/telemetry/clearcut-logger/clearcut-logger.ts:224",
+      "evidence": [
+        {
+          "file": "packages/core/src/telemetry/clearcut-logger/clearcut-logger.ts",
+          "line": 224
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "92cb4d791cf6de0b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/telemetry/clearcut-logger/clearcut-logger.ts",
+      "line_start": 231,
+      "line_end": 231,
+      "raw_text": "GH_ISSUE_NUMBER",
+      "normalized": "GH_ISSUE_NUMBER",
+      "message": "undocumented env var GH_ISSUE_NUMBER read at packages/core/src/telemetry/clearcut-logger/clearcut-logger.ts:231",
+      "evidence": [
+        {
+          "file": "packages/core/src/telemetry/clearcut-logger/clearcut-logger.ts",
+          "line": 231
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "983491d5be9c3dcb",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/telemetry/clearcut-logger/clearcut-logger.ts",
+      "line_start": 238,
+      "line_end": 238,
+      "raw_text": "GH_CUSTOM_TRACKING_ID",
+      "normalized": "GH_CUSTOM_TRACKING_ID",
+      "message": "undocumented env var GH_CUSTOM_TRACKING_ID read at packages/core/src/telemetry/clearcut-logger/clearcut-logger.ts:238",
+      "evidence": [
+        {
+          "file": "packages/core/src/telemetry/clearcut-logger/clearcut-logger.ts",
+          "line": 238
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "95938c995fac765b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/telemetry/event-loop-monitor.ts",
+      "line_start": 22,
+      "line_end": 22,
+      "raw_text": "GEMINI_EVENT_LOOP_MONITOR_ENABLED",
+      "normalized": "GEMINI_EVENT_LOOP_MONITOR_ENABLED",
+      "message": "undocumented env var GEMINI_EVENT_LOOP_MONITOR_ENABLED read at packages/core/src/telemetry/event-loop-monitor.ts:22",
+      "evidence": [
+        {
+          "file": "packages/core/src/telemetry/event-loop-monitor.ts",
+          "line": 22
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ce88bc67f97e5f69",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/telemetry/gcp-exporters.ts",
+      "line_start": 61,
+      "line_end": 61,
+      "raw_text": "GEMINI_STRICT_TELEMETRY_LIMITS",
+      "normalized": "GEMINI_STRICT_TELEMETRY_LIMITS",
+      "message": "undocumented env var GEMINI_STRICT_TELEMETRY_LIMITS read at packages/core/src/telemetry/gcp-exporters.ts:61",
+      "evidence": [
+        {
+          "file": "packages/core/src/telemetry/gcp-exporters.ts",
+          "line": 61
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a1c2af625303697d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/telemetry/sdk.ts",
+      "line_start": 407,
+      "line_end": 407,
+      "raw_text": "GEMINI_MEMORY_MONITOR_INTERVAL",
+      "normalized": "GEMINI_MEMORY_MONITOR_INTERVAL",
+      "message": "undocumented env var GEMINI_MEMORY_MONITOR_INTERVAL read at packages/core/src/telemetry/sdk.ts:407",
+      "evidence": [
+        {
+          "file": "packages/core/src/telemetry/sdk.ts",
+          "line": 407
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6c3415df8c5d0efd",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/tools/mcp-client.test.ts",
+      "line_start": 2521,
+      "line_end": 2521,
+      "raw_text": "GEMINI_CLI_EXT_VAR",
+      "normalized": "GEMINI_CLI_EXT_VAR",
+      "message": "undocumented env var GEMINI_CLI_EXT_VAR read at packages/core/src/tools/mcp-client.test.ts:2521",
+      "evidence": [
+        {
+          "file": "packages/core/src/tools/mcp-client.test.ts",
+          "line": 2521
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "627726c0e44ffc30",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/tools/mcp-client.test.ts",
+      "line_start": 2591,
+      "line_end": 2591,
+      "raw_text": "SAFE_VAR",
+      "normalized": "SAFE_VAR",
+      "message": "undocumented env var SAFE_VAR read at packages/core/src/tools/mcp-client.test.ts:2591",
+      "evidence": [
+        {
+          "file": "packages/core/src/tools/mcp-client.test.ts",
+          "line": 2591
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0030f7b6ea212b14",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/tools/mcp-client.test.ts",
+      "line_start": 2603,
+      "line_end": 2603,
+      "raw_text": "LD_PRELOAD",
+      "normalized": "LD_PRELOAD",
+      "message": "undocumented env var LD_PRELOAD read at packages/core/src/tools/mcp-client.test.ts:2603",
+      "evidence": [
+        {
+          "file": "packages/core/src/tools/mcp-client.test.ts",
+          "line": 2603
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7c8cc026bf7ff318",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/tools/shell.test.ts",
+      "line_start": 99,
+      "line_end": 99,
+      "raw_text": "ComSpec",
+      "normalized": "ComSpec",
+      "message": "undocumented env var ComSpec read at packages/core/src/tools/shell.test.ts:99",
+      "evidence": [
+        {
+          "file": "packages/core/src/tools/shell.test.ts",
+          "line": 99
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a59a8b3636f61483",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/utils/browser.ts",
+      "line_start": 18,
+      "line_end": 18,
+      "raw_text": "BROWSER",
+      "normalized": "BROWSER",
+      "message": "undocumented env var BROWSER read at packages/core/src/utils/browser.ts:18",
+      "evidence": [
+        {
+          "file": "packages/core/src/utils/browser.ts",
+          "line": 18
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3752f0701f03ab1d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/utils/browser.ts",
+      "line_start": 25,
+      "line_end": 25,
+      "raw_text": "DEBIAN_FRONTEND",
+      "normalized": "DEBIAN_FRONTEND",
+      "message": "undocumented env var DEBIAN_FRONTEND read at packages/core/src/utils/browser.ts:25",
+      "evidence": [
+        {
+          "file": "packages/core/src/utils/browser.ts",
+          "line": 25
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3d1173dc816aed68",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/utils/getPty.ts",
+      "line_start": 21,
+      "line_end": 21,
+      "raw_text": "GEMINI_PTY_INFO",
+      "normalized": "GEMINI_PTY_INFO",
+      "message": "undocumented env var GEMINI_PTY_INFO read at packages/core/src/utils/getPty.ts:21",
+      "evidence": [
+        {
+          "file": "packages/core/src/utils/getPty.ts",
+          "line": 21
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3f91680aaa57be1a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/utils/oauth-flow.ts",
+      "line_start": 89,
+      "line_end": 89,
+      "raw_text": "GOOGLE_CLOUD_WORKSTATIONS",
+      "normalized": "GOOGLE_CLOUD_WORKSTATIONS",
+      "message": "undocumented env var GOOGLE_CLOUD_WORKSTATIONS read at packages/core/src/utils/oauth-flow.ts:89",
+      "evidence": [
+        {
+          "file": "packages/core/src/utils/oauth-flow.ts",
+          "line": 89
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "45ae5953ee6873a2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/utils/oauth-flow.ts",
+      "line_start": 90,
+      "line_end": 90,
+      "raw_text": "WEB_HOST",
+      "normalized": "WEB_HOST",
+      "message": "undocumented env var WEB_HOST read at packages/core/src/utils/oauth-flow.ts:90",
+      "evidence": [
+        {
+          "file": "packages/core/src/utils/oauth-flow.ts",
+          "line": 90
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ac51fb04d6530c6e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/utils/paths.ts",
+      "line_start": 635,
+      "line_end": 635,
+      "raw_text": "TEST_SRCDIR",
+      "normalized": "TEST_SRCDIR",
+      "message": "undocumented env var TEST_SRCDIR read at packages/core/src/utils/paths.ts:635",
+      "evidence": [
+        {
+          "file": "packages/core/src/utils/paths.ts",
+          "line": 635
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cf5e447fe27e7b7c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/utils/paths.ts",
+      "line_start": 636,
+      "line_end": 636,
+      "raw_text": "TEST_WORKSPACE",
+      "normalized": "TEST_WORKSPACE",
+      "message": "undocumented env var TEST_WORKSPACE read at packages/core/src/utils/paths.ts:636",
+      "evidence": [
+        {
+          "file": "packages/core/src/utils/paths.ts",
+          "line": 636
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "de447fe4dcb54fe6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/utils/paths.ts",
+      "line_start": 637,
+      "line_end": 637,
+      "raw_text": "BAZEL_TEST",
+      "normalized": "BAZEL_TEST",
+      "message": "undocumented env var BAZEL_TEST read at packages/core/src/utils/paths.ts:637",
+      "evidence": [
+        {
+          "file": "packages/core/src/utils/paths.ts",
+          "line": 637
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a71bff5eef4b2cfe",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/utils/paths.ts",
+      "line_start": 638,
+      "line_end": 638,
+      "raw_text": "RUNFILES_DIR",
+      "normalized": "RUNFILES_DIR",
+      "message": "undocumented env var RUNFILES_DIR read at packages/core/src/utils/paths.ts:638",
+      "evidence": [
+        {
+          "file": "packages/core/src/utils/paths.ts",
+          "line": 638
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fafdd47a27af1a50",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/utils/paths.ts",
+      "line_start": 660,
+      "line_end": 660,
+      "raw_text": "PREFIX",
+      "normalized": "PREFIX",
+      "message": "undocumented env var PREFIX read at packages/core/src/utils/paths.ts:660",
+      "evidence": [
+        {
+          "file": "packages/core/src/utils/paths.ts",
+          "line": 660
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e28c350f1922a5b8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/utils/security.test.ts",
+      "line_start": 368,
+      "line_end": 368,
+      "raw_text": "systemroot",
+      "normalized": "systemroot",
+      "message": "undocumented env var systemroot read at packages/core/src/utils/security.test.ts:368",
+      "evidence": [
+        {
+          "file": "packages/core/src/utils/security.test.ts",
+          "line": 368
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bb8d030d2d0246c4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/utils/security.test.ts",
+      "line_start": 369,
+      "line_end": 369,
+      "raw_text": "windir",
+      "normalized": "windir",
+      "message": "undocumented env var windir read at packages/core/src/utils/security.test.ts:369",
+      "evidence": [
+        {
+          "file": "packages/core/src/utils/security.test.ts",
+          "line": 369
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6a24b645cbb189f1",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/utils/surface.ts",
+      "line_start": 43,
+      "line_end": 43,
+      "raw_text": "VSCODE_PID",
+      "normalized": "VSCODE_PID",
+      "message": "undocumented env var VSCODE_PID read at packages/core/src/utils/surface.ts:43",
+      "evidence": [
+        {
+          "file": "packages/core/src/utils/surface.ts",
+          "line": 43
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4c0ac50c07937b1d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/core/src/utils/trust.ts",
+      "line_start": 49,
+      "line_end": 49,
+      "raw_text": "GEMINI_RESTRICTED_MODE",
+      "normalized": "GEMINI_RESTRICTED_MODE",
+      "message": "undocumented env var GEMINI_RESTRICTED_MODE read at packages/core/src/utils/trust.ts:49",
+      "evidence": [
+        {
+          "file": "packages/core/src/utils/trust.ts",
+          "line": 49
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a4fc9a9b63d56e8d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/sdk/src/agent.integration.test.ts",
+      "line_start": 16,
+      "line_end": 16,
+      "raw_text": "RECORD_NEW_RESPONSES",
+      "normalized": "RECORD_NEW_RESPONSES",
+      "message": "undocumented env var RECORD_NEW_RESPONSES read at packages/sdk/src/agent.integration.test.ts:16",
+      "evidence": [
+        {
+          "file": "packages/sdk/src/agent.integration.test.ts",
+          "line": 16
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1ef2fbee20fcfd79",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "third_party/get-ripgrep/src/downloadRipGrep.js",
+      "line_start": 25,
+      "line_end": 25,
+      "raw_text": "RIPGREP_VERSION",
+      "normalized": "RIPGREP_VERSION",
+      "message": "undocumented env var RIPGREP_VERSION read at third_party/get-ripgrep/src/downloadRipGrep.js:25",
+      "evidence": [
+        {
+          "file": "third_party/get-ripgrep/src/downloadRipGrep.js",
+          "line": 25
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c1bd3256ee85a269",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "third_party/get-ripgrep/src/downloadRipGrep.js",
+      "line_start": 30,
+      "line_end": 30,
+      "raw_text": "npm_config_arch",
+      "normalized": "npm_config_arch",
+      "message": "undocumented env var npm_config_arch read at third_party/get-ripgrep/src/downloadRipGrep.js:30",
+      "evidence": [
+        {
+          "file": "third_party/get-ripgrep/src/downloadRipGrep.js",
+          "line": 30
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c3dc26a557a9bcb7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "third_party/get-ripgrep/src/downloadRipGrep.js",
+      "line_start": 31,
+      "line_end": 31,
+      "raw_text": "platform",
+      "normalized": "platform",
+      "message": "undocumented env var platform read at third_party/get-ripgrep/src/downloadRipGrep.js:31",
+      "evidence": [
+        {
+          "file": "third_party/get-ripgrep/src/downloadRipGrep.js",
+          "line": 31
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "31d46a37b36dcbca",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/egress-service/src/app.ts",
+      "line_start": 21,
+      "line_end": 21,
+      "raw_text": "K_SERVICE",
+      "normalized": "K_SERVICE",
+      "message": "undocumented env var K_SERVICE read at tools/caretaker-agent/cloudrun/egress-service/src/app.ts:21",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/egress-service/src/app.ts",
+          "line": 21
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "71452d01dc01fae2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/egress-service/src/app.ts",
+      "line_start": 22,
+      "line_end": 22,
+      "raw_text": "K_REVISION",
+      "normalized": "K_REVISION",
+      "message": "undocumented env var K_REVISION read at tools/caretaker-agent/cloudrun/egress-service/src/app.ts:22",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/egress-service/src/app.ts",
+          "line": 22
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "37d232b9f1235e08",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/egress-service/src/server.ts",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_text": "PORT",
+      "normalized": "PORT",
+      "message": "undocumented env var PORT read at tools/caretaker-agent/cloudrun/egress-service/src/server.ts:9",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/egress-service/src/server.ts",
+          "line": 9
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7ec43397eee9ce1a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py",
+      "line_start": 23,
+      "line_end": 23,
+      "raw_text": "REPO_URL",
+      "normalized": "REPO_URL",
+      "message": "undocumented env var REPO_URL read at tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py:23",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py",
+          "line": 23
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9fb160c0734d1277",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py",
+      "line_start": 26,
+      "line_end": 26,
+      "raw_text": "GIT_TOKEN",
+      "normalized": "GIT_TOKEN",
+      "message": "undocumented env var GIT_TOKEN read at tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py:26",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py",
+          "line": 26
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6e5eeac7328a36fa",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py",
+      "line_start": 27,
+      "line_end": 27,
+      "raw_text": "FIRESTORE_DOC",
+      "normalized": "FIRESTORE_DOC",
+      "message": "undocumented env var FIRESTORE_DOC read at tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py:27",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py",
+          "line": 27
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6ef7d51392a86e1d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py",
+      "line_start": 29,
+      "line_end": 29,
+      "raw_text": "FIRESTORE_ID",
+      "normalized": "FIRESTORE_ID",
+      "message": "undocumented env var FIRESTORE_ID read at tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py:29",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py",
+          "line": 29
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3d0e8196de2f3deb",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py",
+      "line_start": 29,
+      "line_end": 29,
+      "raw_text": "firestore_id",
+      "normalized": "firestore_id",
+      "message": "undocumented env var firestore_id read at tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py:29",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py",
+          "line": 29
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f52aa2dc881cc907",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py",
+      "line_start": 31,
+      "line_end": 31,
+      "raw_text": "EXECUTION_ID",
+      "normalized": "EXECUTION_ID",
+      "message": "undocumented env var EXECUTION_ID read at tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py:31",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py",
+          "line": 31
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "55e756167885405a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py",
+      "line_start": 42,
+      "line_end": 42,
+      "raw_text": "MAX_ATTEMPTS",
+      "normalized": "MAX_ATTEMPTS",
+      "message": "undocumented env var MAX_ATTEMPTS read at tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py:42",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py",
+          "line": 42
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c30c8a9fc4516fb6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py",
+      "line_start": 58,
+      "line_end": 58,
+      "raw_text": "GEMINI_CLI_WORKSPACE_TRUSTED",
+      "normalized": "GEMINI_CLI_WORKSPACE_TRUSTED",
+      "message": "undocumented env var GEMINI_CLI_WORKSPACE_TRUSTED read at tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py:58",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/pr-generator/workflow/config.py",
+          "line": 58
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a76f5e8ce5c51a58",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/pr-generator/workflow/db/db_interface.py",
+      "line_start": 54,
+      "line_end": 54,
+      "raw_text": "PROJECT_ID",
+      "normalized": "PROJECT_ID",
+      "message": "undocumented env var PROJECT_ID read at tools/caretaker-agent/cloudrun/pr-generator/workflow/db/db_interface.py:54",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/pr-generator/workflow/db/db_interface.py",
+          "line": 54
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d483d78a7c086d0f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/pr-generator/workflow/db/db_interface.py",
+      "line_start": 55,
+      "line_end": 55,
+      "raw_text": "FIRESTORE_DATABASE",
+      "normalized": "FIRESTORE_DATABASE",
+      "message": "undocumented env var FIRESTORE_DATABASE read at tools/caretaker-agent/cloudrun/pr-generator/workflow/db/db_interface.py:55",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/pr-generator/workflow/db/db_interface.py",
+          "line": 55
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f0090033fd1230a4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/pr-generator/workflow/db/db_interface.py",
+      "line_start": 56,
+      "line_end": 56,
+      "raw_text": "FIRESTORE_COLLECTION",
+      "normalized": "FIRESTORE_COLLECTION",
+      "message": "undocumented env var FIRESTORE_COLLECTION read at tools/caretaker-agent/cloudrun/pr-generator/workflow/db/db_interface.py:56",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/pr-generator/workflow/db/db_interface.py",
+          "line": 56
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5953570d627fc653",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/triage-worker/main.py",
+      "line_start": 42,
+      "line_end": 42,
+      "raw_text": "ISSUE_DETAILS",
+      "normalized": "ISSUE_DETAILS",
+      "message": "undocumented env var ISSUE_DETAILS read at tools/caretaker-agent/cloudrun/triage-worker/main.py:42",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/triage-worker/main.py",
+          "line": 42
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "232980327c8ad1dc",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/triage-worker/main.py",
+      "line_start": 68,
+      "line_end": 68,
+      "raw_text": "WORKFLOW_EXECUTION_ID",
+      "normalized": "WORKFLOW_EXECUTION_ID",
+      "message": "undocumented env var WORKFLOW_EXECUTION_ID read at tools/caretaker-agent/cloudrun/triage-worker/main.py:68",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/triage-worker/main.py",
+          "line": 68
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fee4448db017a7ae",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/triage-worker/main.py",
+      "line_start": 92,
+      "line_end": 92,
+      "raw_text": "TARGET_CWD",
+      "normalized": "TARGET_CWD",
+      "message": "undocumented env var TARGET_CWD read at tools/caretaker-agent/cloudrun/triage-worker/main.py:92",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/triage-worker/main.py",
+          "line": 92
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a313a670a5a185ed",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/triage-worker/triage_orchestrator.py",
+      "line_start": 30,
+      "line_end": 30,
+      "raw_text": "GCS_LOGGING",
+      "normalized": "GCS_LOGGING",
+      "message": "undocumented env var GCS_LOGGING read at tools/caretaker-agent/cloudrun/triage-worker/triage_orchestrator.py:30",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/triage-worker/triage_orchestrator.py",
+          "line": 30
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "571bd3594e194601",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/triage-worker/utils/agent_logger.py",
+      "line_start": 8,
+      "line_end": 8,
+      "raw_text": "TRIAGE_DEBUG_LOGS_BUCKET",
+      "normalized": "TRIAGE_DEBUG_LOGS_BUCKET",
+      "message": "undocumented env var TRIAGE_DEBUG_LOGS_BUCKET read at tools/caretaker-agent/cloudrun/triage-worker/utils/agent_logger.py:8",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/triage-worker/utils/agent_logger.py",
+          "line": 8
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d0d9508eecfd3682",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/triage-worker/utils/agent_logger.py",
+      "line_start": 82,
+      "line_end": 82,
+      "raw_text": "LOCAL_LOG_DIR",
+      "normalized": "LOCAL_LOG_DIR",
+      "message": "undocumented env var LOCAL_LOG_DIR read at tools/caretaker-agent/cloudrun/triage-worker/utils/agent_logger.py:82",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/triage-worker/utils/agent_logger.py",
+          "line": 82
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9ff671b48447bb13",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/triage-worker/utils/egress.py",
+      "line_start": 39,
+      "line_end": 39,
+      "raw_text": "EGRESS_TOPIC_ID",
+      "normalized": "EGRESS_TOPIC_ID",
+      "message": "undocumented env var EGRESS_TOPIC_ID read at tools/caretaker-agent/cloudrun/triage-worker/utils/egress.py:39",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/triage-worker/utils/egress.py",
+          "line": 39
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c83712c3bd6b0d78",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/cloudrun/triage-worker/utils/events.py",
+      "line_start": 20,
+      "line_end": 20,
+      "raw_text": "READY_FOR_CODE_TOPIC_ID",
+      "normalized": "READY_FOR_CODE_TOPIC_ID",
+      "message": "undocumented env var READY_FOR_CODE_TOPIC_ID read at tools/caretaker-agent/cloudrun/triage-worker/utils/events.py:20",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/cloudrun/triage-worker/utils/events.py",
+          "line": 20
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f4e6e03a909df725",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/evals/triage/cloud_runner.py",
+      "line_start": 13,
+      "line_end": 13,
+      "raw_text": "EVAL_CONFIG",
+      "normalized": "EVAL_CONFIG",
+      "message": "undocumented env var EVAL_CONFIG read at tools/caretaker-agent/evals/triage/cloud_runner.py:13",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/evals/triage/cloud_runner.py",
+          "line": 13
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "44251b1240345fc3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/evals/triage/helpers/sync_to_gcs.py",
+      "line_start": 10,
+      "line_end": 10,
+      "raw_text": "EVAL_RESULTS_BUCKET",
+      "normalized": "EVAL_RESULTS_BUCKET",
+      "message": "undocumented env var EVAL_RESULTS_BUCKET read at tools/caretaker-agent/evals/triage/helpers/sync_to_gcs.py:10",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/evals/triage/helpers/sync_to_gcs.py",
+          "line": 10
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6ae4e4b3c34cb9dc",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/evals/triage/runner.py",
+      "line_start": 189,
+      "line_end": 189,
+      "raw_text": "--issues",
+      "normalized": "--issues",
+      "message": "undocumented CLI flag --issues defined at tools/caretaker-agent/evals/triage/runner.py:189",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/evals/triage/runner.py",
+          "line": 189
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "096c86f825b7ce2c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/evals/triage/runner.py",
+      "line_start": 190,
+      "line_end": 190,
+      "raw_text": "--concurrency",
+      "normalized": "--concurrency",
+      "message": "undocumented CLI flag --concurrency defined at tools/caretaker-agent/evals/triage/runner.py:190",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/evals/triage/runner.py",
+          "line": 190
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "37c317a0a109cca3",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/evals/triage/runner.py",
+      "line_start": 191,
+      "line_end": 191,
+      "raw_text": "--note",
+      "normalized": "--note",
+      "message": "undocumented CLI flag --note defined at tools/caretaker-agent/evals/triage/runner.py:191",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/evals/triage/runner.py",
+          "line": 191
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a86a92c5c5855540",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/evals/triage/runner.py",
+      "line_start": 192,
+      "line_end": 192,
+      "raw_text": "--no-save",
+      "normalized": "--no-save",
+      "message": "undocumented CLI flag --no-save defined at tools/caretaker-agent/evals/triage/runner.py:192",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/evals/triage/runner.py",
+          "line": 192
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "20a26e9b6425c8a2",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/evals/triage/runner.py",
+      "line_start": 192,
+      "line_end": 192,
+      "raw_text": "--save",
+      "normalized": "--save",
+      "message": "undocumented CLI flag --save defined at tools/caretaker-agent/evals/triage/runner.py:192",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/evals/triage/runner.py",
+          "line": 192
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "91dc479bba828fd3",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/evals/triage/tools/generate_golden_issue.py",
+      "line_start": 78,
+      "line_end": 78,
+      "raw_text": "--issue",
+      "normalized": "--issue",
+      "message": "undocumented CLI flag --issue defined at tools/caretaker-agent/evals/triage/tools/generate_golden_issue.py:78",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/evals/triage/tools/generate_golden_issue.py",
+          "line": 78
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d65a5fcaed75698b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/evals/triage/tools/generate_golden_issue.py",
+      "line_start": 79,
+      "line_end": 79,
+      "raw_text": "--pr",
+      "normalized": "--pr",
+      "message": "undocumented CLI flag --pr defined at tools/caretaker-agent/evals/triage/tools/generate_golden_issue.py:79",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/evals/triage/tools/generate_golden_issue.py",
+          "line": 79
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "33a23542da1b76e7",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/evals/triage/tools/generate_golden_issue.py",
+      "line_start": 80,
+      "line_end": 80,
+      "raw_text": "--owner",
+      "normalized": "--owner",
+      "message": "undocumented CLI flag --owner defined at tools/caretaker-agent/evals/triage/tools/generate_golden_issue.py:80",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/evals/triage/tools/generate_golden_issue.py",
+          "line": 80
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0a02bb8efcbe13b6",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/evals/triage/tools/generate_golden_issue.py",
+      "line_start": 81,
+      "line_end": 81,
+      "raw_text": "--repo",
+      "normalized": "--repo",
+      "message": "undocumented CLI flag --repo defined at tools/caretaker-agent/evals/triage/tools/generate_golden_issue.py:81",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/evals/triage/tools/generate_golden_issue.py",
+          "line": 81
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "57e61f11852d0206",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/evals/triage/tools/sync_firestore.py",
+      "line_start": 72,
+      "line_end": 72,
+      "raw_text": "--to-firestore",
+      "normalized": "--to-firestore",
+      "message": "undocumented CLI flag --to-firestore defined at tools/caretaker-agent/evals/triage/tools/sync_firestore.py:72",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/evals/triage/tools/sync_firestore.py",
+          "line": 72
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2d81a0d0cdbe1512",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/caretaker-agent/evals/triage/tools/sync_firestore.py",
+      "line_start": 73,
+      "line_end": 73,
+      "raw_text": "--from-firestore",
+      "normalized": "--from-firestore",
+      "message": "undocumented CLI flag --from-firestore defined at tools/caretaker-agent/evals/triage/tools/sync_firestore.py:73",
+      "evidence": [
+        {
+          "file": "tools/caretaker-agent/evals/triage/tools/sync_firestore.py",
+          "line": 73
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

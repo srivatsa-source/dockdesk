@@ -1,0 +1,63 @@
+{
+  "group": "Go",
+  "repo": "cli/cli",
+  "branch": "trunk",
+  "sha": "aec38089147ae38264668843fa6126022c56a0e4",
+  "clone_status": "cached",
+  "doc_files": 36,
+  "code_files": 1343,
+  "files_scanned": 1379,
+  "cold_seconds": 1.8428,
+  "warm_seconds": 0.5217,
+  "cold_peak_mb": 46.34,
+  "warm_peak_mb": 40.3,
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "doc_files": 36,
+    "total_claims": 608,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 1.8386
+  },
+  "findings": [],
+  "strict_only_findings": [
+    {
+      "id": "95fb16a0bb56730e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "evals/src/core/executor.ts",
+      "line_start": 75,
+      "line_end": 75,
+      "raw_text": "GH_EVAL_AGENT_BUDGET",
+      "normalized": "GH_EVAL_AGENT_BUDGET",
+      "message": "undocumented env var GH_EVAL_AGENT_BUDGET read at evals/src/core/executor.ts:75",
+      "evidence": [
+        {
+          "file": "evals/src/core/executor.ts",
+          "line": 75
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "de4a7f3d42b9c072",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "evals/src/core/executor.ts",
+      "line_start": 164,
+      "line_end": 164,
+      "raw_text": "GH_EVAL_SKILL_SOURCE",
+      "normalized": "GH_EVAL_SKILL_SOURCE",
+      "message": "undocumented env var GH_EVAL_SKILL_SOURCE read at evals/src/core/executor.ts:164",
+      "evidence": [
+        {
+          "file": "evals/src/core/executor.ts",
+          "line": 164
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

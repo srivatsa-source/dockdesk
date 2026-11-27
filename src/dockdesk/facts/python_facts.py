@@ -21,28 +21,35 @@ from dockdesk.models import Fact
 
 CONFIG_CLASS_RE = re.compile(r"(Config|Settings)$")
 
-_PY_TRIGGERS = (
-    b"environ",
-    b"getenv",
+_PY_ENV_TRIGGERS = (b"environ", b"getenv", b"BaseSettings")
+_PY_CLI_TRIGGERS = (
     b"add_argument",
     b"add_parser",
     b"ArgumentParser",
     b"parse_known_args",
     b".option",
+    b"Option",
     b"version_option",
     b".command",
     b".group",
     b"typer",
-    b"BaseSettings",
-    b"Config",
-    b"Settings",
 )
+_PY_CFG_TRIGGERS = (b"Config", b"Settings")
+_PY_TRIGGERS = _PY_ENV_TRIGGERS + _PY_CLI_TRIGGERS + _PY_CFG_TRIGGERS
 
 
-def extract_python_facts(path: Path, rel_path: str) -> list[Fact]:
+def extract_python_facts(
+    path: Path,
+    rel_path: str,
+    active_kinds: Optional[frozenset[str]] = None,
+    env_tokens: Optional[tuple[bytes, ...]] = None,
+) -> list[Fact]:
     """Extract env var reads, CLI flags/subcommands, and config keys from a Python file."""
     lang = language_for_path(path)
     if lang is None:
+        return []
+    kinds = active_kinds if active_kinds is not None else frozenset({"env", "cli", "cfg"})
+    if not kinds:
         return []
     try:
         data = path.read_bytes()
@@ -50,31 +57,56 @@ def extract_python_facts(path: Path, rel_path: str) -> list[Fact]:
         return []
 
     non_product = is_non_product_path(rel_path)
-    triggers = (b"environ", b"getenv") if non_product else _PY_TRIGGERS
-    if not any(tok in data for tok in triggers):
-        return []
+    if non_product:
+        if "env" not in kinds:
+            return []
+        if b"environ" not in data and b"getenv" not in data:
+            return []
+        if env_tokens is not None and not any(tok in data for tok in env_tokens):
+            return []
+    else:
+        triggers: list[bytes] = []
+        if "env" in kinds:
+            triggers.extend(_PY_ENV_TRIGGERS)
+        if "cli" in kinds:
+            triggers.extend(_PY_CLI_TRIGGERS)
+        if "cfg" in kinds:
+            triggers.extend(_PY_CFG_TRIGGERS)
+        if not any(tok in data for tok in triggers):
+            return []
 
     tree = parse_bytes(data, lang)
     if tree is None:
         return []
     chash = sha256_bytes(data)
-    nodes = collect_nodes(
-        tree.root_node,
-        {
-            "assignment",
-            "call",
-            "subscript",
-            "comparison_operator",
-            "decorated_definition",
-            "class_definition",
-        },
-    )
+    target_types: set[str] = set()
+    if "env" in kinds:
+        target_types.update(
+            {"assignment", "call", "subscript", "comparison_operator", "class_definition"}
+        )
+    if "cli" in kinds and not non_product:
+        target_types.update({"decorated_definition", "call"})
+    if "cfg" in kinds and not non_product:
+        target_types.add("class_definition")
+    nodes = collect_nodes(tree.root_node, target_types)
+    for key in (
+        "assignment",
+        "call",
+        "subscript",
+        "comparison_operator",
+        "decorated_definition",
+        "class_definition",
+    ):
+        nodes.setdefault(key, [])
     facts: list[Fact] = []
 
-    _extract_env_reads(nodes, data, rel_path, chash, facts, non_product)
+    if "env" in kinds:
+        _extract_env_reads(nodes, data, rel_path, chash, facts, non_product)
     if not non_product:
-        _extract_cli_definitions(nodes, data, rel_path, chash, facts)
-        _extract_config_classes(nodes, data, rel_path, chash, facts)
+        if "cli" in kinds:
+            _extract_cli_definitions(nodes, data, rel_path, chash, facts)
+        if "cfg" in kinds:
+            _extract_config_classes(nodes, data, rel_path, chash, facts)
     return facts
 
 
@@ -342,9 +374,13 @@ def _extract_cli_definitions(
         fn = node_text(call.child_by_field_name("function"), data)
         ln = call.start_point[0] + 1
 
-        if fn.endswith(".option") or fn == "option":
+        if fn.endswith((".option", ".Option")) or fn in {"option", "Option"}:
             for arg in _all_string_args(call, data):
                 _record_flag_tokens(arg, "click", rel_path, ln, chash, facts)
+            for s_node in collect_nodes(call, {"string"})["string"]:
+                _record_flag_tokens(
+                    strip_quotes(node_text(s_node, data)), "click", rel_path, ln, chash, facts
+                )
             for ev in _extract_kwarg_strings(call, "envvar", data):
                 facts.append(Fact("env_var", ev, "click:envvar", rel_path, ln, chash))
         elif fn.endswith(".make_parser") or fn == "make_parser":

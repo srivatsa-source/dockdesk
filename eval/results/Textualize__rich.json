@@ -7,17 +7,17 @@
   "doc_files": 86,
   "code_files": 408,
   "files_scanned": 494,
-  "cold_seconds": 0.6811,
-  "warm_seconds": 0.6786,
-  "cold_peak_mb": 40.68,
-  "warm_peak_mb": 40.62,
+  "cold_seconds": 0.6398,
+  "warm_seconds": 0.0792,
+  "cold_peak_mb": 46.0,
+  "warm_peak_mb": 36.05,
   "summary": {
     "errors": 3,
     "warnings": 0,
     "doc_files": 86,
-    "total_claims": 11,
+    "total_claims": 17,
     "suppressed_baseline": 0,
-    "elapsed_seconds": 0.679
+    "elapsed_seconds": 0.6365
   },
   "findings": [
     {
@@ -134,25 +134,6 @@
         {
           "file": "rich/console.py",
           "line": 509
-        }
-      ],
-      "suggestion": null
-    },
-    {
-      "id": "9c23cfe929099439",
-      "kind": "env_var",
-      "status": "BROKEN",
-      "severity": "warning",
-      "doc_path": "rich/console.py",
-      "line_start": 949,
-      "line_end": 949,
-      "raw_text": "TTY_COMPATIBLE",
-      "normalized": "TTY_COMPATIBLE",
-      "message": "undocumented env var TTY_COMPATIBLE read at rich/console.py:949",
-      "evidence": [
-        {
-          "file": "rich/console.py",
-          "line": 949
         }
       ],
       "suggestion": null

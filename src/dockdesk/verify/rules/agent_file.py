@@ -34,12 +34,47 @@ def is_agent_file(doc_path: str) -> bool:
     return norm.startswith(".cursor/rules/") and norm.endswith(".mdc")
 
 
-def _unique_lockfile_manager(facts: list[Fact]) -> Optional[tuple[str, Fact]]:
-    managers = {f.name for f in facts}
+def _scoped_lockfile_manager(facts: list[Fact], doc_path: str) -> Optional[tuple[str, Fact]]:
+    """Select the unique package manager lockfile in the nearest ancestor directory."""
+    if not facts:
+        return None
+    norm_doc = doc_path.replace("\\", "/")
+    doc_dir = Path(norm_doc).parent.as_posix()
+    # Root agent files (`.github/...`, `.cursor/...`, `AGENTS.md`) check root-level lockfiles first.
+    if doc_dir in {".", ".github", ".cursor"} or doc_dir.startswith(".cursor/"):
+        root_facts = [f for f in facts if "/" not in f.file]
+        scoped = root_facts if root_facts else facts
+    else:
+        ancestors: list[str] = []
+        cur = Path(doc_dir)
+        while True:
+            cur_p = cur.as_posix()
+            ancestors.append(cur_p)
+            if cur_p == ".":
+                break
+            cur = cur.parent
+        scoped = []
+        for anc in ancestors:
+            if anc == ".":
+                matches = [f for f in facts if "/" not in f.file]
+            else:
+                prefix = anc + "/"
+                matches = [
+                    f
+                    for f in facts
+                    if f.file.startswith(prefix) and "/" not in f.file[len(prefix):]
+                ]
+            if matches:
+                scoped = matches
+                break
+        if not scoped:
+            return None
+
+    managers = {f.name for f in scoped}
     if len(managers) != 1:
         return None
     mgr = next(iter(managers))
-    return mgr, facts[0]
+    return mgr, scoped[0]
 
 
 def verify_agent_lockfile(claim: Claim, index: FactIndex) -> Optional[Finding]:
@@ -64,7 +99,7 @@ def verify_agent_lockfile(claim: Claim, index: FactIndex) -> Optional[Finding]:
     if not eco:
         return None
 
-    unique = _unique_lockfile_manager(index.lockfiles.get(eco, []))
+    unique = _scoped_lockfile_manager(index.lockfiles.get(eco, []), claim.doc_path)
     if unique is None:
         return None
     expected_mgr, lock_fact = unique

@@ -9,7 +9,7 @@ Stage 4 sampled **178** findings (`seed=42`, up to 30 `error` and 10 `warning` p
 | Stage 3 (Baseline) | `error` | 9,628 | 282 | 41 | 241 | 3 | **14.5%** | FAIL |
 | Stage 4 (After Fixes) | `error` | 149 | 76 | 71 | 5 | 0 | **93.4%** | PASS (>=90%) |
 | Stage 3 (Baseline) | `warning` (strict-only) | 1,241 | 128 | 22 | 106 | 2 | **17.2%** | n/a |
-| Stage 4 (After Fixes) | `warning` (strict-only) | 439 | 102 | 40 | 62 | 0 | **39.2%** | n/a |
+| Stage 4 (After Fixes) | `warning` (strict-only) | 438 | 102 | 40 | 62 | 0 | **39.2%** | n/a |
 
 ## Stage 4 Precision by Rule and Severity
 

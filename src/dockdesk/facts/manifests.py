@@ -129,6 +129,14 @@ def _extract_package_json(
                 facts.append(Fact("script_bin", base, pkg_s, rel_path, 1, chash))
                 if base != pkg_s:
                     facts.append(Fact("script_bin", pkg_s, pkg_s, rel_path, 1, chash))
+                    if pkg_s.startswith("@") and base == "cli":
+                        scope = pkg_s.split("/", 1)[0].lstrip("@")
+                        if scope:
+                            facts.append(Fact("script_bin", scope, pkg_s, rel_path, 1, chash))
+                            if scope.endswith("-apps"):
+                                facts.append(
+                                    Fact("script_bin", scope[:-5], pkg_s, rel_path, 1, chash)
+                                )
 
 
 def _extract_pyproject(
@@ -185,10 +193,28 @@ def _extract_setup_py(lines: list[str], rel_path: str, chash: str, facts: list[F
 
 
 def _extract_setup_cfg(lines: list[str], rel_path: str, chash: str, facts: list[Fact]) -> None:
+    in_entry_points = False
+    in_console_scripts = False
     for idx, line in enumerate(lines, start=1):
+        stripped = line.strip()
+        if stripped.startswith("[") and stripped.endswith("]"):
+            in_entry_points = stripped.lower() == "[options.entry_points]"
+            in_console_scripts = False
+            continue
         m = re.match(r"^\s*python_requires\s*=\s*(.+)$", line)
         if m:
             facts.append(Fact("version", "python", m.group(1).strip(), rel_path, idx, chash))
+            continue
+        if in_entry_points:
+            if re.match(r"^console_scripts\s*=", stripped):
+                in_console_scripts = True
+                continue
+            if stripped and not line.startswith((" ", "\t")) and "=" in stripped:
+                in_console_scripts = False
+            elif in_console_scripts and "=" in stripped and not stripped.startswith("#"):
+                cmd = stripped.split("=", 1)[0].strip()
+                if cmd:
+                    facts.append(Fact("cli_name", cmd, stripped, rel_path, idx, chash))
 
 
 def _extract_cargo_toml(

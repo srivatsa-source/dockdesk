@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import csv
 import json
 import os
@@ -104,6 +105,8 @@ def _clone_repo(repo: str, branch: str, sha: str, dst: Path) -> tuple[bool, str]
     else:
         cmd = [
             "git",
+            "-c",
+            "core.longpaths=true",
             "clone",
             "--depth",
             "1",
@@ -203,9 +206,20 @@ def _suggestion_str(finding: dict[str, Any]) -> str:
 
 
 def main() -> int:
-    lock_data = tomllib.loads(LOCK_FILE.read_text(encoding="utf-8"))
+    parser = argparse.ArgumentParser(description="Run DockDesk v4 evaluation harness.")
+    parser.add_argument("--lock", type=Path, default=LOCK_FILE)
+    parser.add_argument("--results-dir", type=Path, default=RESULTS_DIR)
+    parser.add_argument("--out-csv", type=Path, default=FINDINGS_CSV)
+    args = parser.parse_args()
+
+    lock_file: Path = args.lock
+    results_dir: Path = args.results_dir
+    findings_csv: Path = args.out_csv
+    errors_json: Path = results_dir / "errors.json"
+
+    lock_data = tomllib.loads(lock_file.read_text(encoding="utf-8"))
     repos = lock_data.get("repos", [])
-    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+    results_dir.mkdir(parents=True, exist_ok=True)
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
     errors_log: list[dict[str, Any]] = []
@@ -279,7 +293,7 @@ def main() -> int:
             "findings": normal_findings,
             "strict_only_findings": strict_only_findings,
         }
-        (RESULTS_DIR / f"{slug}.json").write_text(json.dumps(out_obj, indent=2), encoding="utf-8")
+        (results_dir / f"{slug}.json").write_text(json.dumps(out_obj, indent=2), encoding="utf-8")
 
         for f in normal_findings:
             csv_rows.append([
@@ -328,8 +342,8 @@ def main() -> int:
             "peak_mb": cold["peak_mb"],
         })
 
-    ERRORS_JSON.write_text(json.dumps(errors_log, indent=2), encoding="utf-8")
-    with open(FINDINGS_CSV, "w", newline="", encoding="utf-8") as fh:
+    errors_json.write_text(json.dumps(errors_log, indent=2), encoding="utf-8")
+    with open(findings_csv, "w", newline="", encoding="utf-8") as fh:
         writer = csv.writer(fh)
         writer.writerow([
             "repo",

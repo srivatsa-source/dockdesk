@@ -17,7 +17,7 @@ NPM_BUILTINS = frozenset({
     "create", "dlx", "info", "why", "check", "prune", "dedupe", "rebuild",
     "pkg", "store", "patch", "licenses", "env", "setup", "self-update", "eval", "repl", "pm",
     "view", "show", "search", "bugs", "docs", "repo", "dist-tag", "access", "owner", "token",
-    "team",
+    "team", "global",
 })
 
 

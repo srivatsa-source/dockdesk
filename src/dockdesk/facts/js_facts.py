@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import re
 from pathlib import Path
+from typing import Optional
 
 from tree_sitter import Node
 
@@ -21,11 +22,13 @@ from dockdesk.models import Fact
 CONFIG_TYPE_RE = re.compile(r"(Config|Settings)$")
 LONG_FLAG_RE = re.compile(r"--([a-zA-Z0-9][a-zA-Z0-9_-]*)")
 
-_JS_TRIGGERS = (
+_JS_ENV_TRIGGERS = (
     b"process.env",
     b"import.meta.env",
     b"environmentVariable",
     b"envVar",
+)
+_JS_CLI_TRIGGERS = (
     b".option",
     b".requiredOption",
     b".options",
@@ -33,15 +36,22 @@ _JS_TRIGGERS = (
     b".version",
     b"allowUnknownOption",
     b"parseArgs",
-    b"Config",
-    b"Settings",
 )
+_JS_CFG_TRIGGERS = (b"Config", b"Settings")
 
 
-def extract_js_facts(path: Path, rel_path: str) -> list[Fact]:
+def extract_js_facts(
+    path: Path,
+    rel_path: str,
+    active_kinds: Optional[frozenset[str]] = None,
+    env_tokens: Optional[tuple[bytes, ...]] = None,
+) -> list[Fact]:
     """Extract env var reads, CLI flags/subcommands, and TS config keys from JS/TS files."""
     lang = language_for_path(path)
     if lang is None:
+        return []
+    kinds = active_kinds if active_kinds is not None else frozenset({"env", "cli", "cfg"})
+    if not kinds:
         return []
     try:
         data = path.read_bytes()
@@ -49,36 +59,57 @@ def extract_js_facts(path: Path, rel_path: str) -> list[Fact]:
         return []
 
     non_product = is_non_product_path(rel_path)
-    triggers = (
-        (b"process.env", b"import.meta.env", b"environmentVariable", b"envVar")
-        if non_product
-        else _JS_TRIGGERS
-    )
-    if not any(tok in data for tok in triggers):
-        return []
+    if non_product:
+        if "env" not in kinds:
+            return []
+        if not any(tok in data for tok in _JS_ENV_TRIGGERS):
+            return []
+        if env_tokens is not None and not any(tok in data for tok in env_tokens):
+            return []
+    else:
+        triggers: list[bytes] = []
+        if "env" in kinds:
+            triggers.extend(_JS_ENV_TRIGGERS)
+        if "cli" in kinds:
+            triggers.extend(_JS_CLI_TRIGGERS)
+        if "cfg" in kinds:
+            triggers.extend(_JS_CFG_TRIGGERS)
+        if not any(tok in data for tok in triggers):
+            return []
 
     tree = parse_bytes(data, lang)
     if tree is None:
         return []
     chash = sha256_bytes(data)
-    nodes = collect_nodes(
-        tree.root_node,
-        {
-            "member_expression",
-            "subscript_expression",
-            "variable_declarator",
-            "pair",
-            "call_expression",
-            "interface_declaration",
-            "type_alias_declaration",
-        },
-    )
+    target_types: set[str] = set()
+    if "env" in kinds:
+        target_types.update(
+            {"member_expression", "subscript_expression", "variable_declarator", "pair"}
+        )
+    if "cli" in kinds and not non_product:
+        target_types.add("call_expression")
+    if "cfg" in kinds and not non_product:
+        target_types.update({"interface_declaration", "type_alias_declaration"})
+    nodes = collect_nodes(tree.root_node, target_types)
+    for key in (
+        "member_expression",
+        "subscript_expression",
+        "variable_declarator",
+        "pair",
+        "call_expression",
+        "interface_declaration",
+        "type_alias_declaration",
+    ):
+        nodes.setdefault(key, [])
     facts: list[Fact] = []
 
-    _extract_js_env_reads(nodes, data, rel_path, chash, facts, non_product)
+    if "env" in kinds:
+        _extract_js_env_reads(nodes, data, rel_path, chash, facts, non_product)
     if not non_product:
-        _extract_js_cli(nodes, data, rel_path, chash, facts)
-        _extract_ts_config_keys(nodes, data, rel_path, chash, facts)
+        if "cli" in kinds:
+            _extract_js_cli(nodes, data, rel_path, chash, facts)
+        if "cfg" in kinds:
+            _extract_ts_config_keys(nodes, data, rel_path, chash, facts)
     return facts
 
 
@@ -225,12 +256,29 @@ def _extract_js_cli(
                         facts.append(Fact("cli_flag", f"--{fl}", "commander", rel_path, ln, chash))
                 elif spec and re.match(r"^[a-zA-Z0-9_-]+$", spec):
                     facts.append(Fact("cli_flag", f"--{spec}", "yargs", rel_path, ln, chash))
+                    if (
+                        len(named_args) >= 2
+                        and not spec.startswith("no-")
+                        and "boolean" in node_text(named_args[1], data)
+                    ):
+                        facts.append(
+                            Fact("cli_flag", f"--no-{spec}", "yargs", rel_path, ln, chash)
+                        )
         elif method == "options" and named_args[0].type == "object":
             for pair in named_args[0].named_children:
                 if pair.type == "pair":
                     k = strip_quotes(node_text(pair.child_by_field_name("key"), data))
                     if k and re.match(r"^[a-zA-Z0-9_-]+$", k):
                         facts.append(Fact("cli_flag", f"--{k}", "yargs", rel_path, ln, chash))
+                        val_node = pair.child_by_field_name("value")
+                        if (
+                            val_node is not None
+                            and not k.startswith("no-")
+                            and "boolean" in node_text(val_node, data)
+                        ):
+                            facts.append(
+                                Fact("cli_flag", f"--no-{k}", "yargs", rel_path, ln, chash)
+                            )
         elif method == "command":
             if named_args[0].type in ("string", "template_string"):
                 spec = strip_quotes(node_text(named_args[0], data)).strip()

@@ -3,13 +3,14 @@
 from __future__ import annotations
 
 import hashlib
+import threading
 from pathlib import Path
 from typing import Iterator, Optional
 
 from tree_sitter import Node, Parser, Tree
 from tree_sitter_language_pack import SupportedLanguage, get_parser
 
-_PARSERS: dict[str, Parser] = {}
+_THREAD_LOCAL = threading.local()
 
 EXTENSION_LANGUAGE: dict[str, SupportedLanguage] = {
     ".py": "python",
@@ -31,11 +32,15 @@ def language_for_path(path: Path) -> Optional[SupportedLanguage]:
 
 
 def get_cached_parser(lang: SupportedLanguage) -> Parser:
-    """Return a cached tree-sitter Parser for the given language."""
-    parser = _PARSERS.get(lang)
+    """Return a thread-local cached tree-sitter Parser for the given language."""
+    parsers: dict[str, Parser] | None = getattr(_THREAD_LOCAL, "parsers", None)
+    if parsers is None:
+        parsers = {}
+        _THREAD_LOCAL.parsers = parsers
+    parser = parsers.get(lang)
     if parser is None:
         parser = get_parser(lang)
-        _PARSERS[lang] = parser
+        parsers[lang] = parser
     return parser
 
 

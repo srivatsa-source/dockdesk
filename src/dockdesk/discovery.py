@@ -75,6 +75,7 @@ class DiscoveredFiles:
     root: Path
     doc_files: list[Path]
     code_files: list[Path]
+    all_rel_paths: tuple[str, ...] = ()
 
 
 def load_gitignore_spec(root: Path) -> Optional[pathspec.GitIgnoreSpec]:
@@ -154,10 +155,21 @@ class Discovery:
         return True
 
     def discover(self) -> DiscoveredFiles:
-        """Walk the repository once and return sorted doc and code file paths."""
+        """Walk the repository once and return sorted doc, code, and relative paths."""
         doc_files: list[Path] = []
         code_files: list[Path] = []
+        all_rel_paths: list[str] = []
         root_str = str(self.root)
+        lockfile_names = {
+            "pnpm-lock.yaml",
+            "package-lock.json",
+            "yarn.lock",
+            "bun.lockb",
+            "bun.lock",
+            "uv.lock",
+            "poetry.lock",
+            "Pipfile.lock",
+        }
 
         for dirpath, dirnames, filenames in os.walk(root_str):
             rel_dir = os.path.relpath(dirpath, root_str)
@@ -172,11 +184,25 @@ class Discovery:
 
             for fname in sorted(filenames):
                 rel_posix = f"{rel_dir_posix}/{fname}" if rel_dir_posix else fname
-                if not self._matches_filters(rel_posix, fname):
+                if self._gitignore and self._gitignore.match_file(rel_posix):
+                    continue
+                all_rel_paths.append(rel_posix)
+                if any(
+                    fnmatch.fnmatch(rel_posix, pat) or fnmatch.fnmatch(fname, pat)
+                    for pat in self.exclude_patterns
+                ):
+                    continue
+                if self.include_patterns and not any(
+                    fnmatch.fnmatch(rel_posix, pat) or fnmatch.fnmatch(fname, pat)
+                    for pat in self.include_patterns
+                ):
                     continue
                 full_path = Path(dirpath) / fname
                 try:
-                    if full_path.stat().st_size > self.max_file_size:
+                    if (
+                        fname not in lockfile_names
+                        and full_path.stat().st_size > self.max_file_size
+                    ):
                         continue
                 except OSError:
                     continue
@@ -192,4 +218,5 @@ class Discovery:
             root=self.root,
             doc_files=sorted(doc_files),
             code_files=sorted(code_files),
+            all_rel_paths=tuple(sorted(all_rel_paths)),
         )

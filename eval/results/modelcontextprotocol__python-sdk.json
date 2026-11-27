@@ -7,17 +7,17 @@
   "doc_files": 113,
   "code_files": 939,
   "files_scanned": 1052,
-  "cold_seconds": 10.1704,
-  "warm_seconds": 2.2952,
-  "cold_peak_mb": 46.24,
-  "warm_peak_mb": 46.39,
+  "cold_seconds": 4.0435,
+  "warm_seconds": 0.8392,
+  "cold_peak_mb": 51.26,
+  "warm_peak_mb": 44.05,
   "summary": {
     "errors": 0,
     "warnings": 0,
     "doc_files": 113,
     "total_claims": 1449,
     "suppressed_baseline": 0,
-    "elapsed_seconds": 10.166
+    "elapsed_seconds": 4.0384
   },
   "findings": [],
   "strict_only_findings": [

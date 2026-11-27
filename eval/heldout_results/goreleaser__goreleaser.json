@@ -1,0 +1,24 @@
+{
+  "group": "Go",
+  "repo": "goreleaser/goreleaser",
+  "branch": "main",
+  "sha": "aafac3888c6ab78b5d10bc0014d7b311ba5aa944",
+  "clone_status": "cached",
+  "doc_files": 4,
+  "code_files": 518,
+  "files_scanned": 522,
+  "cold_seconds": 0.2515,
+  "warm_seconds": 0.1308,
+  "cold_peak_mb": 37.24,
+  "warm_peak_mb": 36.82,
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "doc_files": 4,
+    "total_claims": 3,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 0.249
+  },
+  "findings": [],
+  "strict_only_findings": []
+}

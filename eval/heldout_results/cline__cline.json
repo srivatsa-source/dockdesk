@@ -1,0 +1,3700 @@
+{
+  "group": "JS/TS",
+  "repo": "cline/cline",
+  "branch": "main",
+  "sha": "cbc7d1419a74464c622117a740fdfe87a5e0a7b2",
+  "clone_status": "cached",
+  "doc_files": 175,
+  "code_files": 3819,
+  "files_scanned": 3994,
+  "cold_seconds": 17.0702,
+  "warm_seconds": 1.2782,
+  "cold_peak_mb": 82.2,
+  "warm_peak_mb": 54.35,
+  "summary": {
+    "errors": 5,
+    "warnings": 0,
+    "doc_files": 175,
+    "total_claims": 1933,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 17.0576
+  },
+  "findings": [
+    {
+      "id": "0edfcce43932bc95",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "AGENTS.md",
+      "line_start": 21,
+      "line_end": 21,
+      "raw_text": "apps/vscode/bin/",
+      "normalized": "apps/vscode/bin/",
+      "message": "path `apps/vscode/bin/` does not exist",
+      "evidence": [
+        {
+          "file": "apps/vscode",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "46252e61be0797e1",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "apps/examples/desktop-app/README.md",
+      "line_start": 326,
+      "line_end": 326,
+      "raw_text": "scripts/routine-schedules.ts",
+      "normalized": "scripts/routine-schedules.ts",
+      "message": "path `scripts/routine-schedules.ts` does not exist",
+      "evidence": [
+        {
+          "file": "scripts",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5583311d75d07c2d",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/usage/kanban.mdx",
+      "line_start": 13,
+      "line_end": 13,
+      "raw_text": "Node.js 18+",
+      "normalized": "node:>=18",
+      "message": "node 18 documented, but package.json:54 specifies `>=22`",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line": 54
+        }
+      ],
+      "suggestion": {
+        "file": "docs/usage/kanban.mdx",
+        "line_start": 13,
+        "line_end": 13,
+        "old_text": "18",
+        "new_text": "22",
+        "description": "Update node version to 22"
+      }
+    },
+    {
+      "id": "7672e70802e92486",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "evals/README.md",
+      "line_start": 81,
+      "line_end": 81,
+      "raw_text": "npm run eval:e2e",
+      "normalized": "npm run eval:e2e",
+      "message": "`npm run eval:e2e`: no such package.json script `eval:e2e`",
+      "evidence": [
+        {
+          "file": "evals/package.json",
+          "line": 6
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a2c162f2085db3b3",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "sdk/examples/cron/README.md",
+      "line_start": 417,
+      "line_end": 417,
+      "raw_text": "../../ARCHITECTURE.md#automation",
+      "normalized": "../../ARCHITECTURE.md#automation",
+      "message": "broken anchor `#automation` in `sdk/ARCHITECTURE.md`",
+      "evidence": [
+        {
+          "file": "sdk/ARCHITECTURE.md",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "5505c220fc3e31f8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/bun.mts",
+      "line_start": 95,
+      "line_end": 95,
+      "raw_text": "ERROR_SERVICE_API_KEY",
+      "normalized": "ERROR_SERVICE_API_KEY",
+      "message": "undocumented env var ERROR_SERVICE_API_KEY read at apps/cli/bun.mts:95",
+      "evidence": [
+        {
+          "file": "apps/cli/bun.mts",
+          "line": 95
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3aced401e8aa8b3e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/cli.e2e.test.ts",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_text": "BUN_EXEC_PATH",
+      "normalized": "BUN_EXEC_PATH",
+      "message": "undocumented env var BUN_EXEC_PATH read at apps/cli/src/cli.e2e.test.ts:19",
+      "evidence": [
+        {
+          "file": "apps/cli/src/cli.e2e.test.ts",
+          "line": 19
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "db2383a6001fed1e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/commands/connect.test.ts",
+      "line_start": 611,
+      "line_end": 611,
+      "raw_text": "CLINE_CONNECTOR_SUPERVISED",
+      "normalized": "CLINE_CONNECTOR_SUPERVISED",
+      "message": "undocumented env var CLINE_CONNECTOR_SUPERVISED read at apps/cli/src/commands/connect.test.ts:611",
+      "evidence": [
+        {
+          "file": "apps/cli/src/commands/connect.test.ts",
+          "line": 611
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "30a60426fc62bc3a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/commands/dashboard.test.ts",
+      "line_start": 61,
+      "line_end": 61,
+      "raw_text": "CLINE_HUB_WEBVIEW_DIST_DIR",
+      "normalized": "CLINE_HUB_WEBVIEW_DIST_DIR",
+      "message": "undocumented env var CLINE_HUB_WEBVIEW_DIST_DIR read at apps/cli/src/commands/dashboard.test.ts:61",
+      "evidence": [
+        {
+          "file": "apps/cli/src/commands/dashboard.test.ts",
+          "line": 61
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8736f75fdd042b43",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/commands/dashboard.test.ts",
+      "line_start": 80,
+      "line_end": 80,
+      "raw_text": "CLINE_PROVIDER_SETTINGS_PATH",
+      "normalized": "CLINE_PROVIDER_SETTINGS_PATH",
+      "message": "undocumented env var CLINE_PROVIDER_SETTINGS_PATH read at apps/cli/src/commands/dashboard.test.ts:80",
+      "evidence": [
+        {
+          "file": "apps/cli/src/commands/dashboard.test.ts",
+          "line": 80
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "15a52be57f57d8ea",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/commands/hub.test.ts",
+      "line_start": 453,
+      "line_end": 453,
+      "raw_text": "CLINE_HUB_DISCOVERY_PATH",
+      "normalized": "CLINE_HUB_DISCOVERY_PATH",
+      "message": "undocumented env var CLINE_HUB_DISCOVERY_PATH read at apps/cli/src/commands/hub.test.ts:453",
+      "evidence": [
+        {
+          "file": "apps/cli/src/commands/hub.test.ts",
+          "line": 453
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ddd710cfc4d6285c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/commands/hub.ts",
+      "line_start": 48,
+      "line_end": 48,
+      "raw_text": "--pathname",
+      "normalized": "--pathname",
+      "message": "undocumented CLI flag --pathname defined at apps/cli/src/commands/hub.ts:48",
+      "evidence": [
+        {
+          "file": "apps/cli/src/commands/hub.ts",
+          "line": 48
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a8608742e5370dda",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/commands/hub.ts",
+      "line_start": 192,
+      "line_end": 192,
+      "raw_text": "--allow-port-fallback",
+      "normalized": "--allow-port-fallback",
+      "message": "undocumented CLI flag --allow-port-fallback defined at apps/cli/src/commands/hub.ts:192",
+      "evidence": [
+        {
+          "file": "apps/cli/src/commands/hub.ts",
+          "line": 192
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5d8ab9ba46866df1",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/commands/hub.ts",
+      "line_start": 192,
+      "line_end": 192,
+      "raw_text": "--no-connectors",
+      "normalized": "--no-connectors",
+      "message": "undocumented CLI flag --no-connectors defined at apps/cli/src/commands/hub.ts:192",
+      "evidence": [
+        {
+          "file": "apps/cli/src/commands/hub.ts",
+          "line": 192
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ec942a921f8b1c04",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/commands/hub.ts",
+      "line_start": 293,
+      "line_end": 293,
+      "raw_text": "--reason",
+      "normalized": "--reason",
+      "message": "undocumented CLI flag --reason defined at apps/cli/src/commands/hub.ts:293",
+      "evidence": [
+        {
+          "file": "apps/cli/src/commands/hub.ts",
+          "line": 293
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a8bd2a8fb45bd50a",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/commands/hub.ts",
+      "line_start": 328,
+      "line_end": 328,
+      "raw_text": "--wait",
+      "normalized": "--wait",
+      "message": "undocumented CLI flag --wait defined at apps/cli/src/commands/hub.ts:328",
+      "evidence": [
+        {
+          "file": "apps/cli/src/commands/hub.ts",
+          "line": 328
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4d530911a0148383",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/commands/schedule/handlers.ts",
+      "line_start": 54,
+      "line_end": 54,
+      "raw_text": "--created-by",
+      "normalized": "--created-by",
+      "message": "undocumented CLI flag --created-by defined at apps/cli/src/commands/schedule/handlers.ts:54",
+      "evidence": [
+        {
+          "file": "apps/cli/src/commands/schedule/handlers.ts",
+          "line": 54
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bee79fe9ac786c30",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/commands/schedule/handlers.ts",
+      "line_start": 54,
+      "line_end": 54,
+      "raw_text": "--metadata-json",
+      "normalized": "--metadata-json",
+      "message": "undocumented CLI flag --metadata-json defined at apps/cli/src/commands/schedule/handlers.ts:54",
+      "evidence": [
+        {
+          "file": "apps/cli/src/commands/schedule/handlers.ts",
+          "line": 54
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "09124f437d035a61",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/commands/schedule/handlers.ts",
+      "line_start": 191,
+      "line_end": 191,
+      "raw_text": "--status",
+      "normalized": "--status",
+      "message": "undocumented CLI flag --status defined at apps/cli/src/commands/schedule/handlers.ts:191",
+      "evidence": [
+        {
+          "file": "apps/cli/src/commands/schedule/handlers.ts",
+          "line": 191
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a61a2ccd28ef28ff",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/commands/schedule/handlers.ts",
+      "line_start": 224,
+      "line_end": 224,
+      "raw_text": "--enabled",
+      "normalized": "--enabled",
+      "message": "undocumented CLI flag --enabled defined at apps/cli/src/commands/schedule/handlers.ts:224",
+      "evidence": [
+        {
+          "file": "apps/cli/src/commands/schedule/handlers.ts",
+          "line": 224
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a5466525c4150617",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/commands/schedule/import-export.ts",
+      "line_start": 234,
+      "line_end": 234,
+      "raw_text": "--clear-timeout",
+      "normalized": "--clear-timeout",
+      "message": "undocumented CLI flag --clear-timeout defined at apps/cli/src/commands/schedule/import-export.ts:234",
+      "evidence": [
+        {
+          "file": "apps/cli/src/commands/schedule/import-export.ts",
+          "line": 234
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c68b5aaccce3cedf",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/commands/schedule/import-export.ts",
+      "line_start": 234,
+      "line_end": 234,
+      "raw_text": "--name",
+      "normalized": "--name",
+      "message": "undocumented CLI flag --name defined at apps/cli/src/commands/schedule/import-export.ts:234",
+      "evidence": [
+        {
+          "file": "apps/cli/src/commands/schedule/import-export.ts",
+          "line": 234
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "93a4c752b8e96f43",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/commands/schedule/import-export.ts",
+      "line_start": 234,
+      "line_end": 234,
+      "raw_text": "--pause",
+      "normalized": "--pause",
+      "message": "undocumented CLI flag --pause defined at apps/cli/src/commands/schedule/import-export.ts:234",
+      "evidence": [
+        {
+          "file": "apps/cli/src/commands/schedule/import-export.ts",
+          "line": 234
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dfe1d54d3d9a63cb",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/commands/schedule/import-export.ts",
+      "line_start": 234,
+      "line_end": 234,
+      "raw_text": "--resume",
+      "normalized": "--resume",
+      "message": "undocumented CLI flag --resume defined at apps/cli/src/commands/schedule/import-export.ts:234",
+      "evidence": [
+        {
+          "file": "apps/cli/src/commands/schedule/import-export.ts",
+          "line": 234
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "317e5359bfe5457f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/commands/update.test.ts",
+      "line_start": 33,
+      "line_end": 33,
+      "raw_text": "CLINE_WRAPPER_PATH",
+      "normalized": "CLINE_WRAPPER_PATH",
+      "message": "undocumented env var CLINE_WRAPPER_PATH read at apps/cli/src/commands/update.test.ts:33",
+      "evidence": [
+        {
+          "file": "apps/cli/src/commands/update.test.ts",
+          "line": 33
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "73a6c60a9a4a5e7d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/commands/update.test.ts",
+      "line_start": 34,
+      "line_end": 34,
+      "raw_text": "CLINE_GLOBAL_SETTINGS_PATH",
+      "normalized": "CLINE_GLOBAL_SETTINGS_PATH",
+      "message": "undocumented env var CLINE_GLOBAL_SETTINGS_PATH read at apps/cli/src/commands/update.test.ts:34",
+      "evidence": [
+        {
+          "file": "apps/cli/src/commands/update.test.ts",
+          "line": 34
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "446b889387745743",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/commands/update.test.ts",
+      "line_start": 36,
+      "line_end": 36,
+      "raw_text": "CLINE_NO_AUTO_UPDATE",
+      "normalized": "CLINE_NO_AUTO_UPDATE",
+      "message": "undocumented env var CLINE_NO_AUTO_UPDATE read at apps/cli/src/commands/update.test.ts:36",
+      "evidence": [
+        {
+          "file": "apps/cli/src/commands/update.test.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7907b99897cad3ac",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/discord.ts",
+      "line_start": 738,
+      "line_end": 738,
+      "raw_text": "--enable-tools",
+      "normalized": "--enable-tools",
+      "message": "undocumented CLI flag --enable-tools defined at apps/cli/src/connectors/adapters/discord.ts:738",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/discord.ts",
+          "line": 738
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5981b651ea92d896",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/discord.ts",
+      "line_start": 738,
+      "line_end": 738,
+      "raw_text": "--ignore-bot-authors",
+      "normalized": "--ignore-bot-authors",
+      "message": "undocumented CLI flag --ignore-bot-authors defined at apps/cli/src/connectors/adapters/discord.ts:738",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/discord.ts",
+          "line": 738
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "247df5b71fda3af5",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/discord.ts",
+      "line_start": 738,
+      "line_end": 738,
+      "raw_text": "--interactive",
+      "normalized": "--interactive",
+      "message": "undocumented CLI flag --interactive defined at apps/cli/src/connectors/adapters/discord.ts:738",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/discord.ts",
+          "line": 738
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "673c6f615be09317",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/discord.ts",
+      "line_start": 738,
+      "line_end": 738,
+      "raw_text": "--mention-role-ids",
+      "normalized": "--mention-role-ids",
+      "message": "undocumented CLI flag --mention-role-ids defined at apps/cli/src/connectors/adapters/discord.ts:738",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/discord.ts",
+          "line": 738
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b06dd050d10e27de",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/discord.ts",
+      "line_start": 738,
+      "line_end": 738,
+      "raw_text": "--owner-user-id",
+      "normalized": "--owner-user-id",
+      "message": "undocumented CLI flag --owner-user-id defined at apps/cli/src/connectors/adapters/discord.ts:738",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/discord.ts",
+          "line": 738
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "eb6ac0d62da9036f",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/discord.ts",
+      "line_start": 738,
+      "line_end": 738,
+      "raw_text": "--rpc-address",
+      "normalized": "--rpc-address",
+      "message": "undocumented CLI flag --rpc-address defined at apps/cli/src/connectors/adapters/discord.ts:738",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/discord.ts",
+          "line": 738
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "663f4d60788150f1",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/discord.ts",
+      "line_start": 777,
+      "line_end": 777,
+      "raw_text": "CLINE_RPC_ADDRESS",
+      "normalized": "CLINE_RPC_ADDRESS",
+      "message": "undocumented env var CLINE_RPC_ADDRESS read at apps/cli/src/connectors/adapters/discord.ts:777",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/discord.ts",
+          "line": 777
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8092f7109abb4420",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/discord.ts",
+      "line_start": 830,
+      "line_end": 830,
+      "raw_text": "PORT",
+      "normalized": "PORT",
+      "message": "undocumented env var PORT read at apps/cli/src/connectors/adapters/discord.ts:830",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/discord.ts",
+          "line": 830
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4070da4533123f51",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/discord.ts",
+      "line_start": 834,
+      "line_end": 834,
+      "raw_text": "DISCORD_MENTION_ROLE_IDS",
+      "normalized": "DISCORD_MENTION_ROLE_IDS",
+      "message": "undocumented env var DISCORD_MENTION_ROLE_IDS read at apps/cli/src/connectors/adapters/discord.ts:834",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/discord.ts",
+          "line": 834
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d028ce5e1e9b6e91",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/discord.ts",
+      "line_start": 843,
+      "line_end": 843,
+      "raw_text": "DISCORD_BOT_USERNAME",
+      "normalized": "DISCORD_BOT_USERNAME",
+      "message": "undocumented env var DISCORD_BOT_USERNAME read at apps/cli/src/connectors/adapters/discord.ts:843",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/discord.ts",
+          "line": 843
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "20094e6daa8e83be",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/discord.ts",
+      "line_start": 848,
+      "line_end": 848,
+      "raw_text": "DISCORD_APPLICATION_ID",
+      "normalized": "DISCORD_APPLICATION_ID",
+      "message": "undocumented env var DISCORD_APPLICATION_ID read at apps/cli/src/connectors/adapters/discord.ts:848",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/discord.ts",
+          "line": 848
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0e909401385fdef8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/discord.ts",
+      "line_start": 853,
+      "line_end": 853,
+      "raw_text": "DISCORD_BOT_TOKEN",
+      "normalized": "DISCORD_BOT_TOKEN",
+      "message": "undocumented env var DISCORD_BOT_TOKEN read at apps/cli/src/connectors/adapters/discord.ts:853",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/discord.ts",
+          "line": 853
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5e763690c4ef3eff",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/discord.ts",
+      "line_start": 856,
+      "line_end": 856,
+      "raw_text": "DISCORD_PUBLIC_KEY",
+      "normalized": "DISCORD_PUBLIC_KEY",
+      "message": "undocumented env var DISCORD_PUBLIC_KEY read at apps/cli/src/connectors/adapters/discord.ts:856",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/discord.ts",
+          "line": 856
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "eeb011736cdac28c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/discord.ts",
+      "line_start": 859,
+      "line_end": 859,
+      "raw_text": "DISCORD_OWNER_USER_ID",
+      "normalized": "DISCORD_OWNER_USER_ID",
+      "message": "undocumented env var DISCORD_OWNER_USER_ID read at apps/cli/src/connectors/adapters/discord.ts:859",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/discord.ts",
+          "line": 859
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bd745ed23d7963b7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/discord.ts",
+      "line_start": 864,
+      "line_end": 864,
+      "raw_text": "DISCORD_IGNORE_BOT_AUTHORS",
+      "normalized": "DISCORD_IGNORE_BOT_AUTHORS",
+      "message": "undocumented env var DISCORD_IGNORE_BOT_AUTHORS read at apps/cli/src/connectors/adapters/discord.ts:864",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/discord.ts",
+          "line": 864
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6cd8d92fe75fd5a4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/discord.ts",
+      "line_start": 881,
+      "line_end": 881,
+      "raw_text": "CLINE_CONNECT_HOOK_COMMAND",
+      "normalized": "CLINE_CONNECT_HOOK_COMMAND",
+      "message": "undocumented env var CLINE_CONNECT_HOOK_COMMAND read at apps/cli/src/connectors/adapters/discord.ts:881",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/discord.ts",
+          "line": 881
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6bf56ccd4d2017f5",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/discord.ts",
+      "line_start": 886,
+      "line_end": 886,
+      "raw_text": "BASE_URL",
+      "normalized": "BASE_URL",
+      "message": "undocumented env var BASE_URL read at apps/cli/src/connectors/adapters/discord.ts:886",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/discord.ts",
+          "line": 886
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "76b8d9dbcdb989c2",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/gchat.ts",
+      "line_start": 240,
+      "line_end": 240,
+      "raw_text": "--impersonate-user",
+      "normalized": "--impersonate-user",
+      "message": "undocumented CLI flag --impersonate-user defined at apps/cli/src/connectors/adapters/gchat.ts:240",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/gchat.ts",
+          "line": 240
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b5eb91724c3f3598",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/gchat.ts",
+      "line_start": 240,
+      "line_end": 240,
+      "raw_text": "--pubsub-topic",
+      "normalized": "--pubsub-topic",
+      "message": "undocumented CLI flag --pubsub-topic defined at apps/cli/src/connectors/adapters/gchat.ts:240",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/gchat.ts",
+          "line": 240
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e0e83f3106c3c03d",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/gchat.ts",
+      "line_start": 240,
+      "line_end": 240,
+      "raw_text": "--use-adc",
+      "normalized": "--use-adc",
+      "message": "undocumented CLI flag --use-adc defined at apps/cli/src/connectors/adapters/gchat.ts:240",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/gchat.ts",
+          "line": 240
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8805925a851d7769",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/gchat.ts",
+      "line_start": 318,
+      "line_end": 318,
+      "raw_text": "GOOGLE_CHAT_BOT_USERNAME",
+      "normalized": "GOOGLE_CHAT_BOT_USERNAME",
+      "message": "undocumented env var GOOGLE_CHAT_BOT_USERNAME read at apps/cli/src/connectors/adapters/gchat.ts:318",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/gchat.ts",
+          "line": 318
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "962c98c1086ea41c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/gchat.ts",
+      "line_start": 343,
+      "line_end": 343,
+      "raw_text": "GOOGLE_CHAT_PUBSUB_TOPIC",
+      "normalized": "GOOGLE_CHAT_PUBSUB_TOPIC",
+      "message": "undocumented env var GOOGLE_CHAT_PUBSUB_TOPIC read at apps/cli/src/connectors/adapters/gchat.ts:343",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/gchat.ts",
+          "line": 343
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "98847fc1b9f202c8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/gchat.ts",
+      "line_start": 346,
+      "line_end": 346,
+      "raw_text": "GOOGLE_CHAT_IMPERSONATE_USER",
+      "normalized": "GOOGLE_CHAT_IMPERSONATE_USER",
+      "message": "undocumented env var GOOGLE_CHAT_IMPERSONATE_USER read at apps/cli/src/connectors/adapters/gchat.ts:346",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/gchat.ts",
+          "line": 346
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f3229e5a77e18899",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/gchat.ts",
+      "line_start": 349,
+      "line_end": 349,
+      "raw_text": "GOOGLE_CHAT_USE_ADC",
+      "normalized": "GOOGLE_CHAT_USE_ADC",
+      "message": "undocumented env var GOOGLE_CHAT_USE_ADC read at apps/cli/src/connectors/adapters/gchat.ts:349",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/gchat.ts",
+          "line": 349
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c4b26272a03a6c55",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/gchat.ts",
+      "line_start": 352,
+      "line_end": 352,
+      "raw_text": "GOOGLE_CHAT_CREDENTIALS",
+      "normalized": "GOOGLE_CHAT_CREDENTIALS",
+      "message": "undocumented env var GOOGLE_CHAT_CREDENTIALS read at apps/cli/src/connectors/adapters/gchat.ts:352",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/gchat.ts",
+          "line": 352
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4dd4b7148496c311",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/linear.ts",
+      "line_start": 295,
+      "line_end": 295,
+      "raw_text": "--client-id",
+      "normalized": "--client-id",
+      "message": "undocumented CLI flag --client-id defined at apps/cli/src/connectors/adapters/linear.ts:295",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/linear.ts",
+          "line": 295
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f01f24fe30b0c944",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/linear.ts",
+      "line_start": 295,
+      "line_end": 295,
+      "raw_text": "--client-secret",
+      "normalized": "--client-secret",
+      "message": "undocumented CLI flag --client-secret defined at apps/cli/src/connectors/adapters/linear.ts:295",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/linear.ts",
+          "line": 295
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "54ddbb2a0f1d1445",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/linear.ts",
+      "line_start": 295,
+      "line_end": 295,
+      "raw_text": "--provider-api-key",
+      "normalized": "--provider-api-key",
+      "message": "undocumented CLI flag --provider-api-key defined at apps/cli/src/connectors/adapters/linear.ts:295",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/linear.ts",
+          "line": 295
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a6b18fa24111bd8f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/linear.ts",
+      "line_start": 367,
+      "line_end": 367,
+      "raw_text": "LINEAR_API_KEY",
+      "normalized": "LINEAR_API_KEY",
+      "message": "undocumented env var LINEAR_API_KEY read at apps/cli/src/connectors/adapters/linear.ts:367",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/linear.ts",
+          "line": 367
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e1259c40137e9b1d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/linear.ts",
+      "line_start": 369,
+      "line_end": 369,
+      "raw_text": "LINEAR_CLIENT_ID",
+      "normalized": "LINEAR_CLIENT_ID",
+      "message": "undocumented env var LINEAR_CLIENT_ID read at apps/cli/src/connectors/adapters/linear.ts:369",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/linear.ts",
+          "line": 369
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "410c2d30cc7a1d6b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/linear.ts",
+      "line_start": 371,
+      "line_end": 371,
+      "raw_text": "LINEAR_CLIENT_SECRET",
+      "normalized": "LINEAR_CLIENT_SECRET",
+      "message": "undocumented env var LINEAR_CLIENT_SECRET read at apps/cli/src/connectors/adapters/linear.ts:371",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/linear.ts",
+          "line": 371
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "348416d5c11d3a0f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/linear.ts",
+      "line_start": 373,
+      "line_end": 373,
+      "raw_text": "LINEAR_ACCESS_TOKEN",
+      "normalized": "LINEAR_ACCESS_TOKEN",
+      "message": "undocumented env var LINEAR_ACCESS_TOKEN read at apps/cli/src/connectors/adapters/linear.ts:373",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/linear.ts",
+          "line": 373
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bb68748ef9aff13a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/linear.ts",
+      "line_start": 375,
+      "line_end": 375,
+      "raw_text": "LINEAR_WEBHOOK_SECRET",
+      "normalized": "LINEAR_WEBHOOK_SECRET",
+      "message": "undocumented env var LINEAR_WEBHOOK_SECRET read at apps/cli/src/connectors/adapters/linear.ts:375",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/linear.ts",
+          "line": 375
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "de29d5764ef66da5",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/linear.ts",
+      "line_start": 393,
+      "line_end": 393,
+      "raw_text": "LINEAR_BOT_USERNAME",
+      "normalized": "LINEAR_BOT_USERNAME",
+      "message": "undocumented env var LINEAR_BOT_USERNAME read at apps/cli/src/connectors/adapters/linear.ts:393",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/linear.ts",
+          "line": 393
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "45e6d65d649883ac",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/slack.ts",
+      "line_start": 500,
+      "line_end": 500,
+      "raw_text": "--encryption-key",
+      "normalized": "--encryption-key",
+      "message": "undocumented CLI flag --encryption-key defined at apps/cli/src/connectors/adapters/slack.ts:500",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/slack.ts",
+          "line": 500
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "51912201adf0c1fd",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/slack.ts",
+      "line_start": 500,
+      "line_end": 500,
+      "raw_text": "--installation-key-prefix",
+      "normalized": "--installation-key-prefix",
+      "message": "undocumented CLI flag --installation-key-prefix defined at apps/cli/src/connectors/adapters/slack.ts:500",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/slack.ts",
+          "line": 500
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9f4642153146060c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/slack.ts",
+      "line_start": 601,
+      "line_end": 601,
+      "raw_text": "SLACK_BOT_TOKEN",
+      "normalized": "SLACK_BOT_TOKEN",
+      "message": "undocumented env var SLACK_BOT_TOKEN read at apps/cli/src/connectors/adapters/slack.ts:601",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/slack.ts",
+          "line": 601
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1432e2c08f18818c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/slack.ts",
+      "line_start": 603,
+      "line_end": 603,
+      "raw_text": "SLACK_APP_TOKEN",
+      "normalized": "SLACK_APP_TOKEN",
+      "message": "undocumented env var SLACK_APP_TOKEN read at apps/cli/src/connectors/adapters/slack.ts:603",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/slack.ts",
+          "line": 603
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "694819c5965f8f43",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/slack.ts",
+      "line_start": 618,
+      "line_end": 618,
+      "raw_text": "SLACK_BOT_USERNAME",
+      "normalized": "SLACK_BOT_USERNAME",
+      "message": "undocumented env var SLACK_BOT_USERNAME read at apps/cli/src/connectors/adapters/slack.ts:618",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/slack.ts",
+          "line": 618
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6e175d2779cdb7dc",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/slack.ts",
+      "line_start": 625,
+      "line_end": 625,
+      "raw_text": "SLACK_SIGNING_SECRET",
+      "normalized": "SLACK_SIGNING_SECRET",
+      "message": "undocumented env var SLACK_SIGNING_SECRET read at apps/cli/src/connectors/adapters/slack.ts:625",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/slack.ts",
+          "line": 625
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "00f74567083e39b3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/slack.ts",
+      "line_start": 630,
+      "line_end": 630,
+      "raw_text": "SLACK_CLIENT_ID",
+      "normalized": "SLACK_CLIENT_ID",
+      "message": "undocumented env var SLACK_CLIENT_ID read at apps/cli/src/connectors/adapters/slack.ts:630",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/slack.ts",
+          "line": 630
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "424ef671aa2e9da4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/slack.ts",
+      "line_start": 634,
+      "line_end": 634,
+      "raw_text": "SLACK_CLIENT_SECRET",
+      "normalized": "SLACK_CLIENT_SECRET",
+      "message": "undocumented env var SLACK_CLIENT_SECRET read at apps/cli/src/connectors/adapters/slack.ts:634",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/slack.ts",
+          "line": 634
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "11eb6a3954d361a3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/slack.ts",
+      "line_start": 637,
+      "line_end": 637,
+      "raw_text": "SLACK_ENCRYPTION_KEY",
+      "normalized": "SLACK_ENCRYPTION_KEY",
+      "message": "undocumented env var SLACK_ENCRYPTION_KEY read at apps/cli/src/connectors/adapters/slack.ts:637",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/slack.ts",
+          "line": 637
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8d4672d3e0e3cdcc",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/slack.ts",
+      "line_start": 640,
+      "line_end": 640,
+      "raw_text": "SLACK_INSTALLATION_KEY_PREFIX",
+      "normalized": "SLACK_INSTALLATION_KEY_PREFIX",
+      "message": "undocumented env var SLACK_INSTALLATION_KEY_PREFIX read at apps/cli/src/connectors/adapters/slack.ts:640",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/slack.ts",
+          "line": 640
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ed4024ccc83156fe",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/telegram.ts",
+      "line_start": 538,
+      "line_end": 538,
+      "raw_text": "TELEGRAM_BOT_USERNAME",
+      "normalized": "TELEGRAM_BOT_USERNAME",
+      "message": "undocumented env var TELEGRAM_BOT_USERNAME read at apps/cli/src/connectors/adapters/telegram.ts:538",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/telegram.ts",
+          "line": 538
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "16539f057a8edfeb",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/telegram.ts",
+      "line_start": 541,
+      "line_end": 541,
+      "raw_text": "TELEGRAM_BOT_TOKEN",
+      "normalized": "TELEGRAM_BOT_TOKEN",
+      "message": "undocumented env var TELEGRAM_BOT_TOKEN read at apps/cli/src/connectors/adapters/telegram.ts:541",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/telegram.ts",
+          "line": 541
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "859c007d7a76802c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/telegram.ts",
+      "line_start": 710,
+      "line_end": 710,
+      "raw_text": "CLINE_TELEGRAM_CONNECT_CHILD",
+      "normalized": "CLINE_TELEGRAM_CONNECT_CHILD",
+      "message": "undocumented env var CLINE_TELEGRAM_CONNECT_CHILD read at apps/cli/src/connectors/adapters/telegram.ts:710",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/telegram.ts",
+          "line": 710
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f0428e5401b4d9e0",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/whatsapp.ts",
+      "line_start": 278,
+      "line_end": 278,
+      "raw_text": "--api-version",
+      "normalized": "--api-version",
+      "message": "undocumented CLI flag --api-version defined at apps/cli/src/connectors/adapters/whatsapp.ts:278",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/whatsapp.ts",
+          "line": 278
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "76413598c9680d94",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/whatsapp.ts",
+      "line_start": 356,
+      "line_end": 356,
+      "raw_text": "WHATSAPP_BOT_USERNAME",
+      "normalized": "WHATSAPP_BOT_USERNAME",
+      "message": "undocumented env var WHATSAPP_BOT_USERNAME read at apps/cli/src/connectors/adapters/whatsapp.ts:356",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/whatsapp.ts",
+          "line": 356
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c70ff17a2cb3fab7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/whatsapp.ts",
+      "line_start": 360,
+      "line_end": 360,
+      "raw_text": "WHATSAPP_PHONE_NUMBER_ID",
+      "normalized": "WHATSAPP_PHONE_NUMBER_ID",
+      "message": "undocumented env var WHATSAPP_PHONE_NUMBER_ID read at apps/cli/src/connectors/adapters/whatsapp.ts:360",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/whatsapp.ts",
+          "line": 360
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "775577e4622117a8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/whatsapp.ts",
+      "line_start": 362,
+      "line_end": 362,
+      "raw_text": "WHATSAPP_ACCESS_TOKEN",
+      "normalized": "WHATSAPP_ACCESS_TOKEN",
+      "message": "undocumented env var WHATSAPP_ACCESS_TOKEN read at apps/cli/src/connectors/adapters/whatsapp.ts:362",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/whatsapp.ts",
+          "line": 362
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1d13efb7ac2e613a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/whatsapp.ts",
+      "line_start": 364,
+      "line_end": 364,
+      "raw_text": "WHATSAPP_APP_SECRET",
+      "normalized": "WHATSAPP_APP_SECRET",
+      "message": "undocumented env var WHATSAPP_APP_SECRET read at apps/cli/src/connectors/adapters/whatsapp.ts:364",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/whatsapp.ts",
+          "line": 364
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "82135f0105125918",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/connectors/adapters/whatsapp.ts",
+      "line_start": 366,
+      "line_end": 366,
+      "raw_text": "WHATSAPP_VERIFY_TOKEN",
+      "normalized": "WHATSAPP_VERIFY_TOKEN",
+      "message": "undocumented env var WHATSAPP_VERIFY_TOKEN read at apps/cli/src/connectors/adapters/whatsapp.ts:366",
+      "evidence": [
+        {
+          "file": "apps/cli/src/connectors/adapters/whatsapp.ts",
+          "line": 366
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "da3037dad2a391f1",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/index.ts",
+      "line_start": 28,
+      "line_end": 28,
+      "raw_text": "CLINE_VCR",
+      "normalized": "CLINE_VCR",
+      "message": "undocumented env var CLINE_VCR read at apps/cli/src/index.ts:28",
+      "evidence": [
+        {
+          "file": "apps/cli/src/index.ts",
+          "line": 28
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "26ea64307047e4d1",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/main.ts",
+      "line_start": 387,
+      "line_end": 387,
+      "raw_text": "--cleanup-instance",
+      "normalized": "--cleanup-instance",
+      "message": "undocumented CLI flag --cleanup-instance defined at apps/cli/src/main.ts:387",
+      "evidence": [
+        {
+          "file": "apps/cli/src/main.ts",
+          "line": 387
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3ed05e6c4b5ab080",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/main.ts",
+      "line_start": 387,
+      "line_end": 387,
+      "raw_text": "--restart-instance",
+      "normalized": "--restart-instance",
+      "message": "undocumented CLI flag --restart-instance defined at apps/cli/src/main.ts:387",
+      "evidence": [
+        {
+          "file": "apps/cli/src/main.ts",
+          "line": 387
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d3f807b88a0c0e92",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/main.ts",
+      "line_start": 737,
+      "line_end": 737,
+      "raw_text": "CLINE_HOOK_AGENT_RESUME",
+      "normalized": "CLINE_HOOK_AGENT_RESUME",
+      "message": "undocumented env var CLINE_HOOK_AGENT_RESUME read at apps/cli/src/main.ts:737",
+      "evidence": [
+        {
+          "file": "apps/cli/src/main.ts",
+          "line": 737
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "af78d2e2518bff81",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/tui/hooks/theme-provider.tsx",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_text": "CLINE_THEME",
+      "normalized": "CLINE_THEME",
+      "message": "undocumented env var CLINE_THEME read at apps/cli/src/tui/hooks/theme-provider.tsx:19",
+      "evidence": [
+        {
+          "file": "apps/cli/src/tui/hooks/theme-provider.tsx",
+          "line": 19
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cc646309c1cf89fb",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/tui/opentui-env.ts",
+      "line_start": 21,
+      "line_end": 21,
+      "raw_text": "OPENTUI_GRAPHICS",
+      "normalized": "OPENTUI_GRAPHICS",
+      "message": "undocumented env var OPENTUI_GRAPHICS read at apps/cli/src/tui/opentui-env.ts:21",
+      "evidence": [
+        {
+          "file": "apps/cli/src/tui/opentui-env.ts",
+          "line": 21
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9788e1c49237650b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/tui/root.tsx",
+      "line_start": 116,
+      "line_end": 116,
+      "raw_text": "CLINE_FORCE_ONBOARDING",
+      "normalized": "CLINE_FORCE_ONBOARDING",
+      "message": "undocumented env var CLINE_FORCE_ONBOARDING read at apps/cli/src/tui/root.tsx:116",
+      "evidence": [
+        {
+          "file": "apps/cli/src/tui/root.tsx",
+          "line": 116
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "52ccce9aae44865b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/tui/utils/provider-config-values.test.ts",
+      "line_start": 36,
+      "line_end": 36,
+      "raw_text": "AWS_CONFIG_FILE",
+      "normalized": "AWS_CONFIG_FILE",
+      "message": "undocumented env var AWS_CONFIG_FILE read at apps/cli/src/tui/utils/provider-config-values.test.ts:36",
+      "evidence": [
+        {
+          "file": "apps/cli/src/tui/utils/provider-config-values.test.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1e8c34c871b52326",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/utils/feature-flags.ts",
+      "line_start": 50,
+      "line_end": 50,
+      "raw_text": "E2E_TEST",
+      "normalized": "E2E_TEST",
+      "message": "undocumented env var E2E_TEST read at apps/cli/src/utils/feature-flags.ts:50",
+      "evidence": [
+        {
+          "file": "apps/cli/src/utils/feature-flags.ts",
+          "line": 50
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b2fe1943316e1d71",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/utils/helpers.test.ts",
+      "line_start": 27,
+      "line_end": 27,
+      "raw_text": "CLINE_DB_DATA_DIR",
+      "normalized": "CLINE_DB_DATA_DIR",
+      "message": "undocumented env var CLINE_DB_DATA_DIR read at apps/cli/src/utils/helpers.test.ts:27",
+      "evidence": [
+        {
+          "file": "apps/cli/src/utils/helpers.test.ts",
+          "line": 27
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "684cafb138a449b7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/utils/helpers.test.ts",
+      "line_start": 28,
+      "line_end": 28,
+      "raw_text": "CLINE_HOOKS_LOG_PATH",
+      "normalized": "CLINE_HOOKS_LOG_PATH",
+      "message": "undocumented env var CLINE_HOOKS_LOG_PATH read at apps/cli/src/utils/helpers.test.ts:28",
+      "evidence": [
+        {
+          "file": "apps/cli/src/utils/helpers.test.ts",
+          "line": 28
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d56441fe48be3687",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/utils/helpers.test.ts",
+      "line_start": 29,
+      "line_end": 29,
+      "raw_text": "CLINE_SESSION_ID",
+      "normalized": "CLINE_SESSION_ID",
+      "message": "undocumented env var CLINE_SESSION_ID read at apps/cli/src/utils/helpers.test.ts:29",
+      "evidence": [
+        {
+          "file": "apps/cli/src/utils/helpers.test.ts",
+          "line": 29
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "12b8251b56165251",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/utils/hooks.ts",
+      "line_start": 123,
+      "line_end": 123,
+      "raw_text": "CLINE_USER_ID",
+      "normalized": "CLINE_USER_ID",
+      "message": "undocumented env var CLINE_USER_ID read at apps/cli/src/utils/hooks.ts:123",
+      "evidence": [
+        {
+          "file": "apps/cli/src/utils/hooks.ts",
+          "line": 123
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f9f97f29eb662014",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cli/src/utils/hooks.ts",
+      "line_start": 126,
+      "line_end": 126,
+      "raw_text": "CLINE_VERSION",
+      "normalized": "CLINE_VERSION",
+      "message": "undocumented env var CLINE_VERSION read at apps/cli/src/utils/hooks.ts:126",
+      "evidence": [
+        {
+          "file": "apps/cli/src/utils/hooks.ts",
+          "line": 126
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9d74d5c6fb5b3b92",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cline-hub/src/dev.ts",
+      "line_start": 8,
+      "line_end": 8,
+      "raw_text": "VITE_DEV_SERVER_URL",
+      "normalized": "VITE_DEV_SERVER_URL",
+      "message": "undocumented env var VITE_DEV_SERVER_URL read at apps/cline-hub/src/dev.ts:8",
+      "evidence": [
+        {
+          "file": "apps/cline-hub/src/dev.ts",
+          "line": 8
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "69a365f9af07e33e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/cline-hub/src/server/marketplace.ts",
+      "line_start": 89,
+      "line_end": 89,
+      "raw_text": "CLINE_MARKETPLACE_CATALOG_URL",
+      "normalized": "CLINE_MARKETPLACE_CATALOG_URL",
+      "message": "undocumented env var CLINE_MARKETPLACE_CATALOG_URL read at apps/cline-hub/src/server/marketplace.ts:89",
+      "evidence": [
+        {
+          "file": "apps/cline-hub/src/server/marketplace.ts",
+          "line": 89
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8a8f5e4bcc23a7a6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/.vscode-test.mjs",
+      "line_start": 6,
+      "line_end": 6,
+      "raw_text": "VSCODE_TEST_VERSION",
+      "normalized": "VSCODE_TEST_VERSION",
+      "message": "undocumented env var VSCODE_TEST_VERSION read at apps/vscode/.vscode-test.mjs:6",
+      "evidence": [
+        {
+          "file": "apps/vscode/.vscode-test.mjs",
+          "line": 6
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "59fff0403ff83985",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/esbuild.mjs",
+      "line_start": 12,
+      "line_end": 12,
+      "raw_text": "IS_DEBUG_BUILD",
+      "normalized": "IS_DEBUG_BUILD",
+      "message": "undocumented env var IS_DEBUG_BUILD read at apps/vscode/esbuild.mjs:12",
+      "evidence": [
+        {
+          "file": "apps/vscode/esbuild.mjs",
+          "line": 12
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d211dd9113d4ffe4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/esbuild.mjs",
+      "line_start": 105,
+      "line_end": 105,
+      "raw_text": "CLINE_ENVIRONMENT",
+      "normalized": "CLINE_ENVIRONMENT",
+      "message": "undocumented env var CLINE_ENVIRONMENT read at apps/vscode/esbuild.mjs:105",
+      "evidence": [
+        {
+          "file": "apps/vscode/esbuild.mjs",
+          "line": 105
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2d3eda66d0cbeb18",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/esbuild.mjs",
+      "line_start": 117,
+      "line_end": 117,
+      "raw_text": "OTEL_TELEMETRY_ENABLED",
+      "normalized": "OTEL_TELEMETRY_ENABLED",
+      "message": "undocumented env var OTEL_TELEMETRY_ENABLED read at apps/vscode/esbuild.mjs:117",
+      "evidence": [
+        {
+          "file": "apps/vscode/esbuild.mjs",
+          "line": 117
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "14a09a37af081072",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/esbuild.mjs",
+      "line_start": 120,
+      "line_end": 120,
+      "raw_text": "OTEL_LOGS_EXPORTER",
+      "normalized": "OTEL_LOGS_EXPORTER",
+      "message": "undocumented env var OTEL_LOGS_EXPORTER read at apps/vscode/esbuild.mjs:120",
+      "evidence": [
+        {
+          "file": "apps/vscode/esbuild.mjs",
+          "line": 120
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3534145dda95e8e2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/esbuild.mjs",
+      "line_start": 123,
+      "line_end": 123,
+      "raw_text": "OTEL_METRICS_EXPORTER",
+      "normalized": "OTEL_METRICS_EXPORTER",
+      "message": "undocumented env var OTEL_METRICS_EXPORTER read at apps/vscode/esbuild.mjs:123",
+      "evidence": [
+        {
+          "file": "apps/vscode/esbuild.mjs",
+          "line": 123
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0e0a0fd34c90eff6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/esbuild.mjs",
+      "line_start": 126,
+      "line_end": 126,
+      "raw_text": "OTEL_TRACES_EXPORTER",
+      "normalized": "OTEL_TRACES_EXPORTER",
+      "message": "undocumented env var OTEL_TRACES_EXPORTER read at apps/vscode/esbuild.mjs:126",
+      "evidence": [
+        {
+          "file": "apps/vscode/esbuild.mjs",
+          "line": 126
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5ebe73bbc77a5067",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/esbuild.mjs",
+      "line_start": 129,
+      "line_end": 129,
+      "raw_text": "OTEL_EXPORTER_OTLP_PROTOCOL",
+      "normalized": "OTEL_EXPORTER_OTLP_PROTOCOL",
+      "message": "undocumented env var OTEL_EXPORTER_OTLP_PROTOCOL read at apps/vscode/esbuild.mjs:129",
+      "evidence": [
+        {
+          "file": "apps/vscode/esbuild.mjs",
+          "line": 129
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "efd5ffacd38d36aa",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/esbuild.mjs",
+      "line_start": 132,
+      "line_end": 132,
+      "raw_text": "OTEL_EXPORTER_OTLP_ENDPOINT",
+      "normalized": "OTEL_EXPORTER_OTLP_ENDPOINT",
+      "message": "undocumented env var OTEL_EXPORTER_OTLP_ENDPOINT read at apps/vscode/esbuild.mjs:132",
+      "evidence": [
+        {
+          "file": "apps/vscode/esbuild.mjs",
+          "line": 132
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e7fe48e76df6e292",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/esbuild.mjs",
+      "line_start": 135,
+      "line_end": 135,
+      "raw_text": "OTEL_EXPORTER_OTLP_HEADERS",
+      "normalized": "OTEL_EXPORTER_OTLP_HEADERS",
+      "message": "undocumented env var OTEL_EXPORTER_OTLP_HEADERS read at apps/vscode/esbuild.mjs:135",
+      "evidence": [
+        {
+          "file": "apps/vscode/esbuild.mjs",
+          "line": 135
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e51e362b04bfe062",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/esbuild.mjs",
+      "line_start": 138,
+      "line_end": 138,
+      "raw_text": "OTEL_METRIC_EXPORT_INTERVAL",
+      "normalized": "OTEL_METRIC_EXPORT_INTERVAL",
+      "message": "undocumented env var OTEL_METRIC_EXPORT_INTERVAL read at apps/vscode/esbuild.mjs:138",
+      "evidence": [
+        {
+          "file": "apps/vscode/esbuild.mjs",
+          "line": 138
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a03fbf4a053fec50",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/config.ts",
+      "line_start": 318,
+      "line_end": 318,
+      "raw_text": "CLINE_LOCAL_CLOUD_URL",
+      "normalized": "CLINE_LOCAL_CLOUD_URL",
+      "message": "undocumented env var CLINE_LOCAL_CLOUD_URL read at apps/vscode/src/config.ts:318",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/config.ts",
+          "line": 318
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "eda1f93f68d55347",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/core/controller/grpc-recorder/grpc-recorder.builder.ts",
+      "line_start": 49,
+      "line_end": 49,
+      "raw_text": "GRPC_RECORDER_ENABLED",
+      "normalized": "GRPC_RECORDER_ENABLED",
+      "message": "undocumented env var GRPC_RECORDER_ENABLED read at apps/vscode/src/core/controller/grpc-recorder/grpc-recorder.builder.ts:49",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/core/controller/grpc-recorder/grpc-recorder.builder.ts",
+          "line": 49
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "14f6c1fcc1a0b8cd",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/core/controller/grpc-recorder/grpc-recorder.builder.ts",
+      "line_start": 79,
+      "line_end": 79,
+      "raw_text": "GRPC_RECORDER_TESTS_FILTERS_ENABLED",
+      "normalized": "GRPC_RECORDER_TESTS_FILTERS_ENABLED",
+      "message": "undocumented env var GRPC_RECORDER_TESTS_FILTERS_ENABLED read at apps/vscode/src/core/controller/grpc-recorder/grpc-recorder.builder.ts:79",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/core/controller/grpc-recorder/grpc-recorder.builder.ts",
+          "line": 79
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "408f8f3da36b91a0",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/core/controller/grpc-recorder/log-file-handler.ts",
+      "line_start": 30,
+      "line_end": 30,
+      "raw_text": "DEV_WORKSPACE_FOLDER",
+      "normalized": "DEV_WORKSPACE_FOLDER",
+      "message": "undocumented env var DEV_WORKSPACE_FOLDER read at apps/vscode/src/core/controller/grpc-recorder/log-file-handler.ts:30",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/core/controller/grpc-recorder/log-file-handler.ts",
+          "line": 30
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "05833219ce20b8f2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/core/controller/grpc-recorder/log-file-handler.ts",
+      "line_start": 40,
+      "line_end": 40,
+      "raw_text": "GRPC_RECORDER_FILE_NAME",
+      "normalized": "GRPC_RECORDER_FILE_NAME",
+      "message": "undocumented env var GRPC_RECORDER_FILE_NAME read at apps/vscode/src/core/controller/grpc-recorder/log-file-handler.ts:40",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/core/controller/grpc-recorder/log-file-handler.ts",
+          "line": 40
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c161b5c607b8dd74",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/core/hooks/HookDiscoveryCache.ts",
+      "line_start": 70,
+      "line_end": 70,
+      "raw_text": "DEBUG_HOOKS",
+      "normalized": "DEBUG_HOOKS",
+      "message": "undocumented env var DEBUG_HOOKS read at apps/vscode/src/core/hooks/HookDiscoveryCache.ts:70",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/core/hooks/HookDiscoveryCache.ts",
+          "line": 70
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "28049d10dc9a8e0d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/core/workspace/WorkspaceResolver.ts",
+      "line_start": 24,
+      "line_end": 24,
+      "raw_text": "MULTI_ROOT_TRACE",
+      "normalized": "MULTI_ROOT_TRACE",
+      "message": "undocumented env var MULTI_ROOT_TRACE read at apps/vscode/src/core/workspace/WorkspaceResolver.ts:24",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/core/workspace/WorkspaceResolver.ts",
+          "line": 24
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bb6a5bdcba35e12f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/dev/local-cloud-development.ts",
+      "line_start": 25,
+      "line_end": 25,
+      "raw_text": "CLINE_LOCAL_CLOUD_MODEL_DELAY_MS",
+      "normalized": "CLINE_LOCAL_CLOUD_MODEL_DELAY_MS",
+      "message": "undocumented env var CLINE_LOCAL_CLOUD_MODEL_DELAY_MS read at apps/vscode/src/dev/local-cloud-development.ts:25",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/dev/local-cloud-development.ts",
+          "line": 25
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "53fe64627616ad8a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/dev/local-cloud-development.ts",
+      "line_start": 44,
+      "line_end": 44,
+      "raw_text": "CLINE_LOCAL_CLOUD_PROVISION_DELAY_MS",
+      "normalized": "CLINE_LOCAL_CLOUD_PROVISION_DELAY_MS",
+      "message": "undocumented env var CLINE_LOCAL_CLOUD_PROVISION_DELAY_MS read at apps/vscode/src/dev/local-cloud-development.ts:44",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/dev/local-cloud-development.ts",
+          "line": 44
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3bb0d108dad7e476",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/dev/local-cloud-development.ts",
+      "line_start": 48,
+      "line_end": 48,
+      "raw_text": "CLINE_LOCAL_CLOUD_SEED_EXPIRED",
+      "normalized": "CLINE_LOCAL_CLOUD_SEED_EXPIRED",
+      "message": "undocumented env var CLINE_LOCAL_CLOUD_SEED_EXPIRED read at apps/vscode/src/dev/local-cloud-development.ts:48",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/dev/local-cloud-development.ts",
+          "line": 48
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "75b8197a04851ab9",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/dev/local-cloud-development.ts",
+      "line_start": 52,
+      "line_end": 52,
+      "raw_text": "CLINE_LOCAL_CLOUD_INSUFFICIENT_CREDITS",
+      "normalized": "CLINE_LOCAL_CLOUD_INSUFFICIENT_CREDITS",
+      "message": "undocumented env var CLINE_LOCAL_CLOUD_INSUFFICIENT_CREDITS read at apps/vscode/src/dev/local-cloud-development.ts:52",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/dev/local-cloud-development.ts",
+          "line": 52
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6e46fc0cfac170b9",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/dev/local-cloud-development.ts",
+      "line_start": 55,
+      "line_end": 55,
+      "raw_text": "CLINE_LOCAL_CLOUD_REFUSE_SOCKETS",
+      "normalized": "CLINE_LOCAL_CLOUD_REFUSE_SOCKETS",
+      "message": "undocumented env var CLINE_LOCAL_CLOUD_REFUSE_SOCKETS read at apps/vscode/src/dev/local-cloud-development.ts:55",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/dev/local-cloud-development.ts",
+          "line": 55
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d415f9eb1e0d6fa3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/dev/local-cloud-development.ts",
+      "line_start": 59,
+      "line_end": 59,
+      "raw_text": "CLINE_LOCAL_CLOUD_SUSPEND_IDLE_MS",
+      "normalized": "CLINE_LOCAL_CLOUD_SUSPEND_IDLE_MS",
+      "message": "undocumented env var CLINE_LOCAL_CLOUD_SUSPEND_IDLE_MS read at apps/vscode/src/dev/local-cloud-development.ts:59",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/dev/local-cloud-development.ts",
+          "line": 59
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e790d3a6f0c57c17",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/hosts/external/host-bridge-auth.ts",
+      "line_start": 39,
+      "line_end": 39,
+      "raw_text": "CLINE_CORE_CONNECTION_TOKEN",
+      "normalized": "CLINE_CORE_CONNECTION_TOKEN",
+      "message": "undocumented env var CLINE_CORE_CONNECTION_TOKEN read at apps/vscode/src/hosts/external/host-bridge-auth.ts:39",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/hosts/external/host-bridge-auth.ts",
+          "line": 39
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9542b5adb5ee7aa6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/hosts/external/host-bridge-client-manager.ts",
+      "line_start": 27,
+      "line_end": 27,
+      "raw_text": "HOST_BRIDGE_ADDRESS",
+      "normalized": "HOST_BRIDGE_ADDRESS",
+      "message": "undocumented env var HOST_BRIDGE_ADDRESS read at apps/vscode/src/hosts/external/host-bridge-client-manager.ts:27",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/hosts/external/host-bridge-client-manager.ts",
+          "line": 27
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "101f6812c7bfd846",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/sdk/vscode-run-commands-tool.test.ts",
+      "line_start": 74,
+      "line_end": 74,
+      "raw_text": "windir",
+      "normalized": "windir",
+      "message": "undocumented env var windir read at apps/vscode/src/sdk/vscode-run-commands-tool.test.ts:74",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/sdk/vscode-run-commands-tool.test.ts",
+          "line": 74
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "79d02234abb03c14",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/sdk/vscode-terminal-execution-mode.test.ts",
+      "line_start": 5,
+      "line_end": 5,
+      "raw_text": "IS_STANDALONE",
+      "normalized": "IS_STANDALONE",
+      "message": "undocumented env var IS_STANDALONE read at apps/vscode/src/sdk/vscode-terminal-execution-mode.test.ts:5",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/sdk/vscode-terminal-execution-mode.test.ts",
+          "line": 5
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c4dad764414efb7e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/shared/constants.ts",
+      "line_start": 11,
+      "line_end": 11,
+      "raw_text": "ENABLE_ERROR_AUTOCAPTURE",
+      "normalized": "ENABLE_ERROR_AUTOCAPTURE",
+      "message": "undocumented env var ENABLE_ERROR_AUTOCAPTURE read at apps/vscode/src/shared/constants.ts:11",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/shared/constants.ts",
+          "line": 11
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bf79d01cd6b50d46",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/shared/services/config/otel-config.ts",
+      "line_start": 183,
+      "line_end": 183,
+      "raw_text": "CLINE_OTEL_TRACES_EXPORTER",
+      "normalized": "CLINE_OTEL_TRACES_EXPORTER",
+      "message": "undocumented env var CLINE_OTEL_TRACES_EXPORTER read at apps/vscode/src/shared/services/config/otel-config.ts:183",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/shared/services/config/otel-config.ts",
+          "line": 183
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "065cc15a0cdcc7f5",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/shared/services/worker/worker.ts",
+      "line_start": 41,
+      "line_end": 41,
+      "raw_text": "CLINE_STORAGE_SYNC_INTERVAL_MS",
+      "normalized": "CLINE_STORAGE_SYNC_INTERVAL_MS",
+      "message": "undocumented env var CLINE_STORAGE_SYNC_INTERVAL_MS read at apps/vscode/src/shared/services/worker/worker.ts:41",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/shared/services/worker/worker.ts",
+          "line": 41
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8fc00980b44d6562",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/shared/services/worker/worker.ts",
+      "line_start": 42,
+      "line_end": 42,
+      "raw_text": "CLINE_STORAGE_SYNC_MAX_RETRIES",
+      "normalized": "CLINE_STORAGE_SYNC_MAX_RETRIES",
+      "message": "undocumented env var CLINE_STORAGE_SYNC_MAX_RETRIES read at apps/vscode/src/shared/services/worker/worker.ts:42",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/shared/services/worker/worker.ts",
+          "line": 42
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "658fa858ef93ca85",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/shared/services/worker/worker.ts",
+      "line_start": 43,
+      "line_end": 43,
+      "raw_text": "CLINE_STORAGE_SYNC_BATCH_SIZE",
+      "normalized": "CLINE_STORAGE_SYNC_BATCH_SIZE",
+      "message": "undocumented env var CLINE_STORAGE_SYNC_BATCH_SIZE read at apps/vscode/src/shared/services/worker/worker.ts:43",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/shared/services/worker/worker.ts",
+          "line": 43
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c001ed5d0e793f13",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/shared/services/worker/worker.ts",
+      "line_start": 44,
+      "line_end": 44,
+      "raw_text": "CLINE_STORAGE_SYNC_MAX_QUEUE_SIZE",
+      "normalized": "CLINE_STORAGE_SYNC_MAX_QUEUE_SIZE",
+      "message": "undocumented env var CLINE_STORAGE_SYNC_MAX_QUEUE_SIZE read at apps/vscode/src/shared/services/worker/worker.ts:44",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/shared/services/worker/worker.ts",
+          "line": 44
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a9b5ef19834db19d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/shared/services/worker/worker.ts",
+      "line_start": 45,
+      "line_end": 45,
+      "raw_text": "CLINE_STORAGE_SYNC_MAX_FAILED_AGE_MS",
+      "normalized": "CLINE_STORAGE_SYNC_MAX_FAILED_AGE_MS",
+      "message": "undocumented env var CLINE_STORAGE_SYNC_MAX_FAILED_AGE_MS read at apps/vscode/src/shared/services/worker/worker.ts:45",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/shared/services/worker/worker.ts",
+          "line": 45
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6d8658513a71a2b0",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/shared/services/worker/worker.ts",
+      "line_start": 46,
+      "line_end": 46,
+      "raw_text": "CLINE_STORAGE_SYNC_BACKFILL_ENABLED",
+      "normalized": "CLINE_STORAGE_SYNC_BACKFILL_ENABLED",
+      "message": "undocumented env var CLINE_STORAGE_SYNC_BACKFILL_ENABLED read at apps/vscode/src/shared/services/worker/worker.ts:46",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/shared/services/worker/worker.ts",
+          "line": 46
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ea62ee9e06a74f4d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/standalone/cline-core.ts",
+      "line_start": 43,
+      "line_end": 43,
+      "raw_text": "CLINE_CORE_INSTANCE_ID",
+      "normalized": "CLINE_CORE_INSTANCE_ID",
+      "message": "undocumented env var CLINE_CORE_INSTANCE_ID read at apps/vscode/src/standalone/cline-core.ts:43",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/standalone/cline-core.ts",
+          "line": 43
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2b9f3376d9e6dda7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/standalone/cline-core.ts",
+      "line_start": 70,
+      "line_end": 70,
+      "raw_text": "PROTOBUS_ADDRESS",
+      "normalized": "PROTOBUS_ADDRESS",
+      "message": "undocumented env var PROTOBUS_ADDRESS read at apps/vscode/src/standalone/cline-core.ts:70",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/standalone/cline-core.ts",
+          "line": 70
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1deedfba15380221",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/standalone/vscode-context.ts",
+      "line_start": 20,
+      "line_end": 20,
+      "raw_text": "INSTALL_DIR",
+      "normalized": "INSTALL_DIR",
+      "message": "undocumented env var INSTALL_DIR read at apps/vscode/src/standalone/vscode-context.ts:20",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/standalone/vscode-context.ts",
+          "line": 20
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "783bf47072375e37",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/standalone/vscode-context.ts",
+      "line_start": 21,
+      "line_end": 21,
+      "raw_text": "WORKSPACE_STORAGE_DIR",
+      "normalized": "WORKSPACE_STORAGE_DIR",
+      "message": "undocumented env var WORKSPACE_STORAGE_DIR read at apps/vscode/src/standalone/vscode-context.ts:21",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/standalone/vscode-context.ts",
+          "line": 21
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "49657ac33be7bf90",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/utils/env.ts",
+      "line_start": 98,
+      "line_end": 98,
+      "raw_text": "CLINE_DEBUG_HARNESS_PORT",
+      "normalized": "CLINE_DEBUG_HARNESS_PORT",
+      "message": "undocumented env var CLINE_DEBUG_HARNESS_PORT read at apps/vscode/src/utils/env.ts:98",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/utils/env.ts",
+          "line": 98
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f487e0713a34ece5",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/utils/shell.ts",
+      "line_start": 393,
+      "line_end": 393,
+      "raw_text": "ProgramFiles",
+      "normalized": "ProgramFiles",
+      "message": "undocumented env var ProgramFiles read at apps/vscode/src/utils/shell.ts:393",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/utils/shell.ts",
+          "line": 393
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5d2e142cdd1822cd",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/src/utils/shell.ts",
+      "line_start": 393,
+      "line_end": 393,
+      "raw_text": "ProgramW6432",
+      "normalized": "ProgramW6432",
+      "message": "undocumented env var ProgramW6432 read at apps/vscode/src/utils/shell.ts:393",
+      "evidence": [
+        {
+          "file": "apps/vscode/src/utils/shell.ts",
+          "line": 393
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "919cbc8a65ae837b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/testing-platform/index.ts",
+      "line_start": 12,
+      "line_end": 12,
+      "raw_text": "STANDALONE_GRPC_SERVER_PORT",
+      "normalized": "STANDALONE_GRPC_SERVER_PORT",
+      "message": "undocumented env var STANDALONE_GRPC_SERVER_PORT read at apps/vscode/testing-platform/index.ts:12",
+      "evidence": [
+        {
+          "file": "apps/vscode/testing-platform/index.ts",
+          "line": 12
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ef305883c98b20a2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "apps/vscode/webview-ui/vite.config.ts",
+      "line_start": 42,
+      "line_end": 42,
+      "raw_text": "PLATFORM",
+      "normalized": "PLATFORM",
+      "message": "undocumented env var PLATFORM read at apps/vscode/webview-ui/vite.config.ts:42",
+      "evidence": [
+        {
+          "file": "apps/vscode/webview-ui/vite.config.ts",
+          "line": 42
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1b74cb8d0d6b59a8",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "evals/analysis/src/cli.ts",
+      "line_start": 23,
+      "line_end": 23,
+      "raw_text": "--format",
+      "normalized": "--format",
+      "message": "undocumented CLI flag --format defined at evals/analysis/src/cli.ts:23",
+      "evidence": [
+        {
+          "file": "evals/analysis/src/cli.ts",
+          "line": 23
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "93856efbff8f42b3",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "evals/analysis/src/cli.ts",
+      "line_start": 23,
+      "line_end": 23,
+      "raw_text": "--no-color",
+      "normalized": "--no-color",
+      "message": "undocumented CLI flag --no-color defined at evals/analysis/src/cli.ts:23",
+      "evidence": [
+        {
+          "file": "evals/analysis/src/cli.ts",
+          "line": 23
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e0b56252dd01348b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "evals/analysis/src/cli.ts",
+      "line_start": 86,
+      "line_end": 86,
+      "raw_text": "--threshold",
+      "normalized": "--threshold",
+      "message": "undocumented CLI flag --threshold defined at evals/analysis/src/cli.ts:86",
+      "evidence": [
+        {
+          "file": "evals/analysis/src/cli.ts",
+          "line": 86
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ed833d809fbf64d8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/extensions/context/compaction.live.test.ts",
+      "line_start": 32,
+      "line_end": 32,
+      "raw_text": "CORE_LIVE_COMPACTION_TESTS",
+      "normalized": "CORE_LIVE_COMPACTION_TESTS",
+      "message": "undocumented env var CORE_LIVE_COMPACTION_TESTS read at sdk/packages/core/src/extensions/context/compaction.live.test.ts:32",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/extensions/context/compaction.live.test.ts",
+          "line": 32
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bbba3ec9ce286ecb",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/extensions/context/compaction.live.test.ts",
+      "line_start": 34,
+      "line_end": 34,
+      "raw_text": "CORE_LIVE_COMPACTION_PROVIDERS_PATH",
+      "normalized": "CORE_LIVE_COMPACTION_PROVIDERS_PATH",
+      "message": "undocumented env var CORE_LIVE_COMPACTION_PROVIDERS_PATH read at sdk/packages/core/src/extensions/context/compaction.live.test.ts:34",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/extensions/context/compaction.live.test.ts",
+          "line": 34
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ea978d36152f0cee",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/extensions/context/compaction.live.test.ts",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_text": "CORE_LIVE_COMPACTION_TIMEOUT_MS",
+      "normalized": "CORE_LIVE_COMPACTION_TIMEOUT_MS",
+      "message": "undocumented env var CORE_LIVE_COMPACTION_TIMEOUT_MS read at sdk/packages/core/src/extensions/context/compaction.live.test.ts:37",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/extensions/context/compaction.live.test.ts",
+          "line": 37
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "651b3cb7d3e31c63",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/extensions/context/compaction.live.test.ts",
+      "line_start": 38,
+      "line_end": 38,
+      "raw_text": "LLMS_LIVE_PROVIDER_TIMEOUT_MS",
+      "normalized": "LLMS_LIVE_PROVIDER_TIMEOUT_MS",
+      "message": "undocumented env var LLMS_LIVE_PROVIDER_TIMEOUT_MS read at sdk/packages/core/src/extensions/context/compaction.live.test.ts:38",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/extensions/context/compaction.live.test.ts",
+          "line": 38
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "976020490c4b0e9a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/extensions/context/compaction.live.test.ts",
+      "line_start": 42,
+      "line_end": 42,
+      "raw_text": "CORE_LIVE_COMPACTION_TOOL_OUTPUT_CHARS",
+      "normalized": "CORE_LIVE_COMPACTION_TOOL_OUTPUT_CHARS",
+      "message": "undocumented env var CORE_LIVE_COMPACTION_TOOL_OUTPUT_CHARS read at sdk/packages/core/src/extensions/context/compaction.live.test.ts:42",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/extensions/context/compaction.live.test.ts",
+          "line": 42
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f8de805591a0a79a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/extensions/plugin/plugin-registry.test.ts",
+      "line_start": 191,
+      "line_end": 191,
+      "raw_text": "FLAKY_FAIL",
+      "normalized": "FLAKY_FAIL",
+      "message": "undocumented env var FLAKY_FAIL read at sdk/packages/core/src/extensions/plugin/plugin-registry.test.ts:191",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/extensions/plugin/plugin-registry.test.ts",
+          "line": 191
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4913d433b40ed653",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/extensions/plugin/plugin-registry.test.ts",
+      "line_start": 468,
+      "line_end": 468,
+      "raw_text": "SLOW_SETUP",
+      "normalized": "SLOW_SETUP",
+      "message": "undocumented env var SLOW_SETUP read at sdk/packages/core/src/extensions/plugin/plugin-registry.test.ts:468",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/extensions/plugin/plugin-registry.test.ts",
+          "line": 468
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "52c543aafa4781fc",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/extensions/plugin/plugin-registry.test.ts",
+      "line_start": 508,
+      "line_end": 508,
+      "raw_text": "HANG_SETUP",
+      "normalized": "HANG_SETUP",
+      "message": "undocumented env var HANG_SETUP read at sdk/packages/core/src/extensions/plugin/plugin-registry.test.ts:508",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/extensions/plugin/plugin-registry.test.ts",
+          "line": 508
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5b0424400a69f43c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/extensions/plugin/plugin-sandbox-bootstrap.ts",
+      "line_start": 31,
+      "line_end": 31,
+      "raw_text": "BUN_BE_BUN",
+      "normalized": "BUN_BE_BUN",
+      "message": "undocumented env var BUN_BE_BUN read at sdk/packages/core/src/extensions/plugin/plugin-sandbox-bootstrap.ts:31",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/extensions/plugin/plugin-sandbox-bootstrap.ts",
+          "line": 31
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "851ccda614d3d967",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/extensions/plugin/plugin-sandbox.ts",
+      "line_start": 298,
+      "line_end": 298,
+      "raw_text": "CLINE_PLUGIN_BOOTSTRAP_PATH",
+      "normalized": "CLINE_PLUGIN_BOOTSTRAP_PATH",
+      "message": "undocumented env var CLINE_PLUGIN_BOOTSTRAP_PATH read at sdk/packages/core/src/extensions/plugin/plugin-sandbox.ts:298",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/extensions/plugin/plugin-sandbox.ts",
+          "line": 298
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "71d9c74ebb4acf6c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/hub/client/__fixtures__/proxy-client.mjs",
+      "line_start": 3,
+      "line_end": 3,
+      "raw_text": "CLINE_TEST_HUB_URL",
+      "normalized": "CLINE_TEST_HUB_URL",
+      "message": "undocumented env var CLINE_TEST_HUB_URL read at sdk/packages/core/src/hub/client/__fixtures__/proxy-client.mjs:3",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/hub/client/__fixtures__/proxy-client.mjs",
+          "line": 3
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c764f43e6cbfb13a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/hub/client/__fixtures__/proxy-client.mjs",
+      "line_start": 4,
+      "line_end": 4,
+      "raw_text": "CLINE_TEST_HUB_AUTHORIZATION",
+      "normalized": "CLINE_TEST_HUB_AUTHORIZATION",
+      "message": "undocumented env var CLINE_TEST_HUB_AUTHORIZATION read at sdk/packages/core/src/hub/client/__fixtures__/proxy-client.mjs:4",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/hub/client/__fixtures__/proxy-client.mjs",
+          "line": 4
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b828318e087d962d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/hub/client/index.test.ts",
+      "line_start": 971,
+      "line_end": 971,
+      "raw_text": "CLINE_HUB_BUILD_ID",
+      "normalized": "CLINE_HUB_BUILD_ID",
+      "message": "undocumented env var CLINE_HUB_BUILD_ID read at sdk/packages/core/src/hub/client/index.test.ts:971",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/hub/client/index.test.ts",
+          "line": 971
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dc19758ae05fee50",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/hub/client/managed-hub-build-watcher.ts",
+      "line_start": 22,
+      "line_end": 22,
+      "raw_text": "CLINE_HUB_BUILD_WATCH_INTERVAL_MS",
+      "normalized": "CLINE_HUB_BUILD_WATCH_INTERVAL_MS",
+      "message": "undocumented env var CLINE_HUB_BUILD_WATCH_INTERVAL_MS read at sdk/packages/core/src/hub/client/managed-hub-build-watcher.ts:22",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/hub/client/managed-hub-build-watcher.ts",
+          "line": 22
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7ce42230339cdb4a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/hub/daemon/__fixtures__/shutdown-daemon.ts",
+      "line_start": 12,
+      "line_end": 12,
+      "raw_text": "CLINE_HUB_TEST_PORT",
+      "normalized": "CLINE_HUB_TEST_PORT",
+      "message": "undocumented env var CLINE_HUB_TEST_PORT read at sdk/packages/core/src/hub/daemon/__fixtures__/shutdown-daemon.ts:12",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/hub/daemon/__fixtures__/shutdown-daemon.ts",
+          "line": 12
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f0b8cd8a4437a238",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/hub/daemon/index.test.ts",
+      "line_start": 108,
+      "line_end": 108,
+      "raw_text": "CLINE_CONNECTOR_CLI_LAUNCH",
+      "normalized": "CLINE_CONNECTOR_CLI_LAUNCH",
+      "message": "undocumented env var CLINE_CONNECTOR_CLI_LAUNCH read at sdk/packages/core/src/hub/daemon/index.test.ts:108",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/hub/daemon/index.test.ts",
+          "line": 108
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5929e790f4bd6388",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/hub/daemon/index.test.ts",
+      "line_start": 1456,
+      "line_end": 1456,
+      "raw_text": "ELECTRON_RUN_AS_NODE",
+      "normalized": "ELECTRON_RUN_AS_NODE",
+      "message": "undocumented env var ELECTRON_RUN_AS_NODE read at sdk/packages/core/src/hub/daemon/index.test.ts:1456",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/hub/daemon/index.test.ts",
+          "line": 1456
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "96257a1e708cd36c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/hub/daemon/shutdown.e2e.test.ts",
+      "line_start": 39,
+      "line_end": 39,
+      "raw_text": "BUN_INSTALL",
+      "normalized": "BUN_INSTALL",
+      "message": "undocumented env var BUN_INSTALL read at sdk/packages/core/src/hub/daemon/shutdown.e2e.test.ts:39",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/hub/daemon/shutdown.e2e.test.ts",
+          "line": 39
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a806a741e17db700",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/hub/daemon/telemetry.test.ts",
+      "line_start": 126,
+      "line_end": 126,
+      "raw_text": "CLINE_HUB_LAUNCHER_CLIENT",
+      "normalized": "CLINE_HUB_LAUNCHER_CLIENT",
+      "message": "undocumented env var CLINE_HUB_LAUNCHER_CLIENT read at sdk/packages/core/src/hub/daemon/telemetry.test.ts:126",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/hub/daemon/telemetry.test.ts",
+          "line": 126
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "493a021539e21bae",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/hub/daemon/telemetry.test.ts",
+      "line_start": 127,
+      "line_end": 127,
+      "raw_text": "CLINE_HUB_LAUNCHER_VERSION",
+      "normalized": "CLINE_HUB_LAUNCHER_VERSION",
+      "message": "undocumented env var CLINE_HUB_LAUNCHER_VERSION read at sdk/packages/core/src/hub/daemon/telemetry.test.ts:127",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/hub/daemon/telemetry.test.ts",
+          "line": 127
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "781b3a9a484fb45c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/hub/daemon/telemetry.test.ts",
+      "line_start": 128,
+      "line_end": 128,
+      "raw_text": "CLINE_HUB_LAUNCHER_TRANSPORT",
+      "normalized": "CLINE_HUB_LAUNCHER_TRANSPORT",
+      "message": "undocumented env var CLINE_HUB_LAUNCHER_TRANSPORT read at sdk/packages/core/src/hub/daemon/telemetry.test.ts:128",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/hub/daemon/telemetry.test.ts",
+          "line": 128
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3d979cc0750446b9",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/hub/discovery/index.test.ts",
+      "line_start": 28,
+      "line_end": 28,
+      "raw_text": "CLINE_HUB_BUILD_EPOCH_MS",
+      "normalized": "CLINE_HUB_BUILD_EPOCH_MS",
+      "message": "undocumented env var CLINE_HUB_BUILD_EPOCH_MS read at sdk/packages/core/src/hub/discovery/index.test.ts:28",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/hub/discovery/index.test.ts",
+          "line": 28
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a31cc65cbc1f9e90",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/hub/discovery/index.test.ts",
+      "line_start": 372,
+      "line_end": 372,
+      "raw_text": "http_proxy",
+      "normalized": "http_proxy",
+      "message": "undocumented env var http_proxy read at sdk/packages/core/src/hub/discovery/index.test.ts:372",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/hub/discovery/index.test.ts",
+          "line": 372
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "906eab0fae25d326",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/hub/discovery/index.test.ts",
+      "line_start": 374,
+      "line_end": 374,
+      "raw_text": "no_proxy",
+      "normalized": "no_proxy",
+      "message": "undocumented env var no_proxy read at sdk/packages/core/src/hub/discovery/index.test.ts:374",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/hub/discovery/index.test.ts",
+          "line": 374
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7390be0c93cdbd41",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/hub/runtime-host/hub-runtime-host.ts",
+      "line_start": 165,
+      "line_end": 165,
+      "raw_text": "npm_package_version",
+      "normalized": "npm_package_version",
+      "message": "undocumented env var npm_package_version read at sdk/packages/core/src/hub/runtime-host/hub-runtime-host.ts:165",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/hub/runtime-host/hub-runtime-host.ts",
+          "line": 165
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "47cf4ffbf19805ed",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/hub/server/hub-server-logging.ts",
+      "line_start": 26,
+      "line_end": 26,
+      "raw_text": "CLINE_HUB_LOG_LEVEL",
+      "normalized": "CLINE_HUB_LOG_LEVEL",
+      "message": "undocumented env var CLINE_HUB_LOG_LEVEL read at sdk/packages/core/src/hub/server/hub-server-logging.ts:26",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/hub/server/hub-server-logging.ts",
+          "line": 26
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "996cbe54d507e3d5",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/hub/server/hub-server-logging.ts",
+      "line_start": 36,
+      "line_end": 36,
+      "raw_text": "VITEST",
+      "normalized": "VITEST",
+      "message": "undocumented env var VITEST read at sdk/packages/core/src/hub/server/hub-server-logging.ts:36",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/hub/server/hub-server-logging.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6d9adfe9d81004d3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/services/connectors/connector-cleanup.test.ts",
+      "line_start": 27,
+      "line_end": 27,
+      "raw_text": "CLINE_SLACK_CONNECT_CHILD",
+      "normalized": "CLINE_SLACK_CONNECT_CHILD",
+      "message": "undocumented env var CLINE_SLACK_CONNECT_CHILD read at sdk/packages/core/src/services/connectors/connector-cleanup.test.ts:27",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/services/connectors/connector-cleanup.test.ts",
+          "line": 27
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "102f4bb2b8b96404",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/services/connectors/connector-cleanup.test.ts",
+      "line_start": 28,
+      "line_end": 28,
+      "raw_text": "CLINE_RUN_AS_HUB_DAEMON",
+      "normalized": "CLINE_RUN_AS_HUB_DAEMON",
+      "message": "undocumented env var CLINE_RUN_AS_HUB_DAEMON read at sdk/packages/core/src/services/connectors/connector-cleanup.test.ts:28",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/services/connectors/connector-cleanup.test.ts",
+          "line": 28
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5a5034d72e9783c0",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/services/connectors/connector-supervisor.test.ts",
+      "line_start": 242,
+      "line_end": 242,
+      "raw_text": "CLINE_CONNECTOR_DETACHED_CHILD",
+      "normalized": "CLINE_CONNECTOR_DETACHED_CHILD",
+      "message": "undocumented env var CLINE_CONNECTOR_DETACHED_CHILD read at sdk/packages/core/src/services/connectors/connector-supervisor.test.ts:242",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/services/connectors/connector-supervisor.test.ts",
+          "line": 242
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "74b2bfa98802e7ec",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/services/connectors/connector-supervisor.test.ts",
+      "line_start": 243,
+      "line_end": 243,
+      "raw_text": "CLINE_CONNECTOR_STARTING_INSTANCE",
+      "normalized": "CLINE_CONNECTOR_STARTING_INSTANCE",
+      "message": "undocumented env var CLINE_CONNECTOR_STARTING_INSTANCE read at sdk/packages/core/src/services/connectors/connector-supervisor.test.ts:243",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/services/connectors/connector-supervisor.test.ts",
+          "line": 243
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1e33dbf981b773cb",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/services/plugin-install.ts",
+      "line_start": 1140,
+      "line_end": 1140,
+      "raw_text": "CLINE_NPM_COMMAND",
+      "normalized": "CLINE_NPM_COMMAND",
+      "message": "undocumented env var CLINE_NPM_COMMAND read at sdk/packages/core/src/services/plugin-install.ts:1140",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/services/plugin-install.ts",
+          "line": 1140
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9bb01781d152c27d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/core/src/services/workspace/workspace-manifest.ts",
+      "line_start": 30,
+      "line_end": 30,
+      "raw_text": "GIT_SSH_COMMAND",
+      "normalized": "GIT_SSH_COMMAND",
+      "message": "undocumented env var GIT_SSH_COMMAND read at sdk/packages/core/src/services/workspace/workspace-manifest.ts:30",
+      "evidence": [
+        {
+          "file": "sdk/packages/core/src/services/workspace/workspace-manifest.ts",
+          "line": 30
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8e2a9bb492011130",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/llms/src/providers/vendors/bedrock.test.ts",
+      "line_start": 79,
+      "line_end": 79,
+      "raw_text": "AWS_BEARER_TOKEN_BEDROCK",
+      "normalized": "AWS_BEARER_TOKEN_BEDROCK",
+      "message": "undocumented env var AWS_BEARER_TOKEN_BEDROCK read at sdk/packages/llms/src/providers/vendors/bedrock.test.ts:79",
+      "evidence": [
+        {
+          "file": "sdk/packages/llms/src/providers/vendors/bedrock.test.ts",
+          "line": 79
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "69cdfd4d2e71a8b3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/llms/src/providers/vendors/community.test.ts",
+      "line_start": 4,
+      "line_end": 4,
+      "raw_text": "AICORE_SERVICE_KEY",
+      "normalized": "AICORE_SERVICE_KEY",
+      "message": "undocumented env var AICORE_SERVICE_KEY read at sdk/packages/llms/src/providers/vendors/community.test.ts:4",
+      "evidence": [
+        {
+          "file": "sdk/packages/llms/src/providers/vendors/community.test.ts",
+          "line": 4
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a7b92901275378c8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/shared/src/db/connector-store.test.ts",
+      "line_start": 15,
+      "line_end": 15,
+      "raw_text": "CLINE_CONNECTOR_SETTINGS_PATH",
+      "normalized": "CLINE_CONNECTOR_SETTINGS_PATH",
+      "message": "undocumented env var CLINE_CONNECTOR_SETTINGS_PATH read at sdk/packages/shared/src/db/connector-store.test.ts:15",
+      "evidence": [
+        {
+          "file": "sdk/packages/shared/src/db/connector-store.test.ts",
+          "line": 15
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8f5f8aeeb7daae12",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/shared/src/db/connector-store.test.ts",
+      "line_start": 16,
+      "line_end": 16,
+      "raw_text": "CLINE_CONNECTORS_DB_PATH",
+      "normalized": "CLINE_CONNECTORS_DB_PATH",
+      "message": "undocumented env var CLINE_CONNECTORS_DB_PATH read at sdk/packages/shared/src/db/connector-store.test.ts:16",
+      "evidence": [
+        {
+          "file": "sdk/packages/shared/src/db/connector-store.test.ts",
+          "line": 16
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4cc9906de2582951",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/shared/src/runtime/cline-environment.test.ts",
+      "line_start": 106,
+      "line_end": 106,
+      "raw_text": "CLINE_API_BASE_URL",
+      "normalized": "CLINE_API_BASE_URL",
+      "message": "undocumented env var CLINE_API_BASE_URL read at sdk/packages/shared/src/runtime/cline-environment.test.ts:106",
+      "evidence": [
+        {
+          "file": "sdk/packages/shared/src/runtime/cline-environment.test.ts",
+          "line": 106
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "54eb1863bbd93ad7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/shared/src/storage/paths.home-dir.test.ts",
+      "line_start": 16,
+      "line_end": 16,
+      "raw_text": "HOMEDRIVE",
+      "normalized": "HOMEDRIVE",
+      "message": "undocumented env var HOMEDRIVE read at sdk/packages/shared/src/storage/paths.home-dir.test.ts:16",
+      "evidence": [
+        {
+          "file": "sdk/packages/shared/src/storage/paths.home-dir.test.ts",
+          "line": 16
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "138bbbff53ebf01d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/shared/src/storage/paths.test.ts",
+      "line_start": 57,
+      "line_end": 57,
+      "raw_text": "CLINE_CONNECTOR_DATA_DIR",
+      "normalized": "CLINE_CONNECTOR_DATA_DIR",
+      "message": "undocumented env var CLINE_CONNECTOR_DATA_DIR read at sdk/packages/shared/src/storage/paths.test.ts:57",
+      "evidence": [
+        {
+          "file": "sdk/packages/shared/src/storage/paths.test.ts",
+          "line": 57
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "337b10fdb298694f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/shared/src/storage/paths.test.ts",
+      "line_start": 256,
+      "line_end": 256,
+      "raw_text": "OneDrive",
+      "normalized": "OneDrive",
+      "message": "undocumented env var OneDrive read at sdk/packages/shared/src/storage/paths.test.ts:256",
+      "evidence": [
+        {
+          "file": "sdk/packages/shared/src/storage/paths.test.ts",
+          "line": 256
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7c7fb00bc349c048",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/shared/src/storage/paths.test.ts",
+      "line_start": 257,
+      "line_end": 257,
+      "raw_text": "OneDriveConsumer",
+      "normalized": "OneDriveConsumer",
+      "message": "undocumented env var OneDriveConsumer read at sdk/packages/shared/src/storage/paths.test.ts:257",
+      "evidence": [
+        {
+          "file": "sdk/packages/shared/src/storage/paths.test.ts",
+          "line": 257
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3dc7b1aef753bf9b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/shared/src/storage/paths.test.ts",
+      "line_start": 283,
+      "line_end": 283,
+      "raw_text": "OneDriveCommercial",
+      "normalized": "OneDriveCommercial",
+      "message": "undocumented env var OneDriveCommercial read at sdk/packages/shared/src/storage/paths.test.ts:283",
+      "evidence": [
+        {
+          "file": "sdk/packages/shared/src/storage/paths.test.ts",
+          "line": 283
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "18d72495df6c94b3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/shared/src/storage/paths.ts",
+      "line_start": 274,
+      "line_end": 274,
+      "raw_text": "CLINE_CRON_DB_PATH",
+      "normalized": "CLINE_CRON_DB_PATH",
+      "message": "undocumented env var CLINE_CRON_DB_PATH read at sdk/packages/shared/src/storage/paths.ts:274",
+      "evidence": [
+        {
+          "file": "sdk/packages/shared/src/storage/paths.ts",
+          "line": 274
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9647b222e4deb455",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/shared/src/storage/paths.ts",
+      "line_start": 283,
+      "line_end": 283,
+      "raw_text": "CLINE_TASKS_DB_PATH",
+      "normalized": "CLINE_TASKS_DB_PATH",
+      "message": "undocumented env var CLINE_TASKS_DB_PATH read at sdk/packages/shared/src/storage/paths.ts:283",
+      "evidence": [
+        {
+          "file": "sdk/packages/shared/src/storage/paths.ts",
+          "line": 283
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7e1b2bbad9808209",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/shared/src/vcr.test.ts",
+      "line_start": 35,
+      "line_end": 35,
+      "raw_text": "CLINE_VCR_CASSETTE",
+      "normalized": "CLINE_VCR_CASSETTE",
+      "message": "undocumented env var CLINE_VCR_CASSETTE read at sdk/packages/shared/src/vcr.test.ts:35",
+      "evidence": [
+        {
+          "file": "sdk/packages/shared/src/vcr.test.ts",
+          "line": 35
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c57b144a59bdb84f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/shared/src/vcr.test.ts",
+      "line_start": 36,
+      "line_end": 36,
+      "raw_text": "CLINE_VCR_INCLUDE_REQUEST_BODY",
+      "normalized": "CLINE_VCR_INCLUDE_REQUEST_BODY",
+      "message": "undocumented env var CLINE_VCR_INCLUDE_REQUEST_BODY read at sdk/packages/shared/src/vcr.test.ts:36",
+      "evidence": [
+        {
+          "file": "sdk/packages/shared/src/vcr.test.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0f21fd5eee7f7ab4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/shared/src/vcr.ts",
+      "line_start": 473,
+      "line_end": 473,
+      "raw_text": "CLINE_VCR_FILTER",
+      "normalized": "CLINE_VCR_FILTER",
+      "message": "undocumented env var CLINE_VCR_FILTER read at sdk/packages/shared/src/vcr.ts:473",
+      "evidence": [
+        {
+          "file": "sdk/packages/shared/src/vcr.ts",
+          "line": 473
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "91e61b3e993e5daa",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "sdk/packages/shared/src/vcr.ts",
+      "line_start": 753,
+      "line_end": 753,
+      "raw_text": "CLINE_VCR_SSE_DELAY",
+      "normalized": "CLINE_VCR_SSE_DELAY",
+      "message": "undocumented env var CLINE_VCR_SSE_DELAY read at sdk/packages/shared/src/vcr.ts:753",
+      "evidence": [
+        {
+          "file": "sdk/packages/shared/src/vcr.ts",
+          "line": 753
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}
