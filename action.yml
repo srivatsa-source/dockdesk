@@ -15,9 +15,12 @@ inputs:
     required: false
     default: 'false'
   fail-on:
-    description: 'Severity threshold to fail the check (error, warning, never)'
+    description: >-
+      Severity threshold to fail the check (error, warning, never). Empty means
+      `warning` when `since` is set (change-scoped gate) and `error` for a
+      full-repo advisory run.
     required: false
-    default: 'error'
+    default: ''
   since:
     description: 'Optional git ref to scope checks to impacted claims'
     required: false
@@ -60,7 +63,16 @@ runs:
       id: dockdesk
       shell: bash
       run: |
-        ARGS=(check --fail-on "${{ inputs.fail-on }}")
+        FAIL_ON="${{ inputs.fail-on }}"
+        if [ -z "$FAIL_ON" ]; then
+          if [ -n "${{ inputs.since }}" ]; then
+            # Change-scoped runs gate on warnings; the full-repo audit is advisory.
+            FAIL_ON=warning
+          else
+            FAIL_ON=error
+          fi
+        fi
+        ARGS=(check --fail-on "$FAIL_ON")
         if [ "${{ inputs.strict }}" = "true" ]; then
           ARGS+=(--strict)
         fi
