@@ -89,11 +89,12 @@ def test_cli_check_baseline_strict_and_config(tmp_path: Path) -> None:
 
     runner = CliRunner()
 
-    # Default check fails with exit code 1 on error
+    # Default full-repo audit is advisory: broken claims are warnings, so exit 0.
     r1 = runner.invoke(main, ["-C", str(tmp_path), "--format", "json"])
-    assert r1.exit_code == 1
+    assert r1.exit_code == 0
     p1 = json.loads(r1.output)
-    assert p1["summary"]["errors"] == 1
+    assert p1["summary"]["errors"] == 0
+    assert p1["summary"]["warnings"] == 1
 
     # Strict mode warns on undocumented --fast, --secret, and DEMO_TOKEN
     r_strict = runner.invoke(
@@ -101,7 +102,7 @@ def test_cli_check_baseline_strict_and_config(tmp_path: Path) -> None:
     )
     assert r_strict.exit_code == 1
     ps = json.loads(r_strict.output)
-    assert ps["summary"]["warnings"] == 3
+    assert ps["summary"]["warnings"] == 4
 
     # Baseline snapshots findings and suppresses them on next run
     rb = runner.invoke(main, ["baseline", "-C", str(tmp_path)])
@@ -112,14 +113,28 @@ def test_cli_check_baseline_strict_and_config(tmp_path: Path) -> None:
     assert r2.exit_code == 0
     assert "1 baselined" in r2.output
 
-    # --no-baseline ignores baseline
-    r3 = runner.invoke(main, ["check", "-C", str(tmp_path), "--no-baseline"])
+    # --no-baseline ignores baseline (gate via --fail-on warning)
+    r3 = runner.invoke(
+        main, ["check", "-C", str(tmp_path), "--no-baseline", "--fail-on", "warning"]
+    )
     assert r3.exit_code == 1
 
     # dockdesk.toml ignore_rules suppresses cli_flag
     cfg = tmp_path / "dockdesk.toml"
     cfg.write_text('ignore_rules = ["cli_flag"]\n', encoding="utf-8")
-    r4 = runner.invoke(main, ["check", "-C", str(tmp_path), "--no-baseline", "--config", str(cfg)])
+    r4 = runner.invoke(
+        main,
+        [
+            "check",
+            "-C",
+            str(tmp_path),
+            "--no-baseline",
+            "--fail-on",
+            "warning",
+            "--config",
+            str(cfg),
+        ],
+    )
     assert r4.exit_code == 0
 
     # Invalid path returns tool error exit code 2

@@ -344,6 +344,22 @@ You can run DockDesk with cloud provider APIs instead of local Ollama using the 
 
 *Note: For privacy, cloud providers are strictly opt-in and will print a guardrail warning when active.*
 
+## Severity and confidence tiers (v4)
+
+Full-repo audits are **advisory**. A BROKEN claim is reported as `warning` unless its rule *condition* has measured precision of at least 90% on labeled data that was not used for tuning. The only non-tuning measurement so far is the Stage 10 round-2 untuned run (`eval/heldout2_findings.csv`):
+
+| Condition | TP / n | Precision | Tier |
+|---|---:|---:|---|
+| `link` broken anchor | 7 / 8 | 87.5% | warning |
+| `link` broken link | 2 / 17 | 11.8% | warning |
+| `cli_command` unknown command | 1 / 3 | 33.3% | warning |
+| `env_var` not read | 0 / 2 | 0.0% | warning |
+| `file_path` missing | 0 / 1 | 0.0% | warning |
+| `version` mismatch | 3 / 6 | 50.0% | warning |
+| `cli_flag`, `config_key`, lockfile mismatch | unmeasured | — | warning |
+
+No condition reaches the threshold, so every finding is a warning and the full-repo summary ends with `(advisory)`. Promotion requires ≥90% precision with `n >= 20` on a fresh held-out set. CI keeps a working gate with `--fail-on warning` on `check --since` / `--staged`, where only changed-file claims are reported.
+
 ## GitHub Actions Integration
 
 > **v2.1 uses a Composite Action** - No Docker build means ~30 second execution!

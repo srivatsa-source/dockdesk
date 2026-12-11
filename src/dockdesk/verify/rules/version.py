@@ -138,6 +138,7 @@ def verify_version(claim: Claim, index: FactIndex) -> Finding:
                     new_text=man_raw,
                     description=f"Update {runtime} version to {man_raw}",
                 ),
+                condition="version_mismatch",
             )
 
     return Finding(

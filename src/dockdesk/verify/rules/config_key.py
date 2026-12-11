@@ -113,4 +113,5 @@ def verify_config_key(
         message=f"config key `{key}` is never read by project config{hint_txt}",
         evidence=evidence,
         suggestion=suggestion,
+        condition="unknown_config_key",
     )

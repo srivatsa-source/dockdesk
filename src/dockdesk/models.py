@@ -47,3 +47,4 @@ class Finding:
     message: str
     evidence: list[tuple[str, int]] = field(default_factory=list)
     suggestion: Optional[EditSuggestion] = None
+    condition: str = ""

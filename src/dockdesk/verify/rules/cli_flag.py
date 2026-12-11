@@ -79,4 +79,5 @@ def verify_cli_flag(claim: Claim, index: FactIndex) -> Finding:
         message=f"{flag} not defined{hint}",
         evidence=evidence,
         suggestion=suggestion,
+        condition="unknown_flag",
     )

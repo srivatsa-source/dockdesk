@@ -212,6 +212,7 @@ def verify_link(claim: Claim, index: FactIndex, all_rel_paths: list[str]) -> Fin
             message=f"broken link `{raw}`: target not found{hint}",
             evidence=[(ev_path, 1)],
             suggestion=suggestion,
+            condition="broken_link",
         )
 
     try:
@@ -276,6 +277,7 @@ def verify_link(claim: Claim, index: FactIndex, all_rel_paths: list[str]) -> Fin
                     message=f"broken anchor `#{anchor}` in `{rel_target}`{hint}",
                     evidence=[(rel_target, 1)],
                     suggestion=suggestion,
+                    condition="broken_anchor",
                 )
 
     return Finding(

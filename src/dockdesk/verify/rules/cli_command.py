@@ -66,6 +66,7 @@ def _verify_against_map(
         message=f"`{claim.normalized}`: no such {label} `{target}`{hint}",
         evidence=evidence_loc,
         suggestion=suggestion,
+        condition="unknown_command",
     )
 
 

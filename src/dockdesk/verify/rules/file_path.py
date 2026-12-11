@@ -192,6 +192,7 @@ def verify_file_path(
                 new_text=new_path + ("/" if is_dir_claim else ""),
                 description=f"Update moved path to `{new_path}`",
             ),
+            condition="moved_path",
         )
 
     if claim.metadata.get("tutorial_hint") or clean.startswith("../") or "__snapshots__" in clean:
@@ -261,4 +262,5 @@ def verify_file_path(
         message=f"path `{norm}` does not exist{hint_msg}",
         evidence=[(evidence_path, 1)],
         suggestion=suggestion,
+        condition="missing_path",
     )

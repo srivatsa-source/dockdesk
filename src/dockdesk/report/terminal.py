@@ -21,10 +21,11 @@ def format_terminal(
 
     errors = sum(1 for f in findings if f.severity == "error")
     warnings = sum(1 for f in findings if f.severity == "warning")
+    advisory = " (advisory)" if errors == 0 and warnings > 0 else ""
     baseline_note = f" ({suppressed_baseline} baselined)" if suppressed_baseline else ""
     summary = (
         f"{errors} error(s), {warnings} warning(s) across {doc_count} doc file(s)"
-        f"{baseline_note} in {elapsed_seconds:.2f}s"
+        f"{baseline_note} in {elapsed_seconds:.2f}s{advisory}"
     )
     lines.append(summary)
     return "\n".join(lines)
@@ -50,9 +51,10 @@ def print_terminal(
         )
     errors = sum(1 for f in findings if f.severity == "error")
     warnings = sum(1 for f in findings if f.severity == "warning")
+    advisory = " (advisory)" if errors == 0 and warnings > 0 else ""
     baseline_note = f" ({suppressed_baseline} baselined)" if suppressed_baseline else ""
     out.print(
         f"{errors} error(s), {warnings} warning(s) across {doc_count} doc file(s)"
-        f"{baseline_note} in {elapsed_seconds:.2f}s",
+        f"{baseline_note} in {elapsed_seconds:.2f}s{advisory}",
         highlight=False,
     )

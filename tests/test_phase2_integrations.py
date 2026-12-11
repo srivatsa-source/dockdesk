@@ -55,10 +55,12 @@ def test_agent_file_lockfile_mismatch_and_near_miss(tmp_path: Path) -> None:
 
     runner = CliRunner()
     res = runner.invoke(main, ["check", "-C", str(tmp_path), "--format", "json"])
-    assert res.exit_code == 1
+    assert res.exit_code == 0
     data = json.loads(res.output)
-    assert data["summary"]["errors"] == 1
+    assert data["summary"]["errors"] == 0
+    assert data["summary"]["warnings"] == 1
     finding = data["findings"][0]
+    assert finding["severity"] == "warning"
     assert "pnpm-lock.yaml" in finding["message"]
     assert finding["suggestion"]["new_text"] == "pnpm"
 
@@ -169,14 +171,19 @@ def test_impact_since_staged_and_link_store(tmp_path: Path) -> None:
         i["doc_path"] == "README.md" and i["normalized"] == "--fast" for i in imp_data["impacted"]
     )
 
-    # dockdesk check --since HEAD fails on the impacted broken claim
-    r_since = runner.invoke(main, ["check", "-C", str(tmp_path), "--since", "HEAD"])
+    # dockdesk check --since HEAD flags the impacted broken claim; the gate is
+    # --fail-on warning while full-repo audit stays advisory.
+    r_since = runner.invoke(
+        main, ["check", "-C", str(tmp_path), "--since", "HEAD", "--fail-on", "warning"]
+    )
     assert r_since.exit_code == 1
     assert "--fast not defined" in r_since.output
 
     # Stage cli.py and verify --staged works
     _git(tmp_path, "add", "cli.py")
-    r_staged = runner.invoke(main, ["check", "-C", str(tmp_path), "--staged"])
+    r_staged = runner.invoke(
+        main, ["check", "-C", str(tmp_path), "--staged", "--fail-on", "warning"]
+    )
     assert r_staged.exit_code == 1
     assert "--fast not defined" in r_staged.output
 
@@ -207,8 +214,8 @@ def test_github_reporter_annotations_comment_and_upsert(tmp_path: Path) -> None:
             str(comment_file),
         ],
     )
-    assert res.exit_code == 1
-    assert "::error file=README.md,line=1,endLine=1,title=dockdesk (cli_flag)::" in res.output
+    assert res.exit_code == 0
+    assert "::warning file=README.md,line=1,endLine=1,title=dockdesk (cli_flag)::" in res.output
     body = comment_file.read_text(encoding="utf-8")
     assert COMMENT_MARKER in body
     assert "```suggestion\nRun `demo --fast`.\n```" in body
@@ -282,7 +289,8 @@ def test_mcp_server_end_to_end_stdio(tmp_path: Path) -> None:
 
     out = asyncio.run(_exercise())
     assert out["tools"] == ["claims_for_symbol", "suggest_doc_fixes", "verify_docs"]
-    assert out["verify"]["errors"] == 1
+    assert out["verify"]["errors"] == 0
+    assert out["verify"]["warnings"] == 1
     assert out["claims"]["count"] == 1
     assert out["claims"]["claims"][0]["doc_path"] == "README.md"
     assert out["fixes"]["count"] == 1

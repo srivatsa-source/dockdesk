@@ -123,6 +123,7 @@ def verify_agent_lockfile(claim: Claim, index: FactIndex) -> Optional[Finding]:
             new_text=expected_mgr,
             description=f"Replace `{head}` with `{expected_mgr}` to match `{lock_fact.file}`",
         ),
+        condition="lockfile_mismatch",
     )
 
 

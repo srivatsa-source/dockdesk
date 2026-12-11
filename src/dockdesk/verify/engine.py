@@ -27,6 +27,7 @@ from dockdesk.verify.rules.file_path import verify_file_path
 from dockdesk.verify.rules.link import verify_link
 from dockdesk.verify.rules.strict import find_undocumented_facts
 from dockdesk.verify.rules.version import verify_version
+from dockdesk.verify.tiers import apply_tier
 
 
 @dataclass(frozen=True)
@@ -165,6 +166,9 @@ def verify_claims(
 
     if use_strict:
         all_outcomes.extend(find_undocumented_facts(claims, index, env_ignore))
+
+    # Confidence tiers: measured precision, not rule intent, decides severity.
+    all_outcomes = [apply_tier(f) for f in all_outcomes]
 
     visible: list[Finding] = []
     verified_count = 0

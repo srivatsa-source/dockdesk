@@ -174,4 +174,5 @@ def verify_env_var(claim: Claim, index: FactIndex, env_ignore: set[str]) -> Find
         message=f"env var {name} is not read in code{hint}",
         evidence=evidence,
         suggestion=suggestion,
+        condition="unknown_env_var",
     )
