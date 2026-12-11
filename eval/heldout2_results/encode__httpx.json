@@ -1,0 +1,576 @@
+{
+  "group": "Python",
+  "repo": "encode/httpx",
+  "branch": "master",
+  "sha": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+  "clone_status": "cloned",
+  "doc_files": 25,
+  "code_files": 68,
+  "files_scanned": 93,
+  "cold_seconds": 0.5539,
+  "warm_seconds": 0.1674,
+  "cold_peak_mb": 36.13,
+  "warm_peak_mb": 35.34,
+  "summary": {
+    "errors": 10,
+    "warnings": 0,
+    "doc_files": 25,
+    "total_claims": 49,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 0.5502
+  },
+  "findings": [
+    {
+      "id": "a9e160c70774c781",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "README.md",
+      "line_start": 104,
+      "line_end": 104,
+      "raw_text": "requires Python 3.9+",
+      "normalized": "python:>=3.9",
+      "message": "python 3.9 documented, but pyproject.toml:9 specifies `>=3.10`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 9
+        }
+      ],
+      "suggestion": {
+        "file": "README.md",
+        "line_start": 104,
+        "line_end": 104,
+        "old_text": "3.9",
+        "new_text": "3.10",
+        "description": "Update python version to 3.10"
+      }
+    },
+    {
+      "id": "6dd5ab7d45a3dcdf",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/advanced/clients.md",
+      "line_start": 154,
+      "line_end": 154,
+      "raw_text": "#client-instances",
+      "normalized": "#client-instances",
+      "message": "broken anchor `#client-instances` in `docs/advanced/clients.md`. did you mean `#request-instances`?",
+      "evidence": [
+        {
+          "file": "docs/advanced/clients.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/advanced/clients.md",
+        "line_start": 154,
+        "line_end": 154,
+        "old_text": "#client-instances",
+        "new_text": "#request-instances",
+        "description": "Update broken anchor to `#request-instances`"
+      }
+    },
+    {
+      "id": "1399d4a97535d40f",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/advanced/clients.md",
+      "line_start": 162,
+      "line_end": 162,
+      "raw_text": "#merging-of-parameters",
+      "normalized": "#merging-of-parameters",
+      "message": "broken anchor `#merging-of-parameters` in `docs/advanced/clients.md`",
+      "evidence": [
+        {
+          "file": "docs/advanced/clients.md",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c4665d398bba3468",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/advanced/proxies.md",
+      "line_start": 29,
+      "line_end": 29,
+      "raw_text": "#routing",
+      "normalized": "#routing",
+      "message": "broken anchor `#routing` in `docs/advanced/proxies.md`",
+      "evidence": [
+        {
+          "file": "docs/advanced/proxies.md",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ad14d0931bb9ce46",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/async.md",
+      "line_start": 26,
+      "line_end": 26,
+      "raw_text": "Python 3.9+",
+      "normalized": "python:>=3.9",
+      "message": "python 3.9 documented, but pyproject.toml:9 specifies `>=3.10`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 9
+        }
+      ],
+      "suggestion": {
+        "file": "docs/async.md",
+        "line_start": 26,
+        "line_end": 26,
+        "old_text": "3.9",
+        "new_text": "3.10",
+        "description": "Update python version to 3.10"
+      }
+    },
+    {
+      "id": "bac829fceb083397",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/async.md",
+      "line_start": 194,
+      "line_end": 194,
+      "raw_text": "../advanced/transports#asgitransport",
+      "normalized": "../advanced/transports#asgitransport",
+      "message": "broken anchor `#asgitransport` in `docs/advanced/transports.md`. did you mean `#asgi-transport`?",
+      "evidence": [
+        {
+          "file": "docs/advanced/transports.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/async.md",
+        "line_start": 194,
+        "line_end": 194,
+        "old_text": "../advanced/transports#asgitransport",
+        "new_text": "../advanced/transports#asgi-transport",
+        "description": "Update broken anchor to `#asgi-transport`"
+      }
+    },
+    {
+      "id": "171bcccfb3066f56",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/compatibility.md",
+      "line_start": 200,
+      "line_end": 200,
+      "raw_text": "advanced/clients.md#client-instances",
+      "normalized": "advanced/clients.md#client-instances",
+      "message": "broken anchor `#client-instances` in `docs/advanced/clients.md`. did you mean `#request-instances`?",
+      "evidence": [
+        {
+          "file": "docs/advanced/clients.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/compatibility.md",
+        "line_start": 200,
+        "line_end": 200,
+        "old_text": "advanced/clients.md#client-instances",
+        "new_text": "advanced/clients.md#request-instances",
+        "description": "Update broken anchor to `#request-instances`"
+      }
+    },
+    {
+      "id": "e0597b4acc763fd6",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/environment_variables.md",
+      "line_start": 18,
+      "line_end": 18,
+      "raw_text": "advanced/proxies.md#http-proxying",
+      "normalized": "advanced/proxies.md#http-proxying",
+      "message": "broken anchor `#http-proxying` in `docs/advanced/proxies.md`. did you mean `#http-proxies`?",
+      "evidence": [
+        {
+          "file": "docs/advanced/proxies.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/environment_variables.md",
+        "line_start": 18,
+        "line_end": 18,
+        "old_text": "advanced/proxies.md#http-proxying",
+        "new_text": "advanced/proxies.md#http-proxies",
+        "description": "Update broken anchor to `#http-proxies`"
+      }
+    },
+    {
+      "id": "a1132060744b3e1c",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/index.md",
+      "line_start": 148,
+      "line_end": 148,
+      "raw_text": "requires Python 3.9+",
+      "normalized": "python:>=3.9",
+      "message": "python 3.9 documented, but pyproject.toml:9 specifies `>=3.10`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 9
+        }
+      ],
+      "suggestion": {
+        "file": "docs/index.md",
+        "line_start": 148,
+        "line_end": 148,
+        "old_text": "3.9",
+        "new_text": "3.10",
+        "description": "Update python version to 3.10"
+      }
+    },
+    {
+      "id": "c37732751c54bc3b",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/third_party_packages.md",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_text": "advanced/authentication.md#customizing-authentication",
+      "normalized": "advanced/authentication.md#customizing-authentication",
+      "message": "broken anchor `#customizing-authentication` in `docs/advanced/authentication.md`. did you mean `#custom-authentication-schemes`?",
+      "evidence": [
+        {
+          "file": "docs/advanced/authentication.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/third_party_packages.md",
+        "line_start": 19,
+        "line_end": 19,
+        "old_text": "advanced/authentication.md#customizing-authentication",
+        "new_text": "advanced/authentication.md#custom-authentication-schemes",
+        "description": "Update broken anchor to `#custom-authentication-schemes`"
+      }
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "2ee004bd4d5d6c16",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpx/_main.py",
+      "line_start": 315,
+      "line_end": 315,
+      "raw_text": "--method",
+      "normalized": "--method",
+      "message": "undocumented CLI flag --method defined at httpx/_main.py:315",
+      "evidence": [
+        {
+          "file": "httpx/_main.py",
+          "line": 315
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "81963efe6746afc8",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpx/_main.py",
+      "line_start": 325,
+      "line_end": 325,
+      "raw_text": "--params",
+      "normalized": "--params",
+      "message": "undocumented CLI flag --params defined at httpx/_main.py:325",
+      "evidence": [
+        {
+          "file": "httpx/_main.py",
+          "line": 325
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d46021d426e51b0c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpx/_main.py",
+      "line_start": 333,
+      "line_end": 333,
+      "raw_text": "--content",
+      "normalized": "--content",
+      "message": "undocumented CLI flag --content defined at httpx/_main.py:333",
+      "evidence": [
+        {
+          "file": "httpx/_main.py",
+          "line": 333
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a7ac16192e8b8a19",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpx/_main.py",
+      "line_start": 340,
+      "line_end": 340,
+      "raw_text": "--data",
+      "normalized": "--data",
+      "message": "undocumented CLI flag --data defined at httpx/_main.py:340",
+      "evidence": [
+        {
+          "file": "httpx/_main.py",
+          "line": 340
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "33d41c6a2c05eac1",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpx/_main.py",
+      "line_start": 348,
+      "line_end": 348,
+      "raw_text": "--files",
+      "normalized": "--files",
+      "message": "undocumented CLI flag --files defined at httpx/_main.py:348",
+      "evidence": [
+        {
+          "file": "httpx/_main.py",
+          "line": 348
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9c973f4b188822db",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpx/_main.py",
+      "line_start": 356,
+      "line_end": 356,
+      "raw_text": "--json",
+      "normalized": "--json",
+      "message": "undocumented CLI flag --json defined at httpx/_main.py:356",
+      "evidence": [
+        {
+          "file": "httpx/_main.py",
+          "line": 356
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "db869ae1e7dac2c6",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpx/_main.py",
+      "line_start": 364,
+      "line_end": 364,
+      "raw_text": "--headers",
+      "normalized": "--headers",
+      "message": "undocumented CLI flag --headers defined at httpx/_main.py:364",
+      "evidence": [
+        {
+          "file": "httpx/_main.py",
+          "line": 364
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "03abea4204d2ef70",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpx/_main.py",
+      "line_start": 372,
+      "line_end": 372,
+      "raw_text": "--cookies",
+      "normalized": "--cookies",
+      "message": "undocumented CLI flag --cookies defined at httpx/_main.py:372",
+      "evidence": [
+        {
+          "file": "httpx/_main.py",
+          "line": 372
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "734acf5fd602e7ce",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpx/_main.py",
+      "line_start": 379,
+      "line_end": 379,
+      "raw_text": "--auth",
+      "normalized": "--auth",
+      "message": "undocumented CLI flag --auth defined at httpx/_main.py:379",
+      "evidence": [
+        {
+          "file": "httpx/_main.py",
+          "line": 379
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a2abcafa62b06e5c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpx/_main.py",
+      "line_start": 392,
+      "line_end": 392,
+      "raw_text": "--proxy",
+      "normalized": "--proxy",
+      "message": "undocumented CLI flag --proxy defined at httpx/_main.py:392",
+      "evidence": [
+        {
+          "file": "httpx/_main.py",
+          "line": 392
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5f755e4547cd7027",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpx/_main.py",
+      "line_start": 399,
+      "line_end": 399,
+      "raw_text": "--timeout",
+      "normalized": "--timeout",
+      "message": "undocumented CLI flag --timeout defined at httpx/_main.py:399",
+      "evidence": [
+        {
+          "file": "httpx/_main.py",
+          "line": 399
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a455335c05b0ce21",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpx/_main.py",
+      "line_start": 409,
+      "line_end": 409,
+      "raw_text": "--follow-redirects",
+      "normalized": "--follow-redirects",
+      "message": "undocumented CLI flag --follow-redirects defined at httpx/_main.py:409",
+      "evidence": [
+        {
+          "file": "httpx/_main.py",
+          "line": 409
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8d1ace7e1c17ce66",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpx/_main.py",
+      "line_start": 416,
+      "line_end": 416,
+      "raw_text": "--no-verify",
+      "normalized": "--no-verify",
+      "message": "undocumented CLI flag --no-verify defined at httpx/_main.py:416",
+      "evidence": [
+        {
+          "file": "httpx/_main.py",
+          "line": 416
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "32c449b3a5ef147e",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpx/_main.py",
+      "line_start": 423,
+      "line_end": 423,
+      "raw_text": "--http2",
+      "normalized": "--http2",
+      "message": "undocumented CLI flag --http2 defined at httpx/_main.py:423",
+      "evidence": [
+        {
+          "file": "httpx/_main.py",
+          "line": 423
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3d72410fbcea700a",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpx/_main.py",
+      "line_start": 431,
+      "line_end": 431,
+      "raw_text": "--download",
+      "normalized": "--download",
+      "message": "undocumented CLI flag --download defined at httpx/_main.py:431",
+      "evidence": [
+        {
+          "file": "httpx/_main.py",
+          "line": 431
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5e40a4c8da9c16c0",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "httpx/_main.py",
+      "line_start": 436,
+      "line_end": 436,
+      "raw_text": "--verbose",
+      "normalized": "--verbose",
+      "message": "undocumented CLI flag --verbose defined at httpx/_main.py:436",
+      "evidence": [
+        {
+          "file": "httpx/_main.py",
+          "line": 436
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "group": "Python",
+  "repo": "Textualize/textual",
+  "branch": "main",
+  "sha": "5e5b7ef58b8c5572c13a3ff9027d756623661495",
+  "clone_status": "cloned",
+  "doc_files": 299,
+  "code_files": 1009,
+  "files_scanned": 1308,
+  "cold_seconds": 6.3819,
+  "warm_seconds": 1.0963,
+  "cold_peak_mb": 50.73,
+  "warm_peak_mb": 40.26,
+  "summary": {
+    "errors": 11,
+    "warnings": 0,
+    "doc_files": 299,
+    "total_claims": 731,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 6.3737
+  },
+  "findings": [
+    {
+      "id": "eeb209f8bb62af6e",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "CONTRIBUTING.md",
+      "line_start": 104,
+      "line_end": 104,
+      "raw_text": "make test-snapshot",
+      "normalized": "make test-snapshot",
+      "message": "`make test-snapshot`: no such Makefile target `test-snapshot`. did you mean `test-snapshot-update`?",
+      "evidence": [
+        {
+          "file": "Makefile",
+          "line": 83
+        }
+      ],
+      "suggestion": {
+        "file": "CONTRIBUTING.md",
+        "line_start": 104,
+        "line_end": 104,
+        "old_text": "test-snapshot",
+        "new_text": "test-snapshot-update",
+        "description": "Replace `test-snapshot` with `test-snapshot-update`"
+      }
+    },
+    {
+      "id": "9a63920353f563a3",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/blog/posts/release0-16-0.md",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_text": "../../api/content_switcher.md",
+      "normalized": "../../api/content_switcher.md",
+      "message": "broken link `../../api/content_switcher.md`: target not found. did you mean `docs/widgets/content_switcher.md`?",
+      "evidence": [
+        {
+          "file": "docs/widgets/content_switcher.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/blog/posts/release0-16-0.md",
+        "line_start": 19,
+        "line_end": 19,
+        "old_text": "../../api/content_switcher.md",
+        "new_text": "docs/widgets/content_switcher.md",
+        "description": "Replace link target with `docs/widgets/content_switcher.md`"
+      }
+    },
+    {
+      "id": "34234eefe6070d6b",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/blog/posts/spinners-and-pbs-in-textual.md",
+      "line_start": 18,
+      "line_end": 18,
+      "raw_text": "github.com/textualize/rich",
+      "normalized": "github.com/textualize/rich",
+      "message": "broken link `github.com/textualize/rich`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8bcd55b716833f6c",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/guide/styles.md",
+      "line_start": 53,
+      "line_end": 53,
+      "raw_text": "../api/color.md#textual.color--named-colors",
+      "normalized": "../api/color.md#textual.color--named-colors",
+      "message": "broken anchor `#textual.color--named-colors` in `docs/api/color.md`",
+      "evidence": [
+        {
+          "file": "docs/api/color.md",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3257b80cf85f2e59",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/snippets/see_also_border.md",
+      "line_start": 1,
+      "line_end": 1,
+      "raw_text": "./border_title_align.md",
+      "normalized": "./border_title_align.md",
+      "message": "broken link `./border_title_align.md`: target not found. did you mean `docs/styles/border_title_align.md`?",
+      "evidence": [
+        {
+          "file": "docs/styles/border_title_align.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/snippets/see_also_border.md",
+        "line_start": 1,
+        "line_end": 1,
+        "old_text": "./border_title_align.md",
+        "new_text": "docs/styles/border_title_align.md",
+        "description": "Replace link target with `docs/styles/border_title_align.md`"
+      }
+    },
+    {
+      "id": "36d56e13afc8a892",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/snippets/see_also_border.md",
+      "line_start": 2,
+      "line_end": 2,
+      "raw_text": "./border_subtitle_color.md",
+      "normalized": "./border_subtitle_color.md",
+      "message": "broken link `./border_subtitle_color.md`: target not found. did you mean `docs/styles/border_subtitle_color.md`?",
+      "evidence": [
+        {
+          "file": "docs/styles/border_subtitle_color.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/snippets/see_also_border.md",
+        "line_start": 2,
+        "line_end": 2,
+        "old_text": "./border_subtitle_color.md",
+        "new_text": "docs/styles/border_subtitle_color.md",
+        "description": "Replace link target with `docs/styles/border_subtitle_color.md`"
+      }
+    },
+    {
+      "id": "0dabfe558f61f469",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/snippets/see_also_border.md",
+      "line_start": 3,
+      "line_end": 3,
+      "raw_text": "./border_subtitle_background.md",
+      "normalized": "./border_subtitle_background.md",
+      "message": "broken link `./border_subtitle_background.md`: target not found. did you mean `docs/styles/border_subtitle_background.md`?",
+      "evidence": [
+        {
+          "file": "docs/styles/border_subtitle_background.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/snippets/see_also_border.md",
+        "line_start": 3,
+        "line_end": 3,
+        "old_text": "./border_subtitle_background.md",
+        "new_text": "docs/styles/border_subtitle_background.md",
+        "description": "Replace link target with `docs/styles/border_subtitle_background.md`"
+      }
+    },
+    {
+      "id": "01263fd5202276b8",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/snippets/see_also_border.md",
+      "line_start": 4,
+      "line_end": 4,
+      "raw_text": "./border_subtitle_style.md",
+      "normalized": "./border_subtitle_style.md",
+      "message": "broken link `./border_subtitle_style.md`: target not found. did you mean `docs/styles/border_subtitle_style.md`?",
+      "evidence": [
+        {
+          "file": "docs/styles/border_subtitle_style.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/snippets/see_also_border.md",
+        "line_start": 4,
+        "line_end": 4,
+        "old_text": "./border_subtitle_style.md",
+        "new_text": "docs/styles/border_subtitle_style.md",
+        "description": "Replace link target with `docs/styles/border_subtitle_style.md`"
+      }
+    },
+    {
+      "id": "e815014bfa2b2fb7",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/snippets/see_also_border.md",
+      "line_start": 6,
+      "line_end": 6,
+      "raw_text": "./border_subtitle_align.md",
+      "normalized": "./border_subtitle_align.md",
+      "message": "broken link `./border_subtitle_align.md`: target not found. did you mean `docs/styles/border_subtitle_align.md`?",
+      "evidence": [
+        {
+          "file": "docs/styles/border_subtitle_align.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/snippets/see_also_border.md",
+        "line_start": 6,
+        "line_end": 6,
+        "old_text": "./border_subtitle_align.md",
+        "new_text": "docs/styles/border_subtitle_align.md",
+        "description": "Replace link target with `docs/styles/border_subtitle_align.md`"
+      }
+    },
+    {
+      "id": "c2f5e3adb1387db1",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/tutorial.md",
+      "line_start": 438,
+      "line_end": 438,
+      "raw_text": "textual.timer.Timer",
+      "normalized": "textual.timer.Timer",
+      "message": "broken link `textual.timer.Timer`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0fbaab1286e3a798",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "docs/widgets/text_area.md",
+      "line_start": 456,
+      "line_end": 456,
+      "raw_text": "src/node-types.json",
+      "normalized": "src/node-types.json",
+      "message": "path `src/node-types.json` does not exist",
+      "evidence": [
+        {
+          "file": "src",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "b540a8f3a8ccbf62",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/textual/_xterm_parser.py",
+      "line_start": 51,
+      "line_end": 51,
+      "raw_text": "TERM_PROGRAM",
+      "normalized": "TERM_PROGRAM",
+      "message": "undocumented env var TERM_PROGRAM read at src/textual/_xterm_parser.py:51",
+      "evidence": [
+        {
+          "file": "src/textual/_xterm_parser.py",
+          "line": 51
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7207e237b5f503ce",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/textual/app.py",
+      "line_start": 596,
+      "line_end": 596,
+      "raw_text": "TEXTUAL",
+      "normalized": "TEXTUAL",
+      "message": "undocumented env var TEXTUAL read at src/textual/app.py:596",
+      "evidence": [
+        {
+          "file": "src/textual/app.py",
+          "line": 596
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "281266d26f32807f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/textual/drivers/linux_driver.py",
+      "line_start": 338,
+      "line_end": 338,
+      "raw_text": "TEXTUAL_ALLOW_SIGNALS",
+      "normalized": "TEXTUAL_ALLOW_SIGNALS",
+      "message": "undocumented env var TEXTUAL_ALLOW_SIGNALS read at src/textual/drivers/linux_driver.py:338",
+      "evidence": [
+        {
+          "file": "src/textual/drivers/linux_driver.py",
+          "line": 338
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "330f250f332fea5a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/textual/drivers/web_driver.py",
+      "line_start": 54,
+      "line_end": 54,
+      "raw_text": "COLUMNS",
+      "normalized": "COLUMNS",
+      "message": "undocumented env var COLUMNS read at src/textual/drivers/web_driver.py:54",
+      "evidence": [
+        {
+          "file": "src/textual/drivers/web_driver.py",
+          "line": 54
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bcc9a1bb6bef2e80",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/textual/drivers/web_driver.py",
+      "line_start": 55,
+      "line_end": 55,
+      "raw_text": "ROWS",
+      "normalized": "ROWS",
+      "message": "undocumented env var ROWS read at src/textual/drivers/web_driver.py:55",
+      "evidence": [
+        {
+          "file": "src/textual/drivers/web_driver.py",
+          "line": 55
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ceaca515e221c006",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/textual/geometry.py",
+      "line_start": 1483,
+      "line_end": 1483,
+      "raw_text": "TEXTUAL_SPEEDUPS",
+      "normalized": "TEXTUAL_SPEEDUPS",
+      "message": "undocumented env var TEXTUAL_SPEEDUPS read at src/textual/geometry.py:1483",
+      "evidence": [
+        {
+          "file": "src/textual/geometry.py",
+          "line": 1483
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

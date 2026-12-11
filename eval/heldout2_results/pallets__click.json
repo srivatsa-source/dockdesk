@@ -1,0 +1,63 @@
+{
+  "group": "Python",
+  "repo": "pallets/click",
+  "branch": "main",
+  "sha": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+  "clone_status": "cloned",
+  "doc_files": 50,
+  "code_files": 112,
+  "files_scanned": 162,
+  "cold_seconds": 1.1601,
+  "warm_seconds": 0.0854,
+  "cold_peak_mb": 48.95,
+  "warm_peak_mb": 36.06,
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "doc_files": 50,
+    "total_claims": 75,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 1.1547
+  },
+  "findings": [],
+  "strict_only_findings": [
+    {
+      "id": "987c4b08c1c1b54d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/click/_termui_impl.py",
+      "line_start": 577,
+      "line_end": 577,
+      "raw_text": "LESS",
+      "normalized": "LESS",
+      "message": "undocumented env var LESS read at src/click/_termui_impl.py:577",
+      "evidence": [
+        {
+          "file": "src/click/_termui_impl.py",
+          "line": 577
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "459b93b37d7ecf7e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/click/core.py",
+      "line_start": 2887,
+      "line_end": 2887,
+      "raw_text": "{ctx.auto_envvar_prefix}_{self.name.upper()}",
+      "normalized": "{ctx.auto_envvar_prefix}_{self.name.upper()}",
+      "message": "undocumented env var {ctx.auto_envvar_prefix}_{self.name.upper()} read at src/click/core.py:2887",
+      "evidence": [
+        {
+          "file": "src/click/core.py",
+          "line": 2887
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

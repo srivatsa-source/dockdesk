@@ -1,0 +1,57 @@
+generated = "2026-11-27"
+
+[[repos]]
+group = "Python"
+repo = "pallets/click"
+branch = "main"
+sha = "08b803cf32ceb2ae6a772c62d5da42757a897d44"
+date = "2026-11-27"
+
+[[repos]]
+group = "Python"
+repo = "tiangolo/typer"
+branch = "master"
+sha = "6d6383fca42f7f451cc04c49b7bf828e18245a53"
+date = "2026-11-27"
+
+[[repos]]
+group = "Python"
+repo = "encode/httpx"
+branch = "master"
+sha = "e347fb5e93b91f7cf63a575f595f33db8d90fe20"
+date = "2026-11-27"
+
+[[repos]]
+group = "Python"
+repo = "python-poetry/poetry"
+branch = "main"
+sha = "3cc663a738522c90dc2b50fcadc74e39ada4b73a"
+date = "2026-11-27"
+
+[[repos]]
+group = "JS/TS"
+repo = "yargs/yargs"
+branch = "main"
+sha = "9588a764365c0fd9a6b5dd2f76f2e1be805c5426"
+date = "2026-11-27"
+
+[[repos]]
+group = "Python"
+repo = "Textualize/textual"
+branch = "main"
+sha = "5e5b7ef58b8c5572c13a3ff9027d756623661495"
+date = "2026-11-27"
+
+[[repos]]
+group = "Python"
+repo = "Aider-AI/aider"
+branch = "main"
+sha = "5dc9490bb35f9729ef2c95d00a19ccd30c26339c"
+date = "2026-11-27"
+
+[[repos]]
+group = "Python/JS"
+repo = "langchain-ai/langchain"
+branch = "master"
+sha = "30c4e38d71c2fdf6af474e0bb21832491aaa983e"
+date = "2026-11-27"

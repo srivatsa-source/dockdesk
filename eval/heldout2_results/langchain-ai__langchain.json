@@ -1,0 +1,463 @@
+{
+  "group": "Python/JS",
+  "repo": "langchain-ai/langchain",
+  "branch": "master",
+  "sha": "30c4e38d71c2fdf6af474e0bb21832491aaa983e",
+  "clone_status": "cloned",
+  "doc_files": 28,
+  "code_files": 2927,
+  "files_scanned": 2955,
+  "cold_seconds": 17.7201,
+  "warm_seconds": 2.2188,
+  "cold_peak_mb": 63.25,
+  "warm_peak_mb": 44.37,
+  "summary": {
+    "errors": 2,
+    "warnings": 0,
+    "doc_files": 28,
+    "total_claims": 127,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 17.7069
+  },
+  "findings": [
+    {
+      "id": "03b5240aec1c5aea",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "AGENTS.md",
+      "line_start": 76,
+      "line_end": 76,
+      "raw_text": "make lint",
+      "normalized": "make lint",
+      "message": "`make lint`: no such Makefile target `lint`",
+      "evidence": [
+        {
+          "file": "libs/core/Makefile",
+          "line": 4
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fd783f2ea1b56b3e",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "error",
+      "doc_path": "AGENTS.md",
+      "line_start": 79,
+      "line_end": 79,
+      "raw_text": "make format",
+      "normalized": "make format",
+      "message": "`make format`: no such Makefile target `format`",
+      "evidence": [
+        {
+          "file": "libs/core/Makefile",
+          "line": 4
+        }
+      ],
+      "suggestion": null
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "44e8aa32dc6205a2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/core/langchain_core/_security/_policy.py",
+      "line_start": 243,
+      "line_end": 243,
+      "raw_text": "LANGCHAIN_ENV",
+      "normalized": "LANGCHAIN_ENV",
+      "message": "undocumented env var LANGCHAIN_ENV read at libs/core/langchain_core/_security/_policy.py:243",
+      "evidence": [
+        {
+          "file": "libs/core/langchain_core/_security/_policy.py",
+          "line": 243
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c2a13e81756a3abe",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/core/langchain_core/utils/_gateway.py",
+      "line_start": 220,
+      "line_end": 220,
+      "raw_text": "LANGSMITH_GATEWAY",
+      "normalized": "LANGSMITH_GATEWAY",
+      "message": "undocumented env var LANGSMITH_GATEWAY read at libs/core/langchain_core/utils/_gateway.py:220",
+      "evidence": [
+        {
+          "file": "libs/core/langchain_core/utils/_gateway.py",
+          "line": 220
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "86add0b2a46c9378",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/core/langchain_core/utils/_gateway.py",
+      "line_start": 313,
+      "line_end": 313,
+      "raw_text": "LANGSMITH_GATEWAY_API_KEY",
+      "normalized": "LANGSMITH_GATEWAY_API_KEY",
+      "message": "undocumented env var LANGSMITH_GATEWAY_API_KEY read at libs/core/langchain_core/utils/_gateway.py:313",
+      "evidence": [
+        {
+          "file": "libs/core/langchain_core/utils/_gateway.py",
+          "line": 313
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8c3a29006e464a14",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/model-profiles/langchain_model_profiles/cli.py",
+      "line_start": 398,
+      "line_end": 398,
+      "raw_text": "--providers",
+      "normalized": "--providers",
+      "message": "undocumented CLI flag --providers defined at libs/model-profiles/langchain_model_profiles/cli.py:398",
+      "evidence": [
+        {
+          "file": "libs/model-profiles/langchain_model_profiles/cli.py",
+          "line": 398
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0b105e77cf217f89",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/model-profiles/langchain_model_profiles/cli.py",
+      "line_start": 406,
+      "line_end": 406,
+      "raw_text": "--base-ref",
+      "normalized": "--base-ref",
+      "message": "undocumented CLI flag --base-ref defined at libs/model-profiles/langchain_model_profiles/cli.py:406",
+      "evidence": [
+        {
+          "file": "libs/model-profiles/langchain_model_profiles/cli.py",
+          "line": 406
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "48d03ab61f56e68c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/model-profiles/langchain_model_profiles/cli.py",
+      "line_start": 411,
+      "line_end": 411,
+      "raw_text": "--repo-root",
+      "normalized": "--repo-root",
+      "message": "undocumented CLI flag --repo-root defined at libs/model-profiles/langchain_model_profiles/cli.py:411",
+      "evidence": [
+        {
+          "file": "libs/model-profiles/langchain_model_profiles/cli.py",
+          "line": 411
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "32cc552218bd350a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/partners/anthropic/langchain_anthropic/_client_utils.py",
+      "line_start": 56,
+      "line_end": 56,
+      "raw_text": "ANTHROPIC_BASE_URL",
+      "normalized": "ANTHROPIC_BASE_URL",
+      "message": "undocumented env var ANTHROPIC_BASE_URL read at libs/partners/anthropic/langchain_anthropic/_client_utils.py:56",
+      "evidence": [
+        {
+          "file": "libs/partners/anthropic/langchain_anthropic/_client_utils.py",
+          "line": 56
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1e962fec38da086f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/partners/exa/langchain_exa/_utilities.py",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_text": "EXA_API_KEY",
+      "normalized": "EXA_API_KEY",
+      "message": "undocumented env var EXA_API_KEY read at libs/partners/exa/langchain_exa/_utilities.py:9",
+      "evidence": [
+        {
+          "file": "libs/partners/exa/langchain_exa/_utilities.py",
+          "line": 9
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6a22df17bc521b18",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/partners/huggingface/langchain_huggingface/embeddings/huggingface_endpoint.py",
+      "line_start": 73,
+      "line_end": 73,
+      "raw_text": "HF_TOKEN",
+      "normalized": "HF_TOKEN",
+      "message": "undocumented env var HF_TOKEN read at libs/partners/huggingface/langchain_huggingface/embeddings/huggingface_endpoint.py:73",
+      "evidence": [
+        {
+          "file": "libs/partners/huggingface/langchain_huggingface/embeddings/huggingface_endpoint.py",
+          "line": 73
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e381004646cf5ef8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/partners/huggingface/langchain_huggingface/llms/huggingface_endpoint.py",
+      "line_start": 244,
+      "line_end": 244,
+      "raw_text": "HF_INFERENCE_ENDPOINT",
+      "normalized": "HF_INFERENCE_ENDPOINT",
+      "message": "undocumented env var HF_INFERENCE_ENDPOINT read at libs/partners/huggingface/langchain_huggingface/llms/huggingface_endpoint.py:244",
+      "evidence": [
+        {
+          "file": "libs/partners/huggingface/langchain_huggingface/llms/huggingface_endpoint.py",
+          "line": 244
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0ac30036ea06a27f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/partners/mistralai/langchain_mistralai/chat_models.py",
+      "line_start": 827,
+      "line_end": 827,
+      "raw_text": "MISTRAL_BASE_URL",
+      "normalized": "MISTRAL_BASE_URL",
+      "message": "undocumented env var MISTRAL_BASE_URL read at libs/partners/mistralai/langchain_mistralai/chat_models.py:827",
+      "evidence": [
+        {
+          "file": "libs/partners/mistralai/langchain_mistralai/chat_models.py",
+          "line": 827
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "76f39939c01cdae7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/partners/nomic/langchain_nomic/embeddings.py",
+      "line_start": 88,
+      "line_end": 88,
+      "raw_text": "NOMIC_API_KEY",
+      "normalized": "NOMIC_API_KEY",
+      "message": "undocumented env var NOMIC_API_KEY read at libs/partners/nomic/langchain_nomic/embeddings.py:88",
+      "evidence": [
+        {
+          "file": "libs/partners/nomic/langchain_nomic/embeddings.py",
+          "line": 88
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "de121f6c5c80e733",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/partners/openai/langchain_openai/chat_models/_client_utils.py",
+      "line_start": 181,
+      "line_end": 181,
+      "raw_text": "LANGCHAIN_OPENAI_TCP_KEEPALIVE",
+      "normalized": "LANGCHAIN_OPENAI_TCP_KEEPALIVE",
+      "message": "undocumented env var LANGCHAIN_OPENAI_TCP_KEEPALIVE read at libs/partners/openai/langchain_openai/chat_models/_client_utils.py:181",
+      "evidence": [
+        {
+          "file": "libs/partners/openai/langchain_openai/chat_models/_client_utils.py",
+          "line": 181
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "95823f79897ec874",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/partners/openai/langchain_openai/chat_models/_client_utils.py",
+      "line_start": 396,
+      "line_end": 396,
+      "raw_text": "OPENAI_BASE_URL",
+      "normalized": "OPENAI_BASE_URL",
+      "message": "undocumented env var OPENAI_BASE_URL read at libs/partners/openai/langchain_openai/chat_models/_client_utils.py:396",
+      "evidence": [
+        {
+          "file": "libs/partners/openai/langchain_openai/chat_models/_client_utils.py",
+          "line": 396
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b595da43f1d55691",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/partners/openai/langchain_openai/chat_models/azure.py",
+      "line_start": 646,
+      "line_end": 646,
+      "raw_text": "OPENAI_ORG_ID",
+      "normalized": "OPENAI_ORG_ID",
+      "message": "undocumented env var OPENAI_ORG_ID read at libs/partners/openai/langchain_openai/chat_models/azure.py:646",
+      "evidence": [
+        {
+          "file": "libs/partners/openai/langchain_openai/chat_models/azure.py",
+          "line": 646
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5ee2c72312402d51",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/partners/openai/langchain_openai/chat_models/azure.py",
+      "line_start": 647,
+      "line_end": 647,
+      "raw_text": "OPENAI_ORGANIZATION",
+      "normalized": "OPENAI_ORGANIZATION",
+      "message": "undocumented env var OPENAI_ORGANIZATION read at libs/partners/openai/langchain_openai/chat_models/azure.py:647",
+      "evidence": [
+        {
+          "file": "libs/partners/openai/langchain_openai/chat_models/azure.py",
+          "line": 647
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "49767058031a70e5",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/partners/openai/langchain_openai/chat_models/codex.py",
+      "line_start": 85,
+      "line_end": 85,
+      "raw_text": "LANGCHAIN_CODEX_ORIGINATOR",
+      "normalized": "LANGCHAIN_CODEX_ORIGINATOR",
+      "message": "undocumented env var LANGCHAIN_CODEX_ORIGINATOR read at libs/partners/openai/langchain_openai/chat_models/codex.py:85",
+      "evidence": [
+        {
+          "file": "libs/partners/openai/langchain_openai/chat_models/codex.py",
+          "line": 85
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e32564156a8eca11",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/partners/perplexity/langchain_perplexity/_utils.py",
+      "line_start": 12,
+      "line_end": 12,
+      "raw_text": "PPLX_API_KEY",
+      "normalized": "PPLX_API_KEY",
+      "message": "undocumented env var PPLX_API_KEY read at libs/partners/perplexity/langchain_perplexity/_utils.py:12",
+      "evidence": [
+        {
+          "file": "libs/partners/perplexity/langchain_perplexity/_utils.py",
+          "line": 12
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cb854cbfbd635df1",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/partners/perplexity/langchain_perplexity/_utils.py",
+      "line_start": 13,
+      "line_end": 13,
+      "raw_text": "PERPLEXITY_API_KEY",
+      "normalized": "PERPLEXITY_API_KEY",
+      "message": "undocumented env var PERPLEXITY_API_KEY read at libs/partners/perplexity/langchain_perplexity/_utils.py:13",
+      "evidence": [
+        {
+          "file": "libs/partners/perplexity/langchain_perplexity/_utils.py",
+          "line": 13
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1c063c3f121d2a70",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/partners/qdrant/langchain_qdrant/vectorstores.py",
+      "line_start": 2295,
+      "line_end": 2295,
+      "raw_text": "QDRANT_API_KEY",
+      "normalized": "QDRANT_API_KEY",
+      "message": "undocumented env var QDRANT_API_KEY read at libs/partners/qdrant/langchain_qdrant/vectorstores.py:2295",
+      "evidence": [
+        {
+          "file": "libs/partners/qdrant/langchain_qdrant/vectorstores.py",
+          "line": 2295
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dbf04795d29c6898",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "libs/standard-tests/langchain_tests/integration_tests/chat_models.py",
+      "line_start": 165,
+      "line_end": 165,
+      "raw_text": "LANGCHAIN_TESTS_USER_AGENT",
+      "normalized": "LANGCHAIN_TESTS_USER_AGENT",
+      "message": "undocumented env var LANGCHAIN_TESTS_USER_AGENT read at libs/standard-tests/langchain_tests/integration_tests/chat_models.py:165",
+      "evidence": [
+        {
+          "file": "libs/standard-tests/langchain_tests/integration_tests/chat_models.py",
+          "line": 165
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}
