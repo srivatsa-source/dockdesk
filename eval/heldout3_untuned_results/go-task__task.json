@@ -1,0 +1,3895 @@
+{
+  "group": "Go",
+  "repo": "go-task/task",
+  "branch": "main",
+  "sha": "ab3153ad0fbe547c4f68849978f35efd6913ecc1",
+  "clone_status": "cloned",
+  "doc_files": 97,
+  "code_files": 483,
+  "files_scanned": 580,
+  "cold_seconds": 2.0018,
+  "warm_seconds": 0.8859,
+  "cold_peak_mb": 48.75,
+  "warm_peak_mb": 45.43,
+  "summary": {
+    "errors": 0,
+    "warnings": 166,
+    "doc_files": 97,
+    "total_claims": 4076,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 1.9968
+  },
+  "findings": [
+    {
+      "id": "31539b55a772c4d2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/experiments/index.md",
+      "line_start": 51,
+      "line_end": 51,
+      "raw_text": "TASK_X_FEATURE=1",
+      "normalized": "TASK_X_FEATURE",
+      "message": "env var TASK_X_FEATURE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c8e20f28d8e7c2bd",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/experiments/remote-taskfiles.md",
+      "line_start": 11,
+      "line_end": 11,
+      "raw_text": "../changelog.md#v3-51-1-2026-05-16",
+      "normalized": "../changelog.md#v3-51-1-2026-05-16",
+      "message": "broken anchor `#v3-51-1-2026-05-16` in `website/src/latest/docs/changelog.md`. did you mean `#v3511---2026-05-16`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/changelog.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/experiments/remote-taskfiles.md",
+        "line_start": 11,
+        "line_end": 11,
+        "old_text": "../changelog.md#v3-51-1-2026-05-16",
+        "new_text": "../changelog.md#v3511---2026-05-16",
+        "description": "Update broken anchor to `#v3511---2026-05-16`"
+      }
+    },
+    {
+      "id": "a7c4aa6861e333f8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/faq.md",
+      "line_start": 110,
+      "line_end": 110,
+      "raw_text": "TASK_COREUTILS",
+      "normalized": "TASK_COREUTILS",
+      "message": "env var TASK_COREUTILS is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ee594f50d044e7b9",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/faq.md",
+      "line_start": 110,
+      "line_end": 110,
+      "raw_text": "./reference/environment.md#task-coreutils",
+      "normalized": "./reference/environment.md#task-coreutils",
+      "message": "broken anchor `#task-coreutils` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_coreutils`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/faq.md",
+        "line_start": 110,
+        "line_end": 110,
+        "old_text": "./reference/environment.md#task-coreutils",
+        "new_text": "./reference/environment.md#task_coreutils",
+        "description": "Update broken anchor to `#task_coreutils`"
+      }
+    },
+    {
+      "id": "c2df59b4a40f6eca",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/guide/environment.md",
+      "line_start": 75,
+      "line_end": 75,
+      "raw_text": "GREETING=Hello from .env!",
+      "normalized": "GREETING",
+      "message": "env var GREETING is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "094dd987f758553c",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/guide/includes.md",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_text": "docs/README.md",
+      "normalized": "docs/README.md",
+      "message": "path `docs/README.md` does not exist. did you mean `README.md`?",
+      "evidence": [
+        {
+          "file": "README.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/guide/includes.md",
+        "line_start": 19,
+        "line_end": 19,
+        "old_text": "docs/README.md",
+        "new_text": "README.md",
+        "description": "Replace `docs/README.md` with `README.md`"
+      }
+    },
+    {
+      "id": "a0430429e2543b89",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/guide/secret-variables.md",
+      "line_start": 31,
+      "line_end": 31,
+      "raw_text": "MY_API_TOKEN",
+      "normalized": "MY_API_TOKEN",
+      "message": "env var MY_API_TOKEN is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1ff36b494f35253a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/guide/up-to-date.md",
+      "line_start": 231,
+      "line_end": 231,
+      "raw_text": "TASK_TEMP_DIR='~/.task'",
+      "normalized": "TASK_TEMP_DIR",
+      "message": "env var TASK_TEMP_DIR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "261847f2bde3225e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 110,
+      "line_end": 110,
+      "raw_text": "TASK_VERBOSE",
+      "normalized": "TASK_VERBOSE",
+      "message": "env var TASK_VERBOSE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "feb4f0494ca65a6d",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 110,
+      "line_end": 110,
+      "raw_text": "./environment.md#task-verbose",
+      "normalized": "./environment.md#task-verbose",
+      "message": "broken anchor `#task-verbose` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_verbose`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/cli.md",
+        "line_start": 110,
+        "line_end": 110,
+        "old_text": "./environment.md#task-verbose",
+        "new_text": "./environment.md#task_verbose",
+        "description": "Update broken anchor to `#task_verbose`"
+      }
+    },
+    {
+      "id": "38cb857af1c26c51",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 121,
+      "line_end": 121,
+      "raw_text": "TASK_SILENT",
+      "normalized": "TASK_SILENT",
+      "message": "env var TASK_SILENT is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3ac858c9085e2698",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 121,
+      "line_end": 121,
+      "raw_text": "./environment.md#task-silent",
+      "normalized": "./environment.md#task-silent",
+      "message": "broken anchor `#task-silent` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_silent`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/cli.md",
+        "line_start": 121,
+        "line_end": 121,
+        "old_text": "./environment.md#task-silent",
+        "new_text": "./environment.md#task_silent",
+        "description": "Update broken anchor to `#task_silent`"
+      }
+    },
+    {
+      "id": "29b61a78483bd03a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 134,
+      "line_end": 134,
+      "raw_text": "TASK_DISABLE_FUZZY",
+      "normalized": "TASK_DISABLE_FUZZY",
+      "message": "env var TASK_DISABLE_FUZZY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a1a925b643a2616a",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 134,
+      "line_end": 134,
+      "raw_text": "./environment.md#task-disable-fuzzy",
+      "normalized": "./environment.md#task-disable-fuzzy",
+      "message": "broken anchor `#task-disable-fuzzy` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_disable_fuzzy`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/cli.md",
+        "line_start": 134,
+        "line_end": 134,
+        "old_text": "./environment.md#task-disable-fuzzy",
+        "new_text": "./environment.md#task_disable_fuzzy",
+        "description": "Update broken anchor to `#task_disable_fuzzy`"
+      }
+    },
+    {
+      "id": "36204a0490574fed",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 149,
+      "line_end": 149,
+      "raw_text": "TASK_FAILFAST",
+      "normalized": "TASK_FAILFAST",
+      "message": "env var TASK_FAILFAST is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fcab2f076a7e4a57",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 149,
+      "line_end": 149,
+      "raw_text": "./environment.md#task-failfast",
+      "normalized": "./environment.md#task-failfast",
+      "message": "broken anchor `#task-failfast` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_failfast`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/cli.md",
+        "line_start": 149,
+        "line_end": 149,
+        "old_text": "./environment.md#task-failfast",
+        "new_text": "./environment.md#task_failfast",
+        "description": "Update broken anchor to `#task_failfast`"
+      }
+    },
+    {
+      "id": "93d54d1568d9933a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 167,
+      "line_end": 167,
+      "raw_text": "TASK_DRY",
+      "normalized": "TASK_DRY",
+      "message": "env var TASK_DRY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b57ac8adc087aa7e",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 167,
+      "line_end": 167,
+      "raw_text": "./environment.md#task-dry",
+      "normalized": "./environment.md#task-dry",
+      "message": "broken anchor `#task-dry` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_dry`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/cli.md",
+        "line_start": 167,
+        "line_end": 167,
+        "old_text": "./environment.md#task-dry",
+        "new_text": "./environment.md#task_dry",
+        "description": "Update broken anchor to `#task_dry`"
+      }
+    },
+    {
+      "id": "171f7183077b75d8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 187,
+      "line_end": 187,
+      "raw_text": "TASK_CONCURRENCY",
+      "normalized": "TASK_CONCURRENCY",
+      "message": "env var TASK_CONCURRENCY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c68555a05877fa6d",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 187,
+      "line_end": 187,
+      "raw_text": "./environment.md#task-concurrency",
+      "normalized": "./environment.md#task-concurrency",
+      "message": "broken anchor `#task-concurrency` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_concurrency`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/cli.md",
+        "line_start": 187,
+        "line_end": 187,
+        "old_text": "./environment.md#task-concurrency",
+        "new_text": "./environment.md#task_concurrency",
+        "description": "Update broken anchor to `#task_concurrency`"
+      }
+    },
+    {
+      "id": "4a3f129af2edd994",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 233,
+      "line_end": 233,
+      "raw_text": "TASK_TEMP_DIR",
+      "normalized": "TASK_TEMP_DIR",
+      "message": "env var TASK_TEMP_DIR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3eb4c4cb019b3a77",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 233,
+      "line_end": 233,
+      "raw_text": "./environment.md#task-temp-dir",
+      "normalized": "./environment.md#task-temp-dir",
+      "message": "broken anchor `#task-temp-dir` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_temp_dir`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/cli.md",
+        "line_start": 233,
+        "line_end": 233,
+        "old_text": "./environment.md#task-temp-dir",
+        "new_text": "./environment.md#task_temp_dir",
+        "description": "Update broken anchor to `#task_temp_dir`"
+      }
+    },
+    {
+      "id": "a9d8170d49925d87",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 245,
+      "line_end": 245,
+      "raw_text": "TASK_OUTPUT",
+      "normalized": "TASK_OUTPUT",
+      "message": "env var TASK_OUTPUT is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "19d6c444b5f74bef",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 245,
+      "line_end": 245,
+      "raw_text": "./environment.md#task-output",
+      "normalized": "./environment.md#task-output",
+      "message": "broken anchor `#task-output` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_output`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/cli.md",
+        "line_start": 245,
+        "line_end": 245,
+        "old_text": "./environment.md#task-output",
+        "new_text": "./environment.md#task_output",
+        "description": "Update broken anchor to `#task_output`"
+      }
+    },
+    {
+      "id": "49a82e7491daa2b6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 256,
+      "line_end": 256,
+      "raw_text": "TASK_OUTPUT_GROUP_BEGIN",
+      "normalized": "TASK_OUTPUT_GROUP_BEGIN",
+      "message": "env var TASK_OUTPUT_GROUP_BEGIN is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "12aca261e5c28d57",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 256,
+      "line_end": 256,
+      "raw_text": "./environment.md#task-output-group-begin",
+      "normalized": "./environment.md#task-output-group-begin",
+      "message": "broken anchor `#task-output-group-begin` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_output_group_begin`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/cli.md",
+        "line_start": 256,
+        "line_end": 256,
+        "old_text": "./environment.md#task-output-group-begin",
+        "new_text": "./environment.md#task_output_group_begin",
+        "description": "Update broken anchor to `#task_output_group_begin`"
+      }
+    },
+    {
+      "id": "8a64ab9bc2152912",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 267,
+      "line_end": 267,
+      "raw_text": "TASK_OUTPUT_GROUP_END",
+      "normalized": "TASK_OUTPUT_GROUP_END",
+      "message": "env var TASK_OUTPUT_GROUP_END is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5f52516057025aa0",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 267,
+      "line_end": 267,
+      "raw_text": "./environment.md#task-output-group-end",
+      "normalized": "./environment.md#task-output-group-end",
+      "message": "broken anchor `#task-output-group-end` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_output_group_end`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/cli.md",
+        "line_start": 267,
+        "line_end": 267,
+        "old_text": "./environment.md#task-output-group-end",
+        "new_text": "./environment.md#task_output_group_end",
+        "description": "Update broken anchor to `#task_output_group_end`"
+      }
+    },
+    {
+      "id": "90bcb12f5faed509",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 278,
+      "line_end": 278,
+      "raw_text": "TASK_OUTPUT_GROUP_ERROR_ONLY",
+      "normalized": "TASK_OUTPUT_GROUP_ERROR_ONLY",
+      "message": "env var TASK_OUTPUT_GROUP_ERROR_ONLY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c1e0254b4b3271c3",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 278,
+      "line_end": 278,
+      "raw_text": "./environment.md#task-output-group-error-only",
+      "normalized": "./environment.md#task-output-group-error-only",
+      "message": "broken anchor `#task-output-group-error-only` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_output_group_error_only`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/cli.md",
+        "line_start": 278,
+        "line_end": 278,
+        "old_text": "./environment.md#task-output-group-error-only",
+        "new_text": "./environment.md#task_output_group_error_only",
+        "description": "Update broken anchor to `#task_output_group_error_only`"
+      }
+    },
+    {
+      "id": "f6d005e3ffbef7bc",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 289,
+      "line_end": 289,
+      "raw_text": "TASK_COLOR",
+      "normalized": "TASK_COLOR",
+      "message": "env var TASK_COLOR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "57801401b0a345e7",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 289,
+      "line_end": 289,
+      "raw_text": "./environment.md#task-color",
+      "normalized": "./environment.md#task-color",
+      "message": "broken anchor `#task-color` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_color`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/cli.md",
+        "line_start": 289,
+        "line_end": 289,
+        "old_text": "./environment.md#task-color",
+        "new_text": "./environment.md#task_color",
+        "description": "Update broken anchor to `#task_color`"
+      }
+    },
+    {
+      "id": "435e9079c1726a5e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 362,
+      "line_end": 362,
+      "raw_text": "TASK_ASSUME_YES",
+      "normalized": "TASK_ASSUME_YES",
+      "message": "env var TASK_ASSUME_YES is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d567d4bfa89bd566",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 362,
+      "line_end": 362,
+      "raw_text": "./environment.md#task-assume-yes",
+      "normalized": "./environment.md#task-assume-yes",
+      "message": "broken anchor `#task-assume-yes` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_assume_yes`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/cli.md",
+        "line_start": 362,
+        "line_end": 362,
+        "old_text": "./environment.md#task-assume-yes",
+        "new_text": "./environment.md#task_assume_yes",
+        "description": "Update broken anchor to `#task_assume_yes`"
+      }
+    },
+    {
+      "id": "3aa7af776a3e7c76",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 378,
+      "line_end": 378,
+      "raw_text": "TASK_INTERACTIVE",
+      "normalized": "TASK_INTERACTIVE",
+      "message": "env var TASK_INTERACTIVE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "89db5fefdc28d95f",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 378,
+      "line_end": 378,
+      "raw_text": "./environment.md#task-interactive",
+      "normalized": "./environment.md#task-interactive",
+      "message": "broken anchor `#task-interactive` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_interactive`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/cli.md",
+        "line_start": 378,
+        "line_end": 378,
+        "old_text": "./environment.md#task-interactive",
+        "new_text": "./environment.md#task_interactive",
+        "description": "Update broken anchor to `#task_interactive`"
+      }
+    },
+    {
+      "id": "545e70e2a7320ec9",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 90,
+      "line_end": 90,
+      "raw_text": "./cli.md#v-verbose",
+      "normalized": "./cli.md#v-verbose",
+      "message": "broken anchor `#v-verbose` in `website/src/latest/docs/reference/cli.md`. did you mean `#-v---verbose`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/cli.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 90,
+        "line_end": 90,
+        "old_text": "./cli.md#v-verbose",
+        "new_text": "./cli.md#-v---verbose",
+        "description": "Update broken anchor to `#-v---verbose`"
+      }
+    },
+    {
+      "id": "cf0103e29b4146e3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 91,
+      "line_end": 91,
+      "raw_text": "TASK_VERBOSE",
+      "normalized": "TASK_VERBOSE",
+      "message": "env var TASK_VERBOSE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4efc809e06fd642b",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 91,
+      "line_end": 91,
+      "raw_text": "./environment.md#task-verbose",
+      "normalized": "./environment.md#task-verbose",
+      "message": "broken anchor `#task-verbose` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_verbose`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 91,
+        "line_end": 91,
+        "old_text": "./environment.md#task-verbose",
+        "new_text": "./environment.md#task_verbose",
+        "description": "Update broken anchor to `#task_verbose`"
+      }
+    },
+    {
+      "id": "6ce73674168f1642",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 102,
+      "line_end": 102,
+      "raw_text": "./cli.md#s-silent",
+      "normalized": "./cli.md#s-silent",
+      "message": "broken anchor `#s-silent` in `website/src/latest/docs/reference/cli.md`. did you mean `#-s---silent`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/cli.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 102,
+        "line_end": 102,
+        "old_text": "./cli.md#s-silent",
+        "new_text": "./cli.md#-s---silent",
+        "description": "Update broken anchor to `#-s---silent`"
+      }
+    },
+    {
+      "id": "4e79aa5892641cd0",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 103,
+      "line_end": 103,
+      "raw_text": "TASK_SILENT",
+      "normalized": "TASK_SILENT",
+      "message": "env var TASK_SILENT is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e4aee77c0f790101",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 103,
+      "line_end": 103,
+      "raw_text": "./environment.md#task-silent",
+      "normalized": "./environment.md#task-silent",
+      "message": "broken anchor `#task-silent` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_silent`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 103,
+        "line_end": 103,
+        "old_text": "./environment.md#task-silent",
+        "new_text": "./environment.md#task_silent",
+        "description": "Update broken anchor to `#task_silent`"
+      }
+    },
+    {
+      "id": "36b9102663bf701a",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 115,
+      "line_end": 115,
+      "raw_text": "./cli.md#c-color",
+      "normalized": "./cli.md#c-color",
+      "message": "broken anchor `#c-color` in `website/src/latest/docs/reference/cli.md`. did you mean `#-c---color`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/cli.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 115,
+        "line_end": 115,
+        "old_text": "./cli.md#c-color",
+        "new_text": "./cli.md#-c---color",
+        "description": "Update broken anchor to `#-c---color`"
+      }
+    },
+    {
+      "id": "98ba53eecc799f4b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 116,
+      "line_end": 116,
+      "raw_text": "TASK_COLOR",
+      "normalized": "TASK_COLOR",
+      "message": "env var TASK_COLOR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "61d0059f73dc9c1e",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 116,
+      "line_end": 116,
+      "raw_text": "./environment.md#task-color",
+      "normalized": "./environment.md#task-color",
+      "message": "broken anchor `#task-color` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_color`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 116,
+        "line_end": 116,
+        "old_text": "./environment.md#task-color",
+        "new_text": "./environment.md#task_color",
+        "description": "Update broken anchor to `#task_color`"
+      }
+    },
+    {
+      "id": "409ab991e684e2fa",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 128,
+      "line_end": 128,
+      "raw_text": "./cli.md#disable-fuzzy",
+      "normalized": "./cli.md#disable-fuzzy",
+      "message": "broken anchor `#disable-fuzzy` in `website/src/latest/docs/reference/cli.md`. did you mean `#--disable-fuzzy`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/cli.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 128,
+        "line_end": 128,
+        "old_text": "./cli.md#disable-fuzzy",
+        "new_text": "./cli.md#--disable-fuzzy",
+        "description": "Update broken anchor to `#--disable-fuzzy`"
+      }
+    },
+    {
+      "id": "3d4aaf3ea7b32f4e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 130,
+      "line_end": 130,
+      "raw_text": "TASK_DISABLE_FUZZY",
+      "normalized": "TASK_DISABLE_FUZZY",
+      "message": "env var TASK_DISABLE_FUZZY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ae44625e01d58abf",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 130,
+      "line_end": 130,
+      "raw_text": "./environment.md#task-disable-fuzzy",
+      "normalized": "./environment.md#task-disable-fuzzy",
+      "message": "broken anchor `#task-disable-fuzzy` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_disable_fuzzy`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 130,
+        "line_end": 130,
+        "old_text": "./environment.md#task-disable-fuzzy",
+        "new_text": "./environment.md#task_disable_fuzzy",
+        "description": "Update broken anchor to `#task_disable_fuzzy`"
+      }
+    },
+    {
+      "id": "f2f054ea0c18b338",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 141,
+      "line_end": 141,
+      "raw_text": "./cli.md#c-concurrency-number",
+      "normalized": "./cli.md#c-concurrency-number",
+      "message": "broken anchor `#c-concurrency-number` in `website/src/latest/docs/reference/cli.md`. did you mean `#-c---concurrency-number`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/cli.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 141,
+        "line_end": 141,
+        "old_text": "./cli.md#c-concurrency-number",
+        "new_text": "./cli.md#-c---concurrency-number",
+        "description": "Update broken anchor to `#-c---concurrency-number`"
+      }
+    },
+    {
+      "id": "7b586c256d74cba0",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 143,
+      "line_end": 143,
+      "raw_text": "TASK_CONCURRENCY",
+      "normalized": "TASK_CONCURRENCY",
+      "message": "env var TASK_CONCURRENCY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4bac2526ba7c0593",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 143,
+      "line_end": 143,
+      "raw_text": "./environment.md#task-concurrency",
+      "normalized": "./environment.md#task-concurrency",
+      "message": "broken anchor `#task-concurrency` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_concurrency`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 143,
+        "line_end": 143,
+        "old_text": "./environment.md#task-concurrency",
+        "new_text": "./environment.md#task_concurrency",
+        "description": "Update broken anchor to `#task_concurrency`"
+      }
+    },
+    {
+      "id": "bef56174d147a3e0",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 154,
+      "line_end": 154,
+      "raw_text": "./cli.md#f-failfast",
+      "normalized": "./cli.md#f-failfast",
+      "message": "broken anchor `#f-failfast` in `website/src/latest/docs/reference/cli.md`. did you mean `#-f---failfast`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/cli.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 154,
+        "line_end": 154,
+        "old_text": "./cli.md#f-failfast",
+        "new_text": "./cli.md#-f---failfast",
+        "description": "Update broken anchor to `#-f---failfast`"
+      }
+    },
+    {
+      "id": "3468bd1a1c8deead",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 155,
+      "line_end": 155,
+      "raw_text": "TASK_FAILFAST",
+      "normalized": "TASK_FAILFAST",
+      "message": "env var TASK_FAILFAST is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "80b6c36a44b30649",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 155,
+      "line_end": 155,
+      "raw_text": "./environment.md#task-failfast",
+      "normalized": "./environment.md#task-failfast",
+      "message": "broken anchor `#task-failfast` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_failfast`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 155,
+        "line_end": 155,
+        "old_text": "./environment.md#task-failfast",
+        "new_text": "./environment.md#task_failfast",
+        "description": "Update broken anchor to `#task_failfast`"
+      }
+    },
+    {
+      "id": "b044e2a0e7d55147",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 181,
+      "line_end": 181,
+      "raw_text": "TASK_TEMP_DIR",
+      "normalized": "TASK_TEMP_DIR",
+      "message": "env var TASK_TEMP_DIR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "04a18de54ec5b047",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 181,
+      "line_end": 181,
+      "raw_text": "./environment.md#task-temp-dir",
+      "normalized": "./environment.md#task-temp-dir",
+      "message": "broken anchor `#task-temp-dir` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_temp_dir`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 181,
+        "line_end": 181,
+        "old_text": "./environment.md#task-temp-dir",
+        "new_text": "./environment.md#task_temp_dir",
+        "description": "Update broken anchor to `#task_temp_dir`"
+      }
+    },
+    {
+      "id": "f217b7d379f873bb",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 198,
+      "line_end": 198,
+      "raw_text": "TASK_COREUTILS",
+      "normalized": "TASK_COREUTILS",
+      "message": "env var TASK_COREUTILS is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "152902a74c19229c",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 198,
+      "line_end": 198,
+      "raw_text": "./environment.md#task-coreutils",
+      "normalized": "./environment.md#task-coreutils",
+      "message": "broken anchor `#task-coreutils` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_coreutils`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 198,
+        "line_end": 198,
+        "old_text": "./environment.md#task-coreutils",
+        "new_text": "./environment.md#task_coreutils",
+        "description": "Update broken anchor to `#task_coreutils`"
+      }
+    },
+    {
+      "id": "99f3a5ce8159271f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 217,
+      "line_end": 217,
+      "raw_text": "TASK_REMOTE_INSECURE",
+      "normalized": "TASK_REMOTE_INSECURE",
+      "message": "env var TASK_REMOTE_INSECURE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fc678dc4cae18e91",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 217,
+      "line_end": 217,
+      "raw_text": "./environment.md#task-remote-insecure",
+      "normalized": "./environment.md#task-remote-insecure",
+      "message": "broken anchor `#task-remote-insecure` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_remote_insecure`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 217,
+        "line_end": 217,
+        "old_text": "./environment.md#task-remote-insecure",
+        "new_text": "./environment.md#task_remote_insecure",
+        "description": "Update broken anchor to `#task_remote_insecure`"
+      }
+    },
+    {
+      "id": "aa145302879c9cd4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 231,
+      "line_end": 231,
+      "raw_text": "TASK_REMOTE_OFFLINE",
+      "normalized": "TASK_REMOTE_OFFLINE",
+      "message": "env var TASK_REMOTE_OFFLINE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0c8d7d6761b3e2ea",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 231,
+      "line_end": 231,
+      "raw_text": "./environment.md#task-remote-offline",
+      "normalized": "./environment.md#task-remote-offline",
+      "message": "broken anchor `#task-remote-offline` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_remote_offline`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 231,
+        "line_end": 231,
+        "old_text": "./environment.md#task-remote-offline",
+        "new_text": "./environment.md#task_remote_offline",
+        "description": "Update broken anchor to `#task_remote_offline`"
+      }
+    },
+    {
+      "id": "9eda32c83fa6ba35",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 246,
+      "line_end": 246,
+      "raw_text": "TASK_REMOTE_TIMEOUT",
+      "normalized": "TASK_REMOTE_TIMEOUT",
+      "message": "env var TASK_REMOTE_TIMEOUT is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "484dfc3295f4b07d",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 246,
+      "line_end": 246,
+      "raw_text": "./environment.md#task-remote-timeout",
+      "normalized": "./environment.md#task-remote-timeout",
+      "message": "broken anchor `#task-remote-timeout` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_remote_timeout`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 246,
+        "line_end": 246,
+        "old_text": "./environment.md#task-remote-timeout",
+        "new_text": "./environment.md#task_remote_timeout",
+        "description": "Update broken anchor to `#task_remote_timeout`"
+      }
+    },
+    {
+      "id": "4d3616b1483f7ced",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 262,
+      "line_end": 262,
+      "raw_text": "TASK_REMOTE_CACHE_EXPIRY",
+      "normalized": "TASK_REMOTE_CACHE_EXPIRY",
+      "message": "env var TASK_REMOTE_CACHE_EXPIRY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "97061441c2f5e29a",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 262,
+      "line_end": 262,
+      "raw_text": "./environment.md#task-remote-cache-expiry",
+      "normalized": "./environment.md#task-remote-cache-expiry",
+      "message": "broken anchor `#task-remote-cache-expiry` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_remote_cache_expiry`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 262,
+        "line_end": 262,
+        "old_text": "./environment.md#task-remote-cache-expiry",
+        "new_text": "./environment.md#task_remote_cache_expiry",
+        "description": "Update broken anchor to `#task_remote_cache_expiry`"
+      }
+    },
+    {
+      "id": "2ed339ee35ee52f8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 277,
+      "line_end": 277,
+      "raw_text": "TASK_REMOTE_CACHE_DIR",
+      "normalized": "TASK_REMOTE_CACHE_DIR",
+      "message": "env var TASK_REMOTE_CACHE_DIR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dabe674786ea75f4",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 277,
+      "line_end": 277,
+      "raw_text": "./environment.md#task-remote-cache-dir",
+      "normalized": "./environment.md#task-remote-cache-dir",
+      "message": "broken anchor `#task-remote-cache-dir` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_remote_cache_dir`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 277,
+        "line_end": 277,
+        "old_text": "./environment.md#task-remote-cache-dir",
+        "new_text": "./environment.md#task_remote_cache_dir",
+        "description": "Update broken anchor to `#task_remote_cache_dir`"
+      }
+    },
+    {
+      "id": "0a14efd7a9f8df0f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 292,
+      "line_end": 292,
+      "raw_text": "TASK_REMOTE_TRUSTED_HOSTS",
+      "normalized": "TASK_REMOTE_TRUSTED_HOSTS",
+      "message": "env var TASK_REMOTE_TRUSTED_HOSTS is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8dc3e2aa8ad75a81",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 292,
+      "line_end": 292,
+      "raw_text": "./environment.md#task-remote-trusted-hosts",
+      "normalized": "./environment.md#task-remote-trusted-hosts",
+      "message": "broken anchor `#task-remote-trusted-hosts` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_remote_trusted_hosts`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 292,
+        "line_end": 292,
+        "old_text": "./environment.md#task-remote-trusted-hosts",
+        "new_text": "./environment.md#task_remote_trusted_hosts",
+        "description": "Update broken anchor to `#task_remote_trusted_hosts`"
+      }
+    },
+    {
+      "id": "076f5855cf0a08bc",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 350,
+      "line_end": 350,
+      "raw_text": "#remote-trusted-hosts",
+      "normalized": "#remote-trusted-hosts",
+      "message": "broken anchor `#remote-trusted-hosts` in `website/src/latest/docs/reference/config.md`. did you mean `#remotetrusted-hosts`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/config.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/config.md",
+        "line_start": 350,
+        "line_end": 350,
+        "old_text": "#remote-trusted-hosts",
+        "new_text": "#remotetrusted-hosts",
+        "description": "Update broken anchor to `#remotetrusted-hosts`"
+      }
+    },
+    {
+      "id": "5f520225735ed0d2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/environment.md",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_text": "TASK_",
+      "normalized": "TASK_",
+      "message": "env var TASK_ is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "284e7f5e8d69f597",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/environment.md",
+      "line_start": 92,
+      "line_end": 92,
+      "raw_text": "./cli.md#o-output-mode",
+      "normalized": "./cli.md#o-output-mode",
+      "message": "broken anchor `#o-output-mode` in `website/src/latest/docs/reference/cli.md`. did you mean `#-o---output-mode`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/cli.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/environment.md",
+        "line_start": 92,
+        "line_end": 92,
+        "old_text": "./cli.md#o-output-mode",
+        "new_text": "./cli.md#-o---output-mode",
+        "description": "Update broken anchor to `#-o---output-mode`"
+      }
+    },
+    {
+      "id": "1ed863e72ad08c0b",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/environment.md",
+      "line_start": 100,
+      "line_end": 100,
+      "raw_text": "./cli.md#output-group-begin-template",
+      "normalized": "./cli.md#output-group-begin-template",
+      "message": "broken anchor `#output-group-begin-template` in `website/src/latest/docs/reference/cli.md`. did you mean `#--output-group-begin-template`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/cli.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/environment.md",
+        "line_start": 100,
+        "line_end": 100,
+        "old_text": "./cli.md#output-group-begin-template",
+        "new_text": "./cli.md#--output-group-begin-template",
+        "description": "Update broken anchor to `#--output-group-begin-template`"
+      }
+    },
+    {
+      "id": "dec7cb404c0c99f0",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/environment.md",
+      "line_start": 108,
+      "line_end": 108,
+      "raw_text": "./cli.md#output-group-end-template",
+      "normalized": "./cli.md#output-group-end-template",
+      "message": "broken anchor `#output-group-end-template` in `website/src/latest/docs/reference/cli.md`. did you mean `#--output-group-end-template`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/cli.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/environment.md",
+        "line_start": 108,
+        "line_end": 108,
+        "old_text": "./cli.md#output-group-end-template",
+        "new_text": "./cli.md#--output-group-end-template",
+        "description": "Update broken anchor to `#--output-group-end-template`"
+      }
+    },
+    {
+      "id": "cfb9a1615c9764a1",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/environment.md",
+      "line_start": 117,
+      "line_end": 117,
+      "raw_text": "./cli.md#output-group-error-only",
+      "normalized": "./cli.md#output-group-error-only",
+      "message": "broken anchor `#output-group-error-only` in `website/src/latest/docs/reference/cli.md`. did you mean `#--output-group-error-only`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/cli.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/environment.md",
+        "line_start": 117,
+        "line_end": 117,
+        "old_text": "./cli.md#output-group-error-only",
+        "new_text": "./cli.md#--output-group-error-only",
+        "description": "Update broken anchor to `#--output-group-error-only`"
+      }
+    },
+    {
+      "id": "edf202484835a3c3",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/environment.md",
+      "line_start": 139,
+      "line_end": 139,
+      "raw_text": "#task-coreutils",
+      "normalized": "#task-coreutils",
+      "message": "broken anchor `#task-coreutils` in `website/src/latest/docs/reference/environment.md`. did you mean `#task_coreutils`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/environment.md",
+        "line_start": 139,
+        "line_end": 139,
+        "old_text": "#task-coreutils",
+        "new_text": "#task_coreutils",
+        "description": "Update broken anchor to `#task_coreutils`"
+      }
+    },
+    {
+      "id": "3f03eaa47067cb55",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/schema.md",
+      "line_start": 989,
+      "line_end": 989,
+      "raw_text": "./templating.md#exit-code",
+      "normalized": "./templating.md#exit-code",
+      "message": "broken anchor `#exit-code` in `website/src/latest/docs/reference/templating.md`. did you mean `#exit_code`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/templating.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/reference/schema.md",
+        "line_start": 989,
+        "line_end": 989,
+        "old_text": "./templating.md#exit-code",
+        "new_text": "./templating.md#exit_code",
+        "description": "Update broken anchor to `#exit_code`"
+      }
+    },
+    {
+      "id": "c6393d380f680060",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/remote-taskfiles.md",
+      "line_start": 103,
+      "line_end": 103,
+      "raw_text": "./reference/config.md#remote-headers",
+      "normalized": "./reference/config.md#remote-headers",
+      "message": "broken anchor `#remote-headers` in `website/src/latest/docs/reference/config.md`. did you mean `#remoteheaders`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/config.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/remote-taskfiles.md",
+        "line_start": 103,
+        "line_end": 103,
+        "old_text": "./reference/config.md#remote-headers",
+        "new_text": "./reference/config.md#remoteheaders",
+        "description": "Update broken anchor to `#remoteheaders`"
+      }
+    },
+    {
+      "id": "8b26139083b28842",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/remote-taskfiles.md",
+      "line_start": 193,
+      "line_end": 193,
+      "raw_text": "./reference/config.md#remote-trusted-hosts",
+      "normalized": "./reference/config.md#remote-trusted-hosts",
+      "message": "broken anchor `#remote-trusted-hosts` in `website/src/latest/docs/reference/config.md`. did you mean `#remotetrusted-hosts`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/config.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/remote-taskfiles.md",
+        "line_start": 193,
+        "line_end": 193,
+        "old_text": "./reference/config.md#remote-trusted-hosts",
+        "new_text": "./reference/config.md#remotetrusted-hosts",
+        "description": "Update broken anchor to `#remotetrusted-hosts`"
+      }
+    },
+    {
+      "id": "3e625deb86414c86",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/remote-taskfiles.md",
+      "line_start": 299,
+      "line_end": 299,
+      "raw_text": "TASK_REMOTE_OFFLINE",
+      "normalized": "TASK_REMOTE_OFFLINE",
+      "message": "env var TASK_REMOTE_OFFLINE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "48408c46e99fef8c",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/remote-taskfiles.md",
+      "line_start": 311,
+      "line_end": 311,
+      "raw_text": "./reference/config.md#remote-cache-dir",
+      "normalized": "./reference/config.md#remote-cache-dir",
+      "message": "broken anchor `#remote-cache-dir` in `website/src/latest/docs/reference/config.md`. did you mean `#remotecache-dir`?",
+      "evidence": [
+        {
+          "file": "website/src/latest/docs/reference/config.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/remote-taskfiles.md",
+        "line_start": 311,
+        "line_end": 311,
+        "old_text": "./reference/config.md#remote-cache-dir",
+        "new_text": "./reference/config.md#remotecache-dir",
+        "description": "Update broken anchor to `#remotecache-dir`"
+      }
+    },
+    {
+      "id": "3d8bc5c5920d6e93",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/remote-taskfiles.md",
+      "line_start": 312,
+      "line_end": 312,
+      "raw_text": "TASK_REMOTE_CACHE_DIR",
+      "normalized": "TASK_REMOTE_CACHE_DIR",
+      "message": "env var TASK_REMOTE_CACHE_DIR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "73e89b132b3d54f3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/experiments/index.md",
+      "line_start": 51,
+      "line_end": 51,
+      "raw_text": "TASK_X_FEATURE=1",
+      "normalized": "TASK_X_FEATURE",
+      "message": "env var TASK_X_FEATURE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8a8b594d9f455c84",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/experiments/remote-taskfiles.md",
+      "line_start": 11,
+      "line_end": 11,
+      "raw_text": "../changelog.md#v3-51-1-2026-05-16",
+      "normalized": "../changelog.md#v3-51-1-2026-05-16",
+      "message": "broken anchor `#v3-51-1-2026-05-16` in `website/src/next/docs/changelog.md`. did you mean `#v3511---2026-05-16`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/changelog.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/experiments/remote-taskfiles.md",
+        "line_start": 11,
+        "line_end": 11,
+        "old_text": "../changelog.md#v3-51-1-2026-05-16",
+        "new_text": "../changelog.md#v3511---2026-05-16",
+        "description": "Update broken anchor to `#v3511---2026-05-16`"
+      }
+    },
+    {
+      "id": "14cf357c31b885d6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/faq.md",
+      "line_start": 110,
+      "line_end": 110,
+      "raw_text": "TASK_COREUTILS",
+      "normalized": "TASK_COREUTILS",
+      "message": "env var TASK_COREUTILS is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7d64dd80b4bcfd40",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/faq.md",
+      "line_start": 110,
+      "line_end": 110,
+      "raw_text": "./reference/environment.md#task-coreutils",
+      "normalized": "./reference/environment.md#task-coreutils",
+      "message": "broken anchor `#task-coreutils` in `website/src/next/docs/reference/environment.md`. did you mean `#task_coreutils`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/faq.md",
+        "line_start": 110,
+        "line_end": 110,
+        "old_text": "./reference/environment.md#task-coreutils",
+        "new_text": "./reference/environment.md#task_coreutils",
+        "description": "Update broken anchor to `#task_coreutils`"
+      }
+    },
+    {
+      "id": "fe64e99637773e4f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/guide/environment.md",
+      "line_start": 75,
+      "line_end": 75,
+      "raw_text": "GREETING=Hello from .env!",
+      "normalized": "GREETING",
+      "message": "env var GREETING is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ef08525aaf95a17b",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/guide/includes.md",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_text": "docs/README.md",
+      "normalized": "docs/README.md",
+      "message": "path `docs/README.md` does not exist. did you mean `README.md`?",
+      "evidence": [
+        {
+          "file": "README.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/guide/includes.md",
+        "line_start": 19,
+        "line_end": 19,
+        "old_text": "docs/README.md",
+        "new_text": "README.md",
+        "description": "Replace `docs/README.md` with `README.md`"
+      }
+    },
+    {
+      "id": "31900ab1fe1d3622",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/guide/secret-variables.md",
+      "line_start": 31,
+      "line_end": 31,
+      "raw_text": "MY_API_TOKEN",
+      "normalized": "MY_API_TOKEN",
+      "message": "env var MY_API_TOKEN is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8cecd0743db50c4b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/guide/up-to-date.md",
+      "line_start": 231,
+      "line_end": 231,
+      "raw_text": "TASK_TEMP_DIR='~/.task'",
+      "normalized": "TASK_TEMP_DIR",
+      "message": "env var TASK_TEMP_DIR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a828889d6a9f7461",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 110,
+      "line_end": 110,
+      "raw_text": "TASK_VERBOSE",
+      "normalized": "TASK_VERBOSE",
+      "message": "env var TASK_VERBOSE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "475145f3feb4d8d3",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 110,
+      "line_end": 110,
+      "raw_text": "./environment.md#task-verbose",
+      "normalized": "./environment.md#task-verbose",
+      "message": "broken anchor `#task-verbose` in `website/src/next/docs/reference/environment.md`. did you mean `#task_verbose`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/cli.md",
+        "line_start": 110,
+        "line_end": 110,
+        "old_text": "./environment.md#task-verbose",
+        "new_text": "./environment.md#task_verbose",
+        "description": "Update broken anchor to `#task_verbose`"
+      }
+    },
+    {
+      "id": "ad271c6edd406ace",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 121,
+      "line_end": 121,
+      "raw_text": "TASK_SILENT",
+      "normalized": "TASK_SILENT",
+      "message": "env var TASK_SILENT is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "417270dd4bc0d564",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 121,
+      "line_end": 121,
+      "raw_text": "./environment.md#task-silent",
+      "normalized": "./environment.md#task-silent",
+      "message": "broken anchor `#task-silent` in `website/src/next/docs/reference/environment.md`. did you mean `#task_silent`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/cli.md",
+        "line_start": 121,
+        "line_end": 121,
+        "old_text": "./environment.md#task-silent",
+        "new_text": "./environment.md#task_silent",
+        "description": "Update broken anchor to `#task_silent`"
+      }
+    },
+    {
+      "id": "e254bb5357b96ec7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 134,
+      "line_end": 134,
+      "raw_text": "TASK_DISABLE_FUZZY",
+      "normalized": "TASK_DISABLE_FUZZY",
+      "message": "env var TASK_DISABLE_FUZZY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b5ab639c04b813f7",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 134,
+      "line_end": 134,
+      "raw_text": "./environment.md#task-disable-fuzzy",
+      "normalized": "./environment.md#task-disable-fuzzy",
+      "message": "broken anchor `#task-disable-fuzzy` in `website/src/next/docs/reference/environment.md`. did you mean `#task_disable_fuzzy`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/cli.md",
+        "line_start": 134,
+        "line_end": 134,
+        "old_text": "./environment.md#task-disable-fuzzy",
+        "new_text": "./environment.md#task_disable_fuzzy",
+        "description": "Update broken anchor to `#task_disable_fuzzy`"
+      }
+    },
+    {
+      "id": "66f1e4d7385da8ac",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 149,
+      "line_end": 149,
+      "raw_text": "TASK_FAILFAST",
+      "normalized": "TASK_FAILFAST",
+      "message": "env var TASK_FAILFAST is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "51b05ea3bb78a442",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 149,
+      "line_end": 149,
+      "raw_text": "./environment.md#task-failfast",
+      "normalized": "./environment.md#task-failfast",
+      "message": "broken anchor `#task-failfast` in `website/src/next/docs/reference/environment.md`. did you mean `#task_failfast`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/cli.md",
+        "line_start": 149,
+        "line_end": 149,
+        "old_text": "./environment.md#task-failfast",
+        "new_text": "./environment.md#task_failfast",
+        "description": "Update broken anchor to `#task_failfast`"
+      }
+    },
+    {
+      "id": "6754550514a4bb74",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 167,
+      "line_end": 167,
+      "raw_text": "TASK_DRY",
+      "normalized": "TASK_DRY",
+      "message": "env var TASK_DRY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5f0aba7b5aa9d830",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 167,
+      "line_end": 167,
+      "raw_text": "./environment.md#task-dry",
+      "normalized": "./environment.md#task-dry",
+      "message": "broken anchor `#task-dry` in `website/src/next/docs/reference/environment.md`. did you mean `#task_dry`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/cli.md",
+        "line_start": 167,
+        "line_end": 167,
+        "old_text": "./environment.md#task-dry",
+        "new_text": "./environment.md#task_dry",
+        "description": "Update broken anchor to `#task_dry`"
+      }
+    },
+    {
+      "id": "63091fe931b908a8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 187,
+      "line_end": 187,
+      "raw_text": "TASK_CONCURRENCY",
+      "normalized": "TASK_CONCURRENCY",
+      "message": "env var TASK_CONCURRENCY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "40c99cf73aa99f5a",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 187,
+      "line_end": 187,
+      "raw_text": "./environment.md#task-concurrency",
+      "normalized": "./environment.md#task-concurrency",
+      "message": "broken anchor `#task-concurrency` in `website/src/next/docs/reference/environment.md`. did you mean `#task_concurrency`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/cli.md",
+        "line_start": 187,
+        "line_end": 187,
+        "old_text": "./environment.md#task-concurrency",
+        "new_text": "./environment.md#task_concurrency",
+        "description": "Update broken anchor to `#task_concurrency`"
+      }
+    },
+    {
+      "id": "f054eb7fa03bd887",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 233,
+      "line_end": 233,
+      "raw_text": "TASK_TEMP_DIR",
+      "normalized": "TASK_TEMP_DIR",
+      "message": "env var TASK_TEMP_DIR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ddd2928a0be21b3e",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 233,
+      "line_end": 233,
+      "raw_text": "./environment.md#task-temp-dir",
+      "normalized": "./environment.md#task-temp-dir",
+      "message": "broken anchor `#task-temp-dir` in `website/src/next/docs/reference/environment.md`. did you mean `#task_temp_dir`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/cli.md",
+        "line_start": 233,
+        "line_end": 233,
+        "old_text": "./environment.md#task-temp-dir",
+        "new_text": "./environment.md#task_temp_dir",
+        "description": "Update broken anchor to `#task_temp_dir`"
+      }
+    },
+    {
+      "id": "b09729f7666239e5",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 245,
+      "line_end": 245,
+      "raw_text": "TASK_OUTPUT",
+      "normalized": "TASK_OUTPUT",
+      "message": "env var TASK_OUTPUT is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0b1f6b1b50588e42",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 245,
+      "line_end": 245,
+      "raw_text": "./environment.md#task-output",
+      "normalized": "./environment.md#task-output",
+      "message": "broken anchor `#task-output` in `website/src/next/docs/reference/environment.md`. did you mean `#task_output`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/cli.md",
+        "line_start": 245,
+        "line_end": 245,
+        "old_text": "./environment.md#task-output",
+        "new_text": "./environment.md#task_output",
+        "description": "Update broken anchor to `#task_output`"
+      }
+    },
+    {
+      "id": "6b8442b9766d3e78",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 256,
+      "line_end": 256,
+      "raw_text": "TASK_OUTPUT_GROUP_BEGIN",
+      "normalized": "TASK_OUTPUT_GROUP_BEGIN",
+      "message": "env var TASK_OUTPUT_GROUP_BEGIN is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "eaf11ce34caaf98e",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 256,
+      "line_end": 256,
+      "raw_text": "./environment.md#task-output-group-begin",
+      "normalized": "./environment.md#task-output-group-begin",
+      "message": "broken anchor `#task-output-group-begin` in `website/src/next/docs/reference/environment.md`. did you mean `#task_output_group_begin`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/cli.md",
+        "line_start": 256,
+        "line_end": 256,
+        "old_text": "./environment.md#task-output-group-begin",
+        "new_text": "./environment.md#task_output_group_begin",
+        "description": "Update broken anchor to `#task_output_group_begin`"
+      }
+    },
+    {
+      "id": "f00554d9081edafe",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 267,
+      "line_end": 267,
+      "raw_text": "TASK_OUTPUT_GROUP_END",
+      "normalized": "TASK_OUTPUT_GROUP_END",
+      "message": "env var TASK_OUTPUT_GROUP_END is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f059a31edced71bf",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 267,
+      "line_end": 267,
+      "raw_text": "./environment.md#task-output-group-end",
+      "normalized": "./environment.md#task-output-group-end",
+      "message": "broken anchor `#task-output-group-end` in `website/src/next/docs/reference/environment.md`. did you mean `#task_output_group_end`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/cli.md",
+        "line_start": 267,
+        "line_end": 267,
+        "old_text": "./environment.md#task-output-group-end",
+        "new_text": "./environment.md#task_output_group_end",
+        "description": "Update broken anchor to `#task_output_group_end`"
+      }
+    },
+    {
+      "id": "32ec678fdc297f5a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 278,
+      "line_end": 278,
+      "raw_text": "TASK_OUTPUT_GROUP_ERROR_ONLY",
+      "normalized": "TASK_OUTPUT_GROUP_ERROR_ONLY",
+      "message": "env var TASK_OUTPUT_GROUP_ERROR_ONLY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "77211d101311b025",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 278,
+      "line_end": 278,
+      "raw_text": "./environment.md#task-output-group-error-only",
+      "normalized": "./environment.md#task-output-group-error-only",
+      "message": "broken anchor `#task-output-group-error-only` in `website/src/next/docs/reference/environment.md`. did you mean `#task_output_group_error_only`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/cli.md",
+        "line_start": 278,
+        "line_end": 278,
+        "old_text": "./environment.md#task-output-group-error-only",
+        "new_text": "./environment.md#task_output_group_error_only",
+        "description": "Update broken anchor to `#task_output_group_error_only`"
+      }
+    },
+    {
+      "id": "dc43f43f04817710",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 289,
+      "line_end": 289,
+      "raw_text": "TASK_COLOR",
+      "normalized": "TASK_COLOR",
+      "message": "env var TASK_COLOR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "277f5139caee0429",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 289,
+      "line_end": 289,
+      "raw_text": "./environment.md#task-color",
+      "normalized": "./environment.md#task-color",
+      "message": "broken anchor `#task-color` in `website/src/next/docs/reference/environment.md`. did you mean `#task_color`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/cli.md",
+        "line_start": 289,
+        "line_end": 289,
+        "old_text": "./environment.md#task-color",
+        "new_text": "./environment.md#task_color",
+        "description": "Update broken anchor to `#task_color`"
+      }
+    },
+    {
+      "id": "fe784d3e0569ecc3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 362,
+      "line_end": 362,
+      "raw_text": "TASK_ASSUME_YES",
+      "normalized": "TASK_ASSUME_YES",
+      "message": "env var TASK_ASSUME_YES is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4433ded18ef32bac",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 362,
+      "line_end": 362,
+      "raw_text": "./environment.md#task-assume-yes",
+      "normalized": "./environment.md#task-assume-yes",
+      "message": "broken anchor `#task-assume-yes` in `website/src/next/docs/reference/environment.md`. did you mean `#task_assume_yes`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/cli.md",
+        "line_start": 362,
+        "line_end": 362,
+        "old_text": "./environment.md#task-assume-yes",
+        "new_text": "./environment.md#task_assume_yes",
+        "description": "Update broken anchor to `#task_assume_yes`"
+      }
+    },
+    {
+      "id": "bfe25f1b1f3c8fb4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 378,
+      "line_end": 378,
+      "raw_text": "TASK_INTERACTIVE",
+      "normalized": "TASK_INTERACTIVE",
+      "message": "env var TASK_INTERACTIVE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ab2f6b231f739ea3",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 378,
+      "line_end": 378,
+      "raw_text": "./environment.md#task-interactive",
+      "normalized": "./environment.md#task-interactive",
+      "message": "broken anchor `#task-interactive` in `website/src/next/docs/reference/environment.md`. did you mean `#task_interactive`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/cli.md",
+        "line_start": 378,
+        "line_end": 378,
+        "old_text": "./environment.md#task-interactive",
+        "new_text": "./environment.md#task_interactive",
+        "description": "Update broken anchor to `#task_interactive`"
+      }
+    },
+    {
+      "id": "9154f7bd2990d917",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 90,
+      "line_end": 90,
+      "raw_text": "./cli.md#v-verbose",
+      "normalized": "./cli.md#v-verbose",
+      "message": "broken anchor `#v-verbose` in `website/src/next/docs/reference/cli.md`. did you mean `#-v---verbose`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/cli.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 90,
+        "line_end": 90,
+        "old_text": "./cli.md#v-verbose",
+        "new_text": "./cli.md#-v---verbose",
+        "description": "Update broken anchor to `#-v---verbose`"
+      }
+    },
+    {
+      "id": "e62fe06c9e2f3df6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 91,
+      "line_end": 91,
+      "raw_text": "TASK_VERBOSE",
+      "normalized": "TASK_VERBOSE",
+      "message": "env var TASK_VERBOSE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7f8e514d561fcdfd",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 91,
+      "line_end": 91,
+      "raw_text": "./environment.md#task-verbose",
+      "normalized": "./environment.md#task-verbose",
+      "message": "broken anchor `#task-verbose` in `website/src/next/docs/reference/environment.md`. did you mean `#task_verbose`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 91,
+        "line_end": 91,
+        "old_text": "./environment.md#task-verbose",
+        "new_text": "./environment.md#task_verbose",
+        "description": "Update broken anchor to `#task_verbose`"
+      }
+    },
+    {
+      "id": "be9214fb26ba5e23",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 102,
+      "line_end": 102,
+      "raw_text": "./cli.md#s-silent",
+      "normalized": "./cli.md#s-silent",
+      "message": "broken anchor `#s-silent` in `website/src/next/docs/reference/cli.md`. did you mean `#-s---silent`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/cli.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 102,
+        "line_end": 102,
+        "old_text": "./cli.md#s-silent",
+        "new_text": "./cli.md#-s---silent",
+        "description": "Update broken anchor to `#-s---silent`"
+      }
+    },
+    {
+      "id": "ac5df7ca9e131dd1",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 103,
+      "line_end": 103,
+      "raw_text": "TASK_SILENT",
+      "normalized": "TASK_SILENT",
+      "message": "env var TASK_SILENT is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ca1e08fbf4f93944",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 103,
+      "line_end": 103,
+      "raw_text": "./environment.md#task-silent",
+      "normalized": "./environment.md#task-silent",
+      "message": "broken anchor `#task-silent` in `website/src/next/docs/reference/environment.md`. did you mean `#task_silent`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 103,
+        "line_end": 103,
+        "old_text": "./environment.md#task-silent",
+        "new_text": "./environment.md#task_silent",
+        "description": "Update broken anchor to `#task_silent`"
+      }
+    },
+    {
+      "id": "ad7e7ec8361dc104",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 115,
+      "line_end": 115,
+      "raw_text": "./cli.md#c-color",
+      "normalized": "./cli.md#c-color",
+      "message": "broken anchor `#c-color` in `website/src/next/docs/reference/cli.md`. did you mean `#-c---color`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/cli.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 115,
+        "line_end": 115,
+        "old_text": "./cli.md#c-color",
+        "new_text": "./cli.md#-c---color",
+        "description": "Update broken anchor to `#-c---color`"
+      }
+    },
+    {
+      "id": "536d26b35945dee4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 116,
+      "line_end": 116,
+      "raw_text": "TASK_COLOR",
+      "normalized": "TASK_COLOR",
+      "message": "env var TASK_COLOR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4ccb5c5cafe903a2",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 116,
+      "line_end": 116,
+      "raw_text": "./environment.md#task-color",
+      "normalized": "./environment.md#task-color",
+      "message": "broken anchor `#task-color` in `website/src/next/docs/reference/environment.md`. did you mean `#task_color`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 116,
+        "line_end": 116,
+        "old_text": "./environment.md#task-color",
+        "new_text": "./environment.md#task_color",
+        "description": "Update broken anchor to `#task_color`"
+      }
+    },
+    {
+      "id": "dd40e79074425de7",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 128,
+      "line_end": 128,
+      "raw_text": "./cli.md#disable-fuzzy",
+      "normalized": "./cli.md#disable-fuzzy",
+      "message": "broken anchor `#disable-fuzzy` in `website/src/next/docs/reference/cli.md`. did you mean `#--disable-fuzzy`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/cli.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 128,
+        "line_end": 128,
+        "old_text": "./cli.md#disable-fuzzy",
+        "new_text": "./cli.md#--disable-fuzzy",
+        "description": "Update broken anchor to `#--disable-fuzzy`"
+      }
+    },
+    {
+      "id": "cf7e7e5b5f8f565c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 130,
+      "line_end": 130,
+      "raw_text": "TASK_DISABLE_FUZZY",
+      "normalized": "TASK_DISABLE_FUZZY",
+      "message": "env var TASK_DISABLE_FUZZY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "55c6659446156991",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 130,
+      "line_end": 130,
+      "raw_text": "./environment.md#task-disable-fuzzy",
+      "normalized": "./environment.md#task-disable-fuzzy",
+      "message": "broken anchor `#task-disable-fuzzy` in `website/src/next/docs/reference/environment.md`. did you mean `#task_disable_fuzzy`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 130,
+        "line_end": 130,
+        "old_text": "./environment.md#task-disable-fuzzy",
+        "new_text": "./environment.md#task_disable_fuzzy",
+        "description": "Update broken anchor to `#task_disable_fuzzy`"
+      }
+    },
+    {
+      "id": "d33c0d386aa09197",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 141,
+      "line_end": 141,
+      "raw_text": "./cli.md#c-concurrency-number",
+      "normalized": "./cli.md#c-concurrency-number",
+      "message": "broken anchor `#c-concurrency-number` in `website/src/next/docs/reference/cli.md`. did you mean `#-c---concurrency-number`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/cli.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 141,
+        "line_end": 141,
+        "old_text": "./cli.md#c-concurrency-number",
+        "new_text": "./cli.md#-c---concurrency-number",
+        "description": "Update broken anchor to `#-c---concurrency-number`"
+      }
+    },
+    {
+      "id": "7faacef19a96c48a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 143,
+      "line_end": 143,
+      "raw_text": "TASK_CONCURRENCY",
+      "normalized": "TASK_CONCURRENCY",
+      "message": "env var TASK_CONCURRENCY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "33aed43402aafeac",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 143,
+      "line_end": 143,
+      "raw_text": "./environment.md#task-concurrency",
+      "normalized": "./environment.md#task-concurrency",
+      "message": "broken anchor `#task-concurrency` in `website/src/next/docs/reference/environment.md`. did you mean `#task_concurrency`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 143,
+        "line_end": 143,
+        "old_text": "./environment.md#task-concurrency",
+        "new_text": "./environment.md#task_concurrency",
+        "description": "Update broken anchor to `#task_concurrency`"
+      }
+    },
+    {
+      "id": "47bdfa9bd9fa885a",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 154,
+      "line_end": 154,
+      "raw_text": "./cli.md#f-failfast",
+      "normalized": "./cli.md#f-failfast",
+      "message": "broken anchor `#f-failfast` in `website/src/next/docs/reference/cli.md`. did you mean `#-f---failfast`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/cli.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 154,
+        "line_end": 154,
+        "old_text": "./cli.md#f-failfast",
+        "new_text": "./cli.md#-f---failfast",
+        "description": "Update broken anchor to `#-f---failfast`"
+      }
+    },
+    {
+      "id": "f01078805879c22e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 155,
+      "line_end": 155,
+      "raw_text": "TASK_FAILFAST",
+      "normalized": "TASK_FAILFAST",
+      "message": "env var TASK_FAILFAST is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c8bd1e7e5bc26b94",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 155,
+      "line_end": 155,
+      "raw_text": "./environment.md#task-failfast",
+      "normalized": "./environment.md#task-failfast",
+      "message": "broken anchor `#task-failfast` in `website/src/next/docs/reference/environment.md`. did you mean `#task_failfast`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 155,
+        "line_end": 155,
+        "old_text": "./environment.md#task-failfast",
+        "new_text": "./environment.md#task_failfast",
+        "description": "Update broken anchor to `#task_failfast`"
+      }
+    },
+    {
+      "id": "1026187db794d498",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 181,
+      "line_end": 181,
+      "raw_text": "TASK_TEMP_DIR",
+      "normalized": "TASK_TEMP_DIR",
+      "message": "env var TASK_TEMP_DIR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3a1c34a07944119b",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 181,
+      "line_end": 181,
+      "raw_text": "./environment.md#task-temp-dir",
+      "normalized": "./environment.md#task-temp-dir",
+      "message": "broken anchor `#task-temp-dir` in `website/src/next/docs/reference/environment.md`. did you mean `#task_temp_dir`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 181,
+        "line_end": 181,
+        "old_text": "./environment.md#task-temp-dir",
+        "new_text": "./environment.md#task_temp_dir",
+        "description": "Update broken anchor to `#task_temp_dir`"
+      }
+    },
+    {
+      "id": "adbe695219405d1c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 198,
+      "line_end": 198,
+      "raw_text": "TASK_COREUTILS",
+      "normalized": "TASK_COREUTILS",
+      "message": "env var TASK_COREUTILS is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5540515679c6b919",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 198,
+      "line_end": 198,
+      "raw_text": "./environment.md#task-coreutils",
+      "normalized": "./environment.md#task-coreutils",
+      "message": "broken anchor `#task-coreutils` in `website/src/next/docs/reference/environment.md`. did you mean `#task_coreutils`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 198,
+        "line_end": 198,
+        "old_text": "./environment.md#task-coreutils",
+        "new_text": "./environment.md#task_coreutils",
+        "description": "Update broken anchor to `#task_coreutils`"
+      }
+    },
+    {
+      "id": "f92b4ef8a503af8d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 217,
+      "line_end": 217,
+      "raw_text": "TASK_REMOTE_INSECURE",
+      "normalized": "TASK_REMOTE_INSECURE",
+      "message": "env var TASK_REMOTE_INSECURE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fb6680f319a6b893",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 217,
+      "line_end": 217,
+      "raw_text": "./environment.md#task-remote-insecure",
+      "normalized": "./environment.md#task-remote-insecure",
+      "message": "broken anchor `#task-remote-insecure` in `website/src/next/docs/reference/environment.md`. did you mean `#task_remote_insecure`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 217,
+        "line_end": 217,
+        "old_text": "./environment.md#task-remote-insecure",
+        "new_text": "./environment.md#task_remote_insecure",
+        "description": "Update broken anchor to `#task_remote_insecure`"
+      }
+    },
+    {
+      "id": "0a301d0f56aba9ab",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 231,
+      "line_end": 231,
+      "raw_text": "TASK_REMOTE_OFFLINE",
+      "normalized": "TASK_REMOTE_OFFLINE",
+      "message": "env var TASK_REMOTE_OFFLINE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ec2ff5f52886534b",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 231,
+      "line_end": 231,
+      "raw_text": "./environment.md#task-remote-offline",
+      "normalized": "./environment.md#task-remote-offline",
+      "message": "broken anchor `#task-remote-offline` in `website/src/next/docs/reference/environment.md`. did you mean `#task_remote_offline`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 231,
+        "line_end": 231,
+        "old_text": "./environment.md#task-remote-offline",
+        "new_text": "./environment.md#task_remote_offline",
+        "description": "Update broken anchor to `#task_remote_offline`"
+      }
+    },
+    {
+      "id": "fa90a0dcfc98a3d9",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 246,
+      "line_end": 246,
+      "raw_text": "TASK_REMOTE_TIMEOUT",
+      "normalized": "TASK_REMOTE_TIMEOUT",
+      "message": "env var TASK_REMOTE_TIMEOUT is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c08efc33fa4967f5",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 246,
+      "line_end": 246,
+      "raw_text": "./environment.md#task-remote-timeout",
+      "normalized": "./environment.md#task-remote-timeout",
+      "message": "broken anchor `#task-remote-timeout` in `website/src/next/docs/reference/environment.md`. did you mean `#task_remote_timeout`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 246,
+        "line_end": 246,
+        "old_text": "./environment.md#task-remote-timeout",
+        "new_text": "./environment.md#task_remote_timeout",
+        "description": "Update broken anchor to `#task_remote_timeout`"
+      }
+    },
+    {
+      "id": "9903d6467fc7ba07",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 262,
+      "line_end": 262,
+      "raw_text": "TASK_REMOTE_CACHE_EXPIRY",
+      "normalized": "TASK_REMOTE_CACHE_EXPIRY",
+      "message": "env var TASK_REMOTE_CACHE_EXPIRY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d646e93dfebec5de",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 262,
+      "line_end": 262,
+      "raw_text": "./environment.md#task-remote-cache-expiry",
+      "normalized": "./environment.md#task-remote-cache-expiry",
+      "message": "broken anchor `#task-remote-cache-expiry` in `website/src/next/docs/reference/environment.md`. did you mean `#task_remote_cache_expiry`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 262,
+        "line_end": 262,
+        "old_text": "./environment.md#task-remote-cache-expiry",
+        "new_text": "./environment.md#task_remote_cache_expiry",
+        "description": "Update broken anchor to `#task_remote_cache_expiry`"
+      }
+    },
+    {
+      "id": "e19d5f055b542dec",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 277,
+      "line_end": 277,
+      "raw_text": "TASK_REMOTE_CACHE_DIR",
+      "normalized": "TASK_REMOTE_CACHE_DIR",
+      "message": "env var TASK_REMOTE_CACHE_DIR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1e64795e2bf9c00c",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 277,
+      "line_end": 277,
+      "raw_text": "./environment.md#task-remote-cache-dir",
+      "normalized": "./environment.md#task-remote-cache-dir",
+      "message": "broken anchor `#task-remote-cache-dir` in `website/src/next/docs/reference/environment.md`. did you mean `#task_remote_cache_dir`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 277,
+        "line_end": 277,
+        "old_text": "./environment.md#task-remote-cache-dir",
+        "new_text": "./environment.md#task_remote_cache_dir",
+        "description": "Update broken anchor to `#task_remote_cache_dir`"
+      }
+    },
+    {
+      "id": "cf9bf0c6ac49ac44",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 292,
+      "line_end": 292,
+      "raw_text": "TASK_REMOTE_TRUSTED_HOSTS",
+      "normalized": "TASK_REMOTE_TRUSTED_HOSTS",
+      "message": "env var TASK_REMOTE_TRUSTED_HOSTS is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7e7e4989d062701b",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 292,
+      "line_end": 292,
+      "raw_text": "./environment.md#task-remote-trusted-hosts",
+      "normalized": "./environment.md#task-remote-trusted-hosts",
+      "message": "broken anchor `#task-remote-trusted-hosts` in `website/src/next/docs/reference/environment.md`. did you mean `#task_remote_trusted_hosts`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 292,
+        "line_end": 292,
+        "old_text": "./environment.md#task-remote-trusted-hosts",
+        "new_text": "./environment.md#task_remote_trusted_hosts",
+        "description": "Update broken anchor to `#task_remote_trusted_hosts`"
+      }
+    },
+    {
+      "id": "00c4a9dbcd251df5",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 350,
+      "line_end": 350,
+      "raw_text": "#remote-trusted-hosts",
+      "normalized": "#remote-trusted-hosts",
+      "message": "broken anchor `#remote-trusted-hosts` in `website/src/next/docs/reference/config.md`. did you mean `#remotetrusted-hosts`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/config.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/config.md",
+        "line_start": 350,
+        "line_end": 350,
+        "old_text": "#remote-trusted-hosts",
+        "new_text": "#remotetrusted-hosts",
+        "description": "Update broken anchor to `#remotetrusted-hosts`"
+      }
+    },
+    {
+      "id": "79ba2efc559fa386",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/environment.md",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_text": "TASK_",
+      "normalized": "TASK_",
+      "message": "env var TASK_ is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2fd4b198a2929bc5",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/environment.md",
+      "line_start": 92,
+      "line_end": 92,
+      "raw_text": "./cli.md#o-output-mode",
+      "normalized": "./cli.md#o-output-mode",
+      "message": "broken anchor `#o-output-mode` in `website/src/next/docs/reference/cli.md`. did you mean `#-o---output-mode`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/cli.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/environment.md",
+        "line_start": 92,
+        "line_end": 92,
+        "old_text": "./cli.md#o-output-mode",
+        "new_text": "./cli.md#-o---output-mode",
+        "description": "Update broken anchor to `#-o---output-mode`"
+      }
+    },
+    {
+      "id": "aacb31e54d057cd5",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/environment.md",
+      "line_start": 100,
+      "line_end": 100,
+      "raw_text": "./cli.md#output-group-begin-template",
+      "normalized": "./cli.md#output-group-begin-template",
+      "message": "broken anchor `#output-group-begin-template` in `website/src/next/docs/reference/cli.md`. did you mean `#--output-group-begin-template`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/cli.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/environment.md",
+        "line_start": 100,
+        "line_end": 100,
+        "old_text": "./cli.md#output-group-begin-template",
+        "new_text": "./cli.md#--output-group-begin-template",
+        "description": "Update broken anchor to `#--output-group-begin-template`"
+      }
+    },
+    {
+      "id": "d7f2cd3f7cc408d6",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/environment.md",
+      "line_start": 108,
+      "line_end": 108,
+      "raw_text": "./cli.md#output-group-end-template",
+      "normalized": "./cli.md#output-group-end-template",
+      "message": "broken anchor `#output-group-end-template` in `website/src/next/docs/reference/cli.md`. did you mean `#--output-group-end-template`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/cli.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/environment.md",
+        "line_start": 108,
+        "line_end": 108,
+        "old_text": "./cli.md#output-group-end-template",
+        "new_text": "./cli.md#--output-group-end-template",
+        "description": "Update broken anchor to `#--output-group-end-template`"
+      }
+    },
+    {
+      "id": "11f432fdb0ed7e06",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/environment.md",
+      "line_start": 117,
+      "line_end": 117,
+      "raw_text": "./cli.md#output-group-error-only",
+      "normalized": "./cli.md#output-group-error-only",
+      "message": "broken anchor `#output-group-error-only` in `website/src/next/docs/reference/cli.md`. did you mean `#--output-group-error-only`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/cli.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/environment.md",
+        "line_start": 117,
+        "line_end": 117,
+        "old_text": "./cli.md#output-group-error-only",
+        "new_text": "./cli.md#--output-group-error-only",
+        "description": "Update broken anchor to `#--output-group-error-only`"
+      }
+    },
+    {
+      "id": "98a409b57379b74b",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/environment.md",
+      "line_start": 139,
+      "line_end": 139,
+      "raw_text": "#task-coreutils",
+      "normalized": "#task-coreutils",
+      "message": "broken anchor `#task-coreutils` in `website/src/next/docs/reference/environment.md`. did you mean `#task_coreutils`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/environment.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/environment.md",
+        "line_start": 139,
+        "line_end": 139,
+        "old_text": "#task-coreutils",
+        "new_text": "#task_coreutils",
+        "description": "Update broken anchor to `#task_coreutils`"
+      }
+    },
+    {
+      "id": "aca3b472cec82a27",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/schema.md",
+      "line_start": 989,
+      "line_end": 989,
+      "raw_text": "./templating.md#exit-code",
+      "normalized": "./templating.md#exit-code",
+      "message": "broken anchor `#exit-code` in `website/src/next/docs/reference/templating.md`. did you mean `#exit_code`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/templating.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/reference/schema.md",
+        "line_start": 989,
+        "line_end": 989,
+        "old_text": "./templating.md#exit-code",
+        "new_text": "./templating.md#exit_code",
+        "description": "Update broken anchor to `#exit_code`"
+      }
+    },
+    {
+      "id": "16287e60e7164398",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/remote-taskfiles.md",
+      "line_start": 103,
+      "line_end": 103,
+      "raw_text": "./reference/config.md#remote-headers",
+      "normalized": "./reference/config.md#remote-headers",
+      "message": "broken anchor `#remote-headers` in `website/src/next/docs/reference/config.md`. did you mean `#remoteheaders`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/config.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/remote-taskfiles.md",
+        "line_start": 103,
+        "line_end": 103,
+        "old_text": "./reference/config.md#remote-headers",
+        "new_text": "./reference/config.md#remoteheaders",
+        "description": "Update broken anchor to `#remoteheaders`"
+      }
+    },
+    {
+      "id": "10ff0320b164ebde",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/remote-taskfiles.md",
+      "line_start": 193,
+      "line_end": 193,
+      "raw_text": "./reference/config.md#remote-trusted-hosts",
+      "normalized": "./reference/config.md#remote-trusted-hosts",
+      "message": "broken anchor `#remote-trusted-hosts` in `website/src/next/docs/reference/config.md`. did you mean `#remotetrusted-hosts`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/config.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/remote-taskfiles.md",
+        "line_start": 193,
+        "line_end": 193,
+        "old_text": "./reference/config.md#remote-trusted-hosts",
+        "new_text": "./reference/config.md#remotetrusted-hosts",
+        "description": "Update broken anchor to `#remotetrusted-hosts`"
+      }
+    },
+    {
+      "id": "c68c0632263df9e7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/remote-taskfiles.md",
+      "line_start": 299,
+      "line_end": 299,
+      "raw_text": "TASK_REMOTE_OFFLINE",
+      "normalized": "TASK_REMOTE_OFFLINE",
+      "message": "env var TASK_REMOTE_OFFLINE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0a3e55b6e8809eff",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/remote-taskfiles.md",
+      "line_start": 311,
+      "line_end": 311,
+      "raw_text": "./reference/config.md#remote-cache-dir",
+      "normalized": "./reference/config.md#remote-cache-dir",
+      "message": "broken anchor `#remote-cache-dir` in `website/src/next/docs/reference/config.md`. did you mean `#remotecache-dir`?",
+      "evidence": [
+        {
+          "file": "website/src/next/docs/reference/config.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/remote-taskfiles.md",
+        "line_start": 311,
+        "line_end": 311,
+        "old_text": "./reference/config.md#remote-cache-dir",
+        "new_text": "./reference/config.md#remotecache-dir",
+        "description": "Update broken anchor to `#remotecache-dir`"
+      }
+    },
+    {
+      "id": "8b7dca8b5eb1be0a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/remote-taskfiles.md",
+      "line_start": 312,
+      "line_end": 312,
+      "raw_text": "TASK_REMOTE_CACHE_DIR",
+      "normalized": "TASK_REMOTE_CACHE_DIR",
+      "message": "env var TASK_REMOTE_CACHE_DIR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "0ee0206dd3b1c069",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/.vitepress/blog.data.ts",
+      "line_start": 36,
+      "line_end": 36,
+      "raw_text": "DOCS_CHANNEL",
+      "normalized": "DOCS_CHANNEL",
+      "message": "undocumented env var DOCS_CHANNEL read at website/.vitepress/blog.data.ts:36",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a98c556778968ccd",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/.vitepress/config.ts",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_text": "DOCS_LOCAL",
+      "normalized": "DOCS_LOCAL",
+      "message": "undocumented env var DOCS_LOCAL read at website/.vitepress/config.ts:37",
+      "evidence": [
+        {
+          "file": "website/.vitepress/config.ts",
+          "line": 37
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6c19e0465fb0fa09",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/.vitepress/config.ts",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_text": "DOCS_SITE",
+      "normalized": "DOCS_SITE",
+      "message": "undocumented env var DOCS_SITE read at website/.vitepress/config.ts:37",
+      "evidence": [
+        {
+          "file": "website/.vitepress/config.ts",
+          "line": 37
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

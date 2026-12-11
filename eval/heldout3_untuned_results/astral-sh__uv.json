@@ -1,0 +1,2572 @@
+{
+  "group": "Rust/Python",
+  "repo": "astral-sh/uv",
+  "branch": "main",
+  "sha": "d228b22887770685ad2c1110e4d07105c0e3026a",
+  "clone_status": "cloned",
+  "doc_files": 171,
+  "code_files": 1382,
+  "files_scanned": 1553,
+  "cold_seconds": 3.681,
+  "warm_seconds": 1.7587,
+  "cold_peak_mb": 47.03,
+  "warm_peak_mb": 42.32,
+  "summary": {
+    "errors": 0,
+    "warnings": 129,
+    "doc_files": 171,
+    "total_claims": 2373,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 3.6725
+  },
+  "findings": [
+    {
+      "id": "0601523af94f43bb",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "CONTRIBUTING.md",
+      "line_start": 77,
+      "line_end": 77,
+      "raw_text": "UV_INTERNAL__TEST_RUST_LOG=uv=debug",
+      "normalized": "UV_INTERNAL__TEST_RUST_LOG",
+      "message": "env var UV_INTERNAL__TEST_RUST_LOG is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7f97dbbece665f98",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "CONTRIBUTING.md",
+      "line_start": 154,
+      "line_end": 154,
+      "raw_text": "UV_INTERNAL__BUILD_GIT_INFO=1",
+      "normalized": "UV_INTERNAL__BUILD_GIT_INFO",
+      "message": "env var UV_INTERNAL__BUILD_GIT_INFO is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3d1f02f1874f9412",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "CONTRIBUTING.md",
+      "line_start": 180,
+      "line_end": 180,
+      "raw_text": "CARGO_BUILD_WARNINGS=deny",
+      "normalized": "CARGO_BUILD_WARNINGS",
+      "message": "env var CARGO_BUILD_WARNINGS is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6fc24de60fe9ebc7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "CONTRIBUTING.md",
+      "line_start": 187,
+      "line_end": 187,
+      "raw_text": "TY_UV=scripts",
+      "normalized": "TY_UV",
+      "message": "env var TY_UV is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8ae32f1508a8df2a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "CONTRIBUTING.md",
+      "line_start": 187,
+      "line_end": 187,
+      "raw_text": "UV_LOCKED=1",
+      "normalized": "UV_LOCKED",
+      "message": "env var UV_LOCKED is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ff7b273bc7942629",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "CONTRIBUTING.md",
+      "line_start": 261,
+      "line_end": 261,
+      "raw_text": "uv run resolver --uv-pip --poetry --benchmark resolve-cold ../test/requirements/trio.in",
+      "normalized": "--benchmark",
+      "message": "--benchmark not defined (CLI options defined at crates/uv-python-managed/fetch-download-metadata.py:849)",
+      "evidence": [
+        {
+          "file": "crates/uv-python-managed/fetch-download-metadata.py",
+          "line": 849
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a08b502faa2e1b2e",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "CONTRIBUTING.md",
+      "line_start": 261,
+      "line_end": 261,
+      "raw_text": "uv run resolver --uv-pip --poetry --benchmark resolve-cold ../test/requirements/trio.in",
+      "normalized": "--poetry",
+      "message": "--poetry not defined (CLI options defined at crates/uv-python-managed/fetch-download-metadata.py:849)",
+      "evidence": [
+        {
+          "file": "crates/uv-python-managed/fetch-download-metadata.py",
+          "line": 849
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "645fa45ec9136243",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "CONTRIBUTING.md",
+      "line_start": 261,
+      "line_end": 261,
+      "raw_text": "uv run resolver --uv-pip --poetry --benchmark resolve-cold ../test/requirements/trio.in",
+      "normalized": "--uv-pip",
+      "message": "--uv-pip not defined (CLI options defined at crates/uv-python-managed/fetch-download-metadata.py:849)",
+      "evidence": [
+        {
+          "file": "crates/uv-python-managed/fetch-download-metadata.py",
+          "line": 849
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3b41c75833a5c639",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "CONTRIBUTING.md",
+      "line_start": 282,
+      "line_end": 282,
+      "raw_text": "TRACING_DURATIONS_FILE=target/traces/jupyter.ndjson",
+      "normalized": "TRACING_DURATIONS_FILE",
+      "message": "env var TRACING_DURATIONS_FILE is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b43aee53095ab5f2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "CONTRIBUTING.md",
+      "line_start": 357,
+      "line_end": 357,
+      "raw_text": "UV_TEST_CODESIGN_IDENTITY=\"Mac",
+      "normalized": "UV_TEST_CODESIGN_IDENTITY",
+      "message": "env var UV_TEST_CODESIGN_IDENTITY is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "450a01eee51b2c85",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "crates/README.md",
+      "line_start": 91,
+      "line_end": 91,
+      "raw_text": "./uv-python",
+      "normalized": "./uv-python",
+      "message": "broken link `./uv-python`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "40d153f7f21c2989",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/authentication/certificates.md",
+      "line_start": 25,
+      "line_end": 25,
+      "raw_text": "../../reference/cli.md#uv",
+      "normalized": "../../reference/cli.md#uv",
+      "message": "broken link `../../reference/cli.md#uv`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3d7ae2851672be1c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/authentication/certificates.md",
+      "line_start": 26,
+      "line_end": 26,
+      "raw_text": "UV_SYSTEM_CERTS",
+      "normalized": "UV_SYSTEM_CERTS",
+      "message": "env var UV_SYSTEM_CERTS is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a65dae40f792db9c",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/authentication/certificates.md",
+      "line_start": 26,
+      "line_end": 26,
+      "raw_text": "../../reference/environment.md#uv_system_certs",
+      "normalized": "../../reference/environment.md#uv_system_certs",
+      "message": "broken link `../../reference/environment.md#uv_system_certs`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "885d25ac8a4007db",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/authentication/certificates.md",
+      "line_start": 27,
+      "line_end": 27,
+      "raw_text": "../../reference/settings.md#system-certs",
+      "normalized": "../../reference/settings.md#system-certs",
+      "message": "broken link `../../reference/settings.md#system-certs`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ea082792bc334f43",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/authentication/certificates.md",
+      "line_start": 36,
+      "line_end": 36,
+      "raw_text": "../../reference/environment.md#ssl_cert_file",
+      "normalized": "../../reference/environment.md#ssl_cert_file",
+      "message": "broken link `../../reference/environment.md#ssl_cert_file`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d2c12e7887398372",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/authentication/certificates.md",
+      "line_start": 38,
+      "line_end": 38,
+      "raw_text": "../../reference/environment.md#ssl_cert_dir",
+      "normalized": "../../reference/environment.md#ssl_cert_dir",
+      "message": "broken link `../../reference/environment.md#ssl_cert_dir`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "10685632265cdf8b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/authentication/certificates.md",
+      "line_start": 65,
+      "line_end": 65,
+      "raw_text": "SSL_CLIENT_CERT",
+      "normalized": "SSL_CLIENT_CERT",
+      "message": "env var SSL_CLIENT_CERT is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1661bd9e8b4cb719",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/authentication/certificates.md",
+      "line_start": 65,
+      "line_end": 65,
+      "raw_text": "../../reference/environment.md#ssl_client_cert",
+      "normalized": "../../reference/environment.md#ssl_client_cert",
+      "message": "broken link `../../reference/environment.md#ssl_client_cert`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cc4e66433b89f2a0",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/authentication/certificates.md",
+      "line_start": 72,
+      "line_end": 72,
+      "raw_text": "../../reference/settings.md#allow-insecure-host",
+      "normalized": "../../reference/settings.md#allow-insecure-host",
+      "message": "broken link `../../reference/settings.md#allow-insecure-host`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a7d8efe4ae4f93f4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/authentication/third-party.md",
+      "line_start": 21,
+      "line_end": 21,
+      "raw_text": "HF_TOKEN=hf_...",
+      "normalized": "HF_TOKEN",
+      "message": "env var HF_TOKEN is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "db5b6820b0c8ef3f",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/build-backend.md",
+      "line_start": 211,
+      "line_end": 211,
+      "raw_text": "../reference/settings.md#build-backend_module-root",
+      "normalized": "../reference/settings.md#build-backend_module-root",
+      "message": "broken link `../reference/settings.md#build-backend_module-root`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "659a0f91918f5370",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/build-backend.md",
+      "line_start": 213,
+      "line_end": 213,
+      "raw_text": "../reference/settings.md#build-backend_data",
+      "normalized": "../reference/settings.md#build-backend_data",
+      "message": "broken link `../reference/settings.md#build-backend_data`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d94888935af44570",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/build-backend.md",
+      "line_start": 215,
+      "line_end": 215,
+      "raw_text": "../reference/settings.md#build-backend_source-include",
+      "normalized": "../reference/settings.md#build-backend_source-include",
+      "message": "broken link `../reference/settings.md#build-backend_source-include`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d90134baa98f547e",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/build-backend.md",
+      "line_start": 218,
+      "line_end": 218,
+      "raw_text": "../reference/settings.md#build-backend_source-exclude",
+      "normalized": "../reference/settings.md#build-backend_source-exclude",
+      "message": "broken link `../reference/settings.md#build-backend_source-exclude`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "80d12879d063450e",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/build-backend.md",
+      "line_start": 219,
+      "line_end": 219,
+      "raw_text": "../reference/settings.md#build-backend_default-excludes",
+      "normalized": "../reference/settings.md#build-backend_default-excludes",
+      "message": "broken link `../reference/settings.md#build-backend_default-excludes`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "66458bbe84e5b70f",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/build-backend.md",
+      "line_start": 232,
+      "line_end": 232,
+      "raw_text": "../reference/settings.md#build-backend_wheel-exclude",
+      "normalized": "../reference/settings.md#build-backend_wheel-exclude",
+      "message": "broken link `../reference/settings.md#build-backend_wheel-exclude`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "63d6ae51b30c2120",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/cache.md",
+      "line_start": 49,
+      "line_end": 49,
+      "raw_text": "../reference/settings.md#cache-keys",
+      "normalized": "../reference/settings.md#cache-keys",
+      "message": "broken link `../reference/settings.md#cache-keys`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f64dd03689414b91",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/cache.md",
+      "line_start": 167,
+      "line_end": 167,
+      "raw_text": "UV_LOCK_TIMEOUT",
+      "normalized": "UV_LOCK_TIMEOUT",
+      "message": "env var UV_LOCK_TIMEOUT is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f87a0411b0ac27a7",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/cache.md",
+      "line_start": 167,
+      "line_end": 167,
+      "raw_text": "../reference/environment.md#uv_lock_timeout",
+      "normalized": "../reference/environment.md#uv_lock_timeout",
+      "message": "broken link `../reference/environment.md#uv_lock_timeout`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "88b3221313affbc5",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/cache.md",
+      "line_start": 196,
+      "line_end": 196,
+      "raw_text": "../reference/settings.md#cache-dir",
+      "normalized": "../reference/settings.md#cache-dir",
+      "message": "broken link `../reference/settings.md#cache-dir`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "54335c4c93a8e7b1",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/configuration-files.md",
+      "line_start": 78,
+      "line_end": 78,
+      "raw_text": "../reference/settings.md",
+      "normalized": "../reference/settings.md",
+      "message": "broken link `../reference/settings.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8c1da7836341d2f8",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/configuration-files.md",
+      "line_start": 86,
+      "line_end": 86,
+      "raw_text": "../reference/settings.md#required-version",
+      "normalized": "../reference/settings.md#required-version",
+      "message": "broken link `../reference/settings.md#required-version`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0a95899719fb91e4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/configuration-files.md",
+      "line_start": 94,
+      "line_end": 94,
+      "raw_text": "UV_ENV_FILE",
+      "normalized": "UV_ENV_FILE",
+      "message": "env var UV_ENV_FILE is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3d0a108e8e866a4b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/configuration-files.md",
+      "line_start": 110,
+      "line_end": 110,
+      "raw_text": "UV_NO_ENV_FILE",
+      "normalized": "UV_NO_ENV_FILE",
+      "message": "env var UV_NO_ENV_FILE is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cc503971f2995ea2",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/configuration-files.md",
+      "line_start": 118,
+      "line_end": 118,
+      "raw_text": "../reference/settings.md#pip",
+      "normalized": "../reference/settings.md#pip",
+      "message": "broken link `../reference/settings.md#pip`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "661ff40535bf3d5d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/indexes.md",
+      "line_start": 43,
+      "line_end": 43,
+      "raw_text": "UV_DEFAULT_INDEX",
+      "normalized": "UV_DEFAULT_INDEX",
+      "message": "env var UV_DEFAULT_INDEX is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "907dea261a665d85",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/indexes.md",
+      "line_start": 43,
+      "line_end": 43,
+      "raw_text": "UV_INDEX",
+      "normalized": "UV_INDEX",
+      "message": "env var UV_INDEX is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "af8f065fb2f072bf",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/indexes.md",
+      "line_start": 95,
+      "line_end": 95,
+      "raw_text": "UV_PROXY_INDEX=mirror=https://proxy.example.com/simple/",
+      "normalized": "UV_PROXY_INDEX",
+      "message": "env var UV_PROXY_INDEX is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9dcbbebb56fcc22c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/indexes.md",
+      "line_start": 96,
+      "line_end": 96,
+      "raw_text": "UV_PROXY_INDEX_MIRROR_PROXY_FOR=https://pypi.org/simple/",
+      "normalized": "UV_PROXY_INDEX_MIRROR_PROXY_FOR",
+      "message": "env var UV_PROXY_INDEX_MIRROR_PROXY_FOR is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7e3280c52f3a0c4e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/indexes.md",
+      "line_start": 97,
+      "line_end": 97,
+      "raw_text": "UV_PROXY_INDEX_MIRROR_ARTIFACT_BASE_URL=https://proxy.example.com/files/",
+      "normalized": "UV_PROXY_INDEX_MIRROR_ARTIFACT_BASE_URL",
+      "message": "env var UV_PROXY_INDEX_MIRROR_ARTIFACT_BASE_URL is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0a8fe0a8b1dc4189",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/indexes.md",
+      "line_start": 146,
+      "line_end": 146,
+      "raw_text": "UV_INDEX_PRIVATE_ARTIFACT_BASE_URL=https://downloads.example.com/packages/",
+      "normalized": "UV_INDEX_PRIVATE_ARTIFACT_BASE_URL",
+      "message": "env var UV_INDEX_PRIVATE_ARTIFACT_BASE_URL is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0ebbef085d8d5a9c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/indexes.md",
+      "line_start": 148,
+      "line_end": 148,
+      "raw_text": "UV_PROXY_INDEX_PRIVATE_MIRROR_PROXY_FOR=private",
+      "normalized": "UV_PROXY_INDEX_PRIVATE_MIRROR_PROXY_FOR",
+      "message": "env var UV_PROXY_INDEX_PRIVATE_MIRROR_PROXY_FOR is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2aae222a2b6a3909",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/indexes.md",
+      "line_start": 149,
+      "line_end": 149,
+      "raw_text": "UV_PROXY_INDEX_PRIVATE_MIRROR_ARTIFACT_BASE_URL=https://proxy.example.com/files/",
+      "normalized": "UV_PROXY_INDEX_PRIVATE_MIRROR_ARTIFACT_BASE_URL",
+      "message": "env var UV_PROXY_INDEX_PRIVATE_MIRROR_ARTIFACT_BASE_URL is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bbb13827c9c778ea",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/indexes.md",
+      "line_start": 179,
+      "line_end": 179,
+      "raw_text": "UV_DEFAULT_INDEX_IS_PROXY=1",
+      "normalized": "UV_DEFAULT_INDEX_IS_PROXY",
+      "message": "env var UV_DEFAULT_INDEX_IS_PROXY is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "63a12a5d8b9b643d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/indexes.md",
+      "line_start": 278,
+      "line_end": 278,
+      "raw_text": "UV_INDEX_STRATEGY",
+      "normalized": "UV_INDEX_STRATEGY",
+      "message": "env var UV_INDEX_STRATEGY is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "814e7352569a3faa",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/indexes.md",
+      "line_start": 317,
+      "line_end": 317,
+      "raw_text": "INTERNAL_PROXY",
+      "normalized": "INTERNAL_PROXY",
+      "message": "env var INTERNAL_PROXY is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c102b7b79aeacf72",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/indexes.md",
+      "line_start": 317,
+      "line_end": 317,
+      "raw_text": "UV_INDEX_INTERNAL_PROXY_PASSWORD",
+      "normalized": "UV_INDEX_INTERNAL_PROXY_PASSWORD",
+      "message": "env var UV_INDEX_INTERNAL_PROXY_PASSWORD is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "694e9ecc89232446",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/indexes.md",
+      "line_start": 321,
+      "line_end": 321,
+      "raw_text": "UV_INDEX_INTERNAL_PROXY_USERNAME=public",
+      "normalized": "UV_INDEX_INTERNAL_PROXY_USERNAME",
+      "message": "env var UV_INDEX_INTERNAL_PROXY_USERNAME is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e7277ce108adac2d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/preview.md",
+      "line_start": 14,
+      "line_end": 14,
+      "raw_text": "UV_PREVIEW",
+      "normalized": "UV_PREVIEW",
+      "message": "env var UV_PREVIEW is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5ce34d8c3595e57e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/preview.md",
+      "line_start": 38,
+      "line_end": 38,
+      "raw_text": "UV_PREVIEW_FEATURES",
+      "normalized": "UV_PREVIEW_FEATURES",
+      "message": "env var UV_PREVIEW_FEATURES is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7e45d05c950d2e84",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/projects/build.md",
+      "line_start": 68,
+      "line_end": 68,
+      "raw_text": "../../reference/settings.md#build-constraint-dependencies",
+      "normalized": "../../reference/settings.md#build-constraint-dependencies",
+      "message": "broken link `../../reference/settings.md#build-constraint-dependencies`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "014f68470a5ae04f",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/projects/build.md",
+      "line_start": 82,
+      "line_end": 82,
+      "raw_text": "../../reference/settings.md#require-build-hashes",
+      "normalized": "../../reference/settings.md#require-build-hashes",
+      "message": "broken link `../../reference/settings.md#require-build-hashes`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b4312d3b45c7032a",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/projects/config.md",
+      "line_start": 153,
+      "line_end": 153,
+      "raw_text": "../../reference/settings.md#package",
+      "normalized": "../../reference/settings.md#package",
+      "message": "broken link `../../reference/settings.md#package`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "160d5cd259e4fc5b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/projects/config.md",
+      "line_start": 164,
+      "line_end": 164,
+      "raw_text": "UV_PROJECT_ENVIRONMENT",
+      "normalized": "UV_PROJECT_ENVIRONMENT",
+      "message": "env var UV_PROJECT_ENVIRONMENT is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dde85a1c0a4eafb1",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/projects/config.md",
+      "line_start": 221,
+      "line_end": 221,
+      "raw_text": "../../reference/settings.md#extra-build-dependencies",
+      "normalized": "../../reference/settings.md#extra-build-dependencies",
+      "message": "broken link `../../reference/settings.md#extra-build-dependencies`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cf3244611dd37d62",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/projects/config.md",
+      "line_start": 385,
+      "line_end": 385,
+      "raw_text": "../../reference/settings.md#dependency-metadata",
+      "normalized": "../../reference/settings.md#dependency-metadata",
+      "message": "broken link `../../reference/settings.md#dependency-metadata`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "62ce0de95f7a11f1",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/projects/dependencies.md",
+      "line_start": 45,
+      "line_end": 45,
+      "raw_text": "../../reference/settings.md#add-bounds",
+      "normalized": "../../reference/settings.md#add-bounds",
+      "message": "broken link `../../reference/settings.md#add-bounds`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8ec86bd33490c48c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/projects/dependencies.md",
+      "line_start": 377,
+      "line_end": 377,
+      "raw_text": "UV_GIT_LFS",
+      "normalized": "UV_GIT_LFS",
+      "message": "env var UV_GIT_LFS is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "aeda478e3b777f23",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/projects/dependencies.md",
+      "line_start": 884,
+      "line_end": 884,
+      "raw_text": "../../reference/settings.md#package",
+      "normalized": "../../reference/settings.md#package",
+      "message": "broken link `../../reference/settings.md#package`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dff161e3753fee27",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/projects/export.md",
+      "line_start": 119,
+      "line_end": 119,
+      "raw_text": "../../reference/cli.md#uv-export",
+      "normalized": "../../reference/cli.md#uv-export",
+      "message": "broken link `../../reference/cli.md#uv-export`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "328de3ffaa0aa70d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/projects/layout.md",
+      "line_start": 71,
+      "line_end": 71,
+      "raw_text": "UV_PROJECT_ENVIRONMENT",
+      "normalized": "UV_PROJECT_ENVIRONMENT",
+      "message": "env var UV_PROJECT_ENVIRONMENT is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "73c2957373314e64",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/projects/sync.md",
+      "line_start": 242,
+      "line_end": 242,
+      "raw_text": "UV_MALWARE_CHECK_URL",
+      "normalized": "UV_MALWARE_CHECK_URL",
+      "message": "env var UV_MALWARE_CHECK_URL is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1e2bd2286a8feed6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/python-versions.md",
+      "line_start": 50,
+      "line_end": 50,
+      "raw_text": "UV_PYTHON_ARCH",
+      "normalized": "UV_PYTHON_ARCH",
+      "message": "env var UV_PYTHON_ARCH is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "20eef68046375114",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/python-versions.md",
+      "line_start": 50,
+      "line_end": 50,
+      "raw_text": "../reference/environment.md#uv_python_arch",
+      "normalized": "../reference/environment.md#uv_python_arch",
+      "message": "broken link `../reference/environment.md#uv_python_arch`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f7daa0cab4b2edca",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/python-versions.md",
+      "line_start": 67,
+      "line_end": 67,
+      "raw_text": "../reference/cli.md#uv-python-pin",
+      "normalized": "../reference/cli.md#uv-python-pin",
+      "message": "broken link `../reference/cli.md#uv-python-pin`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bd6fb559f1f38797",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/python-versions.md",
+      "line_start": 264,
+      "line_end": 264,
+      "raw_text": "../reference/cli.md#uv-python-list",
+      "normalized": "../reference/cli.md#uv-python-list",
+      "message": "broken link `../reference/cli.md#uv-python-list`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "73ca230cfff1e0b2",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/python-versions.md",
+      "line_start": 376,
+      "line_end": 376,
+      "raw_text": "../reference/settings.md#python-downloads",
+      "normalized": "../reference/settings.md#python-downloads",
+      "message": "broken link `../reference/settings.md#python-downloads`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e387e0894d4d03d0",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/python-versions.md",
+      "line_start": 408,
+      "line_end": 408,
+      "raw_text": "../reference/settings.md#python-preference",
+      "normalized": "../reference/settings.md#python-preference",
+      "message": "broken link `../reference/settings.md#python-preference`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "01372c5a4d6b13a9",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/tools.md",
+      "line_start": 144,
+      "line_end": 144,
+      "raw_text": "--prerelease",
+      "normalized": "--prerelease",
+      "message": "--prerelease not defined (CLI options defined at crates/uv-python-managed/fetch-download-metadata.py:849)",
+      "evidence": [
+        {
+          "file": "crates/uv-python-managed/fetch-download-metadata.py",
+          "line": 849
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a2000908dbcfa59a",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/tools.md",
+      "line_start": 155,
+      "line_end": 155,
+      "raw_text": "--reinstall",
+      "normalized": "--reinstall",
+      "message": "--reinstall not defined (CLI options defined at crates/uv-python-managed/fetch-download-metadata.py:849)",
+      "evidence": [
+        {
+          "file": "crates/uv-python-managed/fetch-download-metadata.py",
+          "line": 849
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0edab32cb799eebc",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/tools.md",
+      "line_start": 155,
+      "line_end": 155,
+      "raw_text": "--reinstall-package",
+      "normalized": "--reinstall-package",
+      "message": "--reinstall-package not defined (CLI options defined at crates/uv-python-managed/fetch-download-metadata.py:849)",
+      "evidence": [
+        {
+          "file": "crates/uv-python-managed/fetch-download-metadata.py",
+          "line": 849
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "56c104ae374a7e60",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/concepts/tools.md",
+      "line_start": 280,
+      "line_end": 280,
+      "raw_text": "--no-project",
+      "normalized": "--no-project",
+      "message": "--no-project not defined (CLI options defined at crates/uv-python-managed/fetch-download-metadata.py:849)",
+      "evidence": [
+        {
+          "file": "crates/uv-python-managed/fetch-download-metadata.py",
+          "line": 849
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d462f9644281f7c7",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/install-python.md",
+      "line_start": 157,
+      "line_end": 157,
+      "raw_text": "../reference/cli.md#uv-python",
+      "normalized": "../reference/cli.md#uv-python",
+      "message": "broken link `../reference/cli.md#uv-python`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "de3f8247be942967",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/aws.md",
+      "line_start": 32,
+      "line_end": 32,
+      "raw_text": "AWS_CODEARTIFACT_TOKEN=\"$(",
+      "normalized": "AWS_CODEARTIFACT_TOKEN",
+      "message": "env var AWS_CODEARTIFACT_TOKEN is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "420a4e629882fa5a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/aws.md",
+      "line_start": 49,
+      "line_end": 49,
+      "raw_text": "UV_INDEX_PRIVATE_REGISTRY_USERNAME=aws",
+      "normalized": "UV_INDEX_PRIVATE_REGISTRY_USERNAME",
+      "message": "env var UV_INDEX_PRIVATE_REGISTRY_USERNAME is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ec45a7c2f7284c0f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/aws.md",
+      "line_start": 50,
+      "line_end": 50,
+      "raw_text": "UV_INDEX_PRIVATE_REGISTRY_PASSWORD=\"$AWS_CODEARTIFACT_TOKEN\"",
+      "normalized": "UV_INDEX_PRIVATE_REGISTRY_PASSWORD",
+      "message": "env var UV_INDEX_PRIVATE_REGISTRY_PASSWORD is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4513a87b81c3dba4",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/aws.md",
+      "line_start": 69,
+      "line_end": 69,
+      "raw_text": "../../reference/settings.md#keyring-provider",
+      "normalized": "../../reference/settings.md#keyring-provider",
+      "message": "broken link `../../reference/settings.md#keyring-provider`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7ea8ca94ba864590",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/aws.md",
+      "line_start": 78,
+      "line_end": 78,
+      "raw_text": "UV_KEYRING_PROVIDER=subprocess",
+      "normalized": "UV_KEYRING_PROVIDER",
+      "message": "env var UV_KEYRING_PROVIDER is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5d1c10985c154436",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/aws.md",
+      "line_start": 108,
+      "line_end": 108,
+      "raw_text": "UV_PUBLISH_USERNAME=aws",
+      "normalized": "UV_PUBLISH_USERNAME",
+      "message": "env var UV_PUBLISH_USERNAME is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d7cb5b597b9784eb",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/aws.md",
+      "line_start": 109,
+      "line_end": 109,
+      "raw_text": "UV_PUBLISH_PASSWORD=\"$AWS_CODEARTIFACT_TOKEN\"",
+      "normalized": "UV_PUBLISH_PASSWORD",
+      "message": "env var UV_PUBLISH_PASSWORD is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9eca475c66bf80f4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/aws.md",
+      "line_start": 121,
+      "line_end": 121,
+      "raw_text": "UV_PUBLISH_URL=https://<DOMAIN>-<ACCOUNT_ID>.d.codeartifact.<REGION>.amazonaws.com/pypi/<REPOSITORY>/",
+      "normalized": "UV_PUBLISH_URL",
+      "message": "env var UV_PUBLISH_URL is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "827e6945ac0aff44",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/azure.md",
+      "line_start": 29,
+      "line_end": 29,
+      "raw_text": "$AZURE_ARTIFACTS_TOKEN",
+      "normalized": "AZURE_ARTIFACTS_TOKEN",
+      "message": "env var AZURE_ARTIFACTS_TOKEN is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b1f5fb1583fbe0f5",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/azure.md",
+      "line_start": 33,
+      "line_end": 33,
+      "raw_text": "UV_INDEX_PRIVATE_REGISTRY_USERNAME=dummy",
+      "normalized": "UV_INDEX_PRIVATE_REGISTRY_USERNAME",
+      "message": "env var UV_INDEX_PRIVATE_REGISTRY_USERNAME is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ae1f631bb4b77749",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/azure.md",
+      "line_start": 34,
+      "line_end": 34,
+      "raw_text": "UV_INDEX_PRIVATE_REGISTRY_PASSWORD=\"$AZURE_ARTIFACTS_TOKEN\"",
+      "normalized": "UV_INDEX_PRIVATE_REGISTRY_PASSWORD",
+      "message": "env var UV_INDEX_PRIVATE_REGISTRY_PASSWORD is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fcf1d04842ff13e8",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/azure.md",
+      "line_start": 55,
+      "line_end": 55,
+      "raw_text": "../../reference/settings.md#keyring-provider",
+      "normalized": "../../reference/settings.md#keyring-provider",
+      "message": "broken link `../../reference/settings.md#keyring-provider`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c27579c67a973137",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/azure.md",
+      "line_start": 64,
+      "line_end": 64,
+      "raw_text": "UV_KEYRING_PROVIDER=subprocess",
+      "normalized": "UV_KEYRING_PROVIDER",
+      "message": "env var UV_KEYRING_PROVIDER is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "47e077606e1d45a2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/azure.md",
+      "line_start": 94,
+      "line_end": 94,
+      "raw_text": "UV_PUBLISH_USERNAME=dummy",
+      "normalized": "UV_PUBLISH_USERNAME",
+      "message": "env var UV_PUBLISH_USERNAME is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2343f31a7b39a184",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/azure.md",
+      "line_start": 95,
+      "line_end": 95,
+      "raw_text": "UV_PUBLISH_PASSWORD=\"$AZURE_ARTIFACTS_TOKEN\"",
+      "normalized": "UV_PUBLISH_PASSWORD",
+      "message": "env var UV_PUBLISH_PASSWORD is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d05df4c4b66fbe37",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/azure.md",
+      "line_start": 107,
+      "line_end": 107,
+      "raw_text": "UV_PUBLISH_URL=https://pkgs.dev.azure.com/<ORGANIZATION>/<PROJECT>/_packaging/<FEED>/pypi/upload/",
+      "normalized": "UV_PUBLISH_URL",
+      "message": "env var UV_PUBLISH_URL is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e68375406ce900db",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/dependabot.md",
+      "line_start": 30,
+      "line_end": 30,
+      "raw_text": "../../reference/settings.md#exclude-newer",
+      "normalized": "../../reference/settings.md#exclude-newer",
+      "message": "broken link `../../reference/settings.md#exclude-newer`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a29d19d69d10c826",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/docker.md",
+      "line_start": 330,
+      "line_end": 330,
+      "raw_text": "UV_COMPILE_BYTECODE",
+      "normalized": "UV_COMPILE_BYTECODE",
+      "message": "env var UV_COMPILE_BYTECODE is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3fc0c16bdcfd6c79",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/docker.md",
+      "line_start": 356,
+      "line_end": 356,
+      "raw_text": "../../reference/settings.md#link-mode",
+      "normalized": "../../reference/settings.md#link-mode",
+      "message": "broken link `../../reference/settings.md#link-mode`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2727c0287ce3c1b0",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/docker.md",
+      "line_start": 515,
+      "line_end": 515,
+      "raw_text": "UV_SYSTEM_PYTHON",
+      "normalized": "UV_SYSTEM_PYTHON",
+      "message": "env var UV_SYSTEM_PYTHON is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2ca27bcf8e2266c1",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/google.md",
+      "line_start": 47,
+      "line_end": 47,
+      "raw_text": "UV_INDEX_PRIVATE_REGISTRY_USERNAME=oauth2accesstoken",
+      "normalized": "UV_INDEX_PRIVATE_REGISTRY_USERNAME",
+      "message": "env var UV_INDEX_PRIVATE_REGISTRY_USERNAME is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "efe780b0138ccd0f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/google.md",
+      "line_start": 48,
+      "line_end": 48,
+      "raw_text": "UV_INDEX_PRIVATE_REGISTRY_PASSWORD=\"$ARTIFACT_REGISTRY_TOKEN\"",
+      "normalized": "UV_INDEX_PRIVATE_REGISTRY_PASSWORD",
+      "message": "env var UV_INDEX_PRIVATE_REGISTRY_PASSWORD is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "704e12a70602e22f",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/google.md",
+      "line_start": 68,
+      "line_end": 68,
+      "raw_text": "../../reference/settings.md#keyring-provider",
+      "normalized": "../../reference/settings.md#keyring-provider",
+      "message": "broken link `../../reference/settings.md#keyring-provider`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d5a6971eb610f840",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/google.md",
+      "line_start": 77,
+      "line_end": 77,
+      "raw_text": "UV_KEYRING_PROVIDER=subprocess",
+      "normalized": "UV_KEYRING_PROVIDER",
+      "message": "env var UV_KEYRING_PROVIDER is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "80fb4172c2b0529b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/google.md",
+      "line_start": 107,
+      "line_end": 107,
+      "raw_text": "UV_PUBLISH_USERNAME=oauth2accesstoken",
+      "normalized": "UV_PUBLISH_USERNAME",
+      "message": "env var UV_PUBLISH_USERNAME is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a9fe286f62d550b2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/google.md",
+      "line_start": 108,
+      "line_end": 108,
+      "raw_text": "UV_PUBLISH_PASSWORD=\"$ARTIFACT_REGISTRY_TOKEN\"",
+      "normalized": "UV_PUBLISH_PASSWORD",
+      "message": "env var UV_PUBLISH_PASSWORD is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "08dfadc84bfafa04",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/google.md",
+      "line_start": 120,
+      "line_end": 120,
+      "raw_text": "UV_PUBLISH_URL=https://<REGION>-python.pkg.dev/<PROJECT>/<REPOSITORY>/",
+      "normalized": "UV_PUBLISH_URL",
+      "message": "env var UV_PUBLISH_URL is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7ddd6a7226695364",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/jfrog.md",
+      "line_start": 22,
+      "line_end": 22,
+      "raw_text": "UV_INDEX_PRIVATE_REGISTRY_USERNAME=\"<username>\"",
+      "normalized": "UV_INDEX_PRIVATE_REGISTRY_USERNAME",
+      "message": "env var UV_INDEX_PRIVATE_REGISTRY_USERNAME is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dd6bf380713d5d3e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/jfrog.md",
+      "line_start": 23,
+      "line_end": 23,
+      "raw_text": "UV_INDEX_PRIVATE_REGISTRY_PASSWORD=\"<password>\"",
+      "normalized": "UV_INDEX_PRIVATE_REGISTRY_PASSWORD",
+      "message": "env var UV_INDEX_PRIVATE_REGISTRY_PASSWORD is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "89533f26d1b2911b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/jfrog.md",
+      "line_start": 64,
+      "line_end": 64,
+      "raw_text": "UV_PUBLISH_USERNAME=\"\"",
+      "normalized": "UV_PUBLISH_USERNAME",
+      "message": "env var UV_PUBLISH_USERNAME is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5baaf6a933bef277",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/jfrog.md",
+      "line_start": 65,
+      "line_end": 65,
+      "raw_text": "UV_PUBLISH_PASSWORD=\"$JFROG_TOKEN\"",
+      "normalized": "UV_PUBLISH_PASSWORD",
+      "message": "env var UV_PUBLISH_PASSWORD is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a5ee1e943f1ab2a7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/pytorch.md",
+      "line_start": 512,
+      "line_end": 512,
+      "raw_text": "UV_TORCH_BACKEND=auto",
+      "normalized": "UV_TORCH_BACKEND",
+      "message": "env var UV_TORCH_BACKEND is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a19d455d949df0fd",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/integration/renovate.md",
+      "line_start": 67,
+      "line_end": 67,
+      "raw_text": "../../reference/settings.md#exclude-newer",
+      "normalized": "../../reference/settings.md#exclude-newer",
+      "message": "broken link `../../reference/settings.md#exclude-newer`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ab97d6456bdf7db9",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/projects.md",
+      "line_start": 111,
+      "line_end": 111,
+      "raw_text": "../reference/settings.md",
+      "normalized": "../reference/settings.md",
+      "message": "broken link `../reference/settings.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c2785230b35adfbd",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/projects.md",
+      "line_start": 301,
+      "line_end": 301,
+      "raw_text": "../reference/cli.md#uv",
+      "normalized": "../reference/cli.md#uv",
+      "message": "broken link `../reference/cli.md#uv`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a3e5f7b913a1681b",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/scripts.md",
+      "line_start": 394,
+      "line_end": 394,
+      "raw_text": "../reference/cli.md#uv-run",
+      "normalized": "../reference/cli.md#uv-run",
+      "message": "broken link `../reference/cli.md#uv-run`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7f250126062bcc89",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/tools.md",
+      "line_start": 204,
+      "line_end": 204,
+      "raw_text": "--from",
+      "normalized": "--from",
+      "message": "--from not defined (CLI options defined at crates/uv-python-managed/fetch-download-metadata.py:849)",
+      "evidence": [
+        {
+          "file": "crates/uv-python-managed/fetch-download-metadata.py",
+          "line": 849
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "44d8582e49217b11",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/tools.md",
+      "line_start": 229,
+      "line_end": 229,
+      "raw_text": "--with-executables-from",
+      "normalized": "--with-executables-from",
+      "message": "--with-executables-from not defined (CLI options defined at crates/uv-python-managed/fetch-download-metadata.py:849)",
+      "evidence": [
+        {
+          "file": "crates/uv-python-managed/fetch-download-metadata.py",
+          "line": 849
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3ebc9028adf36758",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/tools.md",
+      "line_start": 263,
+      "line_end": 263,
+      "raw_text": "--python",
+      "normalized": "--python",
+      "message": "--python not defined (CLI options defined at crates/uv-python-managed/fetch-download-metadata.py:849)",
+      "evidence": [
+        {
+          "file": "crates/uv-python-managed/fetch-download-metadata.py",
+          "line": 849
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "84fd85d25425a318",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/tools.md",
+      "line_start": 311,
+      "line_end": 311,
+      "raw_text": "../reference/cli.md#uv-tool",
+      "normalized": "../reference/cli.md#uv-tool",
+      "message": "broken link `../reference/cli.md#uv-tool`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b0a51dcd8ee70544",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/pip/compatibility.md",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_text": "UV_INDEX_URL",
+      "normalized": "UV_INDEX_URL",
+      "message": "env var UV_INDEX_URL is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "179c2ba45c542824",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/pip/compatibility.md",
+      "line_start": 99,
+      "line_end": 99,
+      "raw_text": "UV_INDEX_STRATEGY",
+      "normalized": "UV_INDEX_STRATEGY",
+      "message": "env var UV_INDEX_STRATEGY is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d1720750abcdd6d5",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/pip/compatibility.md",
+      "line_start": 349,
+      "line_end": 349,
+      "raw_text": "UV_COMPILE_BYTECODE",
+      "normalized": "UV_COMPILE_BYTECODE",
+      "message": "env var UV_COMPILE_BYTECODE is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "78348094e3412116",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/pip/environments.md",
+      "line_start": 140,
+      "line_end": 140,
+      "raw_text": "CONDA_PREFIX",
+      "normalized": "CONDA_PREFIX",
+      "message": "env var CONDA_PREFIX is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bde1360e4d46e600",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/reference/index.md",
+      "line_start": 5,
+      "line_end": 5,
+      "raw_text": "./cli.md",
+      "normalized": "./cli.md",
+      "message": "broken link `./cli.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c8e7f28a68f2afe0",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/reference/index.md",
+      "line_start": 6,
+      "line_end": 6,
+      "raw_text": "./settings.md",
+      "normalized": "./settings.md",
+      "message": "broken link `./settings.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b910dafba8e7018e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/reference/storage.md",
+      "line_start": 132,
+      "line_end": 132,
+      "raw_text": "UV_PYTHON_INSTALL_DIR",
+      "normalized": "UV_PYTHON_INSTALL_DIR",
+      "message": "env var UV_PYTHON_INSTALL_DIR is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "daa2375709200acd",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/reference/storage.md",
+      "line_start": 148,
+      "line_end": 148,
+      "raw_text": "UV_PYTHON_BIN_DIR",
+      "normalized": "UV_PYTHON_BIN_DIR",
+      "message": "env var UV_PYTHON_BIN_DIR is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "48cb74fd74d79443",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/reference/storage.md",
+      "line_start": 160,
+      "line_end": 160,
+      "raw_text": "UV_TOOL_DIR",
+      "normalized": "UV_TOOL_DIR",
+      "message": "env var UV_TOOL_DIR is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ad4d0a038f399b47",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/reference/storage.md",
+      "line_start": 170,
+      "line_end": 170,
+      "raw_text": "UV_TOOL_BIN_DIR",
+      "normalized": "UV_TOOL_BIN_DIR",
+      "message": "env var UV_TOOL_BIN_DIR is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "336810fc69141929",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/reference/storage.md",
+      "line_start": 177,
+      "line_end": 177,
+      "raw_text": "UV_INSTALL_DIR",
+      "normalized": "UV_INSTALL_DIR",
+      "message": "env var UV_INSTALL_DIR is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dd53687589823d77",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/reference/storage.md",
+      "line_start": 195,
+      "line_end": 195,
+      "raw_text": "UV_PROJECT_ENVIRONMENT",
+      "normalized": "UV_PROJECT_ENVIRONMENT",
+      "message": "env var UV_PROJECT_ENVIRONMENT is not read in code (env vars read in code e.g. at scripts/codspeed-profiles.py:678)",
+      "evidence": [
+        {
+          "file": "scripts/codspeed-profiles.py",
+          "line": 678
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "164dc2d17aff4b23",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/reference/troubleshooting/build-failures.md",
+      "line_start": 262,
+      "line_end": 262,
+      "raw_text": "../settings.md#constraint-dependencies",
+      "normalized": "../settings.md#constraint-dependencies",
+      "message": "broken link `../settings.md#constraint-dependencies`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7cbdab423eacaba0",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/reference/troubleshooting/build-failures.md",
+      "line_start": 296,
+      "line_end": 296,
+      "raw_text": "../settings.md#build-constraint-dependencies",
+      "normalized": "../settings.md#build-constraint-dependencies",
+      "message": "broken link `../settings.md#build-constraint-dependencies`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "495e3939ac2de083",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/reference/troubleshooting/build-failures.md",
+      "line_start": 335,
+      "line_end": 335,
+      "raw_text": "../settings.md#dependency-metadata",
+      "normalized": "../settings.md#dependency-metadata",
+      "message": "broken link `../settings.md#dependency-metadata`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "751c4bb90d813dfe",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "agents/hooks/post-edit-format.py",
+      "line_start": 110,
+      "line_end": 110,
+      "raw_text": "CLAUDE_PROJECT_DIR",
+      "normalized": "CLAUDE_PROJECT_DIR",
+      "message": "undocumented env var CLAUDE_PROJECT_DIR read at agents/hooks/post-edit-format.py:110",
+      "evidence": [
+        {
+          "file": "agents/hooks/post-edit-format.py",
+          "line": 110
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "19dfff68f5e8b481",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "crates/uv-installer/src/pip_compileall.py",
+      "line_start": 25,
+      "line_end": 25,
+      "raw_text": "PYC_INVALIDATION_MODE",
+      "normalized": "PYC_INVALIDATION_MODE",
+      "message": "undocumented env var PYC_INVALIDATION_MODE read at crates/uv-installer/src/pip_compileall.py:25",
+      "evidence": [
+        {
+          "file": "crates/uv-installer/src/pip_compileall.py",
+          "line": 25
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c4574206727fa429",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "crates/uv-python-managed/fetch-download-metadata.py",
+      "line_start": 843,
+      "line_end": 843,
+      "raw_text": "--verbose",
+      "normalized": "--verbose",
+      "message": "undocumented CLI flag --verbose defined at crates/uv-python-managed/fetch-download-metadata.py:843",
+      "evidence": [
+        {
+          "file": "crates/uv-python-managed/fetch-download-metadata.py",
+          "line": 843
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "df6b38b55fbfd5ec",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "crates/uv-python-managed/fetch-download-metadata.py",
+      "line_start": 849,
+      "line_end": 849,
+      "raw_text": "--quiet",
+      "normalized": "--quiet",
+      "message": "undocumented CLI flag --quiet defined at crates/uv-python-managed/fetch-download-metadata.py:849",
+      "evidence": [
+        {
+          "file": "crates/uv-python-managed/fetch-download-metadata.py",
+          "line": 849
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "628fb5bd71b74aa6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "crates/uv-virtualenv/src/activator/activate_this.py",
+      "line_start": 49,
+      "line_end": 49,
+      "raw_text": "VIRTUAL_ENV_PROMPT",
+      "normalized": "VIRTUAL_ENV_PROMPT",
+      "message": "undocumented env var VIRTUAL_ENV_PROMPT read at crates/uv-virtualenv/src/activator/activate_this.py:49",
+      "evidence": [
+        {
+          "file": "crates/uv-virtualenv/src/activator/activate_this.py",
+          "line": 49
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

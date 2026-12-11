@@ -1,0 +1,712 @@
+{
+  "group": "Python",
+  "repo": "Aider-AI/aider",
+  "branch": "main",
+  "sha": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+  "clone_status": "cached",
+  "doc_files": 90,
+  "code_files": 218,
+  "files_scanned": 308,
+  "cold_seconds": 1.4331,
+  "warm_seconds": 0.2107,
+  "cold_peak_mb": 56.66,
+  "warm_peak_mb": 38.89,
+  "summary": {
+    "errors": 0,
+    "warnings": 3,
+    "doc_files": 90,
+    "total_claims": 2793,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 1.4288
+  },
+  "findings": [
+    {
+      "id": "c7f3373f93c1df0a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "aider/website/docs/config/options.md",
+      "line_start": 118,
+      "line_end": 118,
+      "raw_text": "AIDER_ANTHROPIC_API_KEY",
+      "normalized": "AIDER_ANTHROPIC_API_KEY",
+      "message": "env var AIDER_ANTHROPIC_API_KEY is not read in code (code reads ANTHROPIC_API_KEY at aider/main.py:613). did you mean ANTHROPIC_API_KEY?",
+      "evidence": [
+        {
+          "file": "aider/main.py",
+          "line": 613
+        }
+      ],
+      "suggestion": {
+        "file": "aider/website/docs/config/options.md",
+        "line_start": 118,
+        "line_end": 118,
+        "old_text": "AIDER_ANTHROPIC_API_KEY",
+        "new_text": "ANTHROPIC_API_KEY",
+        "description": "Replace `AIDER_ANTHROPIC_API_KEY` with `ANTHROPIC_API_KEY`"
+      }
+    },
+    {
+      "id": "27d1639115d73f54",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "aider/website/docs/config/options.md",
+      "line_start": 130,
+      "line_end": 130,
+      "raw_text": "AIDER_OPENAI_API_VERSION",
+      "normalized": "AIDER_OPENAI_API_VERSION",
+      "message": "env var AIDER_OPENAI_API_VERSION is not read in code (code reads OPENAI_API_VERSION at aider/main.py:626). did you mean OPENAI_API_VERSION?",
+      "evidence": [
+        {
+          "file": "aider/main.py",
+          "line": 626
+        }
+      ],
+      "suggestion": {
+        "file": "aider/website/docs/config/options.md",
+        "line_start": 130,
+        "line_end": 130,
+        "old_text": "AIDER_OPENAI_API_VERSION",
+        "new_text": "OPENAI_API_VERSION",
+        "description": "Replace `AIDER_OPENAI_API_VERSION` with `OPENAI_API_VERSION`"
+      }
+    },
+    {
+      "id": "6b283f7ed794f608",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "aider/website/docs/install.md",
+      "line_start": 61,
+      "line_end": 61,
+      "raw_text": "python version 3.8",
+      "normalized": "python:>=3.8",
+      "message": "python 3.8 documented, but pyproject.toml:20 specifies `>=3.10,<3.15`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 20
+        }
+      ],
+      "suggestion": {
+        "file": "aider/website/docs/install.md",
+        "line_start": 61,
+        "line_end": 61,
+        "old_text": "3.8",
+        "new_text": "3.10",
+        "description": "Update python version to 3.10"
+      }
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "7d50bcf17923142d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "aider/args.py",
+      "line_start": 873,
+      "line_end": 873,
+      "raw_text": "COLUMNS",
+      "normalized": "COLUMNS",
+      "message": "undocumented env var COLUMNS read at aider/args.py:873",
+      "evidence": [
+        {
+          "file": "aider/args.py",
+          "line": 873
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fb06f234f18eb7c4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "aider/coders/base_coder.py",
+      "line_start": 1349,
+      "line_end": 1349,
+      "raw_text": "AIDER_CACHE_KEEPALIVE_DELAY",
+      "normalized": "AIDER_CACHE_KEEPALIVE_DELAY",
+      "message": "undocumented env var AIDER_CACHE_KEEPALIVE_DELAY read at aider/coders/base_coder.py:1349",
+      "evidence": [
+        {
+          "file": "aider/coders/base_coder.py",
+          "line": 1349
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f8931d84a7f28f23",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "aider/help.py",
+      "line_start": 138,
+      "line_end": 138,
+      "raw_text": "TOKENIZERS_PARALLELISM",
+      "normalized": "TOKENIZERS_PARALLELISM",
+      "message": "undocumented env var TOKENIZERS_PARALLELISM read at aider/help.py:138",
+      "evidence": [
+        {
+          "file": "aider/help.py",
+          "line": 138
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "44472e6f3ec0b061",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "aider/llm.py",
+      "line_start": 12,
+      "line_end": 12,
+      "raw_text": "OR_SITE_URL",
+      "normalized": "OR_SITE_URL",
+      "message": "undocumented env var OR_SITE_URL read at aider/llm.py:12",
+      "evidence": [
+        {
+          "file": "aider/llm.py",
+          "line": 12
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3225224215eb719a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "aider/llm.py",
+      "line_start": 13,
+      "line_end": 13,
+      "raw_text": "OR_APP_NAME",
+      "normalized": "OR_APP_NAME",
+      "message": "undocumented env var OR_APP_NAME read at aider/llm.py:13",
+      "evidence": [
+        {
+          "file": "aider/llm.py",
+          "line": 13
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "162544c2283449b8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "aider/llm.py",
+      "line_start": 14,
+      "line_end": 14,
+      "raw_text": "LITELLM_MODE",
+      "normalized": "LITELLM_MODE",
+      "message": "undocumented env var LITELLM_MODE read at aider/llm.py:14",
+      "evidence": [
+        {
+          "file": "aider/llm.py",
+          "line": 14
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "320b5ab2c03a120e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "aider/main.py",
+      "line_start": 522,
+      "line_end": 522,
+      "raw_text": "SSL_VERIFY",
+      "normalized": "SSL_VERIFY",
+      "message": "undocumented env var SSL_VERIFY read at aider/main.py:522",
+      "evidence": [
+        {
+          "file": "aider/main.py",
+          "line": 522
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1b0d1f521f1a25c7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "aider/main.py",
+      "line_start": 606,
+      "line_end": 606,
+      "raw_text": "{provider.strip().upper()}_API_KEY",
+      "normalized": "{provider.strip().upper()}_API_KEY",
+      "message": "undocumented env var {provider.strip().upper()}_API_KEY read at aider/main.py:606",
+      "evidence": [
+        {
+          "file": "aider/main.py",
+          "line": 606
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "eea2e411529b0e75",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "aider/main.py",
+      "line_start": 626,
+      "line_end": 626,
+      "raw_text": "OPENAI_API_VERSION",
+      "normalized": "OPENAI_API_VERSION",
+      "message": "undocumented env var OPENAI_API_VERSION read at aider/main.py:626",
+      "evidence": [
+        {
+          "file": "aider/main.py",
+          "line": 626
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "95f6265e75880014",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "aider/main.py",
+      "line_start": 629,
+      "line_end": 629,
+      "raw_text": "OPENAI_API_TYPE",
+      "normalized": "OPENAI_API_TYPE",
+      "message": "undocumented env var OPENAI_API_TYPE read at aider/main.py:629",
+      "evidence": [
+        {
+          "file": "aider/main.py",
+          "line": 629
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f9af7da8cf01d79f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "aider/main.py",
+      "line_start": 634,
+      "line_end": 634,
+      "raw_text": "OPENAI_ORGANIZATION",
+      "normalized": "OPENAI_ORGANIZATION",
+      "message": "undocumented env var OPENAI_ORGANIZATION read at aider/main.py:634",
+      "evidence": [
+        {
+          "file": "aider/main.py",
+          "line": 634
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "54f1236d84366abe",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "aider/main.py",
+      "line_start": 786,
+      "line_end": 786,
+      "raw_text": "OPENROUTER_API_KEY",
+      "normalized": "OPENROUTER_API_KEY",
+      "message": "undocumented env var OPENROUTER_API_KEY read at aider/main.py:786",
+      "evidence": [
+        {
+          "file": "aider/main.py",
+          "line": 786
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fffaa32f390e967b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "aider/models.py",
+      "line_start": 986,
+      "line_end": 986,
+      "raw_text": "AIDER_SANITY_CHECK_TURNS",
+      "normalized": "AIDER_SANITY_CHECK_TURNS",
+      "message": "undocumented env var AIDER_SANITY_CHECK_TURNS read at aider/models.py:986",
+      "evidence": [
+        {
+          "file": "aider/models.py",
+          "line": 986
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3132e9cf6fb85406",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "aider/repo.py",
+      "line_start": 292,
+      "line_end": 292,
+      "raw_text": "GIT_COMMITTER_NAME",
+      "normalized": "GIT_COMMITTER_NAME",
+      "message": "undocumented env var GIT_COMMITTER_NAME read at aider/repo.py:292",
+      "evidence": [
+        {
+          "file": "aider/repo.py",
+          "line": 292
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "049be26643c6d7fc",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "aider/repo.py",
+      "line_start": 293,
+      "line_end": 293,
+      "raw_text": "GIT_AUTHOR_NAME",
+      "normalized": "GIT_AUTHOR_NAME",
+      "message": "undocumented env var GIT_AUTHOR_NAME read at aider/repo.py:293",
+      "evidence": [
+        {
+          "file": "aider/repo.py",
+          "line": 293
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4aaf183d49d9e9ac",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "aider/versioncheck.py",
+      "line_start": 39,
+      "line_end": 39,
+      "raw_text": "AIDER_DOCKER_IMAGE",
+      "normalized": "AIDER_DOCKER_IMAGE",
+      "message": "undocumented env var AIDER_DOCKER_IMAGE read at aider/versioncheck.py:39",
+      "evidence": [
+        {
+          "file": "aider/versioncheck.py",
+          "line": 39
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "94519087ef7b6e83",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "benchmark/benchmark.py",
+      "line_start": 33,
+      "line_end": 33,
+      "raw_text": "AIDER_BENCHMARK_DIR",
+      "normalized": "AIDER_BENCHMARK_DIR",
+      "message": "undocumented env var AIDER_BENCHMARK_DIR read at benchmark/benchmark.py:33",
+      "evidence": [
+        {
+          "file": "benchmark/benchmark.py",
+          "line": 33
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "940913cc03017f8c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "benchmark/benchmark.py",
+      "line_start": 164,
+      "line_end": 164,
+      "raw_text": "--graphs",
+      "normalized": "--graphs",
+      "message": "undocumented CLI flag --graphs defined at benchmark/benchmark.py:164",
+      "evidence": [
+        {
+          "file": "benchmark/benchmark.py",
+          "line": 164
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6d5807c8b153602b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "benchmark/benchmark.py",
+      "line_start": 166,
+      "line_end": 166,
+      "raw_text": "--sleep",
+      "normalized": "--sleep",
+      "message": "undocumented CLI flag --sleep defined at benchmark/benchmark.py:166",
+      "evidence": [
+        {
+          "file": "benchmark/benchmark.py",
+          "line": 166
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "378743335d1ecfb5",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "benchmark/benchmark.py",
+      "line_start": 169,
+      "line_end": 169,
+      "raw_text": "--languages",
+      "normalized": "--languages",
+      "message": "undocumented CLI flag --languages defined at benchmark/benchmark.py:169",
+      "evidence": [
+        {
+          "file": "benchmark/benchmark.py",
+          "line": 169
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6918d8dcc674ce66",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "benchmark/benchmark.py",
+      "line_start": 175,
+      "line_end": 175,
+      "raw_text": "--replay",
+      "normalized": "--replay",
+      "message": "undocumented CLI flag --replay defined at benchmark/benchmark.py:175",
+      "evidence": [
+        {
+          "file": "benchmark/benchmark.py",
+          "line": 175
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "347cb4a0bbc804ec",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "benchmark/benchmark.py",
+      "line_start": 183,
+      "line_end": 183,
+      "raw_text": "--clean",
+      "normalized": "--clean",
+      "message": "undocumented CLI flag --clean defined at benchmark/benchmark.py:183",
+      "evidence": [
+        {
+          "file": "benchmark/benchmark.py",
+          "line": 183
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dfbf1a4622fb1092",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "benchmark/benchmark.py",
+      "line_start": 186,
+      "line_end": 186,
+      "raw_text": "--cont",
+      "normalized": "--cont",
+      "message": "undocumented CLI flag --cont defined at benchmark/benchmark.py:186",
+      "evidence": [
+        {
+          "file": "benchmark/benchmark.py",
+          "line": 186
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "17ac368895d39ca9",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "benchmark/benchmark.py",
+      "line_start": 187,
+      "line_end": 187,
+      "raw_text": "--new",
+      "normalized": "--new",
+      "message": "undocumented CLI flag --new defined at benchmark/benchmark.py:187",
+      "evidence": [
+        {
+          "file": "benchmark/benchmark.py",
+          "line": 187
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "649da241b66d5cc4",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "benchmark/benchmark.py",
+      "line_start": 188,
+      "line_end": 188,
+      "raw_text": "--no-unit-tests",
+      "normalized": "--no-unit-tests",
+      "message": "undocumented CLI flag --no-unit-tests defined at benchmark/benchmark.py:188",
+      "evidence": [
+        {
+          "file": "benchmark/benchmark.py",
+          "line": 188
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "25293e13fe4a6ff7",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "benchmark/benchmark.py",
+      "line_start": 189,
+      "line_end": 189,
+      "raw_text": "--no-aider",
+      "normalized": "--no-aider",
+      "message": "undocumented CLI flag --no-aider defined at benchmark/benchmark.py:189",
+      "evidence": [
+        {
+          "file": "benchmark/benchmark.py",
+          "line": 189
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d0a817fb3954a0f2",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "benchmark/benchmark.py",
+      "line_start": 194,
+      "line_end": 194,
+      "raw_text": "--stats-languages",
+      "normalized": "--stats-languages",
+      "message": "undocumented CLI flag --stats-languages defined at benchmark/benchmark.py:194",
+      "evidence": [
+        {
+          "file": "benchmark/benchmark.py",
+          "line": 194
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e96473d5f81ae732",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "benchmark/benchmark.py",
+      "line_start": 199,
+      "line_end": 199,
+      "raw_text": "--diffs",
+      "normalized": "--diffs",
+      "message": "undocumented CLI flag --diffs defined at benchmark/benchmark.py:199",
+      "evidence": [
+        {
+          "file": "benchmark/benchmark.py",
+          "line": 199
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "868857807b8f66db",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "benchmark/benchmark.py",
+      "line_start": 203,
+      "line_end": 203,
+      "raw_text": "--num-ctx",
+      "normalized": "--num-ctx",
+      "message": "undocumented CLI flag --num-ctx defined at benchmark/benchmark.py:203",
+      "evidence": [
+        {
+          "file": "benchmark/benchmark.py",
+          "line": 203
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "769bf8604ea8f223",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "benchmark/benchmark.py",
+      "line_start": 252,
+      "line_end": 252,
+      "raw_text": "AIDER_DOCKER",
+      "normalized": "AIDER_DOCKER",
+      "message": "undocumented env var AIDER_DOCKER read at benchmark/benchmark.py:252",
+      "evidence": [
+        {
+          "file": "benchmark/benchmark.py",
+          "line": 252
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d9de1fd21d619d6d",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "benchmark/problem_stats.py",
+      "line_start": 344,
+      "line_end": 344,
+      "raw_text": "--topn",
+      "normalized": "--topn",
+      "message": "undocumented CLI flag --topn defined at benchmark/problem_stats.py:344",
+      "evidence": [
+        {
+          "file": "benchmark/problem_stats.py",
+          "line": 344
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3db02a4e59e442e7",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "benchmark/problem_stats.py",
+      "line_start": 348,
+      "line_end": 348,
+      "raw_text": "--copy-hard-set",
+      "normalized": "--copy-hard-set",
+      "message": "undocumented CLI flag --copy-hard-set defined at benchmark/problem_stats.py:348",
+      "evidence": [
+        {
+          "file": "benchmark/problem_stats.py",
+          "line": 348
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

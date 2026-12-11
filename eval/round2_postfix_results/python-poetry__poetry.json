@@ -1,0 +1,116 @@
+{
+  "group": "Python",
+  "repo": "python-poetry/poetry",
+  "branch": "main",
+  "sha": "3cc663a738522c90dc2b50fcadc74e39ada4b73a",
+  "clone_status": "cached",
+  "doc_files": 45,
+  "code_files": 659,
+  "files_scanned": 704,
+  "cold_seconds": 1.6076,
+  "warm_seconds": 0.2797,
+  "cold_peak_mb": 54.74,
+  "warm_peak_mb": 39.87,
+  "summary": {
+    "errors": 0,
+    "warnings": 2,
+    "doc_files": 45,
+    "total_claims": 1358,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 1.6041
+  },
+  "findings": [
+    {
+      "id": "653e8b580e49fe81",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/dependency-specification.md",
+      "line_start": 712,
+      "line_end": 712,
+      "raw_text": "Python 3.8+",
+      "normalized": "python:>=3.8",
+      "message": "python 3.8 documented, but pyproject.toml:5 specifies `>=3.11`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 5
+        }
+      ],
+      "suggestion": {
+        "file": "docs/dependency-specification.md",
+        "line_start": 712,
+        "line_end": 712,
+        "old_text": "3.8",
+        "new_text": "3.11",
+        "description": "Update python version to 3.11"
+      }
+    },
+    {
+      "id": "a99e8bd594dc43bd",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/faq.md",
+      "line_start": 202,
+      "line_end": 202,
+      "raw_text": "Python version >=3.7",
+      "normalized": "python:>=3.7",
+      "message": "python 3.7 documented, but pyproject.toml:5 specifies `>=3.11`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 5
+        }
+      ],
+      "suggestion": {
+        "file": "docs/faq.md",
+        "line_start": 202,
+        "line_end": 202,
+        "old_text": "3.7",
+        "new_text": "3.11",
+        "description": "Update python version to 3.11"
+      }
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "d34cc0f8912a9602",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/poetry/console/application.py",
+      "line_start": 389,
+      "line_end": 389,
+      "raw_text": "--{option.name}",
+      "normalized": "--{option.name}",
+      "message": "undocumented CLI flag --{option.name} defined at src/poetry/console/application.py:389",
+      "evidence": [
+        {
+          "file": "src/poetry/console/application.py",
+          "line": 389
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ec3ff8ed6253b814",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/poetry/console/commands/add.py",
+      "line_start": 87,
+      "line_end": 87,
+      "raw_text": "--verbose).",
+      "normalized": "--verbose).",
+      "message": "undocumented CLI flag --verbose). defined at src/poetry/console/commands/add.py:87",
+      "evidence": [
+        {
+          "file": "src/poetry/console/commands/add.py",
+          "line": 87
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

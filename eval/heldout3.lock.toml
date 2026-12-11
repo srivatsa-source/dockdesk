@@ -1,0 +1,62 @@
+generated = "2026-12-11"
+dockdesk_tag = "round3-frozen"
+dockdesk_sha = "5e0579f"
+
+# Round 3: eight repositories not present in repos.lock.toml, heldout.lock.toml,
+# or heldout2.lock.toml. Chosen before labeling; SHAs frozen by ls-remote at
+# selection time. Round 2 became tuning data after the broken_link fixes.
+[[repos]]
+group = "Python"
+repo = "psf/black"
+branch = "main"
+sha = "6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1"
+date = "2026-12-11"
+
+[[repos]]
+group = "Python"
+repo = "pypa/pip"
+branch = "main"
+sha = "16e24adacc627af2b19354326d59210716d76c5c"
+date = "2026-12-11"
+
+[[repos]]
+group = "Python"
+repo = "pytest-dev/pytest"
+branch = "main"
+sha = "29fb1dbcbb1355b15a60022a5670f3c8620789f8"
+date = "2026-12-11"
+
+[[repos]]
+group = "Python"
+repo = "python/mypy"
+branch = "master"
+sha = "45a4fffaa770d0b81f730ab2ef223d5f291f7f45"
+date = "2026-12-11"
+
+[[repos]]
+group = "Python"
+repo = "fastapi/fastapi"
+branch = "master"
+sha = "db70c3c1a3369c2a0ae26ceb92239abaf305e17b"
+date = "2026-12-11"
+
+[[repos]]
+group = "Rust/Python"
+repo = "astral-sh/uv"
+branch = "main"
+sha = "d228b22887770685ad2c1110e4d07105c0e3026a"
+date = "2026-12-11"
+
+[[repos]]
+group = "JS/TS"
+repo = "vitejs/vite"
+branch = "main"
+sha = "a94217f563098f90c9e8f2d80dfc4750823e1bf3"
+date = "2026-12-11"
+
+[[repos]]
+group = "Go"
+repo = "go-task/task"
+branch = "main"
+sha = "ab3153ad0fbe547c4f68849978f35efd6913ecc1"
+date = "2026-12-11"

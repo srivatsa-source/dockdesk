@@ -1,0 +1,24 @@
+{
+  "group": "JS/TS",
+  "repo": "yargs/yargs",
+  "branch": "main",
+  "sha": "9588a764365c0fd9a6b5dd2f76f2e1be805c5426",
+  "clone_status": "cached",
+  "doc_files": 9,
+  "code_files": 151,
+  "files_scanned": 160,
+  "cold_seconds": 0.5891,
+  "warm_seconds": 0.0876,
+  "cold_peak_mb": 44.81,
+  "warm_peak_mb": 36.72,
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "doc_files": 9,
+    "total_claims": 114,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 0.5854
+  },
+  "findings": [],
+  "strict_only_findings": []
+}

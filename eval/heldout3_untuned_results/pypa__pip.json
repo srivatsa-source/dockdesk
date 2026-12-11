@@ -1,0 +1,1225 @@
+{
+  "group": "Python",
+  "repo": "pypa/pip",
+  "branch": "main",
+  "sha": "16e24adacc627af2b19354326d59210716d76c5c",
+  "clone_status": "cloned",
+  "doc_files": 118,
+  "code_files": 753,
+  "files_scanned": 871,
+  "cold_seconds": 2.9447,
+  "warm_seconds": 0.3598,
+  "cold_peak_mb": 50.45,
+  "warm_peak_mb": 39.3,
+  "summary": {
+    "errors": 0,
+    "warnings": 11,
+    "doc_files": 118,
+    "total_claims": 787,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 2.9403
+  },
+  "findings": [
+    {
+      "id": "20d19e3b3067157d",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/html/cli/index.md",
+      "line_start": 4,
+      "line_end": 4,
+      "raw_text": "pip",
+      "normalized": "pip",
+      "message": "broken link `pip`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "443c0f55235cad3b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/html/cli/pip_install.rst",
+      "line_start": 453,
+      "line_end": 453,
+      "raw_text": "python -m pip install --index-url http://my.package.repo/simple/ SomePackage",
+      "normalized": "--index-url",
+      "message": "--index-url not defined (src/pip/_internal/cli/cmdoptions.py:430 defines --index-url.). did you mean --index-url.?",
+      "evidence": [
+        {
+          "file": "src/pip/_internal/cli/cmdoptions.py",
+          "line": 430
+        }
+      ],
+      "suggestion": {
+        "file": "docs/html/cli/pip_install.rst",
+        "line_start": 453,
+        "line_end": 453,
+        "old_text": "--index-url",
+        "new_text": "--index-url.",
+        "description": "Replace `--index-url` with `--index-url.`"
+      }
+    },
+    {
+      "id": "ee21c0d1e8c6836f",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/html/development/architecture/command-line-interface.rst",
+      "line_start": 131,
+      "line_end": 131,
+      "raw_text": "Command structure",
+      "normalized": "Command structure",
+      "message": "broken link `Command structure`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "78640cf84af6d28a",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/html/development/contributing.rst",
+      "line_start": 94,
+      "line_end": 94,
+      "raw_text": "news/NNNN.feature.rst",
+      "normalized": "news/NNNN.feature.rst",
+      "message": "path `news/NNNN.feature.rst` does not exist",
+      "evidence": [
+        {
+          "file": "news",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cdc465fbe3e6b90f",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/html/development/contributing.rst",
+      "line_start": 94,
+      "line_end": 94,
+      "raw_text": "news/NNNN.removal.rst",
+      "normalized": "news/NNNN.removal.rst",
+      "message": "path `news/NNNN.removal.rst` does not exist",
+      "evidence": [
+        {
+          "file": "news",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "513f919e0e3383aa",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/html/reference/build-system.md",
+      "line_start": 89,
+      "line_end": 89,
+      "raw_text": "wheel-caching",
+      "normalized": "wheel-caching",
+      "message": "broken link `wheel-caching`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a8b7437b419b4dfa",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/html/reference/inspect-report.md",
+      "line_start": 26,
+      "line_end": 26,
+      "raw_text": "InspectReportItem",
+      "normalized": "InspectReportItem",
+      "message": "broken link `InspectReportItem`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f15a9814aec3eeef",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/html/reference/installation-report.md",
+      "line_start": 38,
+      "line_end": 38,
+      "raw_text": "InstallationReportItem",
+      "normalized": "InstallationReportItem",
+      "message": "broken link `InstallationReportItem`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "43230e0a0369e9c9",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/html/topics/authentication.md",
+      "line_start": 108,
+      "line_end": 108,
+      "raw_text": "pip install keyring --index-url https://pypi.org/simple",
+      "normalized": "--index-url",
+      "message": "--index-url not defined (src/pip/_internal/cli/cmdoptions.py:430 defines --index-url.). did you mean --index-url.?",
+      "evidence": [
+        {
+          "file": "src/pip/_internal/cli/cmdoptions.py",
+          "line": 430
+        }
+      ],
+      "suggestion": {
+        "file": "docs/html/topics/authentication.md",
+        "line_start": 108,
+        "line_end": 108,
+        "old_text": "--index-url",
+        "new_text": "--index-url.",
+        "description": "Replace `--index-url` with `--index-url.`"
+      }
+    },
+    {
+      "id": "5f33651b4efe5e98",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/html/topics/secure-installs.md",
+      "line_start": 18,
+      "line_end": 18,
+      "raw_text": "per-requirement-options",
+      "normalized": "per-requirement-options",
+      "message": "broken link `per-requirement-options`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6ca9cf9e5f4bfee2",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/html/ux-research-design/research-results/pip-search.md",
+      "line_start": 105,
+      "line_end": 105,
+      "raw_text": "pip search pytest --index <URL>",
+      "normalized": "--index",
+      "message": "--index not defined (src/pip/_vendor/rich/json.py:115 defines --indent). did you mean --indent?",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/rich/json.py",
+          "line": 115
+        }
+      ],
+      "suggestion": {
+        "file": "docs/html/ux-research-design/research-results/pip-search.md",
+        "line_start": 105,
+        "line_end": 105,
+        "old_text": "--index",
+        "new_text": "--indent",
+        "description": "Replace `--index` with `--indent`"
+      }
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "0048fd98d5c2156d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_internal/cli/autocompletion.py",
+      "line_start": 22,
+      "line_end": 22,
+      "raw_text": "COMP_CWORD",
+      "normalized": "COMP_CWORD",
+      "message": "undocumented env var COMP_CWORD read at src/pip/_internal/cli/autocompletion.py:22",
+      "evidence": [
+        {
+          "file": "src/pip/_internal/cli/autocompletion.py",
+          "line": 22
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dada09d8c9a34557",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_internal/cli/autocompletion.py",
+      "line_start": 22,
+      "line_end": 22,
+      "raw_text": "COMP_WORDS",
+      "normalized": "COMP_WORDS",
+      "message": "undocumented env var COMP_WORDS read at src/pip/_internal/cli/autocompletion.py:22",
+      "evidence": [
+        {
+          "file": "src/pip/_internal/cli/autocompletion.py",
+          "line": 22
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f790ffa5c45a8bc3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_internal/cli/base_command.py",
+      "line_start": 221,
+      "line_end": 221,
+      "raw_text": "_PIP_RUNNING_IN_SUBPROCESS",
+      "normalized": "_PIP_RUNNING_IN_SUBPROCESS",
+      "message": "undocumented env var _PIP_RUNNING_IN_SUBPROCESS read at src/pip/_internal/cli/base_command.py:221",
+      "evidence": [
+        {
+          "file": "src/pip/_internal/cli/base_command.py",
+          "line": 221
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7b7e504dad085a2d",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_internal/cli/cmdoptions.py",
+      "line_start": 430,
+      "line_end": 430,
+      "raw_text": "--index-url.",
+      "normalized": "--index-url.",
+      "message": "undocumented CLI flag --index-url. defined at src/pip/_internal/cli/cmdoptions.py:430",
+      "evidence": [
+        {
+          "file": "src/pip/_internal/cli/cmdoptions.py",
+          "line": 430
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "21e0a168c884ab2c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_internal/cli/cmdoptions.py",
+      "line_start": 430,
+      "line_end": 430,
+      "raw_text": "--index-url. Should follow the same rules as",
+      "normalized": "--index-url. Should follow the same rules as",
+      "message": "undocumented CLI flag --index-url. Should follow the same rules as defined at src/pip/_internal/cli/cmdoptions.py:430",
+      "evidence": [
+        {
+          "file": "src/pip/_internal/cli/cmdoptions.py",
+          "line": 430
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fd9b66e05532c6fb",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_internal/cli/req_command.py",
+      "line_start": 132,
+      "line_end": 132,
+      "raw_text": "_PIP_IN_BUILD_IGNORE_CONSTRAINTS",
+      "normalized": "_PIP_IN_BUILD_IGNORE_CONSTRAINTS",
+      "message": "undocumented env var _PIP_IN_BUILD_IGNORE_CONSTRAINTS read at src/pip/_internal/cli/req_command.py:132",
+      "evidence": [
+        {
+          "file": "src/pip/_internal/cli/req_command.py",
+          "line": 132
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bc6e6ed3092b55a2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_internal/metadata/__init__.py",
+      "line_start": 52,
+      "line_end": 52,
+      "raw_text": "_PIP_USE_IMPORTLIB_METADATA",
+      "normalized": "_PIP_USE_IMPORTLIB_METADATA",
+      "message": "undocumented env var _PIP_USE_IMPORTLIB_METADATA read at src/pip/_internal/metadata/__init__.py:52",
+      "evidence": [
+        {
+          "file": "src/pip/_internal/metadata/__init__.py",
+          "line": 52
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0e9453724371546a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_internal/operations/install/wheel.py",
+      "line_start": 318,
+      "line_end": 318,
+      "raw_text": "ENSUREPIP_OPTIONS",
+      "normalized": "ENSUREPIP_OPTIONS",
+      "message": "undocumented env var ENSUREPIP_OPTIONS read at src/pip/_internal/operations/install/wheel.py:318",
+      "evidence": [
+        {
+          "file": "src/pip/_internal/operations/install/wheel.py",
+          "line": 318
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b45a04013a4788c7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_internal/utils/deprecation.py",
+      "line_start": 80,
+      "line_end": 80,
+      "raw_text": "_PIP_TEST_ENV",
+      "normalized": "_PIP_TEST_ENV",
+      "message": "undocumented env var _PIP_TEST_ENV read at src/pip/_internal/utils/deprecation.py:80",
+      "evidence": [
+        {
+          "file": "src/pip/_internal/utils/deprecation.py",
+          "line": 80
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fee84e91164bee6c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/certifi/__main__.py",
+      "line_start": 6,
+      "line_end": 6,
+      "raw_text": "--contents",
+      "normalized": "--contents",
+      "message": "undocumented CLI flag --contents defined at src/pip/_vendor/certifi/__main__.py:6",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/certifi/__main__.py",
+          "line": 6
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5c6cede908c8de9e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/distlib/scripts.py",
+      "line_start": 274,
+      "line_end": 274,
+      "raw_text": "SOURCE_DATE_EPOCH",
+      "normalized": "SOURCE_DATE_EPOCH",
+      "message": "undocumented env var SOURCE_DATE_EPOCH read at src/pip/_vendor/distlib/scripts.py:274",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/distlib/scripts.py",
+          "line": 274
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "39bbf6d14e5e2e1e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/distlib/util.py",
+      "line_start": 1994,
+      "line_end": 1994,
+      "raw_text": "_PYTHON_HOST_PLATFORM",
+      "normalized": "_PYTHON_HOST_PLATFORM",
+      "message": "undocumented env var _PYTHON_HOST_PLATFORM read at src/pip/_vendor/distlib/util.py:1994",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/distlib/util.py",
+          "line": 1994
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "67ff37c98bcaa3f0",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/distlib/util.py",
+      "line_start": 2056,
+      "line_end": 2056,
+      "raw_text": "VSCMD_ARG_TGT_ARCH",
+      "normalized": "VSCMD_ARG_TGT_ARCH",
+      "message": "undocumented env var VSCMD_ARG_TGT_ARCH read at src/pip/_vendor/distlib/util.py:2056",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/distlib/util.py",
+          "line": 2056
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4e295523db81a58c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/distro/distro.py",
+      "line_start": 75,
+      "line_end": 75,
+      "raw_text": "UNIXCONFDIR",
+      "normalized": "UNIXCONFDIR",
+      "message": "undocumented env var UNIXCONFDIR read at src/pip/_vendor/distro/distro.py:75",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/distro/distro.py",
+          "line": 75
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d58072f30025aaac",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/distro/distro.py",
+      "line_start": 76,
+      "line_end": 76,
+      "raw_text": "UNIXUSRLIBDIR",
+      "normalized": "UNIXUSRLIBDIR",
+      "message": "undocumented env var UNIXUSRLIBDIR read at src/pip/_vendor/distro/distro.py:76",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/distro/distro.py",
+          "line": 76
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7bb1b69931fa05ec",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/distro/distro.py",
+      "line_start": 1368,
+      "line_end": 1368,
+      "raw_text": "--json",
+      "normalized": "--json",
+      "message": "undocumented CLI flag --json defined at src/pip/_vendor/distro/distro.py:1368",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/distro/distro.py",
+          "line": 1368
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2270194f6f8ef7e0",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/distro/distro.py",
+      "line_start": 1372,
+      "line_end": 1372,
+      "raw_text": "--root-dir",
+      "normalized": "--root-dir",
+      "message": "undocumented CLI flag --root-dir defined at src/pip/_vendor/distro/distro.py:1372",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/distro/distro.py",
+          "line": 1372
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "82dddba346c63dc8",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/idna/cli.py",
+      "line_start": 43,
+      "line_end": 43,
+      "raw_text": "--encode",
+      "normalized": "--encode",
+      "message": "undocumented CLI flag --encode defined at src/pip/_vendor/idna/cli.py:43",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/idna/cli.py",
+          "line": 43
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a49a5a7b9f3e8f5f",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/idna/cli.py",
+      "line_start": 51,
+      "line_end": 51,
+      "raw_text": "--decode",
+      "normalized": "--decode",
+      "message": "undocumented CLI flag --decode defined at src/pip/_vendor/idna/cli.py:51",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/idna/cli.py",
+          "line": 51
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "79703dfa17e0a06d",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/idna/cli.py",
+      "line_start": 59,
+      "line_end": 59,
+      "raw_text": "--strict",
+      "normalized": "--strict",
+      "message": "undocumented CLI flag --strict defined at src/pip/_vendor/idna/cli.py:59",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/idna/cli.py",
+          "line": 59
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2bd014a2b437e638",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/msgpack/__init__.py",
+      "line_start": 11,
+      "line_end": 11,
+      "raw_text": "MSGPACK_PUREPYTHON",
+      "normalized": "MSGPACK_PUREPYTHON",
+      "message": "undocumented env var MSGPACK_PUREPYTHON read at src/pip/_vendor/msgpack/__init__.py:11",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/msgpack/__init__.py",
+          "line": 11
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "22d016cbfbc0b301",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/pkg_resources/__init__.py",
+      "line_start": 1450,
+      "line_end": 1450,
+      "raw_text": "windir",
+      "normalized": "windir",
+      "message": "undocumented env var windir read at src/pip/_vendor/pkg_resources/__init__.py:1450",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/pkg_resources/__init__.py",
+          "line": 1450
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "efd79d5124504e8c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/pkg_resources/__init__.py",
+      "line_start": 1532,
+      "line_end": 1532,
+      "raw_text": "PYTHON_EGG_CACHE",
+      "normalized": "PYTHON_EGG_CACHE",
+      "message": "undocumented env var PYTHON_EGG_CACHE read at src/pip/_vendor/pkg_resources/__init__.py:1532",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/pkg_resources/__init__.py",
+          "line": 1532
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "eff5c699b5110978",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/platformdirs/__init__.py",
+      "line_start": 39,
+      "line_end": 39,
+      "raw_text": "ANDROID_DATA",
+      "normalized": "ANDROID_DATA",
+      "message": "undocumented env var ANDROID_DATA read at src/pip/_vendor/platformdirs/__init__.py:39",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/platformdirs/__init__.py",
+          "line": 39
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "591cacfc48e8870a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/platformdirs/__init__.py",
+      "line_start": 39,
+      "line_end": 39,
+      "raw_text": "ANDROID_ROOT",
+      "normalized": "ANDROID_ROOT",
+      "message": "undocumented env var ANDROID_ROOT read at src/pip/_vendor/platformdirs/__init__.py:39",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/platformdirs/__init__.py",
+          "line": 39
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "07d6fec1ac012f8c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/platformdirs/__init__.py",
+      "line_start": 41,
+      "line_end": 41,
+      "raw_text": "PREFIX",
+      "normalized": "PREFIX",
+      "message": "undocumented env var PREFIX read at src/pip/_vendor/platformdirs/__init__.py:41",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/platformdirs/__init__.py",
+          "line": 41
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3e84c96b0b6fb49e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/platformdirs/windows.py",
+      "line_start": 223,
+      "line_end": 223,
+      "raw_text": "PUBLIC",
+      "normalized": "PUBLIC",
+      "message": "undocumented env var PUBLIC read at src/pip/_vendor/platformdirs/windows.py:223",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/platformdirs/windows.py",
+          "line": 223
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2efb57f00aaccf1b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/platformdirs/windows.py",
+      "line_start": 227,
+      "line_end": 227,
+      "raw_text": "ALLUSERSPROFILE",
+      "normalized": "ALLUSERSPROFILE",
+      "message": "undocumented env var ALLUSERSPROFILE read at src/pip/_vendor/platformdirs/windows.py:227",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/platformdirs/windows.py",
+          "line": 227
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "88dcbd4b86280199",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/platformdirs/windows.py",
+      "line_start": 227,
+      "line_end": 227,
+      "raw_text": "PROGRAMDATA",
+      "normalized": "PROGRAMDATA",
+      "message": "undocumented env var PROGRAMDATA read at src/pip/_vendor/platformdirs/windows.py:227",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/platformdirs/windows.py",
+          "line": 227
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0d9d5a80c6bf7d2a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/platformdirs/windows.py",
+      "line_start": 406,
+      "line_end": 406,
+      "raw_text": "WIN_PD_OVERRIDE_{csidl_name.removeprefix('CSIDL_')}",
+      "normalized": "WIN_PD_OVERRIDE_{csidl_name.removeprefix('CSIDL_')}",
+      "message": "undocumented env var WIN_PD_OVERRIDE_{csidl_name.removeprefix('CSIDL_')} read at src/pip/_vendor/platformdirs/windows.py:406",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/platformdirs/windows.py",
+          "line": 406
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2cb8eaee77db3863",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/pyproject_hooks/_in_process/_in_process.py",
+      "line_start": 61,
+      "line_end": 61,
+      "raw_text": "_PYPROJECT_HOOKS_BACKEND_PATH_JSON",
+      "normalized": "_PYPROJECT_HOOKS_BACKEND_PATH_JSON",
+      "message": "undocumented env var _PYPROJECT_HOOKS_BACKEND_PATH_JSON read at src/pip/_vendor/pyproject_hooks/_in_process/_in_process.py:61",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/pyproject_hooks/_in_process/_in_process.py",
+          "line": 61
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "21278f0195633783",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/pyproject_hooks/_in_process/_in_process.py",
+      "line_start": 62,
+      "line_end": 62,
+      "raw_text": "_PYPROJECT_HOOKS_BUILD_BACKEND",
+      "normalized": "_PYPROJECT_HOOKS_BUILD_BACKEND",
+      "message": "undocumented env var _PYPROJECT_HOOKS_BUILD_BACKEND read at src/pip/_vendor/pyproject_hooks/_in_process/_in_process.py:62",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/pyproject_hooks/_in_process/_in_process.py",
+          "line": 62
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c3319cfd3708b988",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/requests/utils.py",
+      "line_start": 239,
+      "line_end": 239,
+      "raw_text": "NETRC",
+      "normalized": "NETRC",
+      "message": "undocumented env var NETRC read at src/pip/_vendor/requests/utils.py:239",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/requests/utils.py",
+          "line": 239
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f9f88bc2a42cfb0e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/rich/_unicode_data/__init__.py",
+      "line_start": 67,
+      "line_end": 67,
+      "raw_text": "UNICODE_VERSION",
+      "normalized": "UNICODE_VERSION",
+      "message": "undocumented env var UNICODE_VERSION read at src/pip/_vendor/rich/_unicode_data/__init__.py:67",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/rich/_unicode_data/__init__.py",
+          "line": 67
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f97c9380a62d70ae",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/rich/console.py",
+      "line_start": 515,
+      "line_end": 515,
+      "raw_text": "DATABRICKS_RUNTIME_VERSION",
+      "normalized": "DATABRICKS_RUNTIME_VERSION",
+      "message": "undocumented env var DATABRICKS_RUNTIME_VERSION read at src/pip/_vendor/rich/console.py:515",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/rich/console.py",
+          "line": 515
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0b219cb0ceaf188e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/rich/console.py",
+      "line_start": 955,
+      "line_end": 955,
+      "raw_text": "TTY_COMPATIBLE",
+      "normalized": "TTY_COMPATIBLE",
+      "message": "undocumented env var TTY_COMPATIBLE read at src/pip/_vendor/rich/console.py:955",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/rich/console.py",
+          "line": 955
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "78fb273e85d9548d",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/rich/default_styles.py",
+      "line_start": 184,
+      "line_end": 184,
+      "raw_text": "--html",
+      "normalized": "--html",
+      "message": "undocumented CLI flag --html defined at src/pip/_vendor/rich/default_styles.py:184",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/rich/default_styles.py",
+          "line": 184
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "63027162ce6f36eb",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/rich/json.py",
+      "line_start": 115,
+      "line_end": 115,
+      "raw_text": "--indent",
+      "normalized": "--indent",
+      "message": "undocumented CLI flag --indent defined at src/pip/_vendor/rich/json.py:115",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/rich/json.py",
+          "line": 115
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f2d5da89443d1b5f",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/rich/syntax.py",
+      "line_start": 883,
+      "line_end": 883,
+      "raw_text": "--force-color",
+      "normalized": "--force-color",
+      "message": "undocumented CLI flag --force-color defined at src/pip/_vendor/rich/syntax.py:883",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/rich/syntax.py",
+          "line": 883
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5646780105e8c51f",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/rich/syntax.py",
+      "line_start": 891,
+      "line_end": 891,
+      "raw_text": "--indent-guides",
+      "normalized": "--indent-guides",
+      "message": "undocumented CLI flag --indent-guides defined at src/pip/_vendor/rich/syntax.py:891",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/rich/syntax.py",
+          "line": 891
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "25e4f5896f0bb574",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/rich/syntax.py",
+      "line_start": 899,
+      "line_end": 899,
+      "raw_text": "--line-numbers",
+      "normalized": "--line-numbers",
+      "message": "undocumented CLI flag --line-numbers defined at src/pip/_vendor/rich/syntax.py:899",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/rich/syntax.py",
+          "line": 899
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5d10cc0c768679f6",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/rich/syntax.py",
+      "line_start": 906,
+      "line_end": 906,
+      "raw_text": "--width",
+      "normalized": "--width",
+      "message": "undocumented CLI flag --width defined at src/pip/_vendor/rich/syntax.py:906",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/rich/syntax.py",
+          "line": 906
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "41300aa42dd2a691",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/rich/syntax.py",
+      "line_start": 914,
+      "line_end": 914,
+      "raw_text": "--wrap",
+      "normalized": "--wrap",
+      "message": "undocumented CLI flag --wrap defined at src/pip/_vendor/rich/syntax.py:914",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/rich/syntax.py",
+          "line": 914
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "51e6e7ddfaf30228",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/rich/syntax.py",
+      "line_start": 922,
+      "line_end": 922,
+      "raw_text": "--soft-wrap",
+      "normalized": "--soft-wrap",
+      "message": "undocumented CLI flag --soft-wrap defined at src/pip/_vendor/rich/syntax.py:922",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/rich/syntax.py",
+          "line": 922
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7802e43069a2c6d3",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/rich/syntax.py",
+      "line_start": 930,
+      "line_end": 930,
+      "raw_text": "--theme",
+      "normalized": "--theme",
+      "message": "undocumented CLI flag --theme defined at src/pip/_vendor/rich/syntax.py:930",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/rich/syntax.py",
+          "line": 930
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9428d723de76fdf5",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/rich/syntax.py",
+      "line_start": 933,
+      "line_end": 933,
+      "raw_text": "--background-color",
+      "normalized": "--background-color",
+      "message": "undocumented CLI flag --background-color defined at src/pip/_vendor/rich/syntax.py:933",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/rich/syntax.py",
+          "line": 933
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1fbc71b39aa2f1b0",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/rich/syntax.py",
+      "line_start": 940,
+      "line_end": 940,
+      "raw_text": "--lexer",
+      "normalized": "--lexer",
+      "message": "undocumented CLI flag --lexer defined at src/pip/_vendor/rich/syntax.py:940",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/rich/syntax.py",
+          "line": 940
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9d02703e3916265d",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/rich/syntax.py",
+      "line_start": 947,
+      "line_end": 947,
+      "raw_text": "--padding",
+      "normalized": "--padding",
+      "message": "undocumented CLI flag --padding defined at src/pip/_vendor/rich/syntax.py:947",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/rich/syntax.py",
+          "line": 947
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ba76fae98d2426f8",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/rich/syntax.py",
+      "line_start": 950,
+      "line_end": 950,
+      "raw_text": "--highlight-line",
+      "normalized": "--highlight-line",
+      "message": "undocumented CLI flag --highlight-line defined at src/pip/_vendor/rich/syntax.py:950",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/rich/syntax.py",
+          "line": 950
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c135036617f8e111",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/pip/_vendor/urllib3/util/ssl_.py",
+      "line_start": 322,
+      "line_end": 322,
+      "raw_text": "SSLKEYLOGFILE",
+      "normalized": "SSLKEYLOGFILE",
+      "message": "undocumented env var SSLKEYLOGFILE read at src/pip/_vendor/urllib3/util/ssl_.py:322",
+      "evidence": [
+        {
+          "file": "src/pip/_vendor/urllib3/util/ssl_.py",
+          "line": 322
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e64b2e5ba0784ba9",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "tools/update-rtd-redirects.py",
+      "line_start": 21,
+      "line_end": 21,
+      "raw_text": "RTD_API_TOKEN",
+      "normalized": "RTD_API_TOKEN",
+      "message": "undocumented env var RTD_API_TOKEN read at tools/update-rtd-redirects.py:21",
+      "evidence": [
+        {
+          "file": "tools/update-rtd-redirects.py",
+          "line": 21
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

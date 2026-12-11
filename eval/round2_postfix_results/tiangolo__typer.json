@@ -1,0 +1,348 @@
+{
+  "group": "Python",
+  "repo": "tiangolo/typer",
+  "branch": "master",
+  "sha": "6d6383fca42f7f451cc04c49b7bf828e18245a53",
+  "clone_status": "cached",
+  "doc_files": 77,
+  "code_files": 680,
+  "files_scanned": 757,
+  "cold_seconds": 2.0024,
+  "warm_seconds": 0.1852,
+  "cold_peak_mb": 48.46,
+  "warm_peak_mb": 37.85,
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "doc_files": 77,
+    "total_claims": 580,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 1.9987
+  },
+  "findings": [],
+  "strict_only_findings": [
+    {
+      "id": "2d7299109473625a",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs_src/options/password/tutorial001.py",
+      "line_start": 11,
+      "line_end": 11,
+      "raw_text": "--email",
+      "normalized": "--email",
+      "message": "undocumented CLI flag --email defined at docs_src/options/password/tutorial001.py:11",
+      "evidence": [
+        {
+          "file": "docs_src/options/password/tutorial001.py",
+          "line": 11
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a00d3bf8e5c72e9f",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs_src/options/password/tutorial002.py",
+      "line_start": 11,
+      "line_end": 11,
+      "raw_text": "--password",
+      "normalized": "--password",
+      "message": "undocumented CLI flag --password defined at docs_src/options/password/tutorial002.py:11",
+      "evidence": [
+        {
+          "file": "docs_src/options/password/tutorial002.py",
+          "line": 11
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "eddfa160d0e9c957",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs_src/options/prompt/tutorial003.py",
+      "line_start": 10,
+      "line_end": 10,
+      "raw_text": "--project-name",
+      "normalized": "--project-name",
+      "message": "undocumented CLI flag --project-name defined at docs_src/options/prompt/tutorial003.py:10",
+      "evidence": [
+        {
+          "file": "docs_src/options/prompt/tutorial003.py",
+          "line": 10
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "aaab8f64346578f3",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs_src/parameter_types/bool/tutorial004.py",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_text": "--in-prod",
+      "normalized": "--in-prod",
+      "message": "undocumented CLI flag --in-prod defined at docs_src/parameter_types/bool/tutorial004.py:9",
+      "evidence": [
+        {
+          "file": "docs_src/parameter_types/bool/tutorial004.py",
+          "line": 9
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "46f30235ea524e58",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs_src/parameter_types/custom_types/tutorial001.py",
+      "line_start": 24,
+      "line_end": 24,
+      "raw_text": "--custom-opt",
+      "normalized": "--custom-opt",
+      "message": "undocumented CLI flag --custom-opt defined at docs_src/parameter_types/custom_types/tutorial001.py:24",
+      "evidence": [
+        {
+          "file": "docs_src/parameter_types/custom_types/tutorial001.py",
+          "line": 24
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "08f95f09a73f9261",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "typer/_adapters.py",
+      "line_start": 51,
+      "line_end": 51,
+      "raw_text": "PYDANTIC_DISABLE_PLUGINS",
+      "normalized": "PYDANTIC_DISABLE_PLUGINS",
+      "message": "undocumented env var PYDANTIC_DISABLE_PLUGINS read at typer/_adapters.py:51",
+      "evidence": [
+        {
+          "file": "typer/_adapters.py",
+          "line": 51
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "974685268a276238",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "typer/_completion_classes.py",
+      "line_start": 40,
+      "line_end": 40,
+      "raw_text": "COMP_WORDS",
+      "normalized": "COMP_WORDS",
+      "message": "undocumented env var COMP_WORDS read at typer/_completion_classes.py:40",
+      "evidence": [
+        {
+          "file": "typer/_completion_classes.py",
+          "line": 40
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7a5d62ee14b70b38",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "typer/_completion_classes.py",
+      "line_start": 41,
+      "line_end": 41,
+      "raw_text": "COMP_CWORD",
+      "normalized": "COMP_CWORD",
+      "message": "undocumented env var COMP_CWORD read at typer/_completion_classes.py:41",
+      "evidence": [
+        {
+          "file": "typer/_completion_classes.py",
+          "line": 41
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a8843a2cf9d038a7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "typer/_completion_classes.py",
+      "line_start": 110,
+      "line_end": 110,
+      "raw_text": "_TYPER_COMPLETE_ARGS",
+      "normalized": "_TYPER_COMPLETE_ARGS",
+      "message": "undocumented env var _TYPER_COMPLETE_ARGS read at typer/_completion_classes.py:110",
+      "evidence": [
+        {
+          "file": "typer/_completion_classes.py",
+          "line": 110
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ba2c42130047697f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "typer/_completion_classes.py",
+      "line_start": 185,
+      "line_end": 185,
+      "raw_text": "_TYPER_COMPLETE_FISH_ACTION",
+      "normalized": "_TYPER_COMPLETE_FISH_ACTION",
+      "message": "undocumented env var _TYPER_COMPLETE_FISH_ACTION read at typer/_completion_classes.py:185",
+      "evidence": [
+        {
+          "file": "typer/_completion_classes.py",
+          "line": 185
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "11aa765948c52328",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "typer/_completion_classes.py",
+      "line_start": 215,
+      "line_end": 215,
+      "raw_text": "_TYPER_COMPLETE_WORD_TO_COMPLETE",
+      "normalized": "_TYPER_COMPLETE_WORD_TO_COMPLETE",
+      "message": "undocumented env var _TYPER_COMPLETE_WORD_TO_COMPLETE read at typer/_completion_classes.py:215",
+      "evidence": [
+        {
+          "file": "typer/_completion_classes.py",
+          "line": 215
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4a7254dac7ab9c98",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "typer/_completion_shared.py",
+      "line_start": 213,
+      "line_end": 213,
+      "raw_text": "_TYPER_COMPLETE_TEST_DISABLE_SHELL_DETECTION",
+      "normalized": "_TYPER_COMPLETE_TEST_DISABLE_SHELL_DETECTION",
+      "message": "undocumented env var _TYPER_COMPLETE_TEST_DISABLE_SHELL_DETECTION read at typer/_completion_shared.py:213",
+      "evidence": [
+        {
+          "file": "typer/_completion_shared.py",
+          "line": 213
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1d9976543b909226",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "typer/core.py",
+      "line_start": 819,
+      "line_end": 819,
+      "raw_text": "{ctx.auto_envvar_prefix}_{self.name.upper()}",
+      "normalized": "{ctx.auto_envvar_prefix}_{self.name.upper()}",
+      "message": "undocumented env var {ctx.auto_envvar_prefix}_{self.name.upper()} read at typer/core.py:819",
+      "evidence": [
+        {
+          "file": "typer/core.py",
+          "line": 819
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "df380e5025b7107b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "typer/main.py",
+      "line_start": 57,
+      "line_end": 57,
+      "raw_text": "_TYPER_STANDARD_TRACEBACK",
+      "normalized": "_TYPER_STANDARD_TRACEBACK",
+      "message": "undocumented env var _TYPER_STANDARD_TRACEBACK read at typer/main.py:57",
+      "evidence": [
+        {
+          "file": "typer/main.py",
+          "line": 57
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8523a632612e411e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "typer/rich_utils.py",
+      "line_start": 71,
+      "line_end": 71,
+      "raw_text": "TERMINAL_WIDTH",
+      "normalized": "TERMINAL_WIDTH",
+      "message": "undocumented env var TERMINAL_WIDTH read at typer/rich_utils.py:71",
+      "evidence": [
+        {
+          "file": "typer/rich_utils.py",
+          "line": 71
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8de4955fb73f4c11",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "typer/rich_utils.py",
+      "line_start": 76,
+      "line_end": 76,
+      "raw_text": "_TYPER_FORCE_DISABLE_TERMINAL",
+      "normalized": "_TYPER_FORCE_DISABLE_TERMINAL",
+      "message": "undocumented env var _TYPER_FORCE_DISABLE_TERMINAL read at typer/rich_utils.py:76",
+      "evidence": [
+        {
+          "file": "typer/rich_utils.py",
+          "line": 76
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d3dbf672242e262e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "typer/rich_utils.py",
+      "line_start": 79,
+      "line_end": 79,
+      "raw_text": "PY_COLORS",
+      "normalized": "PY_COLORS",
+      "message": "undocumented env var PY_COLORS read at typer/rich_utils.py:79",
+      "evidence": [
+        {
+          "file": "typer/rich_utils.py",
+          "line": 79
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}
