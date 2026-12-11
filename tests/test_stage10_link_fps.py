@@ -1,0 +1,85 @@
+"""Stage 10 broken_link false-positive fixes, with near-miss regressions.
+
+Covers the three general causes measured in the round-2 untuned run:
+1. Jekyll/Sphinx `.html` links whose `.md` source exists.
+2. pymdownx snippet fragments whose relative links resolve against the
+   including page.
+3. mkdocstrings dotted Python symbol autorefs.
+"""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+from dockdesk.discovery import Discovery
+from dockdesk.extract.claims import Claim
+from dockdesk.facts.index import FactIndex
+from dockdesk.verify.rules.link import verify_link
+
+
+def _run(root: Path, doc_path: str, target: str):
+    disc = Discovery(root).discover()
+    index = FactIndex.build(root, disc.code_files)
+    claim = Claim.create(
+        kind="link",
+        doc_path=doc_path,
+        line_start=1,
+        line_end=1,
+        raw_text=f"[x]({target})",
+        normalized=target,
+    )
+    return verify_link(claim, index, disc.all_rel_paths)
+
+
+def _write(root: Path, rel: str, text: str = "# Doc\n") -> None:
+    path = root / rel
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8")
+
+
+def test_html_link_resolves_to_sibling_markdown(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/leaderboards/edit.md")
+    finding = _run(tmp_path, "docs/leaderboards/edit.md", "edit.html")
+    assert finding.status == "VERIFIED"
+    assert "edit.md" in finding.message
+
+
+def test_html_link_without_markdown_source_still_breaks(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/leaderboards/edit.md")
+    finding = _run(tmp_path, "docs/leaderboards/edit.md", "missing.html")
+    assert finding.status == "BROKEN"
+    assert finding.condition == "broken_link"
+
+
+def test_snippet_link_resolves_by_unique_basename(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/snippets/see_also.md")
+    _write(tmp_path, "docs/styles/border_align.md")
+    finding = _run(tmp_path, "docs/snippets/see_also.md", "./border_align.md")
+    assert finding.status == "VERIFIED"
+    assert "docs/styles/border_align.md" in finding.message
+
+
+def test_snippet_link_unresolved_is_unverifiable(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/snippets/see_also.md")
+    finding = _run(tmp_path, "docs/snippets/see_also.md", "./gone.md")
+    assert finding.status == "UNVERIFIABLE"
+
+
+def test_non_snippet_missing_link_still_breaks(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/guide.md")
+    finding = _run(tmp_path, "docs/guide.md", "./gone.md")
+    assert finding.status == "BROKEN"
+
+
+def test_mkdocstrings_dotted_symbol_is_unverifiable(tmp_path: Path) -> None:
+    _write(tmp_path, "mkdocs.yml", "plugins:\n  - mkdocstrings\n")
+    _write(tmp_path, "docs/tutorial.md")
+    finding = _run(tmp_path, "docs/tutorial.md", "textual.timer.Timer")
+    assert finding.status == "UNVERIFIABLE"
+    assert "cross-reference" in finding.message
+
+
+def test_dotted_symbol_without_mkdocstrings_still_breaks(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/tutorial.md")
+    finding = _run(tmp_path, "docs/tutorial.md", "textual.timer.Timer")
+    assert finding.status == "BROKEN"

@@ -113,6 +113,55 @@ def _has_doc_build_generator(root: Path) -> bool:
     )
 
 
+def _generated_html_sibling(target: Path) -> Optional[Path]:
+    """Return the source doc for a rendered `.html` link, if one exists.
+
+    Static-site generators (Jekyll, Sphinx, MkDocs) publish `foo.md` as
+    `foo.html`, so a link written against the deployed site is not broken.
+    """
+    if target.suffix.lower() not in {".html", ".htm"}:
+        return None
+    for ext in (".md", ".mdx", ".mdc", ".markdown", ".rst"):
+        candidate = target.with_suffix(ext)
+        if candidate.is_file():
+            return candidate
+    return None
+
+
+def _is_snippet_doc(doc_path: str) -> bool:
+    return "snippets" in doc_path.split("/")[:-1]
+
+
+def _snippet_target(clean: str, all_rel_paths: list[str]) -> Optional[str]:
+    """Resolve a snippet's relative link by unique basename across the repo.
+
+    Snippet fragments are inlined into pages in other directories, so their
+    relative links are authored against the including page, not the fragment.
+    """
+    name = Path(clean).name
+    if not name:
+        return None
+    matches = [p for p in all_rel_paths if Path(p).name == name]
+    return matches[0] if len(matches) == 1 else None
+
+
+_MKDOCSTRINGS_SYMBOL_RE = re.compile(r"^[A-Za-z_]\w*(?:\.[A-Za-z_]\w*){2,}$")
+_MKDOCSTRINGS_CONFIG_RE = re.compile(r"^mkdocs.*\.ya?ml$")
+
+
+def _uses_mkdocstrings(root: Path) -> bool:
+    for cfg in root.iterdir():
+        if not cfg.is_file() or not _MKDOCSTRINGS_CONFIG_RE.match(cfg.name):
+            continue
+        try:
+            if "mkdocstrings" in cfg.read_text(encoding="utf-8", errors="ignore"):
+                return True
+        except OSError:
+            continue
+    return False
+
+
+
 def verify_link(claim: Claim, index: FactIndex, all_rel_paths: list[str]) -> Finding:
     """Verify a relative markdown link and optional `#anchor` fragment."""
     raw = claim.normalized.strip()
@@ -162,6 +211,50 @@ def verify_link(claim: Claim, index: FactIndex, all_rel_paths: list[str]) -> Fin
                 message=f"site-root web path `{raw}` is not resolved statically",
             )
         clean = _strip_dot_slash(path_part).rstrip("/")
+        # Rendered `.html` links resolve to their checked-in `.md`/`.rst` source.
+        html_source = _generated_html_sibling(target)
+        if html_source is not None:
+            try:
+                rel_source = html_source.resolve().relative_to(index.root).as_posix()
+            except ValueError:
+                rel_source = html_source.as_posix()
+            return Finding(
+                claim=claim,
+                status="VERIFIED",
+                severity="info",
+                message=f"link `{raw}` is published from `{rel_source}`",
+                evidence=[(rel_source, 1)],
+            )
+        if _is_snippet_doc(claim.doc_path):
+            snippet_target = _snippet_target(clean, all_rel_paths)
+            if snippet_target is not None:
+                return Finding(
+                    claim=claim,
+                    status="VERIFIED",
+                    severity="info",
+                    message=(
+                        f"link `{raw}` resolves inside a snippet fragment to `{snippet_target}`"
+                    ),
+                    evidence=[(snippet_target, 1)],
+                )
+            return Finding(
+                claim=claim,
+                status="UNVERIFIABLE",
+                severity="info",
+                message=(
+                    f"relative link `{raw}` in a snippet fragment resolves against "
+                    "its including page"
+                ),
+            )
+        # mkdocstrings autorefs: `[Label][package.module.Symbol]` is a Python
+        # cross-reference, not a path relative to the doc.
+        if _MKDOCSTRINGS_SYMBOL_RE.match(path_part) and _uses_mkdocstrings(index.root):
+            return Finding(
+                claim=claim,
+                status="UNVERIFIABLE",
+                severity="info",
+                message=f"dotted Python symbol `{path_part}` is an mkdocstrings cross-reference",
+            )
         # Generated API docs (e.g. mkdocstrings/typedoc `api/*.md`) build at compile time.
         clean_no_up = clean
         while clean_no_up.startswith("../"):
