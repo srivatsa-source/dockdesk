@@ -76,5 +76,13 @@ def test_verified_findings_keep_info_severity() -> None:
 
 
 def test_anchor_condition_stays_warning_below_threshold() -> None:
-    # Round-2 untuned: 7/8 = 87.5%, below 90%.
+    # Round-3 untuned: 0/20 = 0.0%, below 90%.
     assert tier_for("link", "broken_anchor") == "warning"
+
+
+def test_broken_link_stays_warning_below_threshold() -> None:
+    # Round-3 untuned: 11/20 = 55.0%, below 90%.
+    tp, n = CONDITION_PRECISION[("link", "broken_link")]
+    assert n >= MIN_PROMOTION_N
+    assert tp / n < PROMOTION_THRESHOLD
+    assert tier_for("link", "broken_link") == "warning"

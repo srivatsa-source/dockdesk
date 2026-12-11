@@ -6,22 +6,29 @@ measured precision on labeled data that was **not** used for tuning is at least
 ``warning``. Full-repo audit output is therefore advisory until a fresh
 held-out run promotes a condition.
 
-Measured non-tuning data is the Stage 10 round-2 untuned run
-(``eval/heldout2_findings.csv``), captured before any rule fix:
+Measured non-tuning data is the Stage 10 round-3 untuned run
+(``eval/heldout3_findings.csv``, sample labels in ``eval/heldout3_sample.csv``),
+captured after the round-2 ``broken_link`` false-positive fixes and before any
+new rule change:
 
     condition         TP   FP   n   precision
-    broken_anchor      7    1   8     87.5%
-    broken_link        2   15  17     11.8%
-    cli_command        1    2   3     33.3%
-    env_var            0    2   2      0.0%
-    file_path          0    1   1      0.0%
-    version            3    3   6     50.0%
-    cli_flag           -    -   -   unmeasured
+    broken_link       11    9  20     55.0%
+    broken_anchor      0   20  20      0.0%
+    cli_command        0    7   7      0.0%
+    cli_flag           0   16  16      0.0%
+    env_var            0   20  20      0.0%
+    file_path          0    6   6      0.0%
+    version            0   20  20      0.0%
     config_key         -    -   -   unmeasured
     lockfile_mismatch  -    -   -   unmeasured
 
+Round 2 (``eval/heldout2_findings.csv``) measured ``broken_anchor`` 7/8 and
+``broken_link`` 2/17 before the fix; it is tuning data now.
+
 No condition reaches 90%, so every condition maps to ``warning`` today. The
 table stays explicit so promotion is a one-line, evidence-backed change.
+Round 3 becomes tuning data as soon as those causes are fixed, so a promotion
+needs a fresh held-out round.
 """
 
 from __future__ import annotations
@@ -47,12 +54,13 @@ TIER_TABLE: dict[tuple[str, str], Severity] = {
 
 # Measured precision backing the table, kept next to it so docs and tests agree.
 CONDITION_PRECISION: dict[tuple[str, str], tuple[int, int]] = {
-    ("link", "broken_anchor"): (7, 8),
-    ("link", "broken_link"): (2, 17),
-    ("cli_command", "unknown_command"): (1, 3),
-    ("env_var", "unknown_env_var"): (0, 2),
-    ("file_path", "missing_path"): (0, 1),
-    ("version", "version_mismatch"): (3, 6),
+    ("link", "broken_anchor"): (0, 20),
+    ("link", "broken_link"): (11, 20),
+    ("cli_command", "unknown_command"): (0, 7),
+    ("env_var", "unknown_env_var"): (0, 20),
+    ("file_path", "missing_path"): (0, 6),
+    ("version", "version_mismatch"): (0, 20),
+    ("cli_flag", "unknown_flag"): (0, 16),
 }
 
 DEFAULT_SEVERITY: Severity = "warning"
