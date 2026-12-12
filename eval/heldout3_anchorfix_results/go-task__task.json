@@ -1,0 +1,1503 @@
+{
+  "group": "Go",
+  "repo": "go-task/task",
+  "branch": "main",
+  "sha": "ab3153ad0fbe547c4f68849978f35efd6913ecc1",
+  "clone_status": "cached",
+  "doc_files": 97,
+  "code_files": 483,
+  "files_scanned": 580,
+  "cold_seconds": 2.2955,
+  "warm_seconds": 1.177,
+  "cold_peak_mb": 49.2,
+  "warm_peak_mb": 44.96,
+  "summary": {
+    "errors": 0,
+    "warnings": 74,
+    "doc_files": 97,
+    "total_claims": 4076,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 2.2891
+  },
+  "findings": [
+    {
+      "id": "31539b55a772c4d2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/experiments/index.md",
+      "line_start": 51,
+      "line_end": 51,
+      "raw_text": "TASK_X_FEATURE=1",
+      "normalized": "TASK_X_FEATURE",
+      "message": "env var TASK_X_FEATURE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a7c4aa6861e333f8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/faq.md",
+      "line_start": 110,
+      "line_end": 110,
+      "raw_text": "TASK_COREUTILS",
+      "normalized": "TASK_COREUTILS",
+      "message": "env var TASK_COREUTILS is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c2df59b4a40f6eca",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/guide/environment.md",
+      "line_start": 75,
+      "line_end": 75,
+      "raw_text": "GREETING=Hello from .env!",
+      "normalized": "GREETING",
+      "message": "env var GREETING is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "094dd987f758553c",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/guide/includes.md",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_text": "docs/README.md",
+      "normalized": "docs/README.md",
+      "message": "path `docs/README.md` does not exist. did you mean `README.md`?",
+      "evidence": [
+        {
+          "file": "README.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/latest/docs/guide/includes.md",
+        "line_start": 19,
+        "line_end": 19,
+        "old_text": "docs/README.md",
+        "new_text": "README.md",
+        "description": "Replace `docs/README.md` with `README.md`"
+      }
+    },
+    {
+      "id": "a0430429e2543b89",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/guide/secret-variables.md",
+      "line_start": 31,
+      "line_end": 31,
+      "raw_text": "MY_API_TOKEN",
+      "normalized": "MY_API_TOKEN",
+      "message": "env var MY_API_TOKEN is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1ff36b494f35253a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/guide/up-to-date.md",
+      "line_start": 231,
+      "line_end": 231,
+      "raw_text": "TASK_TEMP_DIR='~/.task'",
+      "normalized": "TASK_TEMP_DIR",
+      "message": "env var TASK_TEMP_DIR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "261847f2bde3225e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 110,
+      "line_end": 110,
+      "raw_text": "TASK_VERBOSE",
+      "normalized": "TASK_VERBOSE",
+      "message": "env var TASK_VERBOSE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "38cb857af1c26c51",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 121,
+      "line_end": 121,
+      "raw_text": "TASK_SILENT",
+      "normalized": "TASK_SILENT",
+      "message": "env var TASK_SILENT is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "29b61a78483bd03a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 134,
+      "line_end": 134,
+      "raw_text": "TASK_DISABLE_FUZZY",
+      "normalized": "TASK_DISABLE_FUZZY",
+      "message": "env var TASK_DISABLE_FUZZY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "36204a0490574fed",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 149,
+      "line_end": 149,
+      "raw_text": "TASK_FAILFAST",
+      "normalized": "TASK_FAILFAST",
+      "message": "env var TASK_FAILFAST is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "93d54d1568d9933a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 167,
+      "line_end": 167,
+      "raw_text": "TASK_DRY",
+      "normalized": "TASK_DRY",
+      "message": "env var TASK_DRY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "171f7183077b75d8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 187,
+      "line_end": 187,
+      "raw_text": "TASK_CONCURRENCY",
+      "normalized": "TASK_CONCURRENCY",
+      "message": "env var TASK_CONCURRENCY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4a3f129af2edd994",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 233,
+      "line_end": 233,
+      "raw_text": "TASK_TEMP_DIR",
+      "normalized": "TASK_TEMP_DIR",
+      "message": "env var TASK_TEMP_DIR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a9d8170d49925d87",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 245,
+      "line_end": 245,
+      "raw_text": "TASK_OUTPUT",
+      "normalized": "TASK_OUTPUT",
+      "message": "env var TASK_OUTPUT is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "49a82e7491daa2b6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 256,
+      "line_end": 256,
+      "raw_text": "TASK_OUTPUT_GROUP_BEGIN",
+      "normalized": "TASK_OUTPUT_GROUP_BEGIN",
+      "message": "env var TASK_OUTPUT_GROUP_BEGIN is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8a64ab9bc2152912",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 267,
+      "line_end": 267,
+      "raw_text": "TASK_OUTPUT_GROUP_END",
+      "normalized": "TASK_OUTPUT_GROUP_END",
+      "message": "env var TASK_OUTPUT_GROUP_END is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "90bcb12f5faed509",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 278,
+      "line_end": 278,
+      "raw_text": "TASK_OUTPUT_GROUP_ERROR_ONLY",
+      "normalized": "TASK_OUTPUT_GROUP_ERROR_ONLY",
+      "message": "env var TASK_OUTPUT_GROUP_ERROR_ONLY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f6d005e3ffbef7bc",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 289,
+      "line_end": 289,
+      "raw_text": "TASK_COLOR",
+      "normalized": "TASK_COLOR",
+      "message": "env var TASK_COLOR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "435e9079c1726a5e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 362,
+      "line_end": 362,
+      "raw_text": "TASK_ASSUME_YES",
+      "normalized": "TASK_ASSUME_YES",
+      "message": "env var TASK_ASSUME_YES is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3aa7af776a3e7c76",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/cli.md",
+      "line_start": 378,
+      "line_end": 378,
+      "raw_text": "TASK_INTERACTIVE",
+      "normalized": "TASK_INTERACTIVE",
+      "message": "env var TASK_INTERACTIVE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cf0103e29b4146e3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 91,
+      "line_end": 91,
+      "raw_text": "TASK_VERBOSE",
+      "normalized": "TASK_VERBOSE",
+      "message": "env var TASK_VERBOSE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4e79aa5892641cd0",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 103,
+      "line_end": 103,
+      "raw_text": "TASK_SILENT",
+      "normalized": "TASK_SILENT",
+      "message": "env var TASK_SILENT is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "98ba53eecc799f4b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 116,
+      "line_end": 116,
+      "raw_text": "TASK_COLOR",
+      "normalized": "TASK_COLOR",
+      "message": "env var TASK_COLOR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3d4aaf3ea7b32f4e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 130,
+      "line_end": 130,
+      "raw_text": "TASK_DISABLE_FUZZY",
+      "normalized": "TASK_DISABLE_FUZZY",
+      "message": "env var TASK_DISABLE_FUZZY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7b586c256d74cba0",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 143,
+      "line_end": 143,
+      "raw_text": "TASK_CONCURRENCY",
+      "normalized": "TASK_CONCURRENCY",
+      "message": "env var TASK_CONCURRENCY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3468bd1a1c8deead",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 155,
+      "line_end": 155,
+      "raw_text": "TASK_FAILFAST",
+      "normalized": "TASK_FAILFAST",
+      "message": "env var TASK_FAILFAST is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b044e2a0e7d55147",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 181,
+      "line_end": 181,
+      "raw_text": "TASK_TEMP_DIR",
+      "normalized": "TASK_TEMP_DIR",
+      "message": "env var TASK_TEMP_DIR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f217b7d379f873bb",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 198,
+      "line_end": 198,
+      "raw_text": "TASK_COREUTILS",
+      "normalized": "TASK_COREUTILS",
+      "message": "env var TASK_COREUTILS is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "99f3a5ce8159271f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 217,
+      "line_end": 217,
+      "raw_text": "TASK_REMOTE_INSECURE",
+      "normalized": "TASK_REMOTE_INSECURE",
+      "message": "env var TASK_REMOTE_INSECURE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "aa145302879c9cd4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 231,
+      "line_end": 231,
+      "raw_text": "TASK_REMOTE_OFFLINE",
+      "normalized": "TASK_REMOTE_OFFLINE",
+      "message": "env var TASK_REMOTE_OFFLINE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9eda32c83fa6ba35",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 246,
+      "line_end": 246,
+      "raw_text": "TASK_REMOTE_TIMEOUT",
+      "normalized": "TASK_REMOTE_TIMEOUT",
+      "message": "env var TASK_REMOTE_TIMEOUT is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4d3616b1483f7ced",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 262,
+      "line_end": 262,
+      "raw_text": "TASK_REMOTE_CACHE_EXPIRY",
+      "normalized": "TASK_REMOTE_CACHE_EXPIRY",
+      "message": "env var TASK_REMOTE_CACHE_EXPIRY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2ed339ee35ee52f8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 277,
+      "line_end": 277,
+      "raw_text": "TASK_REMOTE_CACHE_DIR",
+      "normalized": "TASK_REMOTE_CACHE_DIR",
+      "message": "env var TASK_REMOTE_CACHE_DIR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0a14efd7a9f8df0f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/config.md",
+      "line_start": 292,
+      "line_end": 292,
+      "raw_text": "TASK_REMOTE_TRUSTED_HOSTS",
+      "normalized": "TASK_REMOTE_TRUSTED_HOSTS",
+      "message": "env var TASK_REMOTE_TRUSTED_HOSTS is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5f520225735ed0d2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/reference/environment.md",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_text": "TASK_",
+      "normalized": "TASK_",
+      "message": "env var TASK_ is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3e625deb86414c86",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/remote-taskfiles.md",
+      "line_start": 299,
+      "line_end": 299,
+      "raw_text": "TASK_REMOTE_OFFLINE",
+      "normalized": "TASK_REMOTE_OFFLINE",
+      "message": "env var TASK_REMOTE_OFFLINE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3d8bc5c5920d6e93",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/latest/docs/remote-taskfiles.md",
+      "line_start": 312,
+      "line_end": 312,
+      "raw_text": "TASK_REMOTE_CACHE_DIR",
+      "normalized": "TASK_REMOTE_CACHE_DIR",
+      "message": "env var TASK_REMOTE_CACHE_DIR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "73e89b132b3d54f3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/experiments/index.md",
+      "line_start": 51,
+      "line_end": 51,
+      "raw_text": "TASK_X_FEATURE=1",
+      "normalized": "TASK_X_FEATURE",
+      "message": "env var TASK_X_FEATURE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "14cf357c31b885d6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/faq.md",
+      "line_start": 110,
+      "line_end": 110,
+      "raw_text": "TASK_COREUTILS",
+      "normalized": "TASK_COREUTILS",
+      "message": "env var TASK_COREUTILS is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fe64e99637773e4f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/guide/environment.md",
+      "line_start": 75,
+      "line_end": 75,
+      "raw_text": "GREETING=Hello from .env!",
+      "normalized": "GREETING",
+      "message": "env var GREETING is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ef08525aaf95a17b",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/guide/includes.md",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_text": "docs/README.md",
+      "normalized": "docs/README.md",
+      "message": "path `docs/README.md` does not exist. did you mean `README.md`?",
+      "evidence": [
+        {
+          "file": "README.md",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "website/src/next/docs/guide/includes.md",
+        "line_start": 19,
+        "line_end": 19,
+        "old_text": "docs/README.md",
+        "new_text": "README.md",
+        "description": "Replace `docs/README.md` with `README.md`"
+      }
+    },
+    {
+      "id": "31900ab1fe1d3622",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/guide/secret-variables.md",
+      "line_start": 31,
+      "line_end": 31,
+      "raw_text": "MY_API_TOKEN",
+      "normalized": "MY_API_TOKEN",
+      "message": "env var MY_API_TOKEN is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8cecd0743db50c4b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/guide/up-to-date.md",
+      "line_start": 231,
+      "line_end": 231,
+      "raw_text": "TASK_TEMP_DIR='~/.task'",
+      "normalized": "TASK_TEMP_DIR",
+      "message": "env var TASK_TEMP_DIR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a828889d6a9f7461",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 110,
+      "line_end": 110,
+      "raw_text": "TASK_VERBOSE",
+      "normalized": "TASK_VERBOSE",
+      "message": "env var TASK_VERBOSE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ad271c6edd406ace",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 121,
+      "line_end": 121,
+      "raw_text": "TASK_SILENT",
+      "normalized": "TASK_SILENT",
+      "message": "env var TASK_SILENT is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e254bb5357b96ec7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 134,
+      "line_end": 134,
+      "raw_text": "TASK_DISABLE_FUZZY",
+      "normalized": "TASK_DISABLE_FUZZY",
+      "message": "env var TASK_DISABLE_FUZZY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "66f1e4d7385da8ac",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 149,
+      "line_end": 149,
+      "raw_text": "TASK_FAILFAST",
+      "normalized": "TASK_FAILFAST",
+      "message": "env var TASK_FAILFAST is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6754550514a4bb74",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 167,
+      "line_end": 167,
+      "raw_text": "TASK_DRY",
+      "normalized": "TASK_DRY",
+      "message": "env var TASK_DRY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "63091fe931b908a8",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 187,
+      "line_end": 187,
+      "raw_text": "TASK_CONCURRENCY",
+      "normalized": "TASK_CONCURRENCY",
+      "message": "env var TASK_CONCURRENCY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f054eb7fa03bd887",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 233,
+      "line_end": 233,
+      "raw_text": "TASK_TEMP_DIR",
+      "normalized": "TASK_TEMP_DIR",
+      "message": "env var TASK_TEMP_DIR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b09729f7666239e5",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 245,
+      "line_end": 245,
+      "raw_text": "TASK_OUTPUT",
+      "normalized": "TASK_OUTPUT",
+      "message": "env var TASK_OUTPUT is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6b8442b9766d3e78",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 256,
+      "line_end": 256,
+      "raw_text": "TASK_OUTPUT_GROUP_BEGIN",
+      "normalized": "TASK_OUTPUT_GROUP_BEGIN",
+      "message": "env var TASK_OUTPUT_GROUP_BEGIN is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f00554d9081edafe",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 267,
+      "line_end": 267,
+      "raw_text": "TASK_OUTPUT_GROUP_END",
+      "normalized": "TASK_OUTPUT_GROUP_END",
+      "message": "env var TASK_OUTPUT_GROUP_END is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "32ec678fdc297f5a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 278,
+      "line_end": 278,
+      "raw_text": "TASK_OUTPUT_GROUP_ERROR_ONLY",
+      "normalized": "TASK_OUTPUT_GROUP_ERROR_ONLY",
+      "message": "env var TASK_OUTPUT_GROUP_ERROR_ONLY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dc43f43f04817710",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 289,
+      "line_end": 289,
+      "raw_text": "TASK_COLOR",
+      "normalized": "TASK_COLOR",
+      "message": "env var TASK_COLOR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fe784d3e0569ecc3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 362,
+      "line_end": 362,
+      "raw_text": "TASK_ASSUME_YES",
+      "normalized": "TASK_ASSUME_YES",
+      "message": "env var TASK_ASSUME_YES is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bfe25f1b1f3c8fb4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/cli.md",
+      "line_start": 378,
+      "line_end": 378,
+      "raw_text": "TASK_INTERACTIVE",
+      "normalized": "TASK_INTERACTIVE",
+      "message": "env var TASK_INTERACTIVE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e62fe06c9e2f3df6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 91,
+      "line_end": 91,
+      "raw_text": "TASK_VERBOSE",
+      "normalized": "TASK_VERBOSE",
+      "message": "env var TASK_VERBOSE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ac5df7ca9e131dd1",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 103,
+      "line_end": 103,
+      "raw_text": "TASK_SILENT",
+      "normalized": "TASK_SILENT",
+      "message": "env var TASK_SILENT is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "536d26b35945dee4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 116,
+      "line_end": 116,
+      "raw_text": "TASK_COLOR",
+      "normalized": "TASK_COLOR",
+      "message": "env var TASK_COLOR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cf7e7e5b5f8f565c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 130,
+      "line_end": 130,
+      "raw_text": "TASK_DISABLE_FUZZY",
+      "normalized": "TASK_DISABLE_FUZZY",
+      "message": "env var TASK_DISABLE_FUZZY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7faacef19a96c48a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 143,
+      "line_end": 143,
+      "raw_text": "TASK_CONCURRENCY",
+      "normalized": "TASK_CONCURRENCY",
+      "message": "env var TASK_CONCURRENCY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f01078805879c22e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 155,
+      "line_end": 155,
+      "raw_text": "TASK_FAILFAST",
+      "normalized": "TASK_FAILFAST",
+      "message": "env var TASK_FAILFAST is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1026187db794d498",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 181,
+      "line_end": 181,
+      "raw_text": "TASK_TEMP_DIR",
+      "normalized": "TASK_TEMP_DIR",
+      "message": "env var TASK_TEMP_DIR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "adbe695219405d1c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 198,
+      "line_end": 198,
+      "raw_text": "TASK_COREUTILS",
+      "normalized": "TASK_COREUTILS",
+      "message": "env var TASK_COREUTILS is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f92b4ef8a503af8d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 217,
+      "line_end": 217,
+      "raw_text": "TASK_REMOTE_INSECURE",
+      "normalized": "TASK_REMOTE_INSECURE",
+      "message": "env var TASK_REMOTE_INSECURE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0a301d0f56aba9ab",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 231,
+      "line_end": 231,
+      "raw_text": "TASK_REMOTE_OFFLINE",
+      "normalized": "TASK_REMOTE_OFFLINE",
+      "message": "env var TASK_REMOTE_OFFLINE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fa90a0dcfc98a3d9",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 246,
+      "line_end": 246,
+      "raw_text": "TASK_REMOTE_TIMEOUT",
+      "normalized": "TASK_REMOTE_TIMEOUT",
+      "message": "env var TASK_REMOTE_TIMEOUT is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9903d6467fc7ba07",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 262,
+      "line_end": 262,
+      "raw_text": "TASK_REMOTE_CACHE_EXPIRY",
+      "normalized": "TASK_REMOTE_CACHE_EXPIRY",
+      "message": "env var TASK_REMOTE_CACHE_EXPIRY is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e19d5f055b542dec",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 277,
+      "line_end": 277,
+      "raw_text": "TASK_REMOTE_CACHE_DIR",
+      "normalized": "TASK_REMOTE_CACHE_DIR",
+      "message": "env var TASK_REMOTE_CACHE_DIR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cf9bf0c6ac49ac44",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/config.md",
+      "line_start": 292,
+      "line_end": 292,
+      "raw_text": "TASK_REMOTE_TRUSTED_HOSTS",
+      "normalized": "TASK_REMOTE_TRUSTED_HOSTS",
+      "message": "env var TASK_REMOTE_TRUSTED_HOSTS is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "79ba2efc559fa386",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/reference/environment.md",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_text": "TASK_",
+      "normalized": "TASK_",
+      "message": "env var TASK_ is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c68c0632263df9e7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/remote-taskfiles.md",
+      "line_start": 299,
+      "line_end": 299,
+      "raw_text": "TASK_REMOTE_OFFLINE",
+      "normalized": "TASK_REMOTE_OFFLINE",
+      "message": "env var TASK_REMOTE_OFFLINE is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8b7dca8b5eb1be0a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/src/next/docs/remote-taskfiles.md",
+      "line_start": 312,
+      "line_end": 312,
+      "raw_text": "TASK_REMOTE_CACHE_DIR",
+      "normalized": "TASK_REMOTE_CACHE_DIR",
+      "message": "env var TASK_REMOTE_CACHE_DIR is not read in code (env vars read in code e.g. at website/.vitepress/blog.data.ts:36)",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "0ee0206dd3b1c069",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/.vitepress/blog.data.ts",
+      "line_start": 36,
+      "line_end": 36,
+      "raw_text": "DOCS_CHANNEL",
+      "normalized": "DOCS_CHANNEL",
+      "message": "undocumented env var DOCS_CHANNEL read at website/.vitepress/blog.data.ts:36",
+      "evidence": [
+        {
+          "file": "website/.vitepress/blog.data.ts",
+          "line": 36
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a98c556778968ccd",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/.vitepress/config.ts",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_text": "DOCS_LOCAL",
+      "normalized": "DOCS_LOCAL",
+      "message": "undocumented env var DOCS_LOCAL read at website/.vitepress/config.ts:37",
+      "evidence": [
+        {
+          "file": "website/.vitepress/config.ts",
+          "line": 37
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6c19e0465fb0fa09",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "website/.vitepress/config.ts",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_text": "DOCS_SITE",
+      "normalized": "DOCS_SITE",
+      "message": "undocumented env var DOCS_SITE read at website/.vitepress/config.ts:37",
+      "evidence": [
+        {
+          "file": "website/.vitepress/config.ts",
+          "line": 37
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

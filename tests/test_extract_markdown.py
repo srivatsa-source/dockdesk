@@ -23,6 +23,14 @@ def test_heading_slugs_duplicates_and_custom_anchors() -> None:
     assert "legacy-anchor" in slugs
 
 
+def test_heading_slugs_accept_spaced_custom_ids() -> None:
+    md = "## In a hurry { #in-a-hurry }\n## Plain\n"
+    slugs = extract_heading_slugs(md)
+    assert "in-a-hurry" in slugs
+    assert "plain" in slugs
+    assert not any("#" in slug for slug in slugs)
+
+
 def test_multiline_exact_line_numbers_and_ignores(tmp_path: Path) -> None:
     doc = tmp_path / "README.md"
     doc.write_text(

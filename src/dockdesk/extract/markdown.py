@@ -32,7 +32,7 @@ HTML_ANCHOR_RE = re.compile(
     r"""<(?:a|span|div|section|h[1-6])\s+[^>]*(?:id|name)=["']([^"']+)["']""",
     re.IGNORECASE,
 )
-CUSTOM_HEADING_ID_RE = re.compile(r"\s*\{#([A-Za-z0-9_-]+)\}\s*$")
+CUSTOM_HEADING_ID_RE = re.compile(r"\s*\{\s*#\s*([A-Za-z0-9_-]+)\s*\}\s*$")
 MYST_TARGET_RE = re.compile(r"^\(([A-Za-z0-9_-]+)\)=\s*$", re.MULTILINE)
 
 SHELL_LANGS = frozenset({
@@ -194,7 +194,30 @@ def github_slug(heading_text: str) -> str:
     return "".join(out)
 
 
-def extract_heading_slugs(content: str) -> set[str]:
+_VITEPRESS_SLUG_SEPARATORS = frozenset("~`!@#$%^&*()-_+=[]{}|\\;:\"'“”‘’<>,.?/")
+
+
+def vitepress_slug(heading_text: str) -> str:
+    """Convert heading text into the slug VitePress (`@mdit-vue/shared`) generates.
+
+    Differs from GitHub in that punctuation (including `.` and `_`) and runs of
+    whitespace collapse to a single `-`, dashes are trimmed, and a leading digit
+    is prefixed with `_`.
+    """
+    cleaned = CUSTOM_HEADING_ID_RE.sub("", heading_text).strip().lower()
+    out: list[str] = []
+    for ch in cleaned:
+        if ch.isspace() or ch in _VITEPRESS_SLUG_SEPARATORS:
+            out.append("-")
+        elif ch.isalnum() or unicodedata.category(ch).startswith("M"):
+            out.append(ch)
+    slug = re.sub(r"-{2,}", "-", "".join(out)).strip("-")
+    if slug[:1].isdigit():
+        slug = f"_{slug}"
+    return slug
+
+
+def extract_heading_slugs(content: str, *, vitepress: bool = False) -> set[str]:
     """Extract all valid heading and explicit HTML anchor slugs from a markdown document."""
     slugs: set[str] = set()
     counts: dict[str, int] = {}
@@ -220,6 +243,13 @@ def extract_heading_slugs(content: str) -> set[str]:
                 counts[base] = idx + 1
                 slug = base if idx == 0 else f"{base}-{idx}"
                 slugs.add(slug)
+            if vitepress:
+                vp_base = vitepress_slug(raw_heading)
+                if vp_base:
+                    idx = counts.get(vp_base, 0)
+                    counts[vp_base] = idx + 1
+                    vp_slug = vp_base if idx == 0 else f"{vp_base}-{idx}"
+                    slugs.add(vp_slug)
         i += 1
     return slugs
 

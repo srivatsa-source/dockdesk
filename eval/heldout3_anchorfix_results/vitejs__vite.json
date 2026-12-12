@@ -1,0 +1,738 @@
+{
+  "group": "JS/TS",
+  "repo": "vitejs/vite",
+  "branch": "main",
+  "sha": "a94217f563098f90c9e8f2d80dfc4750823e1bf3",
+  "clone_status": "cached",
+  "doc_files": 80,
+  "code_files": 2152,
+  "files_scanned": 2232,
+  "cold_seconds": 6.4715,
+  "warm_seconds": 0.9761,
+  "cold_peak_mb": 56.14,
+  "warm_peak_mb": 44.05,
+  "summary": {
+    "errors": 0,
+    "warnings": 12,
+    "doc_files": 80,
+    "total_claims": 750,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 6.4651
+  },
+  "findings": [
+    {
+      "id": "a1f96fe0b687e35b",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/blog/announcing-vite3.md",
+      "line_start": 232,
+      "line_end": 232,
+      "raw_text": "Node.js 14.18+",
+      "normalized": "node:>=14.18",
+      "message": "node 14.18 documented, but package.json:6 specifies `^20.19.0 || >=22.12.0`",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line": 6
+        }
+      ],
+      "suggestion": {
+        "file": "docs/blog/announcing-vite3.md",
+        "line_start": 232,
+        "line_end": 232,
+        "old_text": "14.18",
+        "new_text": "20.19.0",
+        "description": "Update node version to 20.19.0"
+      }
+    },
+    {
+      "id": "7d5f3154d9a91310",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/blog/announcing-vite5.md",
+      "line_start": 42,
+      "line_end": 42,
+      "raw_text": "Node.js 18+",
+      "normalized": "node:>=18",
+      "message": "node 18 documented, but package.json:6 specifies `^20.19.0 || >=22.12.0`",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line": 6
+        }
+      ],
+      "suggestion": {
+        "file": "docs/blog/announcing-vite5.md",
+        "line_start": 42,
+        "line_end": 42,
+        "old_text": "18",
+        "new_text": "20.19.0",
+        "description": "Update node version to 20.19.0"
+      }
+    },
+    {
+      "id": "2010bac4c71df9ba",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/blog/announcing-vite8-1.md",
+      "line_start": 73,
+      "line_end": 73,
+      "raw_text": "--experimental-bundle",
+      "normalized": "--experimental-bundle",
+      "message": "--experimental-bundle not defined (packages/vite/src/node/cli.ts:212 defines --experimentalBundle). did you mean --experimentalBundle?",
+      "evidence": [
+        {
+          "file": "packages/vite/src/node/cli.ts",
+          "line": 212
+        }
+      ],
+      "suggestion": {
+        "file": "docs/blog/announcing-vite8-1.md",
+        "line_start": 73,
+        "line_end": 73,
+        "old_text": "--experimental-bundle",
+        "new_text": "--experimentalBundle",
+        "description": "Replace `--experimental-bundle` with `--experimentalBundle`"
+      }
+    },
+    {
+      "id": "45a9fdaa4f89bcee",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/config/index.md",
+      "line_start": 83,
+      "line_end": 83,
+      "raw_text": "vite dev",
+      "normalized": "vite dev",
+      "message": "`vite dev`: no such vite subcommand `dev`",
+      "evidence": [
+        {
+          "file": "packages/vite/src/node/cli.ts",
+          "line": 325
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "eade4b2ccdd96eae",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/config/index.md",
+      "line_start": 83,
+      "line_end": 83,
+      "raw_text": "vite serve",
+      "normalized": "vite serve",
+      "message": "`vite serve`: no such vite subcommand `serve`",
+      "evidence": [
+        {
+          "file": "packages/vite/src/node/cli.ts",
+          "line": 325
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a577b7571e737f2a",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guide/api-plugin.md",
+      "line_start": 251,
+      "line_end": 251,
+      "raw_text": "vite dev",
+      "normalized": "vite dev",
+      "message": "`vite dev`: no such vite subcommand `dev`",
+      "evidence": [
+        {
+          "file": "packages/vite/src/node/cli.ts",
+          "line": 325
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1cef9f95d358aaf3",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guide/api-plugin.md",
+      "line_start": 251,
+      "line_end": 251,
+      "raw_text": "vite serve",
+      "normalized": "vite serve",
+      "message": "`vite serve`: no such vite subcommand `serve`",
+      "evidence": [
+        {
+          "file": "packages/vite/src/node/cli.ts",
+          "line": 325
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2806d348c6c62f61",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guide/cli.md",
+      "line_start": 11,
+      "line_end": 11,
+      "raw_text": "vite dev",
+      "normalized": "vite dev",
+      "message": "`vite dev`: no such vite subcommand `dev`",
+      "evidence": [
+        {
+          "file": "packages/vite/src/node/cli.ts",
+          "line": 325
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f33fafb70843e055",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guide/cli.md",
+      "line_start": 11,
+      "line_end": 11,
+      "raw_text": "vite serve",
+      "normalized": "vite serve",
+      "message": "`vite serve`: no such vite subcommand `serve`",
+      "evidence": [
+        {
+          "file": "packages/vite/src/node/cli.ts",
+          "line": 325
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9e489a3a0997c3f9",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guide/dep-pre-bundling.md",
+      "line_start": 68,
+      "line_end": 68,
+      "raw_text": "package-lock.json",
+      "normalized": "package-lock.json",
+      "message": "path `package-lock.json` does not exist. did you mean `package.json`?",
+      "evidence": [
+        {
+          "file": "package.json",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "docs/guide/dep-pre-bundling.md",
+        "line_start": 68,
+        "line_end": 68,
+        "old_text": "package-lock.json",
+        "new_text": "package.json",
+        "description": "Replace `package-lock.json` with `package.json`"
+      }
+    },
+    {
+      "id": "03d0fd63a4db2c9d",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guide/index.md",
+      "line_start": 113,
+      "line_end": 113,
+      "raw_text": "--no-interactive",
+      "normalized": "--no-interactive",
+      "message": "--no-interactive not defined (CLI options defined at packages/vite/src/node/cli.ts:325)",
+      "evidence": [
+        {
+          "file": "packages/vite/src/node/cli.ts",
+          "line": 325
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3d01a400637935cd",
+      "kind": "cli_command",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guide/index.md",
+      "line_start": 207,
+      "line_end": 207,
+      "raw_text": "vite serve some/sub/dir",
+      "normalized": "vite serve",
+      "message": "`vite serve`: no such vite subcommand `serve`",
+      "evidence": [
+        {
+          "file": "packages/vite/src/node/cli.ts",
+          "line": 325
+        }
+      ],
+      "suggestion": null
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "6843ad015b0b97d3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/.vitepress/config.ts",
+      "line_start": 24,
+      "line_end": 24,
+      "raw_text": "DEPLOY_PRIME_URL",
+      "normalized": "DEPLOY_PRIME_URL",
+      "message": "undocumented env var DEPLOY_PRIME_URL read at docs/.vitepress/config.ts:24",
+      "evidence": [
+        {
+          "file": "docs/.vitepress/config.ts",
+          "line": 24
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "903e08d547360c42",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/.vitepress/config.ts",
+      "line_start": 25,
+      "line_end": 25,
+      "raw_text": "COMMIT_REF",
+      "normalized": "COMMIT_REF",
+      "message": "undocumented env var COMMIT_REF read at docs/.vitepress/config.ts:25",
+      "evidence": [
+        {
+          "file": "docs/.vitepress/config.ts",
+          "line": 25
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "02be15f489ab953b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/create-vite/src/index.ts",
+      "line_start": 443,
+      "line_end": 443,
+      "raw_text": "_VITE_TEST_CLI",
+      "normalized": "_VITE_TEST_CLI",
+      "message": "undocumented env var _VITE_TEST_CLI read at packages/create-vite/src/index.ts:443",
+      "evidence": [
+        {
+          "file": "packages/create-vite/src/index.ts",
+          "line": 443
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4f570b6bd139e44f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/create-vite/src/index.ts",
+      "line_start": 499,
+      "line_end": 499,
+      "raw_text": "VP_USER_AGENT",
+      "normalized": "VP_USER_AGENT",
+      "message": "undocumented env var VP_USER_AGENT read at packages/create-vite/src/index.ts:499",
+      "evidence": [
+        {
+          "file": "packages/create-vite/src/index.ts",
+          "line": 499
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "67278cdd35340787",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/create-vite/src/index.ts",
+      "line_start": 499,
+      "line_end": 499,
+      "raw_text": "npm_config_user_agent",
+      "normalized": "npm_config_user_agent",
+      "message": "undocumented env var npm_config_user_agent read at packages/create-vite/src/index.ts:499",
+      "evidence": [
+        {
+          "file": "packages/create-vite/src/index.ts",
+          "line": 499
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "97657175f46c4ae0",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/plugin-legacy/src/index.ts",
+      "line_start": 236,
+      "line_end": 236,
+      "raw_text": "DEBUG",
+      "normalized": "DEBUG",
+      "message": "undocumented env var DEBUG read at packages/plugin-legacy/src/index.ts:236",
+      "evidence": [
+        {
+          "file": "packages/plugin-legacy/src/index.ts",
+          "line": 236
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0902eddef848974b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/vite/bin/vite.js",
+      "line_start": 45,
+      "line_end": 45,
+      "raw_text": "VITE_DEBUG_FILTER",
+      "normalized": "VITE_DEBUG_FILTER",
+      "message": "undocumented env var VITE_DEBUG_FILTER read at packages/vite/bin/vite.js:45",
+      "evidence": [
+        {
+          "file": "packages/vite/bin/vite.js",
+          "line": 45
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "85087c872c52399b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/vite/src/node/config.ts",
+      "line_start": 1860,
+      "line_end": 1860,
+      "raw_text": "VITE_USER_NODE_ENV",
+      "normalized": "VITE_USER_NODE_ENV",
+      "message": "undocumented env var VITE_USER_NODE_ENV read at packages/vite/src/node/config.ts:1860",
+      "evidence": [
+        {
+          "file": "packages/vite/src/node/config.ts",
+          "line": 1860
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8e446d2e980799d7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/vite/src/node/config.ts",
+      "line_start": 2621,
+      "line_end": 2621,
+      "raw_text": "VITE_CONFIG_NATIVE_IGNORE_WARNING",
+      "normalized": "VITE_CONFIG_NATIVE_IGNORE_WARNING",
+      "message": "undocumented env var VITE_CONFIG_NATIVE_IGNORE_WARNING read at packages/vite/src/node/config.ts:2621",
+      "evidence": [
+        {
+          "file": "packages/vite/src/node/config.ts",
+          "line": 2621
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9ebed80e5514aa55",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/vite/src/node/env.ts",
+      "line_start": 71,
+      "line_end": 71,
+      "raw_text": "BROWSER",
+      "normalized": "BROWSER",
+      "message": "undocumented env var BROWSER read at packages/vite/src/node/env.ts:71",
+      "evidence": [
+        {
+          "file": "packages/vite/src/node/env.ts",
+          "line": 71
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4dbd41bae59b9ab5",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/vite/src/node/server/index.ts",
+      "line_start": 1434,
+      "line_end": 1434,
+      "raw_text": "__VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS",
+      "normalized": "__VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS",
+      "message": "undocumented env var __VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS read at packages/vite/src/node/server/index.ts:1434",
+      "evidence": [
+        {
+          "file": "packages/vite/src/node/server/index.ts",
+          "line": 1434
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fb4481ee278ea062",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/vite/src/node/server/pluginContainer.ts",
+      "line_start": 110,
+      "line_end": 110,
+      "raw_text": "DEBUG_VITE_SOURCEMAP_COMBINE_FILTER",
+      "normalized": "DEBUG_VITE_SOURCEMAP_COMBINE_FILTER",
+      "message": "undocumented env var DEBUG_VITE_SOURCEMAP_COMBINE_FILTER read at packages/vite/src/node/server/pluginContainer.ts:110",
+      "evidence": [
+        {
+          "file": "packages/vite/src/node/server/pluginContainer.ts",
+          "line": 110
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0ae9bdb63297dc4b",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "packages/vite/src/node/utils.ts",
+      "line_start": 1614,
+      "line_end": 1614,
+      "raw_text": "VITE_DEPRECATION_TRACE",
+      "normalized": "VITE_DEPRECATION_TRACE",
+      "message": "undocumented env var VITE_DEPRECATION_TRACE read at packages/vite/src/node/utils.ts:1614",
+      "evidence": [
+        {
+          "file": "packages/vite/src/node/utils.ts",
+          "line": 1614
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bd47f13f07039017",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "playground/css-lightningcss-proxy/server.js",
+      "line_start": 6,
+      "line_end": 6,
+      "raw_text": "VITEST",
+      "normalized": "VITEST",
+      "message": "undocumented env var VITEST read at playground/css-lightningcss-proxy/server.js:6",
+      "evidence": [
+        {
+          "file": "playground/css-lightningcss-proxy/server.js",
+          "line": 6
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "59edd96d585ff0fb",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "playground/legacy/entry-server-sequential.js",
+      "line_start": 5,
+      "line_end": 5,
+      "raw_text": "MODE",
+      "normalized": "MODE",
+      "message": "undocumented env var MODE read at playground/legacy/entry-server-sequential.js:5",
+      "evidence": [
+        {
+          "file": "playground/legacy/entry-server-sequential.js",
+          "line": 5
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "564520e32110763d",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "playground/legacy/entry-server.js",
+      "line_start": 5,
+      "line_end": 5,
+      "raw_text": "LEGACY",
+      "normalized": "LEGACY",
+      "message": "undocumented env var LEGACY read at playground/legacy/entry-server.js:5",
+      "evidence": [
+        {
+          "file": "playground/legacy/entry-server.js",
+          "line": 5
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2b25ccef56adf3ac",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "playground/ssr-alias/src/main.js",
+      "line_start": 8,
+      "line_end": 8,
+      "raw_text": "__TEST_ALIAS__",
+      "normalized": "__TEST_ALIAS__",
+      "message": "undocumented env var __TEST_ALIAS__ read at playground/ssr-alias/src/main.js:8",
+      "evidence": [
+        {
+          "file": "playground/ssr-alias/src/main.js",
+          "line": 8
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cb2ad96ee17b328e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "playground/ssr-webworker/worker.js",
+      "line_start": 4,
+      "line_end": 4,
+      "raw_text": "TEST",
+      "normalized": "TEST",
+      "message": "undocumented env var TEST read at playground/ssr-webworker/worker.js:4",
+      "evidence": [
+        {
+          "file": "playground/ssr-webworker/worker.js",
+          "line": 4
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c99c7541c60b48d9",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "playground/vitestGlobalSetup.ts",
+      "line_start": 11,
+      "line_end": 11,
+      "raw_text": "VITE_DEBUG_SERVE",
+      "normalized": "VITE_DEBUG_SERVE",
+      "message": "undocumented env var VITE_DEBUG_SERVE read at playground/vitestGlobalSetup.ts:11",
+      "evidence": [
+        {
+          "file": "playground/vitestGlobalSetup.ts",
+          "line": 11
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "55bbc4822278fabe",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "playground/vitestGlobalSetup.ts",
+      "line_start": 80,
+      "line_end": 80,
+      "raw_text": "VITE_PRESERVE_BUILD_ARTIFACTS",
+      "normalized": "VITE_PRESERVE_BUILD_ARTIFACTS",
+      "message": "undocumented env var VITE_PRESERVE_BUILD_ARTIFACTS read at playground/vitestGlobalSetup.ts:80",
+      "evidence": [
+        {
+          "file": "playground/vitestGlobalSetup.ts",
+          "line": 80
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "419fba8c711bdf26",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "playground/vitestSetupUtils.ts",
+      "line_start": 299,
+      "line_end": 299,
+      "raw_text": "VITE_INLINE",
+      "normalized": "VITE_INLINE",
+      "message": "undocumented env var VITE_INLINE read at playground/vitestSetupUtils.ts:299",
+      "evidence": [
+        {
+          "file": "playground/vitestSetupUtils.ts",
+          "line": 299
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "082bff6140536782",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "playground/worker/deeply-nested-second-worker.js",
+      "line_start": 5,
+      "line_end": 5,
+      "raw_text": "BASE_URL",
+      "normalized": "BASE_URL",
+      "message": "undocumented env var BASE_URL read at playground/worker/deeply-nested-second-worker.js:5",
+      "evidence": [
+        {
+          "file": "playground/worker/deeply-nested-second-worker.js",
+          "line": 5
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "20134afd11219e81",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "playground/worker/worker-sourcemap-config.js",
+      "line_start": 8,
+      "line_end": 8,
+      "raw_text": "WORKER_MODE",
+      "normalized": "WORKER_MODE",
+      "message": "undocumented env var WORKER_MODE read at playground/worker/worker-sourcemap-config.js:8",
+      "evidence": [
+        {
+          "file": "playground/worker/worker-sourcemap-config.js",
+          "line": 8
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ca130623f0893554",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "vitest.config.e2e.ts",
+      "line_start": 11,
+      "line_end": 11,
+      "raw_text": "PWDEBUG",
+      "normalized": "PWDEBUG",
+      "message": "undocumented env var PWDEBUG read at vitest.config.e2e.ts:11",
+      "evidence": [
+        {
+          "file": "vitest.config.e2e.ts",
+          "line": 11
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

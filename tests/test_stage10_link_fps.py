@@ -83,3 +83,46 @@ def test_dotted_symbol_without_mkdocstrings_still_breaks(tmp_path: Path) -> None
     _write(tmp_path, "docs/tutorial.md")
     finding = _run(tmp_path, "docs/tutorial.md", "textual.timer.Timer")
     assert finding.status == "BROKEN"
+
+
+def test_vitepress_slug_collapses_dots_and_underscores(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/.vitepress/config.ts", "export default {}\n")
+    _write(tmp_path, "docs/config/build-options.md", "## build.target\n")
+    _write(tmp_path, "docs/config/other.md", "# Other\n")
+    finding = _run(tmp_path, "docs/config/other.md", "build-options.md#build-target")
+    assert finding.status == "VERIFIED"
+    assert finding.message == "link `build-options.md#build-target` is valid"
+
+
+def test_vitepress_slug_ancestor_is_detected_below_root(tmp_path: Path) -> None:
+    _write(tmp_path, "website/.vitepress/config.ts", "export default {}\n")
+    env = "website/src/latest/docs/reference/environment.md"
+    _write(tmp_path, env, "### TASK_VERBOSE\n")
+    _write(tmp_path, "website/src/latest/docs/reference/cli.md", "# CLI\n")
+    finding = _run(
+        tmp_path, "website/src/latest/docs/reference/cli.md", "environment.md#task-verbose"
+    )
+    assert finding.status == "VERIFIED"
+
+
+def test_github_slug_still_used_without_vitepress(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/build-options.md", "## build.target\n")
+    _write(tmp_path, "docs/other.md", "# Other\n")
+    finding = _run(tmp_path, "docs/other.md", "build-options.md#build-target")
+    assert finding.status == "BROKEN"
+    assert finding.condition == "broken_anchor"
+
+
+def test_spaced_heading_id_resolves(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/dependencies.md", "## In a hurry { #in-a-hurry }\n")
+    _write(tmp_path, "docs/dataclasses.md", "# Dataclasses\n")
+    finding = _run(tmp_path, "docs/dataclasses.md", "dependencies.md#in-a-hurry")
+    assert finding.status == "VERIFIED"
+
+
+def test_spaced_heading_id_typo_still_breaks(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/dependencies.md", "## In a hurry { #in-a-hurry }\n")
+    _write(tmp_path, "docs/dataclasses.md", "# Dataclasses\n")
+    finding = _run(tmp_path, "docs/dataclasses.md", "dependencies.md#in-a-hurryy")
+    assert finding.status == "BROKEN"
+    assert finding.condition == "broken_anchor"

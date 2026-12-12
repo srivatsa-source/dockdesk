@@ -17,6 +17,20 @@ MARKDOWN_EXTS = frozenset({".md", ".mdx", ".mdc"})
 _VITEPRESS_INCLUDE_RE = re.compile(r"<!--\s*@include:\s*([^#\s>]+?)(?:#[^>\s]+)?\s*-->")
 
 
+def _is_vitepress_doc(doc: Path, root: Path) -> bool:
+    """Return True when the doc lives under a VitePress project (`.vitepress/`)."""
+    try:
+        doc.resolve().relative_to(root.resolve())
+    except ValueError:
+        return False
+    for parent in doc.resolve().parents:
+        if (parent / ".vitepress").is_dir():
+            return True
+        if parent == root.resolve():
+            break
+    return False
+
+
 def _get_slugs(
     target: Path,
     rel_key: str,
@@ -31,12 +45,13 @@ def _get_slugs(
     if resolved in seen:
         return set()
     seen.add(resolved)
+    vitepress = _is_vitepress_doc(target, index.root)
     try:
         text = target.read_text(encoding="utf-8", errors="ignore")
     except OSError:
         slugs: set[str] = set()
     else:
-        slugs = extract_heading_slugs(text)
+        slugs = extract_heading_slugs(text, vitepress=vitepress)
         for m in _VITEPRESS_INCLUDE_RE.finditer(text):
             inc_rel = m.group(1).strip()
             inc_path = (target.parent / inc_rel).resolve()
@@ -337,10 +352,7 @@ def verify_link(claim: Claim, index: FactIndex, all_rel_paths: list[str]) -> Fin
             slugs = _get_slugs(target, rel_target, index)
             norm_anchor = anchor.lower()
             valid_slug = norm_anchor in slugs
-            if not valid_slug and (
-                (index.root / ".vitepress").is_dir()
-                or (index.root / "docs" / ".vitepress").is_dir()
-            ):
+            if not valid_slug and _is_vitepress_doc(target, index.root):
                 collapsed = {re.sub(r"-{2,}", "-", s) for s in slugs}
                 valid_slug = re.sub(r"-{2,}", "-", norm_anchor) in collapsed
             if not valid_slug:

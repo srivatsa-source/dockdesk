@@ -1,0 +1,1657 @@
+{
+  "group": "Python",
+  "repo": "python/mypy",
+  "branch": "master",
+  "sha": "45a4fffaa770d0b81f730ab2ef223d5f291f7f45",
+  "clone_status": "cached",
+  "doc_files": 46,
+  "code_files": 1356,
+  "files_scanned": 1402,
+  "cold_seconds": 4.2513,
+  "warm_seconds": 0.3231,
+  "cold_peak_mb": 72.45,
+  "warm_peak_mb": 38.92,
+  "summary": {
+    "errors": 0,
+    "warnings": 9,
+    "doc_files": 46,
+    "total_claims": 182,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 4.2453
+  },
+  "findings": [
+    {
+      "id": "f51867c18e066ec5",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/source/additional_features.rst",
+      "line_start": 154,
+      "line_end": 154,
+      "raw_text": "Python 3.6+",
+      "normalized": "python:>=3.6",
+      "message": "python 3.6 documented, but pyproject.toml:53 specifies `>=3.10`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 53
+        }
+      ],
+      "suggestion": {
+        "file": "docs/source/additional_features.rst",
+        "line_start": 154,
+        "line_end": 154,
+        "old_text": "3.6",
+        "new_text": "3.10",
+        "description": "Update python version to 3.10"
+      }
+    },
+    {
+      "id": "795ff35613789f5d",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/source/additional_features.rst",
+      "line_start": 482,
+      "line_end": 482,
+      "raw_text": "Python 3.5+",
+      "normalized": "python:>=3.5",
+      "message": "python 3.5 documented, but pyproject.toml:53 specifies `>=3.10`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 53
+        }
+      ],
+      "suggestion": {
+        "file": "docs/source/additional_features.rst",
+        "line_start": 482,
+        "line_end": 482,
+        "old_text": "3.5",
+        "new_text": "3.10",
+        "description": "Update python version to 3.10"
+      }
+    },
+    {
+      "id": "f08f58b7c613c4eb",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/source/cheat_sheet_py3.rst",
+      "line_start": 279,
+      "line_end": 279,
+      "raw_text": "Python 3.8",
+      "normalized": "python:>=3.8",
+      "message": "python 3.8 documented, but pyproject.toml:53 specifies `>=3.10`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 53
+        }
+      ],
+      "suggestion": {
+        "file": "docs/source/cheat_sheet_py3.rst",
+        "line_start": 279,
+        "line_end": 279,
+        "old_text": "3.8",
+        "new_text": "3.10",
+        "description": "Update python version to 3.10"
+      }
+    },
+    {
+      "id": "ddb8936a820d4848",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/source/more_types.rst",
+      "line_start": 852,
+      "line_end": 852,
+      "raw_text": "python:library/asyncio",
+      "normalized": "python:library/asyncio",
+      "message": "broken link `python:library/asyncio`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "351b50b9a7f6cfdb",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/source/typed_dict.rst",
+      "line_start": 104,
+      "line_end": 104,
+      "raw_text": "Python 3.8 or newer",
+      "normalized": "python:>=3.8",
+      "message": "python 3.8 documented, but pyproject.toml:53 specifies `>=3.10`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 53
+        }
+      ],
+      "suggestion": {
+        "file": "docs/source/typed_dict.rst",
+        "line_start": 104,
+        "line_end": 104,
+        "old_text": "3.8",
+        "new_text": "3.10",
+        "description": "Update python version to 3.10"
+      }
+    },
+    {
+      "id": "f1fa82d8a6f46409",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypyc/external/googletest/README.md",
+      "line_start": 57,
+      "line_end": 57,
+      "raw_text": "CMakeLists.txt",
+      "normalized": "CMakeLists.txt",
+      "message": "broken link `CMakeLists.txt`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ef5556115511077e",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypyc/external/googletest/README.md",
+      "line_start": 279,
+      "line_end": 279,
+      "raw_text": "scripts/",
+      "normalized": "scripts/",
+      "message": "broken link `scripts/`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ddb838d4b5cbb964",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypyc/external/googletest/README.md",
+      "line_start": 280,
+      "line_end": 280,
+      "raw_text": "docs/PumpManual.md",
+      "normalized": "docs/PumpManual.md",
+      "message": "broken link `docs/PumpManual.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cb33dc537c500132",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "test-data/unit/README.md",
+      "line_start": 216,
+      "line_end": 216,
+      "raw_text": "--mypy-verbose",
+      "normalized": "--mypy-verbose",
+      "message": "--mypy-verbose not defined (misc/diff-cache.py:156 defines --verbose). did you mean --verbose?",
+      "evidence": [
+        {
+          "file": "misc/diff-cache.py",
+          "line": 156
+        }
+      ],
+      "suggestion": {
+        "file": "test-data/unit/README.md",
+        "line_start": 216,
+        "line_end": 216,
+        "old_text": "--mypy-verbose",
+        "new_text": "--verbose",
+        "description": "Replace `--mypy-verbose` with `--verbose`"
+      }
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "8a1df821249cd0b9",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/source/html_builder.py",
+      "line_start": 55,
+      "line_end": 55,
+      "raw_text": "VERIFY_MYPY_ERROR_CODES",
+      "normalized": "VERIFY_MYPY_ERROR_CODES",
+      "message": "undocumented env var VERIFY_MYPY_ERROR_CODES read at docs/source/html_builder.py:55",
+      "evidence": [
+        {
+          "file": "docs/source/html_builder.py",
+          "line": 55
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6ecf1282b7d706f8",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/apply-cache-diff.py",
+      "line_start": 68,
+      "line_end": 68,
+      "raw_text": "--sqlite",
+      "normalized": "--sqlite",
+      "message": "undocumented CLI flag --sqlite defined at misc/apply-cache-diff.py:68",
+      "evidence": [
+        {
+          "file": "misc/apply-cache-diff.py",
+          "line": 68
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7d1cdd516cd7ac85",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/apply-cache-diff.py",
+      "line_start": 69,
+      "line_end": 69,
+      "raw_text": "--num-shards",
+      "normalized": "--num-shards",
+      "message": "undocumented CLI flag --num-shards defined at misc/apply-cache-diff.py:69",
+      "evidence": [
+        {
+          "file": "misc/apply-cache-diff.py",
+          "line": 69
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "04039516869d9968",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/cherry-pick-typeshed.py",
+      "line_start": 26,
+      "line_end": 26,
+      "raw_text": "--typeshed-dir",
+      "normalized": "--typeshed-dir",
+      "message": "undocumented CLI flag --typeshed-dir defined at misc/cherry-pick-typeshed.py:26",
+      "evidence": [
+        {
+          "file": "misc/cherry-pick-typeshed.py",
+          "line": 26
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4fd32c59bc716c0b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/convert-cache.py",
+      "line_start": 24,
+      "line_end": 24,
+      "raw_text": "--to-sqlite",
+      "normalized": "--to-sqlite",
+      "message": "undocumented CLI flag --to-sqlite defined at misc/convert-cache.py:24",
+      "evidence": [
+        {
+          "file": "misc/convert-cache.py",
+          "line": 24
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "292e68b32445691a",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/convert-cache.py",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_text": "--output_dir",
+      "normalized": "--output_dir",
+      "message": "undocumented CLI flag --output_dir defined at misc/convert-cache.py:37",
+      "evidence": [
+        {
+          "file": "misc/convert-cache.py",
+          "line": 37
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "52ecaebf91b4896c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/generate_changelog.py",
+      "line_start": 162,
+      "line_end": 162,
+      "raw_text": "--local",
+      "normalized": "--local",
+      "message": "undocumented CLI flag --local defined at misc/generate_changelog.py:162",
+      "evidence": [
+        {
+          "file": "misc/generate_changelog.py",
+          "line": 162
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "231dcedb8d2c19c5",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/incremental_checker.py",
+      "line_start": 411,
+      "line_end": 411,
+      "raw_text": "--repo_url",
+      "normalized": "--repo_url",
+      "message": "undocumented CLI flag --repo_url defined at misc/incremental_checker.py:411",
+      "evidence": [
+        {
+          "file": "misc/incremental_checker.py",
+          "line": 411
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7cdab445699c320d",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/incremental_checker.py",
+      "line_start": 418,
+      "line_end": 418,
+      "raw_text": "--file-path",
+      "normalized": "--file-path",
+      "message": "undocumented CLI flag --file-path defined at misc/incremental_checker.py:418",
+      "evidence": [
+        {
+          "file": "misc/incremental_checker.py",
+          "line": 418
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4ef137239238bf1d",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/incremental_checker.py",
+      "line_start": 425,
+      "line_end": 425,
+      "raw_text": "--exit-on-error",
+      "normalized": "--exit-on-error",
+      "message": "undocumented CLI flag --exit-on-error defined at misc/incremental_checker.py:425",
+      "evidence": [
+        {
+          "file": "misc/incremental_checker.py",
+          "line": 425
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7ea6c40943f215b3",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/incremental_checker.py",
+      "line_start": 428,
+      "line_end": 428,
+      "raw_text": "--keep-temporary-files",
+      "normalized": "--keep-temporary-files",
+      "message": "undocumented CLI flag --keep-temporary-files defined at misc/incremental_checker.py:428",
+      "evidence": [
+        {
+          "file": "misc/incremental_checker.py",
+          "line": 428
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3eb945179511c0a7",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/incremental_checker.py",
+      "line_start": 431,
+      "line_end": 431,
+      "raw_text": "--cache-path",
+      "normalized": "--cache-path",
+      "message": "undocumented CLI flag --cache-path defined at misc/incremental_checker.py:431",
+      "evidence": [
+        {
+          "file": "misc/incremental_checker.py",
+          "line": 431
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3b6e0c66d239fbb4",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/incremental_checker.py",
+      "line_start": 437,
+      "line_end": 437,
+      "raw_text": "--branch",
+      "normalized": "--branch",
+      "message": "undocumented CLI flag --branch defined at misc/incremental_checker.py:437",
+      "evidence": [
+        {
+          "file": "misc/incremental_checker.py",
+          "line": 437
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4114d623cf1afe22",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/incremental_checker.py",
+      "line_start": 443,
+      "line_end": 443,
+      "raw_text": "--sample",
+      "normalized": "--sample",
+      "message": "undocumented CLI flag --sample defined at misc/incremental_checker.py:443",
+      "evidence": [
+        {
+          "file": "misc/incremental_checker.py",
+          "line": 443
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b544df8d4e01692b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/incremental_checker.py",
+      "line_start": 444,
+      "line_end": 444,
+      "raw_text": "--seed",
+      "normalized": "--seed",
+      "message": "undocumented CLI flag --seed defined at misc/incremental_checker.py:444",
+      "evidence": [
+        {
+          "file": "misc/incremental_checker.py",
+          "line": 444
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "905cd1a4957bf7e2",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/incremental_checker.py",
+      "line_start": 448,
+      "line_end": 448,
+      "raw_text": "--mypy-script",
+      "normalized": "--mypy-script",
+      "message": "undocumented CLI flag --mypy-script defined at misc/incremental_checker.py:448",
+      "evidence": [
+        {
+          "file": "misc/incremental_checker.py",
+          "line": 448
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "be791f9c1672d934",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/incremental_checker.py",
+      "line_start": 449,
+      "line_end": 449,
+      "raw_text": "--daemon",
+      "normalized": "--daemon",
+      "message": "undocumented CLI flag --daemon defined at misc/incremental_checker.py:449",
+      "evidence": [
+        {
+          "file": "misc/incremental_checker.py",
+          "line": 449
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1b29eb2787e767d5",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/log_trace_check.py",
+      "line_start": 48,
+      "line_end": 48,
+      "raw_text": "--multi-file",
+      "normalized": "--multi-file",
+      "message": "undocumented CLI flag --multi-file defined at misc/log_trace_check.py:48",
+      "evidence": [
+        {
+          "file": "misc/log_trace_check.py",
+          "line": 48
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e2755c5a9668cb41",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/log_trace_check.py",
+      "line_start": 53,
+      "line_end": 53,
+      "raw_text": "--skip-compile",
+      "normalized": "--skip-compile",
+      "message": "undocumented CLI flag --skip-compile defined at misc/log_trace_check.py:53",
+      "evidence": [
+        {
+          "file": "misc/log_trace_check.py",
+          "line": 53
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "db3efb82c00ca744",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/perf_compare.py",
+      "line_start": 122,
+      "line_end": 122,
+      "raw_text": "--incremental",
+      "normalized": "--incremental",
+      "message": "undocumented CLI flag --incremental defined at misc/perf_compare.py:122",
+      "evidence": [
+        {
+          "file": "misc/perf_compare.py",
+          "line": 122
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "578d549766e00e28",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/perf_compare.py",
+      "line_start": 134,
+      "line_end": 134,
+      "raw_text": "--dont-setup",
+      "normalized": "--dont-setup",
+      "message": "undocumented CLI flag --dont-setup defined at misc/perf_compare.py:134",
+      "evidence": [
+        {
+          "file": "misc/perf_compare.py",
+          "line": 134
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1cc9d4ee11866761",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/perf_compare.py",
+      "line_start": 141,
+      "line_end": 141,
+      "raw_text": "--num-runs",
+      "normalized": "--num-runs",
+      "message": "undocumented CLI flag --num-runs defined at misc/perf_compare.py:141",
+      "evidence": [
+        {
+          "file": "misc/perf_compare.py",
+          "line": 141
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "97340bd211780877",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/sync-typeshed.py",
+      "line_start": 131,
+      "line_end": 131,
+      "raw_text": "--commit",
+      "normalized": "--commit",
+      "message": "undocumented CLI flag --commit defined at misc/sync-typeshed.py:131",
+      "evidence": [
+        {
+          "file": "misc/sync-typeshed.py",
+          "line": 131
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1a0cbcd1aeb38a7e",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/sync-typeshed.py",
+      "line_start": 141,
+      "line_end": 141,
+      "raw_text": "--make-pr",
+      "normalized": "--make-pr",
+      "message": "undocumented CLI flag --make-pr defined at misc/sync-typeshed.py:141",
+      "evidence": [
+        {
+          "file": "misc/sync-typeshed.py",
+          "line": 141
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4f037c571e07761e",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/sync-typeshed.py",
+      "line_start": 146,
+      "line_end": 146,
+      "raw_text": "--no-branch",
+      "normalized": "--no-branch",
+      "message": "undocumented CLI flag --no-branch defined at misc/sync-typeshed.py:146",
+      "evidence": [
+        {
+          "file": "misc/sync-typeshed.py",
+          "line": 146
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c1d879a82116f73a",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/update-stubinfo.py",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_text": "--typeshed",
+      "normalized": "--typeshed",
+      "message": "undocumented CLI flag --typeshed defined at misc/update-stubinfo.py:9",
+      "evidence": [
+        {
+          "file": "misc/update-stubinfo.py",
+          "line": 9
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "559caad367a42d48",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "misc/upload-pypi.py",
+      "line_start": 133,
+      "line_end": 133,
+      "raw_text": "--dry-run",
+      "normalized": "--dry-run",
+      "message": "undocumented CLI flag --dry-run defined at misc/upload-pypi.py:133",
+      "evidence": [
+        {
+          "file": "misc/upload-pypi.py",
+          "line": 133
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f08411b8232f909a",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/build_worker/worker.py",
+      "line_start": 69,
+      "line_end": 69,
+      "raw_text": "--options-data",
+      "normalized": "--options-data",
+      "message": "undocumented CLI flag --options-data defined at mypy/build_worker/worker.py:69",
+      "evidence": [
+        {
+          "file": "mypy/build_worker/worker.py",
+          "line": 69
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d066a14d29ba1996",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/build_worker/worker.py",
+      "line_start": 335,
+      "line_end": 335,
+      "raw_text": "MYPY_ALT_LIB_PATH",
+      "normalized": "MYPY_ALT_LIB_PATH",
+      "message": "undocumented env var MYPY_ALT_LIB_PATH read at mypy/build_worker/worker.py:335",
+      "evidence": [
+        {
+          "file": "mypy/build_worker/worker.py",
+          "line": 335
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2fee405dc25664a4",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 832,
+      "line_end": 832,
+      "raw_text": "--strict-optional",
+      "normalized": "--strict-optional",
+      "message": "undocumented CLI flag --strict-optional defined at mypy/main.py:832",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 832
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f794db831a7f16f9",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1112,
+      "line_end": 1112,
+      "raw_text": "--sqlite-num-shards",
+      "normalized": "--sqlite-num-shards",
+      "message": "undocumented CLI flag --sqlite-num-shards defined at mypy/main.py:1112",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1112
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4944cdfba69d759b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1158,
+      "line_end": 1158,
+      "raw_text": "--old-type-inference",
+      "normalized": "--old-type-inference",
+      "message": "undocumented CLI flag --old-type-inference defined at mypy/main.py:1158",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1158
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "732531c2e771cc59",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1161,
+      "line_end": 1161,
+      "raw_text": "--disable-expression-cache",
+      "normalized": "--disable-expression-cache",
+      "message": "undocumented CLI flag --disable-expression-cache defined at mypy/main.py:1161",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1161
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "896f3228fa3ee7a8",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1189,
+      "line_end": 1189,
+      "raw_text": "--fast-exit",
+      "normalized": "--fast-exit",
+      "message": "undocumented CLI flag --fast-exit defined at mypy/main.py:1189",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1189
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c0cf041a29a21bf2",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1190,
+      "line_end": 1190,
+      "raw_text": "--no-fast-exit",
+      "normalized": "--no-fast-exit",
+      "message": "undocumented CLI flag --no-fast-exit defined at mypy/main.py:1190",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1190
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "50a7f1c625acc6db",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1199,
+      "line_end": 1199,
+      "raw_text": "--export-ref-info",
+      "normalized": "--export-ref-info",
+      "message": "undocumented CLI flag --export-ref-info defined at mypy/main.py:1199",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1199
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e6489e984fee4523",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1216,
+      "line_end": 1216,
+      "raw_text": "--{report_type.replace('_', '-')}-report",
+      "normalized": "--{report_type.replace('_', '-')}-report",
+      "message": "undocumented CLI flag --{report_type.replace('_', '-')}-report defined at mypy/main.py:1216",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1216
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5431e4fe84b46f7e",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1228,
+      "line_end": 1228,
+      "raw_text": "--skip-c-gen",
+      "normalized": "--skip-c-gen",
+      "message": "undocumented CLI flag --skip-c-gen defined at mypy/main.py:1228",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1228
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3388fcdfbe3b932e",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1233,
+      "line_end": 1233,
+      "raw_text": "--quickstart-file",
+      "normalized": "--quickstart-file",
+      "message": "undocumented CLI flag --quickstart-file defined at mypy/main.py:1233",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1233
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "673e7f93bcd94231",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1284,
+      "line_end": 1284,
+      "raw_text": "--stats",
+      "normalized": "--stats",
+      "message": "undocumented CLI flag --stats defined at mypy/main.py:1284",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1284
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "382bb75d9e750021",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1287,
+      "line_end": 1287,
+      "raw_text": "--inferstats",
+      "normalized": "--inferstats",
+      "message": "undocumented CLI flag --inferstats defined at mypy/main.py:1287",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1287
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4ee592bf6930bc50",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1290,
+      "line_end": 1290,
+      "raw_text": "--dump-build-stats",
+      "normalized": "--dump-build-stats",
+      "message": "undocumented CLI flag --dump-build-stats defined at mypy/main.py:1290",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1290
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cea7cb63480679e7",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1292,
+      "line_end": 1292,
+      "raw_text": "--timing-stats",
+      "normalized": "--timing-stats",
+      "message": "undocumented CLI flag --timing-stats defined at mypy/main.py:1292",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1292
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "35c1a68c06e60ac1",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1296,
+      "line_end": 1296,
+      "raw_text": "--line-checking-stats",
+      "normalized": "--line-checking-stats",
+      "message": "undocumented CLI flag --line-checking-stats defined at mypy/main.py:1296",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1296
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "841811684f37203c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1302,
+      "line_end": 1302,
+      "raw_text": "--debug-cache",
+      "normalized": "--debug-cache",
+      "message": "undocumented CLI flag --debug-cache defined at mypy/main.py:1302",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1302
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b4b381c5e43953cd",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1304,
+      "line_end": 1304,
+      "raw_text": "--dump-deps",
+      "normalized": "--dump-deps",
+      "message": "undocumented CLI flag --dump-deps defined at mypy/main.py:1304",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1304
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "928e4b787d88c660",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1306,
+      "line_end": 1306,
+      "raw_text": "--dump-graph",
+      "normalized": "--dump-graph",
+      "message": "undocumented CLI flag --dump-graph defined at mypy/main.py:1306",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1306
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fceca62d5a111a2c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1308,
+      "line_end": 1308,
+      "raw_text": "--semantic-analysis-only",
+      "normalized": "--semantic-analysis-only",
+      "message": "undocumented CLI flag --semantic-analysis-only defined at mypy/main.py:1308",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1308
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "50b9dc791e1c6d0c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1310,
+      "line_end": 1310,
+      "raw_text": "--test-env",
+      "normalized": "--test-env",
+      "message": "undocumented CLI flag --test-env defined at mypy/main.py:1310",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1310
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cb23e14a9f715fa2",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1331,
+      "line_end": 1331,
+      "raw_text": "--logical-deps",
+      "normalized": "--logical-deps",
+      "message": "undocumented CLI flag --logical-deps defined at mypy/main.py:1331",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1331
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fbd55f04c9835207",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1333,
+      "line_end": 1333,
+      "raw_text": "--bazel",
+      "normalized": "--bazel",
+      "message": "undocumented CLI flag --bazel defined at mypy/main.py:1333",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1333
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ba93cdf96dae78bc",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1336,
+      "line_end": 1336,
+      "raw_text": "--package-root",
+      "normalized": "--package-root",
+      "message": "undocumented CLI flag --package-root defined at mypy/main.py:1336",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1336
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7ba6e814df0e29f5",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1343,
+      "line_end": 1343,
+      "raw_text": "--cache-map",
+      "normalized": "--cache-map",
+      "message": "undocumented CLI flag --cache-map defined at mypy/main.py:1343",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1343
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "169edcba5834903b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1348,
+      "line_end": 1348,
+      "raw_text": "--debug-serialize",
+      "normalized": "--debug-serialize",
+      "message": "undocumented CLI flag --debug-serialize defined at mypy/main.py:1348",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1348
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b980eaa4f88fe6d6",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1350,
+      "line_end": 1350,
+      "raw_text": "--disable-bytearray-promotion",
+      "normalized": "--disable-bytearray-promotion",
+      "message": "undocumented CLI flag --disable-bytearray-promotion defined at mypy/main.py:1350",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1350
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "576104d81828b9b9",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1353,
+      "line_end": 1353,
+      "raw_text": "--disable-memoryview-promotion",
+      "normalized": "--disable-memoryview-promotion",
+      "message": "undocumented CLI flag --disable-memoryview-promotion defined at mypy/main.py:1353",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1353
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3be07b0b5878c18e",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/main.py",
+      "line_start": 1357,
+      "line_end": 1357,
+      "raw_text": "--strict-concatenate",
+      "normalized": "--strict-concatenate",
+      "message": "undocumented CLI flag --strict-concatenate defined at mypy/main.py:1357",
+      "evidence": [
+        {
+          "file": "mypy/main.py",
+          "line": 1357
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "69e3e5af159e2f7a",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/modulefinder.py",
+      "line_start": 907,
+      "line_end": 907,
+      "raw_text": "MYPY_TEST_PREFIX",
+      "normalized": "MYPY_TEST_PREFIX",
+      "message": "undocumented env var MYPY_TEST_PREFIX read at mypy/modulefinder.py:907",
+      "evidence": [
+        {
+          "file": "mypy/modulefinder.py",
+          "line": 907
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "eec8b293b1bbda33",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/options.py",
+      "line_start": 119,
+      "line_end": 119,
+      "raw_text": "PYODIDE",
+      "normalized": "PYODIDE",
+      "message": "undocumented env var PYODIDE read at mypy/options.py:119",
+      "evidence": [
+        {
+          "file": "mypy/options.py",
+          "line": 119
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c85c47b897b12f53",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/stubgen.py",
+      "line_start": 1930,
+      "line_end": 1930,
+      "raw_text": "--parse-only",
+      "normalized": "--parse-only",
+      "message": "undocumented CLI flag --parse-only defined at mypy/stubgen.py:1930",
+      "evidence": [
+        {
+          "file": "mypy/stubgen.py",
+          "line": 1930
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bdbff2c7cea7b7dc",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/stubtest.py",
+      "line_start": 2628,
+      "line_end": 2628,
+      "raw_text": "--ignore-disjoint-bases",
+      "normalized": "--ignore-disjoint-bases",
+      "message": "undocumented CLI flag --ignore-disjoint-bases defined at mypy/stubtest.py:2628",
+      "evidence": [
+        {
+          "file": "mypy/stubtest.py",
+          "line": 2628
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7de71904ac093d16",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/stubtest.py",
+      "line_start": 2638,
+      "line_end": 2638,
+      "raw_text": "--whitelist",
+      "normalized": "--whitelist",
+      "message": "undocumented CLI flag --whitelist defined at mypy/stubtest.py:2638",
+      "evidence": [
+        {
+          "file": "mypy/stubtest.py",
+          "line": 2638
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4f51d411a5119274",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/stubtest.py",
+      "line_start": 2650,
+      "line_end": 2650,
+      "raw_text": "--generate-whitelist",
+      "normalized": "--generate-whitelist",
+      "message": "undocumented CLI flag --generate-whitelist defined at mypy/stubtest.py:2650",
+      "evidence": [
+        {
+          "file": "mypy/stubtest.py",
+          "line": 2650
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f6998c96c37ae8fb",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/stubtest.py",
+      "line_start": 2656,
+      "line_end": 2656,
+      "raw_text": "--ignore-unused-whitelist",
+      "normalized": "--ignore-unused-whitelist",
+      "message": "undocumented CLI flag --ignore-unused-whitelist defined at mypy/stubtest.py:2656",
+      "evidence": [
+        {
+          "file": "mypy/stubtest.py",
+          "line": 2656
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2e540eff05964fb3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/util.py",
+      "line_start": 530,
+      "line_end": 530,
+      "raw_text": "MYPY_FORCE_TERMINAL_WIDTH",
+      "normalized": "MYPY_FORCE_TERMINAL_WIDTH",
+      "message": "undocumented env var MYPY_FORCE_TERMINAL_WIDTH read at mypy/util.py:530",
+      "evidence": [
+        {
+          "file": "mypy/util.py",
+          "line": 530
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "eb9e4cac44e581a0",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypy/util.py",
+      "line_start": 599,
+      "line_end": 599,
+      "raw_text": "MYPY_FORCE_COLOR",
+      "normalized": "MYPY_FORCE_COLOR",
+      "message": "undocumented env var MYPY_FORCE_COLOR read at mypy/util.py:599",
+      "evidence": [
+        {
+          "file": "mypy/util.py",
+          "line": 599
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "34b72377c172bc0f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypyc/__main__.py",
+      "line_start": 46,
+      "line_end": 46,
+      "raw_text": "MYPYC_OPT_LEVEL",
+      "normalized": "MYPYC_OPT_LEVEL",
+      "message": "undocumented env var MYPYC_OPT_LEVEL read at mypyc/__main__.py:46",
+      "evidence": [
+        {
+          "file": "mypyc/__main__.py",
+          "line": 46
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "de5db6dd79331fed",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypyc/__main__.py",
+      "line_start": 47,
+      "line_end": 47,
+      "raw_text": "MYPYC_DEBUG_LEVEL",
+      "normalized": "MYPYC_DEBUG_LEVEL",
+      "message": "undocumented env var MYPYC_DEBUG_LEVEL read at mypyc/__main__.py:47",
+      "evidence": [
+        {
+          "file": "mypyc/__main__.py",
+          "line": 47
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5f3ab5bfb3ca13d9",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypyc/__main__.py",
+      "line_start": 48,
+      "line_end": 48,
+      "raw_text": "MYPYC_STRICT_DUNDER_TYPING",
+      "normalized": "MYPYC_STRICT_DUNDER_TYPING",
+      "message": "undocumented env var MYPYC_STRICT_DUNDER_TYPING read at mypyc/__main__.py:48",
+      "evidence": [
+        {
+          "file": "mypyc/__main__.py",
+          "line": 48
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2d94d2fdb39cc70c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypyc/__main__.py",
+      "line_start": 51,
+      "line_end": 51,
+      "raw_text": "MYPYC_LOG_TRACE",
+      "normalized": "MYPYC_LOG_TRACE",
+      "message": "undocumented env var MYPYC_LOG_TRACE read at mypyc/__main__.py:51",
+      "evidence": [
+        {
+          "file": "mypyc/__main__.py",
+          "line": 51
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5d783f665cda008f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "mypyc/build_setup.py",
+      "line_start": 32,
+      "line_end": 32,
+      "raw_text": "MYPYC_NO_EXTRA_FLAGS",
+      "normalized": "MYPYC_NO_EXTRA_FLAGS",
+      "message": "undocumented env var MYPYC_NO_EXTRA_FLAGS read at mypyc/build_setup.py:32",
+      "evidence": [
+        {
+          "file": "mypyc/build_setup.py",
+          "line": 32
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "28e615e335d5dea2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "setup.py",
+      "line_start": 73,
+      "line_end": 73,
+      "raw_text": "MYPY_USE_MYPYC",
+      "normalized": "MYPY_USE_MYPYC",
+      "message": "undocumented env var MYPY_USE_MYPYC read at setup.py:73",
+      "evidence": [
+        {
+          "file": "setup.py",
+          "line": 73
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "774e3f1dd6cfe423",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "setup.py",
+      "line_start": 139,
+      "line_end": 139,
+      "raw_text": "ALTERNATE_MYPYC_PATH",
+      "normalized": "ALTERNATE_MYPYC_PATH",
+      "message": "undocumented env var ALTERNATE_MYPYC_PATH read at setup.py:139",
+      "evidence": [
+        {
+          "file": "setup.py",
+          "line": 139
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1b32bdbe66eb7257",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "setup.py",
+      "line_start": 154,
+      "line_end": 154,
+      "raw_text": "MYPYC_MULTI_FILE",
+      "normalized": "MYPYC_MULTI_FILE",
+      "message": "undocumented env var MYPYC_MULTI_FILE read at setup.py:154",
+      "evidence": [
+        {
+          "file": "setup.py",
+          "line": 154
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0c142bfcd388f540",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "setup.py",
+      "line_start": 156,
+      "line_end": 156,
+      "raw_text": "MYPYC_SEPARATE",
+      "normalized": "MYPYC_SEPARATE",
+      "message": "undocumented env var MYPYC_SEPARATE read at setup.py:156",
+      "evidence": [
+        {
+          "file": "setup.py",
+          "line": 156
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}
