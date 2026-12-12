@@ -1,0 +1,112 @@
+# Time-travel recall benchmark cases (read-only, pinned).
+
+# Each case is a commit that fixed a doc claim which was false at its parent.
+# `token` is the stale token as written in the doc at the parent commit.
+# Ground truth was verified by hand: the token is absent from the parent's code
+# and file tree (or is a misspelling of the real flag/path), while the doc still
+# asserts it. Cases where the token is a package/import specifier rather than a
+# repository path were rejected.
+
+[[cases]]
+repo = "tt-httpie"
+clone = "https://github.com/httpie/cli.git"
+sha = "3ad408add7dbfe64273d5adc8bf070c0f8a2dd90"
+doc = "CONTRIBUTING.md"
+token = "extras/benchmarks/run.py"
+kind = "path"
+
+[[cases]]
+repo = "tt-httpie"
+clone = "https://github.com/httpie/cli.git"
+sha = "a15fd6f966a72c0d40e8a65f0d91779d6963a516"
+doc = "docs/README.md"
+token = "--response-as"
+kind = "flag"
+
+[[cases]]
+repo = "tt-httpie"
+clone = "https://github.com/httpie/cli.git"
+sha = "6774998012ac1e3eae6cfd54b93e76e9e9fa967e"
+doc = "README.md"
+token = "--request"
+kind = "flag"
+
+[[cases]]
+repo = "tt-httpie"
+clone = "https://github.com/httpie/cli.git"
+sha = "5ff43b659f3149255e77e65493b1944f23b83d41"
+doc = "README.md"
+token = "--request"
+kind = "flag"
+
+[[cases]]
+repo = "tt-httpie"
+clone = "https://github.com/httpie/cli.git"
+sha = "c7657e3c4b51d86be9d62c2b9d05f5371a2b02fc"
+doc = "README.md"
+token = "--traceback"
+kind = "flag"
+
+[[cases]]
+repo = "tt-httpie"
+clone = "https://github.com/httpie/cli.git"
+sha = "7ccdece39fc2cbf4459ad1bcca22182b13b0e9e0"
+doc = "README.md"
+token = "--https"
+kind = "flag"
+
+[[cases]]
+repo = "tt-commander"
+clone = "https://github.com/tj/commander.js.git"
+sha = "d355b52d2013def008e7874c14f97d4fd96ed26f"
+doc = "Readme.md"
+token = "CLIFORCE_COLOR"
+kind = "env"
+
+[[cases]]
+repo = "tt-commander"
+clone = "https://github.com/tj/commander.js.git"
+sha = "f2eb7e30a53fdb173a7910acd3a227a5646839d9"
+doc = "Readme_zh-CN.md"
+token = "--harmoney"
+kind = "flag"
+
+[[cases]]
+repo = "tt-commander"
+clone = "https://github.com/tj/commander.js.git"
+sha = "a094ef2c6164ac1379abcac992833773a601e90d"
+doc = "Readme.md"
+token = "storeOptionsAsProperties.action.js"
+kind = "path"
+
+[[cases]]
+repo = "tt-click"
+clone = "https://github.com/pallets/click.git"
+sha = "3ee9309b9c1804528842392c461526760bff0035"
+doc = "docs/contributing.md"
+token = ".github/workflows/test-flask.yaml"
+kind = "path"
+
+[[cases]]
+repo = "tt-click"
+clone = "https://github.com/pallets/click.git"
+sha = "32ac271a8c566945c6b60d8ee4c74f82284594cb"
+doc = "docs/contributing.md"
+token = ".github/workflows/test-flask.yaml"
+kind = "path"
+
+[[cases]]
+repo = "tt-black"
+clone = "https://github.com/psf/black.git"
+sha = "74371e2041a3120a049ced8f1cab0e7a6bc8ecd3"
+doc = "docs/usage_and_configuration/the_basics.md"
+token = "src/black_primer/cli.py"
+kind = "path"
+
+[[cases]]
+repo = "tt-black"
+clone = "https://github.com/psf/black.git"
+sha = "c7fc2438cbd8ef66f2b9899e6b5094a8c89af63c"
+doc = "docs/usage_and_configuration/the_basics.md"
+token = "src/black_primer/cli.py"
+kind = "path"

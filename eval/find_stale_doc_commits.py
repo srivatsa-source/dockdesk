@@ -25,9 +25,23 @@ SKIP_DOC_NAMES = (
     "releases.md",
 )
 CODE_GLOBS = (
-    "*.py", "*.pyi", "*.js", "*.jsx", "*.ts", "*.tsx", "*.mjs", "*.cjs",
-    "*.toml", "*.cfg", "*.ini", "*.json", "*.yaml", "*.yml", "*.sh",
-    "Makefile", "Dockerfile",
+    "*.py",
+    "*.pyi",
+    "*.js",
+    "*.jsx",
+    "*.ts",
+    "*.tsx",
+    "*.mjs",
+    "*.cjs",
+    "*.toml",
+    "*.cfg",
+    "*.ini",
+    "*.json",
+    "*.yaml",
+    "*.yml",
+    "*.sh",
+    "Makefile",
+    "Dockerfile",
 )
 # Strong claim shapes only: keep prose words (TEXT, INTEGER, JSON) out.
 FLAG_RE = re.compile(r"(?<![\w-])--[a-z][a-z0-9-]{1,}")
@@ -112,11 +126,22 @@ def is_placeholder(token: str) -> bool:
     return any(low.startswith(p) for p in PLACEHOLDER_PREFIXES) or "<" in token or ">" in token
 
 
-def path_exists(repo: Path, parent: str, token: str) -> bool:
-    return _git_rc(repo, "cat-file", "-e", f"{parent}:{token.lstrip('./')}") == 0
+def path_exists(repo: Path, parent: str, token: str, doc_dir: str = "") -> bool:
+    rel = token[2:] if token.startswith("./") else token
+    if rel.startswith("../") and doc_dir:
+        # Resolve doc-relative parents against the document's own directory.
+        parts = Path(doc_dir).parts
+        while rel.startswith("../") and parts:
+            rel = rel[3:]
+            parts = parts[:-1]
+        rel = "/".join((*parts, rel)) if parts else rel
+    candidates = [rel]
+    if doc_dir and not rel.startswith(doc_dir + "/"):
+        candidates.append(f"{doc_dir}/{rel}")
+    return any(_git_rc(repo, "cat-file", "-e", f"{parent}:{c}") == 0 for c in candidates)
 
 
-def present_in_parent(repo: Path, parent: str, tokens: set[str]) -> set[str]:
+def present_in_parent(repo: Path, parent: str, tokens: set[str], doc_dir: str = "") -> set[str]:
     """Return tokens that still appear in the parent's code tree or file tree."""
     flags_envs = {t for t in tokens if not t.startswith("./") and "/" not in t}
     paths = {t for t in tokens if t not in flags_envs}
@@ -130,7 +155,7 @@ def present_in_parent(repo: Path, parent: str, tokens: set[str]) -> set[str]:
         text = _git(repo, *args)
         present.update(tok for tok in ordered if tok in text)
     for tok in paths:
-        if path_exists(repo, parent, tok):
+        if path_exists(repo, parent, tok, doc_dir):
             present.add(tok)
     return present
 
@@ -170,12 +195,19 @@ def main() -> int:
                 token_rows.setdefault(tok, []).append((path, line_no, text))
         if not token_rows:
             continue
-        still_present = present_in_parent(repo, parent, set(token_rows))
-        stale = {
-            t: rows
-            for t, rows in token_rows.items()
-            if t not in still_present and not is_placeholder(t)
-        }
+        stale: dict[str, list[tuple[str, int, str]]] = {}
+        flag_envs = {t for t in token_rows if not t.startswith("./") and "/" not in t}
+        present = present_in_parent(repo, parent, flag_envs) if flag_envs else set()
+        for tok, rows in token_rows.items():
+            if is_placeholder(tok) or tok in present:
+                continue
+            if tok not in flag_envs:
+                doc_dir = Path(rows[0][0]).parent.as_posix()
+                if doc_dir == ".":
+                    doc_dir = ""
+                if path_exists(repo, parent, tok, doc_dir):
+                    continue
+            stale[tok] = rows
         if not stale:
             continue
         subject = _git(repo, "log", "-1", "--format=%s", sha).strip()
