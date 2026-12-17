@@ -18,7 +18,7 @@ every work session. Never claim a result here without the command that proves it
 | Stages 1–9 core, integrations, & hardening | `ee08d25`, `eval/REPORT.md`, `eval/stage9.md` |
 | Stage 10 Round 2 untuned (`rules-frozen`) & tuned | `eval/heldout2_untuned.md` (13/37 raw = 35.1%, 10/31 deduped = 32.3%), `eval/round2_postfix_findings.csv` (37 -> 22 after `9c862e5`) |
 | Stage 10 human review sample | `eval/human_review.csv` (20 rows, blank `verdict`) |
-| Stage 10 Round 3 untuned & general link fixes | `eval/heldout3_sample.csv` (11/109), `eval/stage10_fixes.md` (1,028 -> 324 via `41381e6`; 324 -> 256 via `1f4e164`) |
+| Stage 10 Round 3 (`TUNED` / in-sample) | `eval/heldout3_sample.csv` (11/109 pre-fix), `eval/stage10_fixes.md` (`TUNED`: 1,028 -> 324 via `41381e6`; 324 -> 256 via `1f4e164`; `11/12` link sample is in-sample) |
 | Stage 10 confidence tiers & advisory full audit | `src/dockdesk/verify/tiers.py`, `tests/test_tiers.py`, `action.yml` (`8f5bd79`) |
 | Stage 10 time-travel recall & `--since` impact | `eval/stage10_timetravel.md`, `eval/time_travel_results.json` (`008e03f`: 3/13 full recall, 2/6 `--since` recall) |
 | Stage 10 regression audit, perf fix, `actions/cache`, & `datasette` | `eval/stage10.md`, `3e0124a` (`vercel/ai` cold 32.21s -> 14.81s; `README.md` `actions/cache@v4` docs; `datasette` 1,377 claims / 0 default findings) |

@@ -244,3 +244,26 @@ def test_fast_path_link_resolution_public_mkdocs_and_directory_anchor(tmp_path: 
     res = verify_claims(claims, idx, precomputed_paths=disc.all_rel_paths)
     broken = [f.claim.normalized for f in res.findings]
     assert broken == ["../pkg#missing-anchor"]
+
+
+def test_direct_link_fallbacks_numeric_prefix_public_and_vitepress_include(tmp_path: Path) -> None:
+    _write(tmp_path, "mkdocs.yml", "site_name: demo\n")
+    _write(tmp_path, "public/banner.png", "png\n")
+    _write(tmp_path, "docs/01-intro.md", "# Intro\n")
+    _write(tmp_path, "docs/02-guides/index.mdx", "# Guides Index\n")
+    _write(tmp_path, "docs/snippets/frag.md", "[unmatched](nope.md)\n")
+    _write(tmp_path, "vp/.vitepress/config.ts", "export default {}\n")
+    _write(tmp_path, "vp/partials/part.md", "## Partial Section\n")
+    _write(
+        tmp_path,
+        "vp/guide.md",
+        "# Top\n<!--@include: ./partials/part.md-->\n",
+    )
+
+    assert _run(tmp_path, "docs/sub/page.md", "banner.png").status == "VERIFIED"
+    assert _run(tmp_path, "docs/sub/page.md", "../intro").status == "VERIFIED"
+    assert _run(tmp_path, "docs/sub/page.md", "../guides").status == "VERIFIED"
+    assert _run(tmp_path, "docs/sub/page.md", "../../01-intro.md").status == "VERIFIED"
+    assert _run(tmp_path, "docs/snippets/frag.md", "nope.md").status == "UNVERIFIABLE"
+    assert _run(tmp_path, "vp/other.md", "guide.md#partial-section").status == "VERIFIED"
+    assert _run(tmp_path, "docs/sub/page.md", "/site-route").status == "UNVERIFIABLE"

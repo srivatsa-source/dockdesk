@@ -76,7 +76,10 @@ def test_agent_file_git_staleness_warning(tmp_path: Path) -> None:
         "def main(fast): pass\n",
         encoding="utf-8",
     )
-    (tmp_path / "AGENTS.md").write_text("Run `demo --fast`.\n", encoding="utf-8")
+    (tmp_path / "HANDOFF.md").write_text("# Handoff\n", encoding="utf-8")
+    (tmp_path / "AGENTS.md").write_text(
+        "Run `demo --fast`. Keep `HANDOFF.md` updated.\n", encoding="utf-8"
+    )
     _git(
         tmp_path,
         "add",
@@ -97,6 +100,22 @@ def test_agent_file_git_staleness_warning(tmp_path: Path) -> None:
     runner = CliRunner()
     r_clean = runner.invoke(main, ["check", "-C", str(tmp_path), "--fail-on", "warning"])
     assert r_clean.exit_code == 0
+
+    # Updating a living doc file (HANDOFF.md) does not trigger code staleness
+    (tmp_path / "HANDOFF.md").write_text("# Handoff updated\n", encoding="utf-8")
+    _git(tmp_path, "add", "HANDOFF.md")
+    _git(
+        tmp_path,
+        "commit",
+        "-m",
+        "update handoff doc",
+        env={
+            "GIT_AUTHOR_DATE": "2025-01-15T00:00:00Z",
+            "GIT_COMMITTER_DATE": "2025-01-15T00:00:00Z",
+        },
+    )
+    r_doc_only = runner.invoke(main, ["check", "-C", str(tmp_path), "--fail-on", "warning"])
+    assert r_doc_only.exit_code == 0
 
     # Later commit modifies cli.py without updating AGENTS.md
     (tmp_path / "cli.py").write_text(

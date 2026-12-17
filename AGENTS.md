@@ -71,11 +71,10 @@ POSIX:
 .venv/bin/python -m pytest -q
 .venv/bin/python -m ruff check .
 .venv/bin/python -m mypy src
-.venv/bin/dockdesk check . --fail-on never
+.venv/bin/python -m dockdesk check . --fail-on never
 ```
 
-All four commands are expected to succeed (the self-check is advisory and may still
-report stale legacy README claims until the v4 README rewrite lands).
+All four commands are expected to succeed with zero findings on the repository itself.
 
 ## Evaluation harness
 

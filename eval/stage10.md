@@ -23,22 +23,15 @@ Generated in `d325b75`: 20 randomly sampled Round-2 findings (`repo, doc_path, l
 
 ---
 
-## 3. Held-Out Round 3 (`eval/heldout3.lock.toml`) — Fresh Non-Tuning Measurement & Tuning Fixes
+## 3. Round 3 (`eval/heldout3.lock.toml`) — TUNED (Used for Anchor & Link Fixes)
 
-Evaluated on 8 fresh unseen repos (`psf/black`, `pypa/pip`, `pytest-dev/pytest`, `python/mypy`, `fastapi/fastapi`, `astral-sh/uv`, `vitejs/vite`, `go-task/task`) before any Round-3 rule edits (`5f4c550`, `05b7557`):
+Evaluated on 8 repos (`psf/black`, `pypa/pip`, `pytest-dev/pytest`, `python/mypy`, `fastapi/fastapi`, `astral-sh/uv`, `vitejs/vite`, `go-task/task`). Note: Round 3 is now a **TUNED** set (`41381e6`, `1f4e164` were derived from `eval/heldout3_sample.csv`); only the pre-fix baseline (`5f4c550`, `05b7557`) preceded Round-3 rule edits, and post-fix sample precision (e.g., `11/12` on `broken_link`) is **in-sample / TUNED**, not held-out evidence.
 
-- **Untuned Round-3 Sample (`eval/heldout3_sample.csv`, `n = 109`):**
-  - `link:broken_link`: **11 / 20 = 55.0%** (`[34.2%, 74.2%]`)
-  - `link:broken_anchor`: **0 / 20 = 0.0%** (`[0.0%, 16.1%]`)
-  - `cli_command:unknown_command`: **0 / 7 = 0.0%** (`[0.0%, 35.4%]`)
-  - `cli_flag:unknown_flag`: **0 / 16 = 0.0%** (`[0.0%, 19.4%]`)
-  - `env_var:unknown_env_var`: **0 / 20 = 0.0%** (`[0.0%, 16.1%]`)
-  - `file_path:missing_path`: **0 / 6 = 0.0%** (`[0.0%, 39.0%]`)
-  - `version:version_mismatch`: **0 / 20 = 0.0%** (`[0.0%, 16.1%]`)
-  - Total sampled: **11 / 109 = 10.1%** (`[5.7%, 17.2%]`).
-- **Tuned Round-3 Fixes (`eval/stage10_fixes.md`):**
-  1. `41381e6` (VitePress slug rules + ancestor `.vitepress/` detection + spaced heading `{ #id }`): non-strict findings **1,028 -> 324** (`broken_anchor`: **704 -> 0**, 20/20 sampled anchors fixed).
-  2. `1f4e164` (extensionless `.rst` targets, MyST `(label)=` index, intersphinx + RST section refs, `ALL_CAPS_WITH_UNDERSCORE` build placeholders, gitignored MkDocs `nav` targets): non-strict findings **324 -> 256** (`link`: **133 -> 65**; retained **11/11** sampled `broken_link` TPs and eliminated **8/9** sampled FPs).
+| Round 3 Stage | Status | Non-Strict Findings | Notes |
+|---|---|---:|---|
+| Pre-fix baseline (`5f4c550`, `05b7557`) | Pre-Round-3-tuning snapshot (`n=109` sample) | 1,028 | Sample `11/109 = 10.1%` (`broken_link` `11/20 = 55.0%`, `broken_anchor` `0/20`, `cli_command` `0/7`, `cli_flag` `0/16`, `env_var` `0/20`, `file_path` `0/6`, `version` `0/20`) |
+| Anchor fix (`41381e6`) | **TUNED (in-sample)** | 324 | `broken_anchor`: `704 -> 0` (20/20 sampled FPs fixed in-sample) |
+| Link fix 2 (`1f4e164`) | **TUNED (in-sample)** | 256 | `broken_link`: `133 -> 65`; **in-sample** `11/12` (`91.7%`, 11/11 TPs retained, 8/9 FPs removed) |
 
 ---
 

@@ -21,7 +21,6 @@ Ensure your code and documentation never drift apart without sending a single by
 - [Model Selection](#model-selection)
 - [CLI Reference](#cli-reference)
 - [GitHub Actions Integration](#github-actions-integration)
-- [Dashboard](#dashboard)
 - [Configuration](#configuration)
 - [Roadmap](#roadmap)
 - [Contributing](#contributing)
@@ -224,13 +223,14 @@ flowchart LR
 | Component | File | Description |
 |-----------|------|-------------|
 | **Action** | `action.yml` | Composite GitHub Action (no Docker) |
-| **CLI** | `dockdesk/cli.py` | Main CLI entry point (`dockdesk` command) |
-| **Discovery** | `dockdesk/discovery.py` | Scans workspace for code and docs |
-| **RAG** | `dockdesk/rag.py` | Retrieves context via ChromaDB |
-| **Graph** | `dockdesk/graph.py` | LangGraph audit pipeline |
-| **Knowledge Graph** | `dockdesk/knowledge_graph.py` | Repository graph export for CLI, dashboard, and GitHub Actions |
-| **Fixer** | `dockdesk/fixer.py` | Generates and applies fixes |
-| **Dashboard** | `dashboard/` | React visualization app |
+| **CLI** | `src/dockdesk/cli.py` | Main CLI entry point (`dockdesk` command) |
+| **Discovery** | `src/dockdesk/discovery.py` | Scans workspace for code and docs |
+| **Extract** | `src/dockdesk/extract/markdown.py` | Deterministic claim extraction from Markdown/RST/MDX |
+| **Facts** | `src/dockdesk/facts/index.py` | Tree-sitter & manifest fact index |
+| **Verify** | `src/dockdesk/verify/engine.py` | Claim verification engine & rules |
+| **Store** | `src/dockdesk/store.py` | SQLite claim/evidence link & fact cache |
+| **Impact** | `src/dockdesk/impact.py` | `--since` / `--staged` impact mapping |
+| **MCP** | `src/dockdesk/mcp_server.py` | Stdio MCP server for coding agents |
 
 ---
 
@@ -444,15 +444,12 @@ enable_changelog: true
 
 ### Environment Variables
 
+DockDesk v4 requires zero environment configuration for local CLI runs. Optional integrations use:
+
 | Variable | Description |
 |----------|-------------|
-| `DOCKDESK_MODEL` | Default model to use |
-| `DOCKDESK_AUTO_FIX` | Enable auto-fix (`true`/`false`) |
-| `DOCKDESK_FAIL_ON_RISK` | Risk threshold (`HIGH`/`MEDIUM`/`LOW`) |
-| `OLLAMA_HOST` | Ollama server URL |
-| `DOCKDESK_DISCORD_BOT_TOKEN` | Discord bot token for slash-command mode |
-| `DOCKDESK_DISCORD_BOT_GUILD_ID` | Optional guild ID for faster slash-command sync |
-| `DOCKDESK_ROTATE_MODELS` | Enable per-file model rotation (`true`/`false`) |
+| `DOCKDESK_WORKSPACE` | Optional workspace override for the MCP server (`src/dockdesk/mcp_server.py`) |
+| `GITHUB_TOKEN` | GitHub Actions token for upserting PR comments (`src/dockdesk/report/github.py`) |
 
 ## Roadmap
 

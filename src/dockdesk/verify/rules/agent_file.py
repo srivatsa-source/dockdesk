@@ -21,6 +21,7 @@ AGENT_BASENAMES = frozenset({
 
 JS_MANAGERS = frozenset({"npm", "pnpm", "yarn", "bun"})
 PY_MANAGERS = frozenset({"uv", "poetry", "pipenv"})
+_DOC_EVIDENCE_EXTS = frozenset({".md", ".mdx", ".mdc", ".rst", ".markdown", ".txt", ".adoc"})
 
 
 def is_agent_file(doc_path: str) -> bool:
@@ -253,7 +254,11 @@ def find_agent_staleness_warnings(outcomes: list[Finding], index: FactIndex) -> 
             continue
 
         for ev_file, ev_line in f.evidence:
-            if ev_file == doc_path or ev_file == ".":
+            if (
+                ev_file == doc_path
+                or ev_file == "."
+                or Path(ev_file).suffix.lower() in _DOC_EVIDENCE_EXTS
+            ):
                 continue
             ev_meta = ev_cache.get(ev_file)
             if not ev_meta:

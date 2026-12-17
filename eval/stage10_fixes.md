@@ -30,7 +30,7 @@ Tests: `tests/test_stage10_link_fps.py` (VitePress hit, ancestor VitePress,
 non-VitePress near-miss still broken, spaced id hit, spaced-id typo still broken)
 and `tests/test_extract_markdown.py` (spaced ids).
 
-| repo | findings before | after | broken_anchor before | after |
+| repo | findings before | after (**TUNED**) | broken_anchor before | after (**TUNED**) |
 |---|---:|---:|---:|---:|
 | fastapi/fastapi | 631 | 50 | 581 | 0 |
 | go-task/task | 166 | 74 | 92 | 0 |
@@ -69,9 +69,9 @@ through `test_nav_target_that_is_not_gitignored_still_breaks`, pairing each FP f
 with a near-miss `BROKEN` test).
 
 Before/after non-strict counts (`eval/heldout3_anchorfix_findings.csv` →
-`eval/heldout3_linkfix2_findings.csv`):
+`eval/heldout3_linkfix2_findings.csv`, **TUNED / in-sample**):
 
-| repo | findings before | after | broken_link before | after |
+| repo | findings before | after (**TUNED**) | broken_link before | after (**TUNED**) |
 |---|---:|---:|---:|---:|
 | fastapi/fastapi | 50 | 37 | 38 | 25 |
 | go-task/task | 74 | 74 | 0 | 0 |
@@ -83,7 +83,7 @@ Before/after non-strict counts (`eval/heldout3_anchorfix_findings.csv` →
 | pytest-dev/pytest | 1 | 1 | 0 | 0 |
 | **total** | **324** | **256** | **133** | **65** |
 
-On the 20 labeled `broken_link` sample rows, all **11/11** `TP`s remain reported,
-and **8/9** `FP`s are eliminated (`1` `uv` gitignored target with `#uv_system_certs`
-anchor on a `.md` fragment pattern remained).
+On the 20 labeled `broken_link` sample rows (**in-sample / TUNED**), all **11/11**
+`TP`s remain reported and **8/9** `FP`s are eliminated (`11/12 = 91.7%` in-sample;
+`1` `uv` gitignored target with `#uv_system_certs` anchor on a `.md` fragment pattern remained).
 
