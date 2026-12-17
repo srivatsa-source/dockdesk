@@ -31,6 +31,18 @@ def _git(cwd: Path, *args: str) -> None:
     )
 
 
+def _rev(cwd: Path, ref: str = "HEAD") -> str:
+    proc = subprocess.run(
+        ["git", "rev-parse", ref],
+        cwd=str(cwd),
+        env=dict(os.environ),
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    return proc.stdout.strip()
+
+
 def _init_git_repo(root: Path) -> None:
     _git(root, "init")
     _git(root, "config", "user.email", "test@example.com")
@@ -192,3 +204,223 @@ def test_cli_flag_token_permutation_suggestion_near_miss_and_tp(tmp_path: Path) 
     assert [f.claim.normalized for f in findings] == ["--force-color"]
     assert findings[0].suggestion is not None
     assert findings[0].suggestion.new_text == "--color-force"
+
+
+def _since_json(tmp_path: Path, ref: str = "HEAD") -> dict:
+    runner = CliRunner()
+    res = runner.invoke(
+        main, ["check", "-C", str(tmp_path), "--since", ref, "--format", "json"]
+    )
+    assert res.exit_code == 0, res.output
+    return json.loads(res.output)
+
+
+def test_diff_since_flag_rename_suggestion_and_no_preexisting(
+    tmp_path: Path, monkeypatch
+) -> None:
+    _init_git_repo(tmp_path)
+    (tmp_path / "pyproject.toml").write_text(
+        '[project]\nname = "demo"\n[project.scripts]\ndemo = "cli:main"\n',
+        encoding="utf-8",
+    )
+    (tmp_path / "cli.py").write_text(
+        "import click\n@click.command()\n@click.option('--fast', is_flag=True)\n"
+        "@click.option('--keep', is_flag=True)\n"
+        "def main(fast, keep): pass\n",
+        encoding="utf-8",
+    )
+    (tmp_path / "README.md").write_text("Run `demo --fast --keep`.\n", encoding="utf-8")
+    (tmp_path / "docs").mkdir()
+    (tmp_path / "docs" / "guide.md").write_text(
+        "Pre-existing stale reference `demo --preexisting`.\n", encoding="utf-8"
+    )
+    _git(tmp_path, "add", ".")
+    _git(tmp_path, "commit", "-m", "initial")
+
+    (tmp_path / "cli.py").write_text(
+        "import click\n@click.command()\n@click.option('--quick', is_flag=True)\n"
+        "@click.option('--keep', is_flag=True)\n"
+        "def main(quick, keep): pass\n",
+        encoding="utf-8",
+    )
+
+    # Diff-driven mode must not build a FactIndex.
+    def _boom(*args, **kwargs):
+        raise AssertionError("FactIndex.build must not be called in --since mode")
+
+    monkeypatch.setattr(FactIndex, "build", staticmethod(_boom))
+    data = _since_json(tmp_path)
+    findings = data["findings"]
+    assert [f["normalized"] for f in findings] == ["--fast"]
+    f = findings[0]
+    assert f["kind"] == "cli_flag"
+    assert f["severity"] == "warning"
+    assert f["doc_path"] == "README.md"
+    assert f["line_start"] == 1
+    assert f["message"] == (
+        "this change removed --fast (cli.py:3); README.md:1 still references it"
+    )
+    assert f["suggestion"]["new_text"] == "--quick"
+    assert "preexisting" not in json.dumps(data)
+
+
+def test_diff_since_deleted_and_renamed_paths_with_links(tmp_path: Path) -> None:
+    _init_git_repo(tmp_path)
+    old_doc = tmp_path / "docs" / "api-reference" / "create-ai.mdx"
+    old_doc.parent.mkdir(parents=True)
+    old_doc.write_text("# createAI\n", encoding="utf-8")
+    obsolete = tmp_path / "docs" / "api-reference" / "obsolete.mdx"
+    obsolete.write_text("# obsolete\n", encoding="utf-8")
+    guide = tmp_path / "docs" / "api-reference.mdx"
+    guide.write_text(
+        "See [createAI](./api-reference/create-ai) and "
+        "[obsolete](./api-reference/obsolete).\n",
+        encoding="utf-8",
+    )
+    _git(tmp_path, "add", ".")
+    _git(tmp_path, "commit", "-m", "initial")
+    initial = _rev(tmp_path)
+
+    new_dir = tmp_path / "docs" / "api-reference" / "generative-ui"
+    new_dir.mkdir(parents=True)
+    new_doc = new_dir / "create-ai.mdx"
+    old_doc.rename(new_doc)
+    obsolete.unlink()
+    (tmp_path / "docs" / "updated.md").write_text(
+        "See [createAI](./api-reference/generative-ui/create-ai).\n", encoding="utf-8"
+    )
+    _git(tmp_path, "add", "-A")
+    _git(tmp_path, "commit", "-m", "move api refs")
+
+    data = _since_json(tmp_path, initial)
+    findings = {f["normalized"]: f for f in data["findings"]}
+    old_path = "docs/api-reference/create-ai.mdx"
+    del_path = "docs/api-reference/obsolete.mdx"
+    assert old_path in findings
+    assert del_path in findings
+    renamed = findings[old_path]
+    assert renamed["kind"] == "link"
+    assert renamed["line_start"] == 1
+    assert "this change removed " + old_path in renamed["message"]
+    assert "docs/api-reference.mdx:1 still references it" in renamed["message"]
+    assert renamed["suggestion"]["new_text"] == "./api-reference/generative-ui/create-ai"
+    deleted = findings[del_path]
+    assert deleted["kind"] == "link"
+    assert "docs/api-reference.mdx:1 still references it" in deleted["message"]
+    assert deleted["suggestion"] is None
+    assert not any(f["doc_path"] == "docs/updated.md" for f in data["findings"])
+
+
+def test_diff_since_version_env_and_manifests(tmp_path: Path) -> None:
+    _init_git_repo(tmp_path)
+    (tmp_path / "pyproject.toml").write_text(
+        '[project]\nname = "demo"\nrequires-python = ">=3.7"\n'
+        '[project.scripts]\ndemo = "cli:main"\n',
+        encoding="utf-8",
+    )
+    (tmp_path / "package.json").write_text(
+        json.dumps(
+            {
+                "name": "demo",
+                "scripts": {"build": "vite build", "old-script": "echo old"},
+            },
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    (tmp_path / "Makefile").write_text(
+        "init:\n\techo init\n\nbuild:\n\techo build\n", encoding="utf-8"
+    )
+    (tmp_path / "app.py").write_text(
+        "import os\nOLD_API_KEY = os.getenv('OLD_API_KEY')\n"
+        "STILL_USED = os.getenv('STILL_USED')\n",
+        encoding="utf-8",
+    )
+    (tmp_path / "other.py").write_text(
+        "import os\nSTILL_USED = os.getenv('STILL_USED')\n", encoding="utf-8"
+    )
+    (tmp_path / "README.md").write_text(
+        "Requires Python 3.7+.\n"
+        "Set `OLD_API_KEY` and `STILL_USED`.\n"
+        "Run `npm run old-script` and `npm run build`.\n"
+        "Run `make init` and `make build`.\n",
+        encoding="utf-8",
+    )
+    _git(tmp_path, "add", ".")
+    _git(tmp_path, "commit", "-m", "initial")
+    initial = _rev(tmp_path)
+
+    (tmp_path / "pyproject.toml").write_text(
+        '[project]\nname = "demo"\nrequires-python = ">=3.8"\n'
+        '[project.scripts]\ndemo = "cli:main"\n',
+        encoding="utf-8",
+    )
+    (tmp_path / "package.json").write_text(
+        json.dumps(
+            {
+                "name": "demo",
+                "scripts": {"build": "vite build", "new-script": "echo new"},
+            },
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    (tmp_path / "Makefile").write_text(
+        "install:\n\techo install\n\nbuild:\n\techo build\n", encoding="utf-8"
+    )
+    (tmp_path / "app.py").write_text(
+        "import os\nNEW_API_KEY = os.getenv('NEW_API_KEY')\n", encoding="utf-8"
+    )
+    _git(tmp_path, "add", "-A")
+    _git(tmp_path, "commit", "-m", "upgrade")
+
+    data = _since_json(tmp_path, initial)
+    by_token = {f["normalized"]: f for f in data["findings"]}
+    assert set(by_token) == {"Python >=3.7", "OLD_API_KEY", "old-script", "init"}
+    assert by_token["Python >=3.7"]["kind"] == "version"
+    assert by_token["Python >=3.7"]["suggestion"]["new_text"] == "3.8"
+    assert "pyproject.toml:3" in by_token["Python >=3.7"]["message"]
+    assert "README.md:1 still references it" in by_token["Python >=3.7"]["message"]
+    env = by_token["OLD_API_KEY"]
+    assert env["kind"] == "env_var"
+    assert env["line_start"] == 2
+    assert env["suggestion"]["new_text"] == "NEW_API_KEY"
+    assert "STILL_USED" not in by_token
+    script = by_token["old-script"]
+    assert script["kind"] == "cli_command"
+    assert script["line_start"] == 3
+    assert script["suggestion"]["new_text"] == "new-script"
+    target = by_token["init"]
+    assert target["kind"] == "cli_command"
+    assert target["line_start"] == 4
+    assert target["suggestion"]["new_text"] == "install"
+    assert "Makefile:1" in target["message"]
+
+
+def test_diff_since_lockfile_and_package_manager_transition(tmp_path: Path) -> None:
+    _init_git_repo(tmp_path)
+    (tmp_path / "package.json").write_text('{"name": "demo"}\n', encoding="utf-8")
+    (tmp_path / "package-lock.json").write_text('{"lockfileVersion": 3}\n', encoding="utf-8")
+    (tmp_path / "README.md").write_text(
+        "Run `npm install` after updating `package-lock.json`.\n", encoding="utf-8"
+    )
+    _git(tmp_path, "add", ".")
+    _git(tmp_path, "commit", "-m", "npm project")
+    initial = _rev(tmp_path)
+
+    (tmp_path / "package-lock.json").unlink()
+    (tmp_path / "pnpm-lock.yaml").write_text("lockfileVersion: '9.0'\n", encoding="utf-8")
+    _git(tmp_path, "add", "-A")
+    _git(tmp_path, "commit", "-m", "switch to pnpm")
+
+    data = _since_json(tmp_path, initial)
+    by_token = {f["normalized"]: f for f in data["findings"]}
+    assert "package-lock.json" in by_token
+    assert by_token["package-lock.json"]["kind"] == "file_path"
+    assert "npm" in by_token
+    npm_finding = by_token["npm"]
+    assert npm_finding["line_start"] == 1
+    assert "this change removed npm " in npm_finding["message"]
+    assert npm_finding["suggestion"]["new_text"] == "pnpm"

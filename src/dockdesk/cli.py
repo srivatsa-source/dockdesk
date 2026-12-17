@@ -16,6 +16,7 @@ import click
 from dockdesk import __version__
 from dockdesk.baseline import filter_baselined, load_baseline, save_baseline
 from dockdesk.config import DockDeskConfig, load_config
+from dockdesk.diff_since import run_diff_check
 from dockdesk.discovery import Discovery
 from dockdesk.extract.claims import Claim
 from dockdesk.extract.markdown import extract_claims_from_file
@@ -25,7 +26,6 @@ from dockdesk.impact import (
     compute_impact,
     format_impact_json,
     format_impact_terminal,
-    staged_files,
 )
 from dockdesk.models import FailOn, Finding
 from dockdesk.report.github import format_github_annotations, format_github_pr_comment
@@ -92,22 +92,17 @@ def _run_check_pipeline(
     cfg = load_config(root, cfg_file)
     respect_gitignore = False if no_ignore else cfg.respect_gitignore
 
-    changed: Optional[list[str]] = None
-    if staged:
-        changed = staged_files(root)
-    elif since:
-        changed = changed_files_since(root, since)
-
-    if changed is not None and not changed and not paths:
-        empty_res = VerifyResult(
-            findings=[],
-            all_outcomes=[],
-            total_claims=0,
-            verified_count=0,
-            broken_count=0,
-            unverifiable_count=0,
+    if staged or since:
+        # Diff-driven mode: no full FactIndex and no full-repo verification.
+        doc_files, result, elapsed = run_diff_check(
+            root,
+            cfg,
+            ref=since,
+            staged=staged,
+            paths=paths,
+            no_ignore=no_ignore,
         )
-        return root, cfg, [], empty_res, time.perf_counter() - t0
+        return root, cfg, doc_files, result, elapsed
 
     discovered = Discovery(
         root_dir=root,
@@ -131,17 +126,6 @@ def _run_check_pipeline(
                     if (df == target or target in df.parents) and df not in selected:
                         selected.append(df)
         doc_files = sorted(selected)
-
-    if changed is not None and not changed:
-        empty_res = VerifyResult(
-            findings=[],
-            all_outcomes=[],
-            total_claims=0,
-            verified_count=0,
-            broken_count=0,
-            unverifiable_count=0,
-        )
-        return root, cfg, doc_files, empty_res, time.perf_counter() - t0
 
     def _git_head_token(repo_root: Path) -> str:
         head_file = repo_root / ".git" / "HEAD"
@@ -289,26 +273,6 @@ def _run_check_pipeline(
             pass
         finally:
             store.close()
-
-    if changed is not None:
-        impacted = compute_impact(claims, result.all_outcomes, index, changed)
-        impacted_ids = {item.claim.id for item in impacted}
-        changed_set = {p.lstrip("./") for p in changed}
-        scoped_findings = [
-            f
-            for f in result.findings
-            if f.claim.id in impacted_ids
-            or f.claim.doc_path in changed_set
-            or any(ef in changed_set for ef, _ in f.evidence)
-        ]
-        result = VerifyResult(
-            findings=scoped_findings,
-            all_outcomes=result.all_outcomes,
-            total_claims=len(impacted),
-            verified_count=result.verified_count,
-            broken_count=len(scoped_findings),
-            unverifiable_count=result.unverifiable_count,
-        )
 
     elapsed = time.perf_counter() - t0
     return root, cfg, doc_files, result, elapsed

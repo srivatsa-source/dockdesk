@@ -180,7 +180,7 @@ def test_impact_since_staged_and_link_store(tmp_path: Path) -> None:
         main, ["check", "-C", str(tmp_path), "--since", "HEAD", "--fail-on", "warning"]
     )
     assert r_since.exit_code == 1
-    assert "--fast not defined" in r_since.output
+    assert "this change removed --fast" in r_since.output
 
     # Stage cli.py and verify --staged works
     _git(tmp_path, "add", "cli.py")
@@ -188,7 +188,7 @@ def test_impact_since_staged_and_link_store(tmp_path: Path) -> None:
         main, ["check", "-C", str(tmp_path), "--staged", "--fail-on", "warning"]
     )
     assert r_staged.exit_code == 1
-    assert "--fast not defined" in r_staged.output
+    assert "this change removed --fast" in r_staged.output
 
 
 def test_github_reporter_annotations_comment_and_upsert(tmp_path: Path) -> None:

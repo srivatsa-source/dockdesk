@@ -229,7 +229,8 @@ flowchart LR
 | **Facts** | `src/dockdesk/facts/index.py` | Tree-sitter & manifest fact index |
 | **Verify** | `src/dockdesk/verify/engine.py` | Claim verification engine & rules |
 | **Store** | `src/dockdesk/store.py` | SQLite claim/evidence link & fact cache |
-| **Impact** | `src/dockdesk/impact.py` | `--since` / `--staged` impact mapping |
+| **Diff scope** | `src/dockdesk/diff_since.py` | Diff-driven `check --since` / `check --staged` scanner |
+| **Impact** | `src/dockdesk/impact.py` | `dockdesk impact --since` impact mapping |
 | **MCP** | `src/dockdesk/mcp_server.py` | Stdio MCP server for coding agents |
 
 ---
@@ -410,7 +411,7 @@ jobs:
 | `paths` | `''` | Optional space-separated doc paths to check |
 | `strict` | `'false'` | Warn on undocumented CLI flags and env vars |
 | `fail-on` | `'never'` | Threshold (`error`, `warning`, `never`); defaults to advisory (`never`) |
-| `since` | `''` | Optional git ref to scope checks to impacted claims |
+| `since` | `''` | Optional git ref; diff-driven checks flag docs referencing removed/renamed identifiers |
 | `sarif-file` | `'dockdesk.sarif'` | Path to write SARIF 2.1.0 output |
 | `upload-sarif` | `'true'` | Upload SARIF results to GitHub Code Scanning |
 | `comment-on-pr` | `'true'` | Post or update a single PR comment with fix suggestions |
