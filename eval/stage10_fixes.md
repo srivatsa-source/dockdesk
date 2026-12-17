@@ -87,3 +87,33 @@ On the 20 labeled `broken_link` sample rows (**in-sample / TUNED**), all **11/11
 `TP`s remain reported and **8/9** `FP`s are eliminated (`11/12 = 91.7%` in-sample;
 `1` `uv` gitignored target with `#uv_system_certs` anchor on a `.md` fragment pattern remained).
 
+## 3. Remaining 65 Round-3 `broken_link` findings: MyST slash labels and `en/` i18n fallback (TUNED)
+
+Labeled **100% (`65/65`)** of the remaining Round-3 `link` findings in
+`eval/heldout3_link_65_labeled.csv`:
+- **2 TP** (`fastapi/fastapi README.md:144` `tutorial/#install-fastapi`, `astral-sh/uv crates/README.md:91` `./uv-python`)
+- **63 FP**: `36` `myst_label_with_slash` (`psf/black` `(labels/...)=`), `24` `i18n_dir_locale_fallback` (`fastapi/fastapi` `docs/<lang>/docs/...` referencing English fallback pages `docs/en/docs/...`), and `3` `vendored_external_doc` (`python/mypy` `mypyc/external/googletest/README.md`, marked `low` confidence and appended to `eval/human_review.csv`).
+
+Fixes, both general:
+
+- Allowed `/` in `_MYST_LABEL_DEF_RE` (`^\(([A-Za-z0-9_./:+-]+)\)=\s*$`) and enabled `_myst_labels` lookup for extensionless label refs (`not Path(path_part).suffix`).
+- Added `_i18n_locale_fallback` in `src/dockdesk/verify/rules/link.py` so directory-localized docs (`<prefix>/<locale>/...` where a sibling `<prefix>/en/` dir exists) resolve against `<prefix>/en/...` when the English target genuinely exists.
+
+Tests: `tests/test_stage10_link_fps.py` (`test_myst_slash_label_and_missing_slash_label_near_miss`, `test_i18n_locale_dir_fallback_and_broken_translation_near_miss`).
+
+Before/after non-strict counts (`eval/heldout3_linkfix2_findings.csv` → `eval/heldout3_linkfix3_findings.csv`, **TUNED / in-sample**):
+
+| repo | findings before | after (**TUNED**) | broken_link before | after (**TUNED**) |
+|---|---:|---:|---:|---:|
+| psf/black | 38 | 2 | 36 | 0 |
+| fastapi/fastapi | 37 | 13 | 25 | 1 |
+| python/mypy | 8 | 8 | 3 | 3 |
+| astral-sh/uv | 81 | 81 | 1 | 1 |
+| pypa/pip | 5 | 5 | 0 | 0 |
+| go-task/task | 74 | 74 | 0 | 0 |
+| vitejs/vite | 12 | 12 | 0 | 0 |
+| pytest-dev/pytest | 1 | 1 | 0 | 0 |
+| **total** | **256** | **196** | **65** | **5** |
+
+Remaining `5` `link` findings (`TUNED / in-sample`): `2` TP + `3` low-confidence `vendored_external_doc` (`python/mypy mypyc/external/googletest/README.md`).
+

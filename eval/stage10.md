@@ -32,6 +32,7 @@ Evaluated on 8 repos (`psf/black`, `pypa/pip`, `pytest-dev/pytest`, `python/mypy
 | Pre-fix baseline (`5f4c550`, `05b7557`) | Pre-Round-3-tuning snapshot (`n=109` sample) | 1,028 | Sample `11/109 = 10.1%` (`broken_link` `11/20 = 55.0%`, `broken_anchor` `0/20`, `cli_command` `0/7`, `cli_flag` `0/16`, `env_var` `0/20`, `file_path` `0/6`, `version` `0/20`) |
 | Anchor fix (`41381e6`) | **TUNED (in-sample)** | 324 | `broken_anchor`: `704 -> 0` (20/20 sampled FPs fixed in-sample) |
 | Link fix 2 (`1f4e164`) | **TUNED (in-sample)** | 256 | `broken_link`: `133 -> 65`; **in-sample** `11/12` (`91.7%`, 11/11 TPs retained, 8/9 FPs removed) |
+| Link fix 3 (`heldout3_linkfix3_findings.csv`) | **TUNED (in-sample)** | 196 | Labeled all `65/65` remaining `link` findings (`2` TP, `63` FP: `36` `myst_label_with_slash`, `24` `i18n_dir_locale_fallback`, `3` low-conf `vendored_external_doc` in `human_review.csv`). Post-fix `link`: `65 -> 5` (`2` TP, `3` vendored FP; `in-sample / TUNED`) |
 
 ---
 

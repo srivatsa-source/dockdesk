@@ -1,0 +1,268 @@
+{
+  "group": "Python",
+  "repo": "psf/black",
+  "branch": "main",
+  "sha": "6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1",
+  "clone_status": "cached",
+  "doc_files": 31,
+  "code_files": 514,
+  "files_scanned": 545,
+  "cold_seconds": 3.8608,
+  "warm_seconds": 0.2317,
+  "cold_peak_mb": 51.17,
+  "warm_peak_mb": 37.59,
+  "summary": {
+    "errors": 0,
+    "warnings": 2,
+    "doc_files": 31,
+    "total_claims": 269,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 3.8575
+  },
+  "findings": [
+    {
+      "id": "e77c6e0d9f8f34b3",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/faq.md",
+      "line_start": 92,
+      "line_end": 92,
+      "raw_text": "Python 3.3+",
+      "normalized": "python:>=3.3",
+      "message": "python 3.3 documented, but pyproject.toml:37 specifies `>=3.11`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 37
+        }
+      ],
+      "suggestion": {
+        "file": "docs/faq.md",
+        "line_start": 92,
+        "line_end": 92,
+        "old_text": "3.3",
+        "new_text": "3.11",
+        "description": "Update python version to 3.11"
+      }
+    },
+    {
+      "id": "00222a8db6827dc8",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/usage_and_configuration/the_basics.md",
+      "line_start": 102,
+      "line_end": 102,
+      "raw_text": "Python 3.5 or higher",
+      "normalized": "python:>=3.5",
+      "message": "python 3.5 documented, but pyproject.toml:37 specifies `>=3.11`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 37
+        }
+      ],
+      "suggestion": {
+        "file": "docs/usage_and_configuration/the_basics.md",
+        "line_start": 102,
+        "line_end": 102,
+        "old_text": "3.5",
+        "new_text": "3.11",
+        "description": "Update python version to 3.11"
+      }
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "9b970fb73f248aab",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "action/main.py",
+      "line_start": 13,
+      "line_end": 13,
+      "raw_text": "INPUT_OPTIONS",
+      "normalized": "INPUT_OPTIONS",
+      "message": "undocumented env var INPUT_OPTIONS read at action/main.py:13",
+      "evidence": [
+        {
+          "file": "action/main.py",
+          "line": 13
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "798fadfc8e302c1c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "action/main.py",
+      "line_start": 14,
+      "line_end": 14,
+      "raw_text": "INPUT_SRC",
+      "normalized": "INPUT_SRC",
+      "message": "undocumented env var INPUT_SRC read at action/main.py:14",
+      "evidence": [
+        {
+          "file": "action/main.py",
+          "line": 14
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c18c96fcb8c39bc6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "action/main.py",
+      "line_start": 15,
+      "line_end": 15,
+      "raw_text": "INPUT_JUPYTER",
+      "normalized": "INPUT_JUPYTER",
+      "message": "undocumented env var INPUT_JUPYTER read at action/main.py:15",
+      "evidence": [
+        {
+          "file": "action/main.py",
+          "line": 15
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "067acd7e4d2e7db2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "action/main.py",
+      "line_start": 16,
+      "line_end": 16,
+      "raw_text": "INPUT_BLACK_ARGS",
+      "normalized": "INPUT_BLACK_ARGS",
+      "message": "undocumented env var INPUT_BLACK_ARGS read at action/main.py:16",
+      "evidence": [
+        {
+          "file": "action/main.py",
+          "line": 16
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0bcbeeca94acb8e7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "action/main.py",
+      "line_start": 17,
+      "line_end": 17,
+      "raw_text": "INPUT_VERSION",
+      "normalized": "INPUT_VERSION",
+      "message": "undocumented env var INPUT_VERSION read at action/main.py:17",
+      "evidence": [
+        {
+          "file": "action/main.py",
+          "line": 17
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b617df667d4690b4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "action/main.py",
+      "line_start": 18,
+      "line_end": 18,
+      "raw_text": "INPUT_USE_PYPROJECT",
+      "normalized": "INPUT_USE_PYPROJECT",
+      "message": "undocumented env var INPUT_USE_PYPROJECT read at action/main.py:18",
+      "evidence": [
+        {
+          "file": "action/main.py",
+          "line": 18
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8fbf6a146ca1261c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "action/main.py",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_text": "OUTPUT_FILE",
+      "normalized": "OUTPUT_FILE",
+      "message": "undocumented env var OUTPUT_FILE read at action/main.py:19",
+      "evidence": [
+        {
+          "file": "action/main.py",
+          "line": 19
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e12f74636e5ea3c4",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/blackd/__init__.py",
+      "line_start": 72,
+      "line_end": 72,
+      "raw_text": "--bind-host",
+      "normalized": "--bind-host",
+      "message": "undocumented CLI flag --bind-host defined at src/blackd/__init__.py:72",
+      "evidence": [
+        {
+          "file": "src/blackd/__init__.py",
+          "line": 72
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a7b31a3c8f1d6cec",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/blackd_format/__init__.py",
+      "line_start": 217,
+      "line_end": 217,
+      "raw_text": "--url",
+      "normalized": "--url",
+      "message": "undocumented CLI flag --url defined at src/blackd_format/__init__.py:217",
+      "evidence": [
+        {
+          "file": "src/blackd_format/__init__.py",
+          "line": 217
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "864f5021af9683da",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/blackd_format/__init__.py",
+      "line_start": 298,
+      "line_end": 298,
+      "raw_text": "--timeout",
+      "normalized": "--timeout",
+      "message": "undocumented CLI flag --timeout defined at src/blackd_format/__init__.py:298",
+      "evidence": [
+        {
+          "file": "src/blackd_format/__init__.py",
+          "line": 298
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

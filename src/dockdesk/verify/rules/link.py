@@ -20,7 +20,8 @@ from dockdesk.models import EditSuggestion, Finding
 
 MARKDOWN_EXTS = frozenset({".md", ".mdx", ".mdc"})
 _VITEPRESS_INCLUDE_RE = re.compile(r"<!--\s*@include:\s*([^#\s>]+?)(?:#[^>\s]+)?\s*-->")
-_MYST_LABEL_DEF_RE = re.compile(r"^\(([A-Za-z0-9_.:+-]+)\)=\s*$", re.M)
+_MYST_LABEL_DEF_RE = re.compile(r"^\(([A-Za-z0-9_./:+-]+)\)=\s*$", re.M)
+_LOCALE_SEGMENT_RE = re.compile(r"^[a-z]{2}(?:-[a-z0-9]{2,4})?$")
 _INTERSPHINX_RE = re.compile(r"^[A-Za-z][A-Za-z0-9_.-]*:[^/]")
 _PLACEHOLDER_RE = re.compile(r"^[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)+$")
 
@@ -227,6 +228,8 @@ def _myst_labels(index: FactIndex, all_rel_paths: list[str]) -> dict[str, str]:
             text = (index.root / rel).read_text(encoding="utf-8", errors="ignore")
         except OSError:
             continue
+        if ")=" not in text:
+            continue
         for match in _MYST_LABEL_DEF_RE.finditer(text):
             labels.setdefault(match.group(1), rel)
     index._myst_labels_cache = labels
@@ -256,6 +259,46 @@ def _generated_nav_target(
     if rel not in config_text and clean not in config_text:
         return None
     return rel
+
+
+def _i18n_locale_fallback(
+    doc_path: str,
+    path_part: str,
+    index: FactIndex,
+    all_rel_set: Optional[set[str]],
+    dir_set: Optional[set[str]],
+) -> Optional[tuple[Path, str]]:
+    """Resolve localized docs (e.g. `docs/de/docs/...`) against sibling `en/` fallback."""
+    parts = doc_path.replace("\\", "/").split("/")[:-1]
+    if not parts:
+        return None
+    doc_dir = "/".join(parts)
+    norm_target = posixpath.normpath(f"{doc_dir}/{path_part}" if doc_dir else path_part)
+    if norm_target == ".." or norm_target.startswith("../"):
+        return None
+    for idx_seg, seg in enumerate(parts):
+        if seg == "en" or not _LOCALE_SEGMENT_RE.match(seg):
+            continue
+        prefix = "/".join(parts[:idx_seg])
+        loc_root = f"{prefix}/{seg}/" if prefix else f"{seg}/"
+        en_dir = f"{prefix}/en" if prefix else "en"
+        if not norm_target.startswith(loc_root):
+            continue
+        en_dir_exists = (
+            en_dir in dir_set if dir_set is not None else (index.root / en_dir).is_dir()
+        )
+        if not en_dir_exists:
+            continue
+        en_rel = f"{en_dir}/{norm_target[len(loc_root):]}"
+        if all_rel_set is not None and dir_set is not None:
+            hit = _fast_resolve_in_repo(en_rel, index, all_rel_set, dir_set)
+            if hit is not None:
+                return hit
+        else:
+            resolved = _resolve_doc_target((index.root / en_rel).resolve())
+            if resolved is not None and resolved.exists():
+                return resolved, en_rel
+    return None
 
 
 def _fast_resolve_in_repo(
@@ -447,7 +490,7 @@ def verify_link(
             )
         label_rel = (
             _myst_labels(index, all_rel_paths).get(path_part)
-            if "/" not in path_part
+            if not Path(path_part).suffix
             else None
         )
         if label_rel is not None:
@@ -457,6 +500,17 @@ def verify_link(
                 severity="info",
                 message=f"MyST label `{path_part}` is defined in `{label_rel}`",
                 evidence=[(label_rel, 1)],
+            )
+        locale_hit = _i18n_locale_fallback(
+            claim.doc_path, path_part, index, all_rel_set, dir_set
+        )
+        if locale_hit is not None:
+            return Finding(
+                claim=claim,
+                status="VERIFIED",
+                severity="info",
+                message=f"localized link `{raw}` falls back to `{locale_hit[1]}`",
+                evidence=[(locale_hit[1], 1)],
             )
         generated = _generated_nav_target(target, clean_no_up, index)
         if generated is not None:

@@ -267,3 +267,42 @@ def test_direct_link_fallbacks_numeric_prefix_public_and_vitepress_include(tmp_p
     assert _run(tmp_path, "docs/snippets/frag.md", "nope.md").status == "UNVERIFIABLE"
     assert _run(tmp_path, "vp/other.md", "guide.md#partial-section").status == "VERIFIED"
     assert _run(tmp_path, "docs/sub/page.md", "/site-route").status == "UNVERIFIABLE"
+
+
+def test_myst_slash_label_and_missing_slash_label_near_miss(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/style/index.md", "(labels/stability-policy)=\n\n# Policy\n")
+    _write(tmp_path, "docs/contributing/release.md", "# Release\n")
+    assert (
+        _run(tmp_path, "docs/contributing/release.md", "labels/stability-policy").status
+        == "VERIFIED"
+    )
+    assert (
+        _run(tmp_path, "docs/contributing/release.md", "labels/missing-policy").status
+        == "BROKEN"
+    )
+
+
+def test_i18n_locale_dir_fallback_and_broken_translation_near_miss(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/en/docs/release-notes.md", "# Release Notes\n")
+    _write(tmp_path, "docs/en/docs/newsletter.md", "# Newsletter\n")
+    _write(tmp_path, "docs/de/docs/deployment/versions.md", "[RN](../release-notes.md)\n")
+    _write(tmp_path, "docs/de/docs/help.md", "[NL](newsletter.md)\n")
+    _write(tmp_path, "docs/v1/guide.md", "# Guide\n")
+
+    assert (
+        _run(tmp_path, "docs/de/docs/deployment/versions.md", "../release-notes.md").status
+        == "VERIFIED"
+    )
+    assert _run(tmp_path, "docs/de/docs/help.md", "newsletter.md").status == "VERIFIED"
+    # Missing even in docs/en/docs/ must stay broken
+    assert _run(tmp_path, "docs/de/docs/help.md", "missing-everywhere.md").status == "BROKEN"
+    # Non-locale sibling directory without `en/` must stay broken
+    assert _run(tmp_path, "docs/v1/guide.md", "newsletter.md").status == "BROKEN"
+    # Fast-path verify_claims path also resolves i18n fallback
+    disc = Discovery(tmp_path).discover()
+    idx = FactIndex.build(tmp_path, disc.code_files)
+    from dockdesk.extract.markdown import extract_claims_from_file
+
+    claims = extract_claims_from_file(tmp_path / "docs/de/docs/help.md", tmp_path)
+    res = verify_claims(claims, idx, precomputed_paths=disc.all_rel_paths)
+    assert res.findings == []
