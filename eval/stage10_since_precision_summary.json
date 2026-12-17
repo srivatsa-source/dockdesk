@@ -1,0 +1,682 @@
+[
+  {
+    "idx": 1,
+    "repo": "httpie/cli",
+    "sha": "10b7d317d03c799f138a961c543294cb44ab416c",
+    "subject": "Migrate setup.py to setup.cfg (#1553)",
+    "elapsed_s": 1.56,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 2,
+    "repo": "httpie/cli",
+    "sha": "3de7c82077ab773ca957c851e94c4b375721feb6",
+    "subject": "Cleanup",
+    "elapsed_s": 0.97,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 3,
+    "repo": "httpie/cli",
+    "sha": "db16bbee961ceb93b7831fe1ec44a72d56a33e38",
+    "subject": "Drop dependency on the abandoned python-lazy-fixture II.",
+    "elapsed_s": 1.05,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 4,
+    "repo": "httpie/cli",
+    "sha": "3524ccf0baa9f2b3029368ab07ba5f64e62dcb1f",
+    "subject": "Drop dependency on the abandoned python-lazy-fixture",
+    "elapsed_s": 0.96,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 5,
+    "repo": "httpie/cli",
+    "sha": "8ac44b57ce0d4e8b8da574eb4391262c9c55b4e6",
+    "subject": "Ensure support for Python 3.11/3.12 (#1540)",
+    "elapsed_s": 0.9,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 6,
+    "repo": "httpie/cli",
+    "sha": "2da955fb0619e18078c56b5bec9dae8c7d99d0e3",
+    "subject": "Man page clean-up (#1508)",
+    "elapsed_s": 1.08,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 7,
+    "repo": "httpie/cli",
+    "sha": "5325a9bc0792d7405f37a216d8b823bfe35f2d8e",
+    "subject": "Remove skipping",
+    "elapsed_s": 0.93,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 8,
+    "repo": "pallets/click",
+    "sha": "9016a2b6766da05538b22f44ca3d82b863024676",
+    "subject": "Factor command parser into function. Unwind circular imports a bit.",
+    "elapsed_s": 1.42,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 9,
+    "repo": "pallets/click",
+    "sha": "d77c32b28743b93111a2835133605d4a2abfe949",
+    "subject": "Move parser to _parser.",
+    "elapsed_s": 1.01,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 10,
+    "repo": "pallets/click",
+    "sha": "73686c28ffb3e9b03fd945137052fea924e69770",
+    "subject": "Upgrade to 3.11 plus.",
+    "elapsed_s": 1.18,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 11,
+    "repo": "pallets/click",
+    "sha": "6ca1f700e9d8c79517b04f6b004d92f6271c9183",
+    "subject": "Add test cases to cover corner cases.",
+    "elapsed_s": 1.05,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 12,
+    "repo": "pallets/click",
+    "sha": "884772088134d701385458a99bb6da0a5bb80d42",
+    "subject": "Use `t.Self` and `catch_warnings()` filter arguments",
+    "elapsed_s": 1.38,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 13,
+    "repo": "pallets/click",
+    "sha": "af64958a2847c4c0a696af79afcc7d4d7b6136f6",
+    "subject": "Rebase changes for parser on main.",
+    "elapsed_s": 1.24,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 14,
+    "repo": "pallets/click",
+    "sha": "40134e1a8521d655984877abfbe80b87e3e67b49",
+    "subject": "Add Python 3.15 to the test matrix",
+    "elapsed_s": 1.06,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 15,
+    "repo": "psf/black",
+    "sha": "05b95ee09963190308d9f5b348751b455c52d344",
+    "subject": "perf: precompile parser DFA tables and reduce hot-path allocations (#5754)",
+    "elapsed_s": 7.85,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 16,
+    "repo": "psf/black",
+    "sha": "a12e95913f5181f357f210207ea2c37f6b970174",
+    "subject": "Optimize memory usage with __slots__ on blib2to3 pytree Base, Node, and Leaf (#5216) (#5715)",
+    "elapsed_s": 3.26,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 17,
+    "repo": "psf/black",
+    "sha": "8f4a058eeb2c664ef1cc2847d3882fc4a82fe3fa",
+    "subject": "Fix copy.deepcopy() on blib2to3 nodes (#5697)",
+    "elapsed_s": 1.96,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 18,
+    "repo": "psf/black",
+    "sha": "a74759ef4c9703e8c40e2f4ef165835a78592326",
+    "subject": "Fix B045 loop variable shadowing in `_iter_nameescape_slices` (#5639)",
+    "elapsed_s": 2.24,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 19,
+    "repo": "psf/black",
+    "sha": "9a1f64e920a3c6ab56c4c777522406a675a95619",
+    "subject": "Resolve Pytest deprecation (#5632)",
+    "elapsed_s": 1.83,
+    "findings_count": 1,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 20,
+    "repo": "psf/black",
+    "sha": "917ef58f86302a9fce8d5604f3d9166bd93abf1e",
+    "subject": "Simplify how we preserve skipped code and comments (#5617)",
+    "elapsed_s": 1.86,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 21,
+    "repo": "psf/black",
+    "sha": "976bbe4863e69775d05b66dc3d489e8ad8f7e72f",
+    "subject": "Remove unused code (#5614)",
+    "elapsed_s": 2.19,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 22,
+    "repo": "openai/openai-agents-python",
+    "sha": "1c1a28df92f359dded4eed83976301c2f9850e89",
+    "subject": "fix: preserve completed tool outputs when a sibling fails (#5332)",
+    "elapsed_s": 19.0,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 23,
+    "repo": "openai/openai-agents-python",
+    "sha": "5eb47a5bdeab8ba9f6087de288c7e606816c76c6",
+    "subject": "fix: defer automatic compaction for pending approvals (#5363)",
+    "elapsed_s": 9.12,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 24,
+    "repo": "openai/openai-agents-python",
+    "sha": "2244e9fe302a91b9e9ca97624e273166b8d8bca1",
+    "subject": "fix: preserve caller-owned exceptions during sandbox redaction (#5367)",
+    "elapsed_s": 8.49,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 25,
+    "repo": "openai/openai-agents-python",
+    "sha": "67d4f8ab893ec41e1fac2393c610a1f6e1f4e0b7",
+    "subject": "fix: preserve embedded separators in sandbox patches (#5365)",
+    "elapsed_s": 9.29,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 26,
+    "repo": "openai/openai-agents-python",
+    "sha": "5a30187df904533fe2dbb500d6a6425f0c98b3a2",
+    "subject": "fix: reject pending input when completed stop tools end resume (#5366)",
+    "elapsed_s": 8.19,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 27,
+    "repo": "openai/openai-agents-python",
+    "sha": "d8e0a769b6a32ab580f9c55bf9bc2a85512c0754",
+    "subject": "fix: preserve RunState agent ownership across hook state changes (#5362)",
+    "elapsed_s": 8.69,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 28,
+    "repo": "openai/openai-agents-python",
+    "sha": "8068c37388e2b39268f0aa7e5b9fb0f35d25b73a",
+    "subject": "fix: scope Redis Cluster rejection to transactional writes (#5361)",
+    "elapsed_s": 8.57,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 29,
+    "repo": "pydantic/pydantic-ai",
+    "sha": "5b5a41490c99e036980f315563eacc99542d1a5b",
+    "subject": "Fix the TOML disk sub-agent test that still expected the removed effort floor (#9595)",
+    "elapsed_s": 32.83,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 30,
+    "repo": "pydantic/pydantic-ai",
+    "sha": "6a83ed880ac61aabad59d909b2ff736a4666c8c5",
+    "subject": "Count the inputs a recorded client sent when checking realtime cassette conformance (#9407)",
+    "elapsed_s": 14.97,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 31,
+    "repo": "pydantic/pydantic-ai",
+    "sha": "b611bee45923ab9cc0c4b01a45fb6439f9f9019c",
+    "subject": "Update the image generation `openai_store=False` test now that the empty text part is dropped (#9585)",
+    "elapsed_s": 14.83,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 32,
+    "repo": "pydantic/pydantic-ai",
+    "sha": "2c55b755996a4eaf03e6d7b41d573c7e07242fa9",
+    "subject": "Tolerate OpenAI realtime `status`, `status_details` and session values the SDK does not know yet (#9392)",
+    "elapsed_s": 15.73,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 33,
+    "repo": "pydantic/pydantic-ai",
+    "sha": "102387cee30b1481b3efe6e7b846a90b174667b5",
+    "subject": "Make `OpenAIResponsesModel` build the same `ModelResponse` from a stream as from a complete response (#9417)",
+    "elapsed_s": 15.1,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 34,
+    "repo": "pydantic/pydantic-ai",
+    "sha": "06ea93511c3a52f5906009b3abac66d9058a635f",
+    "subject": "Leave image generation calls out of the `OpenAIResponsesModel` replay when `openai_store=False` (#9388)",
+    "elapsed_s": 15.39,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 35,
+    "repo": "pydantic/pydantic-ai",
+    "sha": "cabb3c79f7244d6edb9b8d57228cdc268f06ad66",
+    "subject": "Build one streamed `XaiModel` thinking part per output, matching the non-streamed response (#9416)",
+    "elapsed_s": 14.86,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 36,
+    "repo": "vercel/ai",
+    "sha": "eec6f494170ddef332e7c5e51f53fb973f535482",
+    "subject": "fix(ci): package tsdown config (#23564)",
+    "elapsed_s": 110.66,
+    "findings_count": 3,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 37,
+    "repo": "vercel/ai",
+    "sha": "65f3977c8dd9c837b13c0421df3a2203ac80678c",
+    "subject": "fix(ci): remove `--only` from `turbo test` (#23562)",
+    "elapsed_s": 18.64,
+    "findings_count": 3,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 38,
+    "repo": "vercel/ai",
+    "sha": "5158845bfe69f0ea6e4b2170109f5609f7afdd74",
+    "subject": "test(ui): update vue, svelte and angular chat tests for lazy chat IDs (#23468)",
+    "elapsed_s": 19.12,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 39,
+    "repo": "vercel/ai",
+    "sha": "545a3121774962cce9df1b6c4b809090f3a1e345",
+    "subject": "ci: raise package load-time thresholds (#23425)",
+    "elapsed_s": 17.52,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 40,
+    "repo": "vercel/ai",
+    "sha": "57924a9ba6abd703da82a53054daab60a5bfcbd3",
+    "subject": "fix(ci): disable remote cache on community PRs (#23420)",
+    "elapsed_s": 17.69,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 41,
+    "repo": "vercel/ai",
+    "sha": "f71c877e43fe04d6b17563d434ac2a0ccb8a4368",
+    "subject": "ci: authenticate Turborepo remote cache with OIDC (#15394)",
+    "elapsed_s": 17.1,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 42,
+    "repo": "vercel/ai",
+    "sha": "07d4227e8cfacde8d4e84bcdeaf597121fe7c1e5",
+    "subject": "feat(tools-registry): add AgentMail (#23379)",
+    "elapsed_s": 18.14,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 43,
+    "repo": "httpie/cli",
+    "sha": "5c068f8102ef91362132606c8923b13fb8c7fd68",
+    "subject": "Re-add conditional colorama dependency",
+    "elapsed_s": 2.98,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 44,
+    "repo": "httpie/cli",
+    "sha": "3e290e5dba9abe80014fbe9cc73d7db4452112d6",
+    "subject": "Fix Snap publish action",
+    "elapsed_s": 1.97,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 45,
+    "repo": "httpie/cli",
+    "sha": "0689b55e1d0a16385b7e275db4458c155d746b6a",
+    "subject": "Clean up and refactor nested JSON parsing & interpreting (#1440)",
+    "elapsed_s": 1.65,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 46,
+    "repo": "httpie/cli",
+    "sha": "930cd9081af01c8f2f4bc506cd0123f3862e11ba",
+    "subject": "Use `grep -E` instead of `egrep` (#1436)",
+    "elapsed_s": 1.56,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 47,
+    "repo": "pallets/click",
+    "sha": "733b6f7c948d4fce0850e67a7c50943f99abe21c",
+    "subject": "Make parse args private.",
+    "elapsed_s": 2.61,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 48,
+    "repo": "pallets/click",
+    "sha": "5fa30a17220f50dee33f5d3d3319376cfa7222a2",
+    "subject": "Unwind factor into own function due to circular imports.",
+    "elapsed_s": 1.49,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 49,
+    "repo": "pallets/click",
+    "sha": "5ec03bdba195737aeb8f5b3d9625607c41a35236",
+    "subject": "Run nightly tests on both `main` and `stable` branches",
+    "elapsed_s": 1.76,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 50,
+    "repo": "pallets/click",
+    "sha": "7eb57cff7cd292fbd526eaf861c8f945ddeb07a3",
+    "subject": "Fix pager test race by raising before yield",
+    "elapsed_s": 1.51,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 51,
+    "repo": "psf/black",
+    "sha": "3f61e7d2b0d75ae8cd3f73d5694b0b83baf0049f",
+    "subject": "Fix the grammar of the --quiet help text (#5582)",
+    "elapsed_s": 5.55,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 52,
+    "repo": "tj/commander.js",
+    "sha": "a09ea496b090135af595ec618ea2215bd84b778a",
+    "subject": "Update codeql-action (#2666)",
+    "elapsed_s": 4.15,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 53,
+    "repo": "tj/commander.js",
+    "sha": "1536d5bb9da38d1d94926aedfa31c8ece1f7dce5",
+    "subject": "Fix option source masking when source is unknown (aka undefined) (#2653)",
+    "elapsed_s": 1.38,
+    "findings_count": 1,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 54,
+    "repo": "tj/commander.js",
+    "sha": "c807ce933836d0d99719bac82ee477f3d7eb4268",
+    "subject": "Update actions (#2654)",
+    "elapsed_s": 1.3,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 55,
+    "repo": "tj/commander.js",
+    "sha": "46c6f6b12829496c1bab71ab11fe00f140d4b3ff",
+    "subject": "Preserve help option groups when flags conflict (#2637)",
+    "elapsed_s": 1.27,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 56,
+    "repo": "simonw/llm",
+    "sha": "2d090a243cdee7a8cfa5b82a02ebfc1e36b2b69a",
+    "subject": "Improved display of toolbox instances in llm logs",
+    "elapsed_s": 2.84,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 57,
+    "repo": "simonw/llm",
+    "sha": "773039bc3f00842b118e6c02292be638953d852e",
+    "subject": "Group the tools list by toolbox instance",
+    "elapsed_s": 1.77,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 58,
+    "repo": "simonw/llm",
+    "sha": "a1c2f4b2b35121eb837e6588fd33b7f6a9df44cb",
+    "subject": "Resolve tool-result row ids across the turn's input segment",
+    "elapsed_s": 1.76,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 59,
+    "repo": "simonw/llm",
+    "sha": "947fc382586e42228b5afc972c7fe8fbcbdf2372",
+    "subject": "Real transactions for message and turn writes",
+    "elapsed_s": 1.8,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 60,
+    "repo": "openai/openai-agents-python",
+    "sha": "75813f83997b249e5f4b53cccaff0d8a03aa179f",
+    "subject": "feat: expose MCP annotations on converted tools (#5356)",
+    "elapsed_s": 20.11,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 61,
+    "repo": "openai/openai-agents-python",
+    "sha": "f093ced7b0112b0f9c6e8962bc930102bf5af98b",
+    "subject": "fix: preserve function-call aliases across RunState restoration (#5358)",
+    "elapsed_s": 8.83,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 62,
+    "repo": "openai/openai-agents-python",
+    "sha": "f50525c8d7a77fd0935a01f27cb8231ed6e53670",
+    "subject": "fix(memory): replace Redis compaction history atomically (#5354)",
+    "elapsed_s": 8.53,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 63,
+    "repo": "openai/openai-agents-python",
+    "sha": "125efa029b4bfd84238bd2c4fd69c3406f802663",
+    "subject": "[sandbox-hardening] Block Launch Services in the macOS local sandbox (#5335)",
+    "elapsed_s": 9.13,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 64,
+    "repo": "pydantic/pydantic-ai",
+    "sha": "ce6b675df156f4d5bac16091f5df155d6fb03cdb",
+    "subject": "Allow unschemable types in the derived Temporal `ActivityConfig` schema (#9577)",
+    "elapsed_s": 35.73,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 65,
+    "repo": "pydantic/pydantic-ai",
+    "sha": "890474d4ee95dd0783be34b99fb2c8d6e81f2209",
+    "subject": "Add `oneOf` schema support to `TestModel`'s generated data (#8783)",
+    "elapsed_s": 16.75,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 66,
+    "repo": "pydantic/pydantic-ai",
+    "sha": "378d77200249de127258ff74260c1c0fc1a14081",
+    "subject": "Use `anyio.Event` for core run handoffs (#9542)",
+    "elapsed_s": 15.0,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 67,
+    "repo": "pydantic/pydantic-ai",
+    "sha": "7b0a1c7bbbd106be1aaad95b9275278dae24b2bd",
+    "subject": "Use `anyio.sleep` for realtime reconnect delays (#9530)",
+    "elapsed_s": 15.64,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  },
+  {
+    "idx": 68,
+    "repo": "vercel/ai",
+    "sha": "eff3091af9bd1a9c139cb723c86969343b649e23",
+    "subject": "ci: increase OpenAI load time limit to 90ms (#22531)",
+    "elapsed_s": 96.98,
+    "findings_count": 0,
+    "doc_files_scanned": 0,
+    "claims_extracted": 0
+  }
+]

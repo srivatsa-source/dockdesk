@@ -19,7 +19,7 @@ Measured on 8 unseen repos (`pallets/click`, `tiangolo/typer`, `encode/httpx`, `
 
 ## 2. Human Review Sample (`eval/human_review.csv`)
 
-Generated in `d325b75`: 20 randomly sampled Round-2 findings (`repo, doc_path, line, kind, severity, strict_only, claim_confidence, doc_line, evidence_line, message, verdict`) with `verdict` left blank for human labeling. Zero untuned error rows had `claim_confidence < 0.90`.
+Originally generated in `d325b75` as 20 randomly sampled Round-2 findings with a blank `verdict`. As of the Stage 10 Gate it is reset to the single `--since` true positive (Commander `CLIFORCE_COLOR`, `docs/help-in-depth.md:55`) with the `verdict` column left blank for independent labeling. The earlier 23-row sample (20 Round-2 + 3 low-confidence Round-3) is superseded; its labels remain in `eval/heldout2_findings.csv` and `eval/heldout3_link_65_labeled.csv`.
 
 ---
 
@@ -55,7 +55,9 @@ Policy: only `(kind, condition)` pairs with `>= 90%` precision on non-tuning dat
 
 ## 5. Time-Travel Recall & `--since` Change-Impact (`eval/stage10_timetravel.md`, `008e03f`)
 
-Measured across 13 hand-verified doc-fix parent commits (`httpie/cli`, `tj/commander.js`, `pallets/click`, `psf/black` in `eval/time_travel_cases.toml`):
+The first bench measured 13 hand-verified doc-fix parent commits (`httpie/cli`, `tj/commander.js`, `pallets/click`, `psf/black` in `eval/time_travel_cases.toml`). Part C replaced it with a 15-case bench that requires a locatable removal/rename commit; see `eval/stage10_gate.md` for the replacement rationale, the 15 commits, and every miss root cause.
+
+Superseded original 13-case bench numbers (kept for history):
 
 | Measure | Hits | n | Rate | Wilson 95% CI |
 |---|---:|---:|---:|---|
