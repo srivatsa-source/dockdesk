@@ -1,0 +1,952 @@
+{
+  "group": "Python",
+  "repo": "psf/black",
+  "branch": "main",
+  "sha": "6afc958c2591bde57e9ff1c10896e8e2ff5b0dd1",
+  "clone_status": "cached",
+  "doc_files": 31,
+  "code_files": 514,
+  "files_scanned": 545,
+  "cold_seconds": 2.0851,
+  "warm_seconds": 0.4103,
+  "cold_peak_mb": 52.04,
+  "warm_peak_mb": 37.65,
+  "summary": {
+    "errors": 0,
+    "warnings": 38,
+    "doc_files": 31,
+    "total_claims": 269,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 2.0794
+  },
+  "findings": [
+    {
+      "id": "cc8bdd2d8cb0cff1",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/contributing/release_process.md",
+      "line_start": 16,
+      "line_end": 16,
+      "raw_text": "labels/stability-policy",
+      "normalized": "labels/stability-policy",
+      "message": "broken link `labels/stability-policy`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "57c88b74f3e8e320",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/contributing/release_process.md",
+      "line_start": 202,
+      "line_end": 202,
+      "raw_text": "labels/mypyc-support",
+      "normalized": "labels/mypyc-support",
+      "message": "broken link `labels/mypyc-support`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d3fe6c30c6fe2077",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/contributing/the_basics.md",
+      "line_start": 72,
+      "line_end": 72,
+      "raw_text": "labels/stability-policy",
+      "normalized": "labels/stability-policy",
+      "message": "broken link `labels/stability-policy`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e3d579607868455d",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/faq.md",
+      "line_start": 68,
+      "line_end": 68,
+      "raw_text": "labels/why-pycodestyle-warnings",
+      "normalized": "labels/why-pycodestyle-warnings",
+      "message": "broken link `labels/why-pycodestyle-warnings`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e77c6e0d9f8f34b3",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/faq.md",
+      "line_start": 92,
+      "line_end": 92,
+      "raw_text": "Python 3.3+",
+      "normalized": "python:>=3.3",
+      "message": "python 3.3 documented, but pyproject.toml:37 specifies `>=3.11`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 37
+        }
+      ],
+      "suggestion": {
+        "file": "docs/faq.md",
+        "line_start": 92,
+        "line_end": 92,
+        "old_text": "3.3",
+        "new_text": "3.11",
+        "description": "Update python version to 3.11"
+      }
+    },
+    {
+      "id": "3016b7c283bdfeff",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/using_black_with_other_tools.md",
+      "line_start": 251,
+      "line_end": 251,
+      "raw_text": "labels/line-length",
+      "normalized": "labels/line-length",
+      "message": "broken link `labels/line-length`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a53aeb5c5ba549ee",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/guides/using_black_with_other_tools.md",
+      "line_start": 275,
+      "line_end": 275,
+      "raw_text": "labels/why-pycodestyle-warnings",
+      "normalized": "labels/why-pycodestyle-warnings",
+      "message": "broken link `labels/why-pycodestyle-warnings`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bc5597263431b208",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/integrations/github_actions.md",
+      "line_start": 50,
+      "line_end": 50,
+      "raw_text": "labels/stability-policy",
+      "normalized": "labels/stability-policy",
+      "message": "broken link `labels/stability-policy`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7a10a2928b3819ec",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/integrations/github_actions.md",
+      "line_start": 110,
+      "line_end": 110,
+      "raw_text": "labels/exit-code",
+      "normalized": "labels/exit-code",
+      "message": "broken link `labels/exit-code`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5582bd58bf0c9be9",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 17,
+      "line_end": 17,
+      "raw_text": "labels/hug-parens",
+      "normalized": "labels/hug-parens",
+      "message": "broken link `labels/hug-parens`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ecd5e8fceff78fd8",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 24,
+      "line_end": 24,
+      "raw_text": "labels/wrap-comprehension-in",
+      "normalized": "labels/wrap-comprehension-in",
+      "message": "broken link `labels/wrap-comprehension-in`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c4914e7fc20cbc65",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 28,
+      "line_end": 28,
+      "raw_text": "labels/simplify-power-operator",
+      "normalized": "labels/simplify-power-operator",
+      "message": "broken link `labels/simplify-power-operator`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3d53a7a2cb9e7bd2",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 35,
+      "line_end": 35,
+      "raw_text": "labels/wrap-long-dict-values",
+      "normalized": "labels/wrap-long-dict-values",
+      "message": "broken link `labels/wrap-long-dict-values`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "406a17b7fd1c1fc3",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 41,
+      "line_end": 41,
+      "raw_text": "labels/pyi-overload-group",
+      "normalized": "labels/pyi-overload-group",
+      "message": "broken link `labels/pyi-overload-group`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4d58341822737df1",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 44,
+      "line_end": 44,
+      "raw_text": "labels/pyi-blank-line-before-decorated-class",
+      "normalized": "labels/pyi-blank-line-before-decorated-class",
+      "message": "broken link `labels/pyi-blank-line-before-decorated-class`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0eb1b398ee1ccda3",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 48,
+      "line_end": 48,
+      "raw_text": "labels/fix-unnecessary-parens-indexed-assignment",
+      "normalized": "labels/fix-unnecessary-parens-indexed-assignment",
+      "message": "broken link `labels/fix-unnecessary-parens-indexed-assignment`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "556375197808788e",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 51,
+      "line_end": 51,
+      "raw_text": "labels/pyi-blank-line-after-function-docstring",
+      "normalized": "labels/pyi-blank-line-after-function-docstring",
+      "message": "broken link `labels/pyi-blank-line-after-function-docstring`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3d9f6903dc177a7b",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 54,
+      "line_end": 54,
+      "raw_text": "labels/hug-comparator",
+      "normalized": "labels/hug-comparator",
+      "message": "broken link `labels/hug-comparator`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "653817c2f3309f0b",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 57,
+      "line_end": 57,
+      "raw_text": "labels/parenthesize-tuple-in-yield",
+      "normalized": "labels/parenthesize-tuple-in-yield",
+      "message": "broken link `labels/parenthesize-tuple-in-yield`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "eedf270b86431bef",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 61,
+      "line_end": 61,
+      "raw_text": "labels/remove-redundant-generator-parentheses",
+      "normalized": "labels/remove-redundant-generator-parentheses",
+      "message": "broken link `labels/remove-redundant-generator-parentheses`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d7ad89dc99aaf702",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 64,
+      "line_end": 64,
+      "raw_text": "labels/symmetric-collection-operations",
+      "normalized": "labels/symmetric-collection-operations",
+      "message": "broken link `labels/symmetric-collection-operations`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8bdbf3130deee258",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 67,
+      "line_end": 67,
+      "raw_text": "labels/remove-redundant-unpacking-parentheses",
+      "normalized": "labels/remove-redundant-unpacking-parentheses",
+      "message": "broken link `labels/remove-redundant-unpacking-parentheses`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "dc41f8da1d65f7fa",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 75,
+      "line_end": 75,
+      "raw_text": "labels/keep-dict-keys-with-operators",
+      "normalized": "labels/keep-dict-keys-with-operators",
+      "message": "broken link `labels/keep-dict-keys-with-operators`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "198dff03831edaa8",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 82,
+      "line_end": 82,
+      "raw_text": "labels/keep-commented-expressions-together",
+      "normalized": "labels/keep-commented-expressions-together",
+      "message": "broken link `labels/keep-commented-expressions-together`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8532b54d08c46b7c",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 87,
+      "line_end": 87,
+      "raw_text": "labels/avoid-parens-for-unbreakable-rhs-in-assignments",
+      "normalized": "labels/avoid-parens-for-unbreakable-rhs-in-assignments",
+      "message": "broken link `labels/avoid-parens-for-unbreakable-rhs-in-assignments`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f8f21af2c654e36c",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 90,
+      "line_end": 90,
+      "raw_text": "labels/parenthesize-expressions-with-comments",
+      "normalized": "labels/parenthesize-expressions-with-comments",
+      "message": "broken link `labels/parenthesize-expressions-with-comments`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "3f19220a8992f024",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 94,
+      "line_end": 94,
+      "raw_text": "labels/keep-trailers-on-bracket-comment-overflow",
+      "normalized": "labels/keep-trailers-on-bracket-comment-overflow",
+      "message": "broken link `labels/keep-trailers-on-bracket-comment-overflow`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a71db532cc22a056",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 98,
+      "line_end": 98,
+      "raw_text": "labels/remove-redundant-top-level-parentheses",
+      "normalized": "labels/remove-redundant-top-level-parentheses",
+      "message": "broken link `labels/remove-redundant-top-level-parentheses`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7f51d82ca9367721",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 100,
+      "line_end": 100,
+      "raw_text": "labels/remove-redundant-list-parentheses",
+      "normalized": "labels/remove-redundant-list-parentheses",
+      "message": "broken link `labels/remove-redundant-list-parentheses`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b801990edcd35874",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 103,
+      "line_end": 103,
+      "raw_text": "labels/remove-redundant-comparison-parentheses",
+      "normalized": "labels/remove-redundant-comparison-parentheses",
+      "message": "broken link `labels/remove-redundant-comparison-parentheses`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c0b1a50ceaeae202",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/the_black_code_style/future_style.md",
+      "line_start": 889,
+      "line_end": 889,
+      "raw_text": "labels/string-processing",
+      "normalized": "labels/string-processing",
+      "message": "broken link `labels/string-processing`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "069c4ed30f7032f7",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/usage_and_configuration/the_basics.md",
+      "line_start": 76,
+      "line_end": 76,
+      "raw_text": "labels/line-length",
+      "normalized": "labels/line-length",
+      "message": "broken link `labels/line-length`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "00222a8db6827dc8",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/usage_and_configuration/the_basics.md",
+      "line_start": 102,
+      "line_end": 102,
+      "raw_text": "Python 3.5 or higher",
+      "normalized": "python:>=3.5",
+      "message": "python 3.5 documented, but pyproject.toml:37 specifies `>=3.11`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 37
+        }
+      ],
+      "suggestion": {
+        "file": "docs/usage_and_configuration/the_basics.md",
+        "line_start": 102,
+        "line_end": 102,
+        "old_text": "3.5",
+        "new_text": "3.11",
+        "description": "Update python version to 3.11"
+      }
+    },
+    {
+      "id": "8ecc86051299a634",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/usage_and_configuration/the_basics.md",
+      "line_start": 146,
+      "line_end": 146,
+      "raw_text": "labels/strings",
+      "normalized": "labels/strings",
+      "message": "broken link `labels/strings`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "77b634d3c1185f68",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/usage_and_configuration/the_basics.md",
+      "line_start": 153,
+      "line_end": 153,
+      "raw_text": "labels/magic-trailing-comma",
+      "normalized": "labels/magic-trailing-comma",
+      "message": "broken link `labels/magic-trailing-comma`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "00bbbb29c369f8df",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/usage_and_configuration/the_basics.md",
+      "line_start": 162,
+      "line_end": 162,
+      "raw_text": "labels/preview-style",
+      "normalized": "labels/preview-style",
+      "message": "broken link `labels/preview-style`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "544d713ef0197b91",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/usage_and_configuration/the_basics.md",
+      "line_start": 178,
+      "line_end": 178,
+      "raw_text": "labels/unstable-features",
+      "normalized": "labels/unstable-features",
+      "message": "broken link `labels/unstable-features`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cea1348d2556e3b4",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/usage_and_configuration/the_basics.md",
+      "line_start": 285,
+      "line_end": 285,
+      "raw_text": "labels/ast-changes",
+      "normalized": "labels/ast-changes",
+      "message": "broken link `labels/ast-changes`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "9b970fb73f248aab",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "action/main.py",
+      "line_start": 13,
+      "line_end": 13,
+      "raw_text": "INPUT_OPTIONS",
+      "normalized": "INPUT_OPTIONS",
+      "message": "undocumented env var INPUT_OPTIONS read at action/main.py:13",
+      "evidence": [
+        {
+          "file": "action/main.py",
+          "line": 13
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "798fadfc8e302c1c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "action/main.py",
+      "line_start": 14,
+      "line_end": 14,
+      "raw_text": "INPUT_SRC",
+      "normalized": "INPUT_SRC",
+      "message": "undocumented env var INPUT_SRC read at action/main.py:14",
+      "evidence": [
+        {
+          "file": "action/main.py",
+          "line": 14
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c18c96fcb8c39bc6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "action/main.py",
+      "line_start": 15,
+      "line_end": 15,
+      "raw_text": "INPUT_JUPYTER",
+      "normalized": "INPUT_JUPYTER",
+      "message": "undocumented env var INPUT_JUPYTER read at action/main.py:15",
+      "evidence": [
+        {
+          "file": "action/main.py",
+          "line": 15
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "067acd7e4d2e7db2",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "action/main.py",
+      "line_start": 16,
+      "line_end": 16,
+      "raw_text": "INPUT_BLACK_ARGS",
+      "normalized": "INPUT_BLACK_ARGS",
+      "message": "undocumented env var INPUT_BLACK_ARGS read at action/main.py:16",
+      "evidence": [
+        {
+          "file": "action/main.py",
+          "line": 16
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0bcbeeca94acb8e7",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "action/main.py",
+      "line_start": 17,
+      "line_end": 17,
+      "raw_text": "INPUT_VERSION",
+      "normalized": "INPUT_VERSION",
+      "message": "undocumented env var INPUT_VERSION read at action/main.py:17",
+      "evidence": [
+        {
+          "file": "action/main.py",
+          "line": 17
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b617df667d4690b4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "action/main.py",
+      "line_start": 18,
+      "line_end": 18,
+      "raw_text": "INPUT_USE_PYPROJECT",
+      "normalized": "INPUT_USE_PYPROJECT",
+      "message": "undocumented env var INPUT_USE_PYPROJECT read at action/main.py:18",
+      "evidence": [
+        {
+          "file": "action/main.py",
+          "line": 18
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "8fbf6a146ca1261c",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "action/main.py",
+      "line_start": 19,
+      "line_end": 19,
+      "raw_text": "OUTPUT_FILE",
+      "normalized": "OUTPUT_FILE",
+      "message": "undocumented env var OUTPUT_FILE read at action/main.py:19",
+      "evidence": [
+        {
+          "file": "action/main.py",
+          "line": 19
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "e12f74636e5ea3c4",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/blackd/__init__.py",
+      "line_start": 72,
+      "line_end": 72,
+      "raw_text": "--bind-host",
+      "normalized": "--bind-host",
+      "message": "undocumented CLI flag --bind-host defined at src/blackd/__init__.py:72",
+      "evidence": [
+        {
+          "file": "src/blackd/__init__.py",
+          "line": 72
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a7b31a3c8f1d6cec",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/blackd_format/__init__.py",
+      "line_start": 217,
+      "line_end": 217,
+      "raw_text": "--url",
+      "normalized": "--url",
+      "message": "undocumented CLI flag --url defined at src/blackd_format/__init__.py:217",
+      "evidence": [
+        {
+          "file": "src/blackd_format/__init__.py",
+          "line": 217
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "864f5021af9683da",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/blackd_format/__init__.py",
+      "line_start": 298,
+      "line_end": 298,
+      "raw_text": "--timeout",
+      "normalized": "--timeout",
+      "message": "undocumented CLI flag --timeout defined at src/blackd_format/__init__.py:298",
+      "evidence": [
+        {
+          "file": "src/blackd_format/__init__.py",
+          "line": 298
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

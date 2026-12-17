@@ -126,3 +126,96 @@ def test_spaced_heading_id_typo_still_breaks(tmp_path: Path) -> None:
     finding = _run(tmp_path, "docs/dataclasses.md", "dependencies.md#in-a-hurryy")
     assert finding.status == "BROKEN"
     assert finding.condition == "broken_anchor"
+
+
+def test_sphinx_extensionless_target_resolves_rst(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/cli/index.md", "# Commands\n")
+    _write(tmp_path, "docs/cli/pip.rst", "pip\n===\n")
+    finding = _run(tmp_path, "docs/cli/index.md", "pip")
+    assert finding.status == "VERIFIED"
+
+
+def test_extensionless_target_without_rst_still_breaks(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/cli/index.md", "# Commands\n")
+    finding = _run(tmp_path, "docs/cli/index.md", "pip")
+    assert finding.status == "BROKEN"
+    assert finding.condition == "broken_link"
+
+
+def test_myst_label_target_is_verified(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/topics/caching.md", "(wheel-caching)=\n\n# Caching\n")
+    _write(tmp_path, "docs/reference/build.md", "# Build\n")
+    finding = _run(tmp_path, "docs/reference/build.md", "wheel-caching")
+    assert finding.status == "VERIFIED"
+    assert "docs/topics/caching.md" in finding.message
+
+
+def test_missing_myst_label_still_breaks(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/topics/caching.md", "# Caching\n")
+    _write(tmp_path, "docs/reference/build.md", "# Build\n")
+    finding = _run(tmp_path, "docs/reference/build.md", "wheel-caching")
+    assert finding.status == "BROKEN"
+
+
+def test_intersphinx_reference_is_unverifiable(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/source/types.rst", "Types\n=====\n")
+    finding = _run(tmp_path, "docs/source/types.rst", "python:library/asyncio")
+    assert finding.status == "UNVERIFIABLE"
+    assert "intersphinx" in finding.message
+
+
+def test_intersphinx_shaped_link_in_markdown_still_breaks(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/source/types.md", "# Types\n")
+    finding = _run(tmp_path, "docs/source/types.md", "python:library/asyncio")
+    assert finding.status == "BROKEN"
+
+
+def test_rst_section_reference_is_unverifiable(tmp_path: Path) -> None:
+    rst = "CLI\n===\n\nCommand structure\n-----------------\n"
+    _write(tmp_path, "docs/architecture/cli.rst", rst)
+    finding = _run(tmp_path, "docs/architecture/cli.rst", "Command structure")
+    assert finding.status == "UNVERIFIABLE"
+    assert "RST section reference" in finding.message
+
+
+def test_spaced_link_in_markdown_still_breaks(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/architecture/cli.md", "# CLI\n")
+    finding = _run(tmp_path, "docs/architecture/cli.md", "Command structure")
+    assert finding.status == "BROKEN"
+
+
+def test_build_placeholder_token_is_unverifiable(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/de/docs/banner.md", "# Banner\n")
+    finding = _run(tmp_path, "docs/de/docs/banner.md", "ENGLISH_VERSION_URL")
+    assert finding.status == "UNVERIFIABLE"
+    assert "placeholder" in finding.message
+
+
+def test_plain_caps_path_still_breaks(tmp_path: Path) -> None:
+    _write(tmp_path, "docs/guide.md", "# Guide\n")
+    finding = _run(tmp_path, "docs/guide.md", "LICENSE")
+    assert finding.status == "BROKEN"
+
+
+def test_gitignored_mkdocs_nav_target_is_unverifiable(tmp_path: Path) -> None:
+    _write(tmp_path, ".gitignore", "/docs/reference/cli.md\n")
+    _write(tmp_path, "mkdocs.yml", "nav:\n  - reference/cli.md\n")
+    _write(tmp_path, "docs/concepts/cert.md", "# Cert\n")
+    finding = _run(tmp_path, "docs/concepts/cert.md", "../reference/cli.md#uv")
+    assert finding.status == "UNVERIFIABLE"
+    assert "generated at build time" in finding.message
+
+
+def test_gitignored_target_absent_from_nav_still_breaks(tmp_path: Path) -> None:
+    _write(tmp_path, ".gitignore", "/docs/reference/cli.md\n")
+    _write(tmp_path, "mkdocs.yml", "nav:\n  - guide.md\n")
+    _write(tmp_path, "docs/concepts/cert.md", "# Cert\n")
+    finding = _run(tmp_path, "docs/concepts/cert.md", "../reference/cli.md#uv")
+    assert finding.status == "BROKEN"
+
+
+def test_nav_target_that_is_not_gitignored_still_breaks(tmp_path: Path) -> None:
+    _write(tmp_path, "mkdocs.yml", "nav:\n  - reference/cli.md\n")
+    _write(tmp_path, "docs/concepts/cert.md", "# Cert\n")
+    finding = _run(tmp_path, "docs/concepts/cert.md", "../reference/cli.md#uv")
+    assert finding.status == "BROKEN"

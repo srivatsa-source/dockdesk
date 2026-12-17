@@ -106,6 +106,7 @@ class FactIndex:
     lockfiles: dict[str, list[Fact]] = field(default_factory=dict)
     git_renames: dict[str, str] = field(default_factory=dict)
     _markdown_headings_cache: dict[str, set[str]] = field(default_factory=dict)
+    _myst_labels_cache: Optional[dict[str, str]] = field(default=None)
     _new_cache_entries: list[tuple[str, int, int, str, str, list[Fact]]] = field(
         default_factory=list
     )

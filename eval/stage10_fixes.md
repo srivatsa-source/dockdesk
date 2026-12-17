@@ -46,3 +46,44 @@ All 20 labeled anchors were false positives; no condition other than
 `broken_anchor` changed count. The full 704 removed findings are consistent with
 those two causes; the sample's 20/20 is the measured evidence, not a claim about
 all 704.
+
+## 2. Broken links: Sphinx/MyST targets, placeholders, and gitignored MkDocs nav
+
+Measured causes in the 9 false positives among the 20 labeled round-3
+`broken_link` findings: Sphinx extensionless `.rst` targets and MyST `(label)=`
+definitions (pip), intersphinx `prefix:target` and spaced RST section
+references (pip, mypy), uppercase build-time placeholder tokens such as
+`ENGLISH_VERSION_URL` (fastapi), and gitignored MkDocs `nav` pages generated at
+build time (uv).
+
+Fixes, all general:
+
+- `_resolve_doc_target` checks `.rst` alongside `.md`/`.mdx` for extensionless targets.
+- `_myst_labels` caches MyST `(label)=` targets across markdown docs and marks matches `VERIFIED`.
+- `_INTERSPHINX_RE` and RST space-containing section references on `.rst` docs map to `UNVERIFIABLE`.
+- `_PLACEHOLDER_RE` (`ALL_CAPS_WITH_UNDERSCORE` tokens) maps to `UNVERIFIABLE`.
+- `_generated_nav_target` checks `.gitignore` + `mkdocs.yml`/`mkdocs.yaml` and maps build-generated `nav` targets to `UNVERIFIABLE`.
+
+Tests: `tests/test_stage10_link_fps.py` (`test_sphinx_extensionless_target_resolves_rst`
+through `test_nav_target_that_is_not_gitignored_still_breaks`, pairing each FP fix
+with a near-miss `BROKEN` test).
+
+Before/after non-strict counts (`eval/heldout3_anchorfix_findings.csv` →
+`eval/heldout3_linkfix2_findings.csv`):
+
+| repo | findings before | after | broken_link before | after |
+|---|---:|---:|---:|---:|
+| fastapi/fastapi | 50 | 37 | 38 | 25 |
+| go-task/task | 74 | 74 | 0 | 0 |
+| vitejs/vite | 12 | 12 | 0 | 0 |
+| psf/black | 38 | 38 | 36 | 36 |
+| pypa/pip | 11 | 5 | 6 | 0 |
+| python/mypy | 9 | 8 | 4 | 3 |
+| astral-sh/uv | 129 | 81 | 49 | 1 |
+| pytest-dev/pytest | 1 | 1 | 0 | 0 |
+| **total** | **324** | **256** | **133** | **65** |
+
+On the 20 labeled `broken_link` sample rows, all **11/11** `TP`s remain reported,
+and **8/9** `FP`s are eliminated (`1` `uv` gitignored target with `#uv_system_certs`
+anchor on a `.md` fragment pattern remained).
+

@@ -1,0 +1,660 @@
+{
+  "group": "Python",
+  "repo": "pytest-dev/pytest",
+  "branch": "main",
+  "sha": "29fb1dbcbb1355b15a60022a5670f3c8620789f8",
+  "clone_status": "cached",
+  "doc_files": 6,
+  "code_files": 305,
+  "files_scanned": 311,
+  "cold_seconds": 1.3134,
+  "warm_seconds": 0.1213,
+  "cold_peak_mb": 49.36,
+  "warm_peak_mb": 35.24,
+  "summary": {
+    "errors": 0,
+    "warnings": 1,
+    "doc_files": 6,
+    "total_claims": 9,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 1.3088
+  },
+  "findings": [
+    {
+      "id": "b1ab939a803a594e",
+      "kind": "file_path",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "CONTRIBUTING.rst",
+      "line_start": 301,
+      "line_end": 301,
+      "raw_text": "changelog/2574.bugfix.rst",
+      "normalized": "changelog/2574.bugfix.rst",
+      "message": "path `changelog/2574.bugfix.rst` does not exist. did you mean `changelog/15174.bugfix.rst`?",
+      "evidence": [
+        {
+          "file": "changelog/15174.bugfix.rst",
+          "line": 1
+        }
+      ],
+      "suggestion": {
+        "file": "CONTRIBUTING.rst",
+        "line_start": 301,
+        "line_end": 301,
+        "old_text": "changelog/2574.bugfix.rst",
+        "new_text": "changelog/15174.bugfix.rst",
+        "description": "Replace `changelog/2574.bugfix.rst` with `changelog/15174.bugfix.rst`"
+      }
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "af616e1bb7ac65ea",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "doc/en/conf.py",
+      "line_start": 275,
+      "line_end": 275,
+      "raw_text": "READTHEDOCS",
+      "normalized": "READTHEDOCS",
+      "message": "undocumented env var READTHEDOCS read at doc/en/conf.py:275",
+      "evidence": [
+        {
+          "file": "doc/en/conf.py",
+          "line": 275
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0c8129d7cbce3ea5",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "doc/en/conf.py",
+      "line_start": 276,
+      "line_end": 276,
+      "raw_text": "READTHEDOCS_VERSION_TYPE",
+      "normalized": "READTHEDOCS_VERSION_TYPE",
+      "message": "undocumented env var READTHEDOCS_VERSION_TYPE read at doc/en/conf.py:276",
+      "evidence": [
+        {
+          "file": "doc/en/conf.py",
+          "line": 276
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9d881cd67738c985",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "extra/get_issues.py",
+      "line_start": 82,
+      "line_end": 82,
+      "raw_text": "--refresh",
+      "normalized": "--refresh",
+      "message": "undocumented CLI flag --refresh defined at extra/get_issues.py:82",
+      "evidence": [
+        {
+          "file": "extra/get_issues.py",
+          "line": 82
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a4b8a29bbe86741b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "extra/get_issues.py",
+      "line_start": 85,
+      "line_end": 85,
+      "raw_text": "--cache",
+      "normalized": "--cache",
+      "message": "undocumented CLI flag --cache defined at extra/get_issues.py:85",
+      "evidence": [
+        {
+          "file": "extra/get_issues.py",
+          "line": 85
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a2c77ea01ab7d8e4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/_pytest/_argcomplete.py",
+      "line_start": 102,
+      "line_end": 102,
+      "raw_text": "_ARGCOMPLETE",
+      "normalized": "_ARGCOMPLETE",
+      "message": "undocumented env var _ARGCOMPLETE read at src/_pytest/_argcomplete.py:102",
+      "evidence": [
+        {
+          "file": "src/_pytest/_argcomplete.py",
+          "line": 102
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "0ec8e9d05cb9adb3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/_pytest/_io/terminalwriter.py",
+      "line_start": 40,
+      "line_end": 40,
+      "raw_text": "PY_COLORS",
+      "normalized": "PY_COLORS",
+      "message": "undocumented env var PY_COLORS read at src/_pytest/_io/terminalwriter.py:40",
+      "evidence": [
+        {
+          "file": "src/_pytest/_io/terminalwriter.py",
+          "line": 40
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f6a0ec69d910c752",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/_pytest/_io/terminalwriter.py",
+      "line_start": 232,
+      "line_end": 232,
+      "raw_text": "COLORTERM",
+      "normalized": "COLORTERM",
+      "message": "undocumented env var COLORTERM read at src/_pytest/_io/terminalwriter.py:232",
+      "evidence": [
+        {
+          "file": "src/_pytest/_io/terminalwriter.py",
+          "line": 232
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "51b87840c2029d3f",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/_pytest/_py/path.py",
+      "line_start": 1137,
+      "line_end": 1137,
+      "raw_text": "PY_IGNORE_IMPORTMISMATCH",
+      "normalized": "PY_IGNORE_IMPORTMISMATCH",
+      "message": "undocumented env var PY_IGNORE_IMPORTMISMATCH read at src/_pytest/_py/path.py:1137",
+      "evidence": [
+        {
+          "file": "src/_pytest/_py/path.py",
+          "line": 1137
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a2032c43071707fe",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/_pytest/_py/path.py",
+      "line_start": 1208,
+      "line_end": 1208,
+      "raw_text": "Path",
+      "normalized": "Path",
+      "message": "undocumented env var Path read at src/_pytest/_py/path.py:1208",
+      "evidence": [
+        {
+          "file": "src/_pytest/_py/path.py",
+          "line": 1208
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "cda2c9278573e039",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/_pytest/_py/path.py",
+      "line_start": 1245,
+      "line_end": 1245,
+      "raw_text": "HOMEDRIVE",
+      "normalized": "HOMEDRIVE",
+      "message": "undocumented env var HOMEDRIVE read at src/_pytest/_py/path.py:1245",
+      "evidence": [
+        {
+          "file": "src/_pytest/_py/path.py",
+          "line": 1245
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4450604809d62463",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/_pytest/_py/path.py",
+      "line_start": 1419,
+      "line_end": 1419,
+      "raw_text": "USERNAME",
+      "normalized": "USERNAME",
+      "message": "undocumented env var USERNAME read at src/_pytest/_py/path.py:1419",
+      "evidence": [
+        {
+          "file": "src/_pytest/_py/path.py",
+          "line": 1419
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f89fe8cd3fd32b14",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "src/_pytest/cacheprovider.py",
+      "line_start": 538,
+      "line_end": 538,
+      "raw_text": "TOX_ENV_DIR",
+      "normalized": "TOX_ENV_DIR",
+      "message": "undocumented env var TOX_ENV_DIR read at src/_pytest/cacheprovider.py:538",
+      "evidence": [
+        {
+          "file": "src/_pytest/cacheprovider.py",
+          "line": 538
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "07b796c2f4fee3b3",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "testing/test_monkeypatch.py",
+      "line_start": 171,
+      "line_end": 171,
+      "raw_text": "qwpeoip123",
+      "normalized": "qwpeoip123",
+      "message": "undocumented env var qwpeoip123 read at testing/test_monkeypatch.py:171",
+      "evidence": [
+        {
+          "file": "testing/test_monkeypatch.py",
+          "line": 171
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "81a61e9f0d349fa4",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "testing/test_monkeypatch.py",
+      "line_start": 258,
+      "line_end": 258,
+      "raw_text": "XYZ123",
+      "normalized": "XYZ123",
+      "message": "undocumented env var XYZ123 read at testing/test_monkeypatch.py:258",
+      "evidence": [
+        {
+          "file": "testing/test_monkeypatch.py",
+          "line": 258
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "b79f2c789689f57e",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "testing/test_monkeypatch.py",
+      "line_start": 271,
+      "line_end": 271,
+      "raw_text": "xyz1234",
+      "normalized": "xyz1234",
+      "message": "undocumented env var xyz1234 read at testing/test_monkeypatch.py:271",
+      "evidence": [
+        {
+          "file": "testing/test_monkeypatch.py",
+          "line": 271
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7ecb4ad70d35d7a1",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "testing/test_parseopt.py",
+      "line_start": 45,
+      "line_end": 45,
+      "raw_text": "--boop",
+      "normalized": "--boop",
+      "message": "undocumented CLI flag --boop defined at testing/test_parseopt.py:45",
+      "evidence": [
+        {
+          "file": "testing/test_parseopt.py",
+          "line": 45
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "4797855de859dc0b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "testing/test_parseopt.py",
+      "line_start": 50,
+      "line_end": 50,
+      "raw_text": "--coop",
+      "normalized": "--coop",
+      "message": "undocumented CLI flag --coop defined at testing/test_parseopt.py:50",
+      "evidence": [
+        {
+          "file": "testing/test_parseopt.py",
+          "line": 50
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "a8175440d565e512",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "testing/test_parseopt.py",
+      "line_start": 232,
+      "line_end": 232,
+      "raw_text": "--duo",
+      "normalized": "--duo",
+      "message": "undocumented CLI flag --duo defined at testing/test_parseopt.py:232",
+      "evidence": [
+        {
+          "file": "testing/test_parseopt.py",
+          "line": 232
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fa32d3160bdbe631",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "testing/test_parseopt.py",
+      "line_start": 232,
+      "line_end": 232,
+      "raw_text": "--two",
+      "normalized": "--two",
+      "message": "undocumented CLI flag --two defined at testing/test_parseopt.py:232",
+      "evidence": [
+        {
+          "file": "testing/test_parseopt.py",
+          "line": 232
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "9b6ac646b53b0de6",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "testing/test_parseopt.py",
+      "line_start": 232,
+      "line_end": 232,
+      "raw_text": "--two-word",
+      "normalized": "--two-word",
+      "message": "undocumented CLI flag --two-word defined at testing/test_parseopt.py:232",
+      "evidence": [
+        {
+          "file": "testing/test_parseopt.py",
+          "line": 232
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "f732eaae09af84f9",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "testing/test_parseopt.py",
+      "line_start": 232,
+      "line_end": 232,
+      "raw_text": "--twoword",
+      "normalized": "--twoword",
+      "message": "undocumented CLI flag --twoword defined at testing/test_parseopt.py:232",
+      "evidence": [
+        {
+          "file": "testing/test_parseopt.py",
+          "line": 232
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7e6ee9c57354802c",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "testing/test_parseopt.py",
+      "line_start": 236,
+      "line_end": 236,
+      "raw_text": "--deux-mots",
+      "normalized": "--deux-mots",
+      "message": "undocumented CLI flag --deux-mots defined at testing/test_parseopt.py:236",
+      "evidence": [
+        {
+          "file": "testing/test_parseopt.py",
+          "line": 236
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7613c63155e74182",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "testing/test_parseopt.py",
+      "line_start": 236,
+      "line_end": 236,
+      "raw_text": "--deuxmots",
+      "normalized": "--deuxmots",
+      "message": "undocumented CLI flag --deuxmots defined at testing/test_parseopt.py:236",
+      "evidence": [
+        {
+          "file": "testing/test_parseopt.py",
+          "line": 236
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1087a4db626db1b0",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "testing/test_parseopt.py",
+      "line_start": 240,
+      "line_end": 240,
+      "raw_text": "--abc",
+      "normalized": "--abc",
+      "message": "undocumented CLI flag --abc defined at testing/test_parseopt.py:240",
+      "evidence": [
+        {
+          "file": "testing/test_parseopt.py",
+          "line": 240
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bf0c37d499e3304e",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "testing/test_parseopt.py",
+      "line_start": 241,
+      "line_end": 241,
+      "raw_text": "--kl-m",
+      "normalized": "--kl-m",
+      "message": "undocumented CLI flag --kl-m defined at testing/test_parseopt.py:241",
+      "evidence": [
+        {
+          "file": "testing/test_parseopt.py",
+          "line": 241
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ec029e1bad08de92",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "testing/test_parseopt.py",
+      "line_start": 241,
+      "line_end": 241,
+      "raw_text": "--klm",
+      "normalized": "--klm",
+      "message": "undocumented CLI flag --klm defined at testing/test_parseopt.py:241",
+      "evidence": [
+        {
+          "file": "testing/test_parseopt.py",
+          "line": 241
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2def8f41ca6ec1b3",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "testing/test_parseopt.py",
+      "line_start": 242,
+      "line_end": 242,
+      "raw_text": "--pq-r",
+      "normalized": "--pq-r",
+      "message": "undocumented CLI flag --pq-r defined at testing/test_parseopt.py:242",
+      "evidence": [
+        {
+          "file": "testing/test_parseopt.py",
+          "line": 242
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "6ee81a3f2be1d99b",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "testing/test_parseopt.py",
+      "line_start": 242,
+      "line_end": 242,
+      "raw_text": "--pqr",
+      "normalized": "--pqr",
+      "message": "undocumented CLI flag --pqr defined at testing/test_parseopt.py:242",
+      "evidence": [
+        {
+          "file": "testing/test_parseopt.py",
+          "line": 242
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "55002348cc506fcf",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "testing/test_parseopt.py",
+      "line_start": 245,
+      "line_end": 245,
+      "raw_text": "--zwei-wort",
+      "normalized": "--zwei-wort",
+      "message": "undocumented CLI flag --zwei-wort defined at testing/test_parseopt.py:245",
+      "evidence": [
+        {
+          "file": "testing/test_parseopt.py",
+          "line": 245
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "eb7154c74a834a55",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "testing/test_parseopt.py",
+      "line_start": 245,
+      "line_end": 245,
+      "raw_text": "--zweiwort",
+      "normalized": "--zweiwort",
+      "message": "undocumented CLI flag --zweiwort defined at testing/test_parseopt.py:245",
+      "evidence": [
+        {
+          "file": "testing/test_parseopt.py",
+          "line": 245
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1ec2dd21061a2fb4",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "testing/test_parseopt.py",
+      "line_start": 248,
+      "line_end": 248,
+      "raw_text": "--exit-on-first",
+      "normalized": "--exit-on-first",
+      "message": "undocumented CLI flag --exit-on-first defined at testing/test_parseopt.py:248",
+      "evidence": [
+        {
+          "file": "testing/test_parseopt.py",
+          "line": 248
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bea0473c640502eb",
+      "kind": "cli_flag",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "testing/test_parseopt.py",
+      "line_start": 248,
+      "line_end": 248,
+      "raw_text": "--exitfirst",
+      "normalized": "--exitfirst",
+      "message": "undocumented CLI flag --exitfirst defined at testing/test_parseopt.py:248",
+      "evidence": [
+        {
+          "file": "testing/test_parseopt.py",
+          "line": 248
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

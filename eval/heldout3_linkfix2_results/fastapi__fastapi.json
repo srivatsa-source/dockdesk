@@ -1,0 +1,927 @@
+{
+  "group": "Python",
+  "repo": "fastapi/fastapi",
+  "branch": "master",
+  "sha": "db70c3c1a3369c2a0ae26ceb92239abaf305e17b",
+  "clone_status": "cached",
+  "doc_files": 1708,
+  "code_files": 1292,
+  "files_scanned": 3000,
+  "cold_seconds": 22.3891,
+  "warm_seconds": 6.0363,
+  "cold_peak_mb": 64.83,
+  "warm_peak_mb": 62.14,
+  "summary": {
+    "errors": 0,
+    "warnings": 37,
+    "doc_files": 1708,
+    "total_claims": 9219,
+    "suppressed_baseline": 0,
+    "elapsed_seconds": 22.3779
+  },
+  "findings": [
+    {
+      "id": "272856fd29f311f6",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "README.md",
+      "line_start": 144,
+      "line_end": 144,
+      "raw_text": "tutorial/#install-fastapi",
+      "normalized": "tutorial/#install-fastapi",
+      "message": "broken link `tutorial/#install-fastapi`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5156db81aa9fbc61",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/de/docs/alternatives.md",
+      "line_start": 13,
+      "line_end": 13,
+      "raw_text": "Python 3.6+",
+      "normalized": "python:>=3.6",
+      "message": "python 3.6 documented, but pyproject.toml:12 specifies `>=3.11`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 12
+        }
+      ],
+      "suggestion": {
+        "file": "docs/de/docs/alternatives.md",
+        "line_start": 13,
+        "line_end": 13,
+        "old_text": "3.6",
+        "new_text": "3.11",
+        "description": "Update python version to 3.11"
+      }
+    },
+    {
+      "id": "ef5bc6b4cb2c2111",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/de/docs/deployment/versions.md",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_text": "../release-notes.md",
+      "normalized": "../release-notes.md",
+      "message": "broken link `../release-notes.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "580c9c8e595c7873",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/de/docs/help-fastapi.md",
+      "line_start": 10,
+      "line_end": 10,
+      "raw_text": "newsletter.md",
+      "normalized": "newsletter.md",
+      "message": "broken link `newsletter.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "460c88800a289ea1",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/es/docs/alternatives.md",
+      "line_start": 13,
+      "line_end": 13,
+      "raw_text": "Python 3.6+",
+      "normalized": "python:>=3.6",
+      "message": "python 3.6 documented, but pyproject.toml:12 specifies `>=3.11`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 12
+        }
+      ],
+      "suggestion": {
+        "file": "docs/es/docs/alternatives.md",
+        "line_start": 13,
+        "line_end": 13,
+        "old_text": "3.6",
+        "new_text": "3.11",
+        "description": "Update python version to 3.11"
+      }
+    },
+    {
+      "id": "7f0610d7fd05c7b2",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/es/docs/deployment/versions.md",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_text": "../release-notes.md",
+      "normalized": "../release-notes.md",
+      "message": "broken link `../release-notes.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "462f83022a18be1a",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/es/docs/help-fastapi.md",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_text": "newsletter.md",
+      "normalized": "newsletter.md",
+      "message": "broken link `newsletter.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d1f669ba371578e2",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/fr/docs/alternatives.md",
+      "line_start": 16,
+      "line_end": 16,
+      "raw_text": "Python 3.6+",
+      "normalized": "python:>=3.6",
+      "message": "python 3.6 documented, but pyproject.toml:12 specifies `>=3.11`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 12
+        }
+      ],
+      "suggestion": {
+        "file": "docs/fr/docs/alternatives.md",
+        "line_start": 16,
+        "line_end": 16,
+        "old_text": "3.6",
+        "new_text": "3.11",
+        "description": "Update python version to 3.11"
+      }
+    },
+    {
+      "id": "4a230ef7d89ac692",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/fr/docs/deployment/versions.md",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_text": "../release-notes.md",
+      "normalized": "../release-notes.md",
+      "message": "broken link `../release-notes.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "504bcd24126e18d6",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/fr/docs/help-fastapi.md",
+      "line_start": 10,
+      "line_end": 10,
+      "raw_text": "newsletter.md",
+      "normalized": "newsletter.md",
+      "message": "broken link `newsletter.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "90f4070bf30443d5",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/hi/docs/alternatives.md",
+      "line_start": 13,
+      "line_end": 13,
+      "raw_text": "Python 3.6+",
+      "normalized": "python:>=3.6",
+      "message": "python 3.6 documented, but pyproject.toml:12 specifies `>=3.11`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 12
+        }
+      ],
+      "suggestion": {
+        "file": "docs/hi/docs/alternatives.md",
+        "line_start": 13,
+        "line_end": 13,
+        "old_text": "3.6",
+        "new_text": "3.11",
+        "description": "Update python version to 3.11"
+      }
+    },
+    {
+      "id": "844c55a54b3a6cda",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/hi/docs/deployment/versions.md",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_text": "../release-notes.md",
+      "normalized": "../release-notes.md",
+      "message": "broken link `../release-notes.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bb4c1890db5977d2",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/hi/docs/help-fastapi.md",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_text": "newsletter.md",
+      "normalized": "newsletter.md",
+      "message": "broken link `newsletter.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "eef5b4e8854bb2c2",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/ja/docs/deployment/versions.md",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_text": "../release-notes.md",
+      "normalized": "../release-notes.md",
+      "message": "broken link `../release-notes.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "d8613e935e8ce471",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/ja/docs/help-fastapi.md",
+      "line_start": 10,
+      "line_end": 10,
+      "raw_text": "newsletter.md",
+      "normalized": "newsletter.md",
+      "message": "broken link `newsletter.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c651efd94d6e3d93",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/ko/docs/alternatives.md",
+      "line_start": 13,
+      "line_end": 13,
+      "raw_text": "Python 3.6+",
+      "normalized": "python:>=3.6",
+      "message": "python 3.6 documented, but pyproject.toml:12 specifies `>=3.11`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 12
+        }
+      ],
+      "suggestion": {
+        "file": "docs/ko/docs/alternatives.md",
+        "line_start": 13,
+        "line_end": 13,
+        "old_text": "3.6",
+        "new_text": "3.11",
+        "description": "Update python version to 3.11"
+      }
+    },
+    {
+      "id": "f9ac78b75faa51ec",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/ko/docs/deployment/versions.md",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_text": "../release-notes.md",
+      "normalized": "../release-notes.md",
+      "message": "broken link `../release-notes.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2fc936d611e48b08",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/ko/docs/help-fastapi.md",
+      "line_start": 10,
+      "line_end": 10,
+      "raw_text": "newsletter.md",
+      "normalized": "newsletter.md",
+      "message": "broken link `newsletter.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5c576cf202ba9ec5",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/pt/docs/alternatives.md",
+      "line_start": 13,
+      "line_end": 13,
+      "raw_text": "Python 3.6+",
+      "normalized": "python:>=3.6",
+      "message": "python 3.6 documented, but pyproject.toml:12 specifies `>=3.11`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 12
+        }
+      ],
+      "suggestion": {
+        "file": "docs/pt/docs/alternatives.md",
+        "line_start": 13,
+        "line_end": 13,
+        "old_text": "3.6",
+        "new_text": "3.11",
+        "description": "Update python version to 3.11"
+      }
+    },
+    {
+      "id": "2265dd0c0d66684e",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/pt/docs/deployment/versions.md",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_text": "../release-notes.md",
+      "normalized": "../release-notes.md",
+      "message": "broken link `../release-notes.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "7747792aba1fdb9c",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/pt/docs/help-fastapi.md",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_text": "newsletter.md",
+      "normalized": "newsletter.md",
+      "message": "broken link `newsletter.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "09e843186ad0243a",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/pt/llm-prompt.md",
+      "line_start": 71,
+      "line_end": 71,
+      "raw_text": "Python 3.10+",
+      "normalized": "python:>=3.10",
+      "message": "python 3.10 documented, but pyproject.toml:12 specifies `>=3.11`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 12
+        }
+      ],
+      "suggestion": {
+        "file": "docs/pt/llm-prompt.md",
+        "line_start": 71,
+        "line_end": 71,
+        "old_text": "3.10",
+        "new_text": "3.11",
+        "description": "Update python version to 3.11"
+      }
+    },
+    {
+      "id": "63173cec19f47501",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/ru/docs/alternatives.md",
+      "line_start": 13,
+      "line_end": 13,
+      "raw_text": "Python 3.6+",
+      "normalized": "python:>=3.6",
+      "message": "python 3.6 documented, but pyproject.toml:12 specifies `>=3.11`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 12
+        }
+      ],
+      "suggestion": {
+        "file": "docs/ru/docs/alternatives.md",
+        "line_start": 13,
+        "line_end": 13,
+        "old_text": "3.6",
+        "new_text": "3.11",
+        "description": "Update python version to 3.11"
+      }
+    },
+    {
+      "id": "c1adcdb7d6bd80be",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/ru/docs/deployment/versions.md",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_text": "../release-notes.md",
+      "normalized": "../release-notes.md",
+      "message": "broken link `../release-notes.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c4050c58b99c6b58",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/ru/docs/help-fastapi.md",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_text": "newsletter.md",
+      "normalized": "newsletter.md",
+      "message": "broken link `newsletter.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ed1d8bff6f4bad6e",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/tr/docs/alternatives.md",
+      "line_start": 13,
+      "line_end": 13,
+      "raw_text": "Python 3.6+",
+      "normalized": "python:>=3.6",
+      "message": "python 3.6 documented, but pyproject.toml:12 specifies `>=3.11`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 12
+        }
+      ],
+      "suggestion": {
+        "file": "docs/tr/docs/alternatives.md",
+        "line_start": 13,
+        "line_end": 13,
+        "old_text": "3.6",
+        "new_text": "3.11",
+        "description": "Update python version to 3.11"
+      }
+    },
+    {
+      "id": "43dc0d3354b5c116",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/tr/docs/deployment/versions.md",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_text": "../release-notes.md",
+      "normalized": "../release-notes.md",
+      "message": "broken link `../release-notes.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "c4983aab8f126656",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/tr/docs/help-fastapi.md",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_text": "newsletter.md",
+      "normalized": "newsletter.md",
+      "message": "broken link `newsletter.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5035910653c600d4",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/uk/docs/alternatives.md",
+      "line_start": 13,
+      "line_end": 13,
+      "raw_text": "Python 3.6+",
+      "normalized": "python:>=3.6",
+      "message": "python 3.6 documented, but pyproject.toml:12 specifies `>=3.11`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 12
+        }
+      ],
+      "suggestion": {
+        "file": "docs/uk/docs/alternatives.md",
+        "line_start": 13,
+        "line_end": 13,
+        "old_text": "3.6",
+        "new_text": "3.11",
+        "description": "Update python version to 3.11"
+      }
+    },
+    {
+      "id": "30675dff9f6c6350",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/uk/docs/deployment/versions.md",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_text": "../release-notes.md",
+      "normalized": "../release-notes.md",
+      "message": "broken link `../release-notes.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "5a2bc3657c91875b",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/uk/docs/help-fastapi.md",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_text": "newsletter.md",
+      "normalized": "newsletter.md",
+      "message": "broken link `newsletter.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "bf38e9e82c2b77e4",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/zh-hant/docs/alternatives.md",
+      "line_start": 13,
+      "line_end": 13,
+      "raw_text": "Python 3.6+",
+      "normalized": "python:>=3.6",
+      "message": "python 3.6 documented, but pyproject.toml:12 specifies `>=3.11`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 12
+        }
+      ],
+      "suggestion": {
+        "file": "docs/zh-hant/docs/alternatives.md",
+        "line_start": 13,
+        "line_end": 13,
+        "old_text": "3.6",
+        "new_text": "3.11",
+        "description": "Update python version to 3.11"
+      }
+    },
+    {
+      "id": "8c2b2bb9561c403e",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/zh-hant/docs/deployment/versions.md",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_text": "../release-notes.md",
+      "normalized": "../release-notes.md",
+      "message": "broken link `../release-notes.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "2e8223468b5461ff",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/zh-hant/docs/help-fastapi.md",
+      "line_start": 10,
+      "line_end": 10,
+      "raw_text": "newsletter.md",
+      "normalized": "newsletter.md",
+      "message": "broken link `newsletter.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "696d891ffd42cd91",
+      "kind": "version",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/zh/docs/alternatives.md",
+      "line_start": 13,
+      "line_end": 13,
+      "raw_text": "Python 3.6+",
+      "normalized": "python:>=3.6",
+      "message": "python 3.6 documented, but pyproject.toml:12 specifies `>=3.11`",
+      "evidence": [
+        {
+          "file": "pyproject.toml",
+          "line": 12
+        }
+      ],
+      "suggestion": {
+        "file": "docs/zh/docs/alternatives.md",
+        "line_start": 13,
+        "line_end": 13,
+        "old_text": "3.6",
+        "new_text": "3.11",
+        "description": "Update python version to 3.11"
+      }
+    },
+    {
+      "id": "f07ef253e15f8bbf",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/zh/docs/deployment/versions.md",
+      "line_start": 37,
+      "line_end": 37,
+      "raw_text": "../release-notes.md",
+      "normalized": "../release-notes.md",
+      "message": "broken link `../release-notes.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "1e389a984ea83ba0",
+      "kind": "link",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "docs/zh/docs/help-fastapi.md",
+      "line_start": 9,
+      "line_end": 9,
+      "raw_text": "newsletter.md",
+      "normalized": "newsletter.md",
+      "message": "broken link `newsletter.md`: target not found",
+      "evidence": [
+        {
+          "file": ".",
+          "line": 1
+        }
+      ],
+      "suggestion": null
+    }
+  ],
+  "strict_only_findings": [
+    {
+      "id": "950e39858ffe3aa6",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "fastapi/telemetry/_asgi.py",
+      "line_start": 173,
+      "line_end": 173,
+      "raw_text": "OTEL_INSTRUMENTATION_HTTP_KNOWN_METHODS",
+      "normalized": "OTEL_INSTRUMENTATION_HTTP_KNOWN_METHODS",
+      "message": "undocumented env var OTEL_INSTRUMENTATION_HTTP_KNOWN_METHODS read at fastapi/telemetry/_asgi.py:173",
+      "evidence": [
+        {
+          "file": "fastapi/telemetry/_asgi.py",
+          "line": 173
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "86bb4dc558210081",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "fastapi/telemetry/_runtime.py",
+      "line_start": 47,
+      "line_end": 47,
+      "raw_text": "OTEL_{signal}_EXPORTER",
+      "normalized": "OTEL_{signal}_EXPORTER",
+      "message": "undocumented env var OTEL_{signal}_EXPORTER read at fastapi/telemetry/_runtime.py:47",
+      "evidence": [
+        {
+          "file": "fastapi/telemetry/_runtime.py",
+          "line": 47
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "22079b1f4cc93838",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "fastapi/telemetry/_runtime.py",
+      "line_start": 48,
+      "line_end": 48,
+      "raw_text": "OTEL_EXPORTER_OTLP_{signal}_ENDPOINT",
+      "normalized": "OTEL_EXPORTER_OTLP_{signal}_ENDPOINT",
+      "message": "undocumented env var OTEL_EXPORTER_OTLP_{signal}_ENDPOINT read at fastapi/telemetry/_runtime.py:48",
+      "evidence": [
+        {
+          "file": "fastapi/telemetry/_runtime.py",
+          "line": 48
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "ae4484ad14503a79",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "fastapi/telemetry/_runtime.py",
+      "line_start": 61,
+      "line_end": 61,
+      "raw_text": "OTEL_EXPORTER_OTLP_{signal}_PROTOCOL",
+      "normalized": "OTEL_EXPORTER_OTLP_{signal}_PROTOCOL",
+      "message": "undocumented env var OTEL_EXPORTER_OTLP_{signal}_PROTOCOL read at fastapi/telemetry/_runtime.py:61",
+      "evidence": [
+        {
+          "file": "fastapi/telemetry/_runtime.py",
+          "line": 61
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "fca47724e771e7d0",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "fastapi/telemetry/_runtime.py",
+      "line_start": 62,
+      "line_end": 62,
+      "raw_text": "OTEL_EXPORTER_OTLP_PROTOCOL",
+      "normalized": "OTEL_EXPORTER_OTLP_PROTOCOL",
+      "message": "undocumented env var OTEL_EXPORTER_OTLP_PROTOCOL read at fastapi/telemetry/_runtime.py:62",
+      "evidence": [
+        {
+          "file": "fastapi/telemetry/_runtime.py",
+          "line": 62
+        }
+      ],
+      "suggestion": null
+    },
+    {
+      "id": "db659d7867506984",
+      "kind": "env_var",
+      "status": "BROKEN",
+      "severity": "warning",
+      "doc_path": "fastapi/telemetry/_runtime.py",
+      "line_start": 100,
+      "line_end": 100,
+      "raw_text": "OTEL_SDK_DISABLED",
+      "normalized": "OTEL_SDK_DISABLED",
+      "message": "undocumented env var OTEL_SDK_DISABLED read at fastapi/telemetry/_runtime.py:100",
+      "evidence": [
+        {
+          "file": "fastapi/telemetry/_runtime.py",
+          "line": 100
+        }
+      ],
+      "suggestion": null
+    }
+  ]
+}

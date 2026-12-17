@@ -4,10 +4,14 @@ from __future__ import annotations
 
 import difflib
 import re
+from functools import lru_cache
 from pathlib import Path
 from typing import Optional
 from urllib.parse import unquote
 
+from pathspec import GitIgnoreSpec
+
+from dockdesk.discovery import load_gitignore_spec
 from dockdesk.extract.claims import Claim
 from dockdesk.extract.markdown import extract_heading_slugs
 from dockdesk.facts.index import FactIndex
@@ -15,6 +19,9 @@ from dockdesk.models import EditSuggestion, Finding
 
 MARKDOWN_EXTS = frozenset({".md", ".mdx", ".mdc"})
 _VITEPRESS_INCLUDE_RE = re.compile(r"<!--\s*@include:\s*([^#\s>]+?)(?:#[^>\s]+)?\s*-->")
+_MYST_LABEL_DEF_RE = re.compile(r"^\(([A-Za-z0-9_.:+-]+)\)=\s*$", re.M)
+_INTERSPHINX_RE = re.compile(r"^[A-Za-z][A-Za-z0-9_.-]*:[^/]")
+_PLACEHOLDER_RE = re.compile(r"^[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)+$")
 
 
 def _is_vitepress_doc(doc: Path, root: Path) -> bool:
@@ -90,7 +97,7 @@ def _resolve_doc_target(cand: Path) -> Optional[Path]:
     if cand.exists():
         return cand
     if not cand.suffix:
-        for ext in (".md", ".mdx"):
+        for ext in (".md", ".mdx", ".rst"):
             with_ext = cand.with_suffix(ext)
             if with_ext.is_file():
                 return with_ext
@@ -175,6 +182,66 @@ def _uses_mkdocstrings(root: Path) -> bool:
             continue
     return False
 
+
+@lru_cache(maxsize=16)
+def _root_gitignore(root: Path) -> Optional[GitIgnoreSpec]:
+    return load_gitignore_spec(root)
+
+
+@lru_cache(maxsize=16)
+def _mkdocs_config_text(root: Path) -> str:
+    for name in ("mkdocs.yml", "mkdocs.yaml"):
+        config = root / name
+        if config.is_file():
+            try:
+                return config.read_text(encoding="utf-8", errors="ignore")
+            except OSError:
+                return ""
+    return ""
+
+
+def _myst_labels(index: FactIndex, all_rel_paths: list[str]) -> dict[str, str]:
+    """Map MyST `(label)=` definitions to their source doc, scanning docs once."""
+    cached = index._myst_labels_cache
+    if cached is not None:
+        return cached
+    labels: dict[str, str] = {}
+    for rel in all_rel_paths:
+        if Path(rel).suffix.lower() not in MARKDOWN_EXTS:
+            continue
+        try:
+            text = (index.root / rel).read_text(encoding="utf-8", errors="ignore")
+        except OSError:
+            continue
+        for match in _MYST_LABEL_DEF_RE.finditer(text):
+            labels.setdefault(match.group(1), rel)
+    index._myst_labels_cache = labels
+    return labels
+
+
+def _generated_nav_target(
+    target: Path, clean: str, index: FactIndex
+) -> Optional[str]:
+    """Return a gitignored target that the MkDocs config still builds, if any.
+
+    Some MkDocs setups generate reference pages at build time and list them in
+    `nav`; those pages are gitignored, so a missing file is not a broken link.
+    """
+    spec = _root_gitignore(index.root)
+    if spec is None:
+        return None
+    try:
+        rel = target.resolve().relative_to(index.root).as_posix()
+    except ValueError:
+        return None
+    if not spec.match_file(rel):
+        return None
+    config_text = _mkdocs_config_text(index.root)
+    if not config_text:
+        return None
+    if rel not in config_text and clean not in config_text:
+        return None
+    return rel
 
 
 def verify_link(claim: Claim, index: FactIndex, all_rel_paths: list[str]) -> Finding:
@@ -274,6 +341,53 @@ def verify_link(claim: Claim, index: FactIndex, all_rel_paths: list[str]) -> Fin
         clean_no_up = clean
         while clean_no_up.startswith("../"):
             clean_no_up = clean_no_up[3:]
+        if _PLACEHOLDER_RE.match(path_part):
+            return Finding(
+                claim=claim,
+                status="UNVERIFIABLE",
+                severity="info",
+                message=f"link target `{raw}` looks like a build-time placeholder token",
+            )
+        if claim.doc_path.lower().endswith(".rst") and _INTERSPHINX_RE.match(path_part):
+            return Finding(
+                claim=claim,
+                status="UNVERIFIABLE",
+                severity="info",
+                message=f"`{raw}` is an intersphinx cross-reference to another project",
+            )
+        if (
+            claim.doc_path.lower().endswith(".rst")
+            and "/" not in path_part
+            and any(ch.isspace() for ch in path_part)
+            and not Path(path_part).suffix
+        ):
+            return Finding(
+                claim=claim,
+                status="UNVERIFIABLE",
+                severity="info",
+                message=f"`{raw}` is an RST section reference resolved by Sphinx",
+            )
+        label_rel = _myst_labels(index, all_rel_paths).get(path_part)
+        if label_rel is not None:
+            return Finding(
+                claim=claim,
+                status="VERIFIED",
+                severity="info",
+                message=f"MyST label `{path_part}` is defined in `{label_rel}`",
+                evidence=[(label_rel, 1)],
+            )
+        generated = _generated_nav_target(target, clean_no_up, index)
+        if generated is not None:
+            return Finding(
+                claim=claim,
+                status="UNVERIFIABLE",
+                severity="info",
+                message=(
+                    f"`{raw}` is generated at build time "
+                    "(gitignored, listed in the MkDocs config)"
+                ),
+                evidence=[(generated, 1)],
+            )
         if (
             (clean_no_up.startswith("api/") or "/api/" in f"/{clean_no_up}")
             and _has_doc_build_generator(index.root)
