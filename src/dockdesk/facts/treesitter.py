@@ -141,5 +141,8 @@ NON_PRODUCT_DIRS = frozenset({
 
 def is_non_product_path(rel_path: str) -> bool:
     """Return True when `rel_path` lives under tests, examples, CI, or helper scripts."""
-    parts = [p.lower() for p in Path(rel_path.replace("\\", "/")).parts[:-1]]
-    return any(seg in NON_PRODUCT_DIRS for seg in parts)
+    norm = rel_path.replace("\\", "/")
+    slash = norm.rfind("/")
+    if slash <= 0:
+        return False
+    return any(seg.lower() in NON_PRODUCT_DIRS for seg in norm[:slash].split("/"))

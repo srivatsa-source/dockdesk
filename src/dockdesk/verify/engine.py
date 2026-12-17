@@ -145,7 +145,13 @@ def verify_claims(
                 dir_tail_map,
             )
         elif claim.kind == ClaimKind.LINK.value:
-            finding = verify_link(claim, index, all_rel_paths)
+            finding = verify_link(
+                claim,
+                index,
+                all_rel_paths,
+                all_rel_set=all_rel_set,
+                dir_set=seen_dirs,
+            )
         elif claim.kind == ClaimKind.CLI_COMMAND.value:
             lock_err = verify_agent_lockfile(claim, index)
             finding = lock_err if lock_err is not None else verify_cli_command(claim, index)

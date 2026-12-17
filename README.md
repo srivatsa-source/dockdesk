@@ -363,67 +363,58 @@ No condition reaches the threshold, so every finding is a warning and the full-r
 
 ## GitHub Actions Integration
 
-> **v2.1 uses a Composite Action** - No Docker build means ~30 second execution!
+### Composite Action with `.dockdesk/` Caching
 
-### Basic Setup
+The v4 composite action (`action.yml`) requires no Docker build and no LLM runtime. Pair it with `actions/cache@v4` on `.dockdesk/` so CI runners reuse extracted `file_facts` and `doc_claims` from `.dockdesk/index.sqlite` instead of re-parsing the full codebase on every PR:
 
 ```yaml
-name: DockDesk Audit
-on: [pull_request]
+name: DockDesk Check
+on:
+  pull_request:
+  push:
+    branches: [main]
 
 jobs:
-  audit:
+  dockdesk:
     runs-on: ubuntu-latest
-    
-    # Required: Ollama service container
-    services:
-      ollama:
-        image: ollama/ollama:latest
-        ports:
-          - 11434:11434
-    
+    permissions:
+      contents: read
+      pull-requests: write
+      security-events: write
     steps:
       - uses: actions/checkout@v4
-      
-      # Pre-pull the model (recommended)
-      - name: Pull Model
-        run: |
-          curl -X POST http://localhost:11434/api/pull \
-            -d '{"name": "qwen2.5-coder:7b"}' \
-            -H "Content-Type: application/json"
-          sleep 15
-      
+        with:
+          fetch-depth: 0
+
+      - name: Cache DockDesk index
+        uses: actions/cache@v4
+        with:
+          path: .dockdesk
+          key: dockdesk-${{ runner.os }}-${{ github.sha }}
+          restore-keys: |
+            dockdesk-${{ runner.os }}-
+
       - name: Run DockDesk
-        uses: srivatsa-source/dockdesk@main
+        uses: srivatsa-source/dockdesk@v4
         with:
-          model: qwen2.5-coder:7b
-          fail_on_risk: HIGH
-          knowledge_graph: true
-      
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: audit-report
-          path: audit_report.md
+          since: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
 ```
 
-### Action Inputs
+- When `since` is set, `action.yml` defaults `--fail-on` to `warning` (change-scoped PR gate).
+- On push to `main` (empty `since`), it defaults to an advisory full-repo audit and warms the `.dockdesk/` cache for downstream PRs.
+
+### Action Inputs (`action.yml`)
 
 | Input | Default | Description |
 |-------|---------|-------------|
-| `model` | `qwen2.5-coder:7b` | Ollama model to use |
-| `auto_tune` | `false` | Auto-select model by LOC |
-| `fail_on_risk` | `HIGH` | Risk threshold for failure |
-| `output_format` | `md` | Output format: `md`, `json`, `sarif` |
-| `auto_fix` | `false` | Auto-apply documentation fixes |
-| `ollama_host` | `http://localhost:11434` | Ollama server URL |
-| `python_version` | `3.11` | Python version to use |
-| `knowledge_graph` | `true` | Generate a repository knowledge graph artifact |
-| `knowledge_graph_output` | `knowledge_graph.json` | JSON output path for the graph |
-| `knowledge_graph_markdown` | `knowledge_graph.md` | Markdown summary output path |
-
-See [.github/workflows/dockdesk-example.yml](.github/workflows/dockdesk-example.yml) for advanced examples.
-For the graph-only flow, see [.github/workflows/knowledge-graph.yml](.github/workflows/knowledge-graph.yml).
+| `paths` | `''` | Optional space-separated doc paths to check |
+| `strict` | `'false'` | Warn on undocumented CLI flags and env vars |
+| `fail-on` | `''` | Threshold (`error`, `warning`, `never`); empty uses `warning` with `since`, else `error` |
+| `since` | `''` | Optional git ref to scope checks to impacted claims |
+| `sarif-file` | `'dockdesk.sarif'` | Path to write SARIF 2.1.0 output |
+| `upload-sarif` | `'true'` | Upload SARIF results to GitHub Code Scanning |
+| `comment-on-pr` | `'true'` | Post or update a single PR comment with fix suggestions |
+| `github-token` | `${{ github.token }}` | GitHub token for PR comments |
 
 ---
 

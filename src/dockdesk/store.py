@@ -190,21 +190,25 @@ class LinkStore:
             if not scope.startswith(EXTRACTOR_CACHE_VERSION + ":"):
                 continue
             raw_scope = scope.split(":", 1)[1]
-            try:
-                raw_facts = json.loads(r["facts_json"])
-            except (json.JSONDecodeError, TypeError):
-                continue
-            facts = [
-                Fact(
-                    kind=f[0],
-                    name=f[1],
-                    value=f[2],
-                    file=f[3],
-                    line=f[4],
-                    content_hash=f[5],
-                )
-                for f in raw_facts
-            ]
+            raw_json = r["facts_json"]
+            if raw_json == "[]":
+                facts: list[Fact] = []
+            else:
+                try:
+                    raw_facts = json.loads(raw_json)
+                except (json.JSONDecodeError, TypeError):
+                    continue
+                facts = [
+                    Fact(
+                        kind=f[0],
+                        name=f[1],
+                        value=f[2],
+                        file=f[3],
+                        line=f[4],
+                        content_hash=f[5],
+                    )
+                    for f in raw_facts
+                ]
             out[str(r["file_path"])] = (
                 int(r["mtime_ns"]),
                 int(r["file_size"]),
@@ -227,7 +231,7 @@ class LinkStore:
                 file_size,
                 chash,
                 f"{EXTRACTOR_CACHE_VERSION}:{scope}",
-                json.dumps(
+                "[]" if not facts else json.dumps(
                     [[f.kind, f.name, f.value, f.file, f.line, f.content_hash] for f in facts]
                 ),
             )

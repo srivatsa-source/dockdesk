@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import difflib
+import posixpath
 import re
 from functools import lru_cache
 from pathlib import Path
@@ -27,31 +28,44 @@ _PLACEHOLDER_RE = re.compile(r"^[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)+$")
 def _is_vitepress_doc(doc: Path, root: Path) -> bool:
     """Return True when the doc lives under a VitePress project (`.vitepress/`)."""
     try:
-        doc.resolve().relative_to(root.resolve())
+        rel_parent = doc.relative_to(root).parent
     except ValueError:
-        return False
-    for parent in doc.resolve().parents:
-        if (parent / ".vitepress").is_dir():
+        resolved_root = root.resolve()
+        resolved_doc = doc.resolve()
+        try:
+            rel_parent = resolved_doc.relative_to(resolved_root).parent
+        except ValueError:
+            return False
+        cur = resolved_doc.parent
+        while True:
+            if (cur / ".vitepress").is_dir():
+                return True
+            if cur == resolved_root or cur.parent == cur:
+                return False
+            cur = cur.parent
+
+    cur = root / rel_parent if str(rel_parent) != "." else root
+    while True:
+        if (cur / ".vitepress").is_dir():
             return True
-        if parent == root.resolve():
-            break
-    return False
+        if cur == root or cur.parent == cur:
+            return False
+        cur = cur.parent
 
 
 def _get_slugs(
     target: Path,
     rel_key: str,
     index: FactIndex,
-    visited: Optional[set[Path]] = None,
+    visited: Optional[set[str]] = None,
 ) -> set[str]:
     cached = index._markdown_headings_cache.get(rel_key)
     if cached is not None:
         return cached
-    resolved = target.resolve()
     seen = visited if visited is not None else set()
-    if resolved in seen:
+    if rel_key in seen:
         return set()
-    seen.add(resolved)
+    seen.add(rel_key)
     vitepress = _is_vitepress_doc(target, index.root)
     try:
         text = target.read_text(encoding="utf-8", errors="ignore")
@@ -244,7 +258,36 @@ def _generated_nav_target(
     return rel
 
 
-def verify_link(claim: Claim, index: FactIndex, all_rel_paths: list[str]) -> Finding:
+def _fast_resolve_in_repo(
+    rel_posix: str,
+    index: FactIndex,
+    all_rel_set: set[str],
+    dir_set: set[str],
+) -> Optional[tuple[Path, str]]:
+    """Resolve a repo-relative POSIX path against precomputed path sets without syscalls."""
+    clean = rel_posix.rstrip("/")
+    if not clean or clean == ".":
+        return index.root, "."
+    if clean == ".." or clean.startswith("../") or clean.startswith("/"):
+        return None
+    if clean in all_rel_set or clean in dir_set:
+        return index.root / clean, clean
+    if not Path(clean).suffix:
+        for ext in (".md", ".mdx", ".rst"):
+            cand = clean + ext
+            if cand in all_rel_set:
+                return index.root / cand, cand
+    return None
+
+
+def verify_link(
+    claim: Claim,
+    index: FactIndex,
+    all_rel_paths: list[str],
+    *,
+    all_rel_set: Optional[set[str]] = None,
+    dir_set: Optional[set[str]] = None,
+) -> Finding:
     """Verify a relative markdown link and optional `#anchor` fragment."""
     raw = claim.normalized.strip()
     if "#" in raw:
@@ -256,35 +299,70 @@ def verify_link(claim: Claim, index: FactIndex, all_rel_paths: list[str]) -> Fin
     anchor = unquote(anchor).strip()
 
     doc_abs = index.root / claim.doc_path
+    fast_hit: Optional[tuple[Path, str]] = None
     if not path_part:
         target = doc_abs
+        fast_hit = (doc_abs, claim.doc_path)
     else:
         clean_part = _strip_dot_slash(path_part)
-        rel_to_doc = (doc_abs.parent / path_part).resolve()
-        rel_to_root = (index.root / clean_part).resolve()
-        resolved = _resolve_doc_target(rel_to_doc) or _resolve_doc_target(rel_to_root)
-        if resolved is None and (index.root / "public").is_dir():
-            pub_cand = (index.root / "public" / clean_part.lstrip("/")).resolve()
-            resolved = _resolve_doc_target(pub_cand)
-        if resolved is None and (
-            (index.root / "mkdocs.yml").is_file() or (index.root / "mkdocs.yaml").is_file()
-        ):
-            stripped_up = path_part
-            while stripped_up.startswith("../"):
-                stripped_up = stripped_up[3:]
-            docs_dir_ok = (index.root / "docs").is_dir()
-            candidates_mk = [
-                (doc_abs.parent / path_part[3:]).resolve() if path_part.startswith("../") else None,
-                (index.root / "docs" / stripped_up).resolve() if docs_dir_ok else None,
-            ]
-            for mk_cand in candidates_mk:
-                if mk_cand is not None:
-                    resolved = _resolve_doc_target(mk_cand)
-                    if resolved is not None:
-                        break
-        target = resolved if resolved is not None else rel_to_doc
+        if all_rel_set is not None and dir_set is not None:
+            doc_dir = posixpath.dirname(claim.doc_path)
+            norm_doc_rel = posixpath.normpath(
+                f"{doc_dir}/{path_part}" if doc_dir else path_part
+            )
+            fast_hit = _fast_resolve_in_repo(
+                norm_doc_rel, index, all_rel_set, dir_set
+            ) or _fast_resolve_in_repo(clean_part, index, all_rel_set, dir_set)
+            if fast_hit is None and "public" in dir_set:
+                pub_rel = posixpath.normpath(f"public/{clean_part.lstrip('/')}")
+                fast_hit = _fast_resolve_in_repo(pub_rel, index, all_rel_set, dir_set)
+            if fast_hit is None and (
+                "mkdocs.yml" in all_rel_set or "mkdocs.yaml" in all_rel_set
+            ):
+                stripped_up = path_part
+                while stripped_up.startswith("../"):
+                    stripped_up = stripped_up[3:]
+                if path_part.startswith("../"):
+                    up_rel = posixpath.normpath(
+                        f"{doc_dir}/{path_part[3:]}" if doc_dir else path_part[3:]
+                    )
+                    fast_hit = _fast_resolve_in_repo(up_rel, index, all_rel_set, dir_set)
+                if fast_hit is None and "docs" in dir_set:
+                    docs_rel = posixpath.normpath(f"docs/{stripped_up}")
+                    fast_hit = _fast_resolve_in_repo(docs_rel, index, all_rel_set, dir_set)
 
-    if not target.exists():
+        if fast_hit is not None:
+            target = fast_hit[0]
+        else:
+            rel_to_doc = (doc_abs.parent / path_part).resolve()
+            rel_to_root = (index.root / clean_part).resolve()
+            resolved = _resolve_doc_target(rel_to_doc) or _resolve_doc_target(rel_to_root)
+            if resolved is None and (index.root / "public").is_dir():
+                pub_cand = (index.root / "public" / clean_part.lstrip("/")).resolve()
+                resolved = _resolve_doc_target(pub_cand)
+            if resolved is None and (
+                (index.root / "mkdocs.yml").is_file() or (index.root / "mkdocs.yaml").is_file()
+            ):
+                stripped_up = path_part
+                while stripped_up.startswith("../"):
+                    stripped_up = stripped_up[3:]
+                docs_dir_ok = (index.root / "docs").is_dir()
+                candidates_mk = [
+                    (
+                        (doc_abs.parent / path_part[3:]).resolve()
+                        if path_part.startswith("../")
+                        else None
+                    ),
+                    (index.root / "docs" / stripped_up).resolve() if docs_dir_ok else None,
+                ]
+                for mk_cand in candidates_mk:
+                    if mk_cand is not None:
+                        resolved = _resolve_doc_target(mk_cand)
+                        if resolved is not None:
+                            break
+            target = resolved if resolved is not None else rel_to_doc
+
+    if fast_hit is None and not target.exists():
         if raw.startswith("/") and not path_part.startswith("//"):
             return Finding(
                 claim=claim,
@@ -367,7 +445,11 @@ def verify_link(claim: Claim, index: FactIndex, all_rel_paths: list[str]) -> Fin
                 severity="info",
                 message=f"`{raw}` is an RST section reference resolved by Sphinx",
             )
-        label_rel = _myst_labels(index, all_rel_paths).get(path_part)
+        label_rel = (
+            _myst_labels(index, all_rel_paths).get(path_part)
+            if "/" not in path_part
+            else None
+        )
         if label_rel is not None:
             return Finding(
                 claim=claim,
@@ -437,13 +519,19 @@ def verify_link(claim: Claim, index: FactIndex, all_rel_paths: list[str]) -> Fin
             condition="broken_link",
         )
 
-    try:
-        rel_target = target.resolve().relative_to(index.root).as_posix()
-    except ValueError:
-        rel_target = target.as_posix()
+    if fast_hit is not None:
+        rel_target = fast_hit[1]
+    else:
+        try:
+            rel_target = target.resolve().relative_to(index.root).as_posix()
+        except ValueError:
+            rel_target = target.as_posix()
 
     if anchor:
-        if target.is_dir():
+        is_dir_target = (dir_set is not None and rel_target in dir_set) or (
+            fast_hit is None and target.is_dir()
+        )
+        if is_dir_target:
             readme = next(
                 (
                     target / name

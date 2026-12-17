@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+from functools import lru_cache
 from pathlib import Path
 from typing import Optional
 
@@ -36,6 +37,21 @@ _PY_CLI_TRIGGERS = (
 )
 _PY_CFG_TRIGGERS = (b"Config", b"Settings")
 _PY_TRIGGERS = _PY_ENV_TRIGGERS + _PY_CLI_TRIGGERS + _PY_CFG_TRIGGERS
+_PY_NON_PRODUCT_ENV_RE = re.compile(b"environ|getenv")
+
+
+@lru_cache(maxsize=16)
+def _py_trigger_re(kinds: frozenset[str]) -> Optional[re.Pattern[bytes]]:
+    triggers: list[bytes] = []
+    if "env" in kinds:
+        triggers.extend(_PY_ENV_TRIGGERS)
+    if "cli" in kinds:
+        triggers.extend(_PY_CLI_TRIGGERS)
+    if "cfg" in kinds:
+        triggers.extend(_PY_CFG_TRIGGERS)
+    if not triggers:
+        return None
+    return re.compile(b"|".join(re.escape(t) for t in triggers))
 
 
 def extract_python_facts(
@@ -51,28 +67,22 @@ def extract_python_facts(
     kinds = active_kinds if active_kinds is not None else frozenset({"env", "cli", "cfg"})
     if not kinds:
         return []
+    non_product = is_non_product_path(rel_path)
+    if non_product and ("env" not in kinds or env_tokens == ()):
+        return []
     try:
         data = path.read_bytes()
     except OSError:
         return []
 
-    non_product = is_non_product_path(rel_path)
     if non_product:
-        if "env" not in kinds:
-            return []
-        if b"environ" not in data and b"getenv" not in data:
+        if _PY_NON_PRODUCT_ENV_RE.search(data) is None:
             return []
         if env_tokens is not None and not any(tok in data for tok in env_tokens):
             return []
     else:
-        triggers: list[bytes] = []
-        if "env" in kinds:
-            triggers.extend(_PY_ENV_TRIGGERS)
-        if "cli" in kinds:
-            triggers.extend(_PY_CLI_TRIGGERS)
-        if "cfg" in kinds:
-            triggers.extend(_PY_CFG_TRIGGERS)
-        if not any(tok in data for tok in triggers):
+        trig_re = _py_trigger_re(kinds)
+        if trig_re is None or trig_re.search(data) is None:
             return []
 
     tree = parse_bytes(data, lang)

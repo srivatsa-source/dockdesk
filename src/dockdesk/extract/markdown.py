@@ -26,6 +26,14 @@ def _get_md() -> MarkdownIt:
         _MD_TLS.md = md
     return md
 
+
+def _get_heading_md() -> MarkdownIt:
+    md: Optional[MarkdownIt] = getattr(_MD_TLS, "heading_md", None)
+    if md is None:
+        md = MarkdownIt("commonmark").enable("table").disable("inline")
+        _MD_TLS.heading_md = md
+    return md
+
 IGNORE_FILE_RE = re.compile(r"<!--\s*dockdesk-ignore-file\s*-->")
 IGNORE_NEXT_RE = re.compile(r"<!--\s*dockdesk-ignore\s*-->")
 HTML_ANCHOR_RE = re.compile(
@@ -227,12 +235,17 @@ def extract_heading_slugs(content: str, *, vitepress: bool = False) -> set[str]:
     for match in MYST_TARGET_RE.finditer(content):
         slugs.add(match.group(1).lower())
 
-    tokens = _get_md().parse(content)
+    env: dict[str, Any] = {}
+    heading_md = _get_heading_md()
+    full_md = _get_md()
+    tokens = heading_md.parse(content, env)
     i = 0
     while i < len(tokens):
         tok = tokens[i]
         if tok.type == "heading_open" and i + 1 < len(tokens):
             inline_tok = tokens[i + 1]
+            inline_tok.children = []
+            full_md.inline.parse(inline_tok.content, full_md, env, inline_tok.children)
             raw_heading = _inline_plain_text(inline_tok)
             custom = CUSTOM_HEADING_ID_RE.search(raw_heading)
             if custom:

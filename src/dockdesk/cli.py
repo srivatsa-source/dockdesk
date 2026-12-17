@@ -92,6 +92,23 @@ def _run_check_pipeline(
     cfg = load_config(root, cfg_file)
     respect_gitignore = False if no_ignore else cfg.respect_gitignore
 
+    changed: Optional[list[str]] = None
+    if staged:
+        changed = staged_files(root)
+    elif since:
+        changed = changed_files_since(root, since)
+
+    if changed is not None and not changed and not paths:
+        empty_res = VerifyResult(
+            findings=[],
+            all_outcomes=[],
+            total_claims=0,
+            verified_count=0,
+            broken_count=0,
+            unverifiable_count=0,
+        )
+        return root, cfg, [], empty_res, time.perf_counter() - t0
+
     discovered = Discovery(
         root_dir=root,
         include_patterns=cfg.include or None,
@@ -114,12 +131,6 @@ def _run_check_pipeline(
                     if (df == target or target in df.parents) and df not in selected:
                         selected.append(df)
         doc_files = sorted(selected)
-
-    changed: Optional[list[str]] = None
-    if staged:
-        changed = staged_files(root)
-    elif since:
-        changed = changed_files_since(root, since)
 
     if changed is not None and not changed:
         empty_res = VerifyResult(

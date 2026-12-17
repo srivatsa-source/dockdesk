@@ -340,3 +340,64 @@ def test_facts_coverage_branches_and_parallel_manifests(tmp_path: Path) -> None:
     assert idx.has_dynamic_cli and idx.has_dynamic_env
     assert {"K_CONST", "RENAMED", "WITH_DEF"}.issubset(idx.env_vars.keys())
 
+
+def test_stage9_placeholder_env_vars_and_paired_cli_near_misses(tmp_path: Path) -> None:
+    (tmp_path / "pyproject.toml").write_text(
+        '[project]\nname = "cliapp"\n[project.scripts]\nmyhttp = "cliapp:main"\n',
+        encoding="utf-8",
+    )
+    (tmp_path / "cliapp.py").write_text(
+        "import click, os\n"
+        "@click.command()\n"
+        "@click.option('--verbose', is_flag=True)\n"
+        "def main():\n"
+        "    os.getenv('REAL_APP_KEY')\n",
+        encoding="utf-8",
+    )
+    (tmp_path / "package.json").write_text(
+        '{"name": "app", "devDependencies": {"@tauri-apps/cli": "^2.0.0"}}\n',
+        encoding="utf-8",
+    )
+    (tmp_path / "README.md").write_text(
+        "Pass `ENV_VAR` or `VAR_NAME` as your env var name; e.g. `MISSING_APP_KEY`.\n"
+        'Say "where `CUSTOM_VAR` is defined in `app.py`".\n'
+        "Use `myhttp --bogus-opt` and `bun not-installed-bin`.\n",
+        encoding="utf-8",
+    )
+    res = _check(tmp_path)
+    broken = {(f.claim.kind, f.claim.normalized) for f in res.findings}
+    assert ("env_var", "ENV_VAR") not in broken
+    assert ("env_var", "VAR_NAME") not in broken
+    assert ("env_var", "CUSTOM_VAR") not in broken
+    assert ("env_var", "MISSING_APP_KEY") in broken
+    assert ("cli_flag", "--bogus-opt") in broken
+    assert ("cli_command", "bun not-installed-bin") in broken
+
+
+def test_product_file_fact_cache_survives_doc_env_var_edit(tmp_path: Path) -> None:
+    (tmp_path / "app.py").write_text(
+        "import os\nos.getenv('ACTIVE_ENV')\nos.getenv('NEW_DOC_ENV')\n",
+        encoding="utf-8",
+    )
+    doc = tmp_path / "README.md"
+    doc.write_text("Set `ACTIVE_ENV` environment variable.\n", encoding="utf-8")
+    cli_args = [
+        "check", "-C", str(tmp_path), "--no-baseline", "--format", "json", "--fail-on", "never"
+    ]
+    with contextlib.suppress(SystemExit):
+        main.main(args=cli_args, standalone_mode=False)
+    with LinkStore(tmp_path) as store:
+        facts_before = store.load_file_facts()
+    assert facts_before["app.py"][3] == "env"
+
+    # Adding a new env var to docs updates env_tokens sig, but product cache still hits
+    doc.write_text(
+        "Set `ACTIVE_ENV` and `NEW_DOC_ENV` environment variables.\n", encoding="utf-8"
+    )
+    with contextlib.suppress(SystemExit):
+        main.main(args=cli_args, standalone_mode=False)
+    with LinkStore(tmp_path) as store:
+        facts_after = store.load_file_facts()
+    assert facts_after["app.py"][3] == "env"
+    assert any(f.name == "NEW_DOC_ENV" for f in facts_after["app.py"][4])
+

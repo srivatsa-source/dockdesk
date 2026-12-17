@@ -14,6 +14,7 @@ from pathlib import Path
 from dockdesk.discovery import Discovery
 from dockdesk.extract.claims import Claim
 from dockdesk.facts.index import FactIndex
+from dockdesk.verify.engine import verify_claims
 from dockdesk.verify.rules.link import verify_link
 
 
@@ -219,3 +220,27 @@ def test_nav_target_that_is_not_gitignored_still_breaks(tmp_path: Path) -> None:
     _write(tmp_path, "docs/concepts/cert.md", "# Cert\n")
     finding = _run(tmp_path, "docs/concepts/cert.md", "../reference/cli.md#uv")
     assert finding.status == "BROKEN"
+
+
+def test_fast_path_link_resolution_public_mkdocs_and_directory_anchor(tmp_path: Path) -> None:
+    _write(tmp_path, "mkdocs.yml", "site_name: demo\n")
+    _write(tmp_path, "public/assets/logo.png", "png\n")
+    _write(tmp_path, "docs/guide/intro.md", "# Intro\n")
+    _write(tmp_path, "docs/pkg/README.md", "# Pkg Heading\n")
+    _write(
+        tmp_path,
+        "docs/sub/page.md",
+        "[logo](assets/logo.png)\n"
+        "[intro](../guide/intro.md#intro)\n"
+        "[mk](../../guide/intro.md)\n"
+        "[pkg](../pkg#pkg-heading)\n"
+        "[bad](../pkg#missing-anchor)\n",
+    )
+    disc = Discovery(tmp_path).discover()
+    idx = FactIndex.build(tmp_path, disc.code_files)
+    from dockdesk.extract.markdown import extract_claims_from_file
+
+    claims = extract_claims_from_file(tmp_path / "docs/sub/page.md", tmp_path)
+    res = verify_claims(claims, idx, precomputed_paths=disc.all_rel_paths)
+    broken = [f.claim.normalized for f in res.findings]
+    assert broken == ["../pkg#missing-anchor"]

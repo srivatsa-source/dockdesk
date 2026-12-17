@@ -13,6 +13,7 @@ from typing import Optional
 from dockdesk.facts.js_facts import extract_js_facts
 from dockdesk.facts.manifests import extract_manifest_facts
 from dockdesk.facts.python_facts import extract_python_facts
+from dockdesk.facts.treesitter import is_non_product_path
 from dockdesk.models import Fact
 
 PYTHON_EXTS = frozenset({".py", ".pyi"})
@@ -25,6 +26,20 @@ MANIFEST_NAMES = frozenset({
     "schema.json", "pnpm-lock.yaml", "package-lock.json", "yarn.lock",
     "bun.lockb", "bun.lock", "uv.lock", "poetry.lock", "Pipfile.lock",
 })
+
+
+def _fast_rel_posix(path: Path, root: Path, root_prefix: str) -> str:
+    p_str = str(path)
+    if p_str.startswith(root_prefix):
+        rel = p_str[len(root_prefix):]
+        return rel.replace("\\", "/") if "\\" in rel else rel
+    try:
+        return path.relative_to(root).as_posix()
+    except ValueError:
+        try:
+            return path.resolve().relative_to(root).as_posix()
+        except ValueError:
+            return path.as_posix()
 
 
 def _is_manifest(path: Path, rel_posix: str) -> bool:
@@ -124,18 +139,10 @@ class FactIndex:
             if name.strip():
                 idx.cli_names.add(name.strip().lower())
 
-        def _rel(p: Path) -> str:
-            try:
-                return p.relative_to(idx.root).as_posix()
-            except ValueError:
-                try:
-                    return p.resolve().relative_to(idx.root).as_posix()
-                except ValueError:
-                    return p.as_posix()
-
+        root_prefix = str(idx.root) + os.sep
         manifest_items: list[tuple[Path, str]] = []
         for path in code_files:
-            rel_posix = _rel(path)
+            rel_posix = _fast_rel_posix(path, idx.root, root_prefix)
 
             lower_name = path.name.lower()
             if path.name == "package.json":
@@ -186,30 +193,26 @@ class FactIndex:
         else:
             idx = cls.build_manifests(root, code_files, extra_cli_names=extra_cli_names)
 
-        if active_kinds is None and env_tokens is None:
-            scope = "full"
+        if active_kinds is None:
+            base_scope = "full"
+            non_prod_scope = "full"
         else:
-            kind_str = "+".join(sorted(active_kinds)) if active_kinds else "none"
-            if env_tokens is not None:
+            base_scope = "+".join(sorted(active_kinds)) if active_kinds else "none"
+            if env_tokens is not None and "env" in active_kinds:
                 sig = hashlib.sha256(b"|".join(sorted(env_tokens))).hexdigest()[:8]
-                scope = f"{kind_str}:{sig}"
+                non_prod_scope = f"{base_scope}:{sig}"
             else:
-                scope = kind_str
+                non_prod_scope = base_scope
 
         cache = cached_facts or {}
-        pending: list[tuple[Path, str, int, int]] = []
+        pending: list[tuple[Path, str, int, int, str]] = []
+        root_prefix = str(idx.root) + os.sep
 
         for path in code_files:
             sfx = path.suffix.lower()
             if sfx not in PYTHON_EXTS and sfx not in JS_EXTS:
                 continue
-            try:
-                rel_posix = path.relative_to(idx.root).as_posix()
-            except ValueError:
-                try:
-                    rel_posix = path.resolve().relative_to(idx.root).as_posix()
-                except ValueError:
-                    rel_posix = path.as_posix()
+            rel_posix = _fast_rel_posix(path, idx.root, root_prefix)
             try:
                 st = path.stat()
                 mtime_ns = st.st_mtime_ns
@@ -217,42 +220,39 @@ class FactIndex:
             except OSError:
                 continue
 
+            is_non_prod = is_non_product_path(rel_posix)
+            file_scope = non_prod_scope if is_non_prod else base_scope
             cached = cache.get(rel_posix)
             if cached is not None:
                 c_mtime, c_size, _c_hash, c_scope, c_facts = cached
-                if c_mtime == mtime_ns and c_size == file_size and (
-                    c_scope == "full" or c_scope == scope
-                ):
+                scope_ok = (
+                    c_scope == "full"
+                    or c_scope == file_scope
+                    or (
+                        not is_non_prod
+                        and base_scope != "full"
+                        and c_scope.startswith(base_scope + ":")
+                    )
+                )
+                if c_mtime == mtime_ns and c_size == file_size and scope_ok:
                     for fact in c_facts:
                         idx.add_fact(fact)
                     continue
-            pending.append((path, rel_posix, mtime_ns, file_size))
+            pending.append((path, rel_posix, mtime_ns, file_size, file_scope))
 
-        def _parse_one(
-            item: tuple[Path, str, int, int],
-        ) -> tuple[str, int, int, str, list[Fact]]:
-            p, rel, mt, sz = item
-            if p.suffix.lower() in PYTHON_EXTS:
+        for path, rel_posix, mtime_ns, file_size, file_scope in pending:
+            if path.suffix.lower() in PYTHON_EXTS:
                 ff = extract_python_facts(
-                    p, rel, active_kinds=active_kinds, env_tokens=env_tokens
+                    path, rel_posix, active_kinds=active_kinds, env_tokens=env_tokens
                 )
             else:
                 ff = extract_js_facts(
-                    p, rel, active_kinds=active_kinds, env_tokens=env_tokens
+                    path, rel_posix, active_kinds=active_kinds, env_tokens=env_tokens
                 )
             ch = ff[0].content_hash if ff else ""
-            return rel, mt, sz, ch, ff
-
-        if len(pending) > 8:
-            with ThreadPoolExecutor(max_workers=min(8, os.cpu_count() or 4)) as pool:
-                parsed_results = list(pool.map(_parse_one, pending))
-        else:
-            parsed_results = [_parse_one(item) for item in pending]
-
-        for rel, mt, sz, ch, ff in parsed_results:
             for fact in ff:
                 idx.add_fact(fact)
-            idx._new_cache_entries.append((rel, mt, sz, ch, scope, ff))
+            idx._new_cache_entries.append((rel_posix, mtime_ns, file_size, ch, file_scope, ff))
 
         if not skip_git_renames:
             idx.git_renames = (
