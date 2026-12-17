@@ -359,7 +359,7 @@ Full-repo audits are **advisory**. A BROKEN claim is reported as `warning` unles
 | `version` mismatch | 0 / 20 | 0.0% | warning |
 | `config_key`, lockfile mismatch | unmeasured | — | warning |
 
-No condition reaches the threshold, so every finding is a warning and the full-repo summary ends with `(advisory)`. Promotion requires ≥90% precision with `n >= 20` on a fresh held-out set. Change-scoped runs keep a working gate: the GitHub Action defaults to `--fail-on warning` when `since` is set, and the pre-commit hook runs `check --staged --fail-on warning`, so only changed-file claims are reported.
+No condition reaches the threshold, so every finding is a warning and output is advisory (`(advisory)`). Promotion requires ≥90% precision with `n >= 20` on a fresh held-out set. Both full-repo audits and change-scoped runs are advisory: the GitHub Action defaults to `--fail-on never` and reports annotations and a PR comment only, and the pre-commit hook runs `check --staged --fail-on never`. Users who explicitly pass `--fail-on warning` or `--fail-on error` can opt into a blocking exit code.
 
 ## GitHub Actions Integration
 
@@ -400,8 +400,8 @@ jobs:
           since: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
 ```
 
-- When `since` is set, `action.yml` defaults `--fail-on` to `warning` (change-scoped PR gate).
-- On push to `main` (empty `since`), it defaults to an advisory full-repo audit and warms the `.dockdesk/` cache for downstream PRs.
+- When `since` is set, the action still defaults to `--fail-on never`: findings are posted as annotations and a PR comment and do not fail the job.
+- On push to `main` (empty `since`), it runs the same advisory full-repo audit and warms the `.dockdesk/` cache for downstream PRs.
 
 ### Action Inputs (`action.yml`)
 
@@ -409,7 +409,7 @@ jobs:
 |-------|---------|-------------|
 | `paths` | `''` | Optional space-separated doc paths to check |
 | `strict` | `'false'` | Warn on undocumented CLI flags and env vars |
-| `fail-on` | `''` | Threshold (`error`, `warning`, `never`); empty uses `warning` with `since`, else `error` |
+| `fail-on` | `'never'` | Threshold (`error`, `warning`, `never`); defaults to advisory (`never`) |
 | `since` | `''` | Optional git ref to scope checks to impacted claims |
 | `sarif-file` | `'dockdesk.sarif'` | Path to write SARIF 2.1.0 output |
 | `upload-sarif` | `'true'` | Upload SARIF results to GitHub Code Scanning |

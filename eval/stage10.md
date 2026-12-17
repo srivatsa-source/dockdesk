@@ -38,7 +38,7 @@ Evaluated on 8 repos (`psf/black`, `pypa/pip`, `pytest-dev/pytest`, `python/mypy
 
 ## 4. Confidence Tiers (`src/dockdesk/verify/tiers.py`, `eed4b04`, `05b7557`, `8f5bd79`)
 
-Policy: only `(kind, condition)` pairs with `>= 90%` precision on non-tuning data emit `error`; all other conditions emit `warning` and full-repo output is tagged `(advisory)`. Change-scoped runs keep enforcement via `--fail-on warning` (`action.yml` when `since` is set, `.pre-commit-hooks.yaml` for `--staged`).
+Policy: only `(kind, condition)` pairs with `>= 90%` precision on non-tuning data emit `error`; all other conditions emit `warning` and output is tagged `(advisory)`. All runs, including change-scoped ones, are advisory by default: `action.yml` defaults to `--fail-on never` and `.pre-commit-hooks.yaml` runs `check --staged --fail-on never`.
 
 | Condition | Non-Tuning TP / n | Precision | Tier |
 |---|---:|---:|---|
