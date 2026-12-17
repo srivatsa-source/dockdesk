@@ -73,11 +73,31 @@ def _select_relevant_manifests(
     return [f for f in pool if len(Path(f.file.replace("\\", "/")).parts) <= 2]
 
 
+def _version_subject_is_project(claim: Claim) -> bool:
+    explicit = claim.metadata.get("project_subject")
+    if isinstance(explicit, bool):
+        return explicit
+    return bool(
+        re.search(
+            r"\b(?:require(?:s|d|ing)?|support(?:s|ed|ing)?|install(?:s|ed|ing)?)\b",
+            claim.raw_text,
+            re.I,
+        )
+    )
+
+
 def verify_version(claim: Claim, index: FactIndex) -> Finding:
     """Verify a documented runtime version requirement against manifests."""
     if ":" not in claim.normalized:
         return Finding(
             claim=claim, status="UNVERIFIABLE", severity="info", message="invalid version claim"
+        )
+    if not _version_subject_is_project(claim):
+        return Finding(
+            claim=claim,
+            status="UNVERIFIABLE",
+            severity="info",
+            message="version claim subject is not the project requirement",
         )
 
     runtime, doc_spec = claim.normalized.split(":", 1)

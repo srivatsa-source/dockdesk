@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import difflib
+import re
 from typing import Optional
 
 from dockdesk.extract.claims import Claim
@@ -70,8 +71,29 @@ def _verify_against_map(
     )
 
 
+_SKIP_DOC_CONTEXT_RE = re.compile(
+    r"(?:^|[^a-z])(?:migration|migrations|migrating|migrate|upgrade|upgrades|upgrading|"
+    r"tutorial|tutorials|example|examples)(?:[^a-z]|$)",
+    re.I,
+)
+
+
+def _is_migration_tutorial_or_example_doc(claim: Claim) -> bool:
+    if _SKIP_DOC_CONTEXT_RE.search(claim.doc_path):
+        return True
+    heading = str(claim.metadata.get("heading", ""))
+    return bool(heading and _SKIP_DOC_CONTEXT_RE.search(heading))
+
+
 def verify_cli_command(claim: Claim, index: FactIndex) -> Finding:
     """Verify a documented CLI runner or subcommand claim."""
+    if _is_migration_tutorial_or_example_doc(claim):
+        return Finding(
+            claim=claim,
+            status="UNVERIFIABLE",
+            severity="info",
+            message="CLI command in migration/upgrade/tutorial/example documentation",
+        )
     parts = claim.normalized.split()
     if len(parts) < 2:
         return Finding(
@@ -109,6 +131,20 @@ def verify_cli_command(claim: Claim, index: FactIndex) -> Finding:
                 status="UNVERIFIABLE",
                 severity="info",
                 message=f"direct script file execution `{script_name}`",
+            )
+        if (
+            not explicit_run
+            and script_name not in index.scripts
+            and script_name not in index.js_bins
+        ):
+            return Finding(
+                claim=claim,
+                status="UNVERIFIABLE",
+                severity="info",
+                message=(
+                    f"`{head} {script_name}` targets a binary not defined in this "
+                    "repository's package.json"
+                ),
             )
         return _verify_against_map(
             claim, "package.json script", script_name, index.scripts, "package.json"

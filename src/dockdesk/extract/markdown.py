@@ -188,6 +188,10 @@ _PATTERN_EXAMPLE_LINE_RE = re.compile(
 )
 _PKG_RUNNER_RE = re.compile(r"\b(?:uv|pip|pipx|poetry|npm|pnpm|yarn|bun)\b", re.I)
 _PKG_RUNNER_FLAGS = frozenset({"--with", "--frozen", "--editable", "--upgrade"})
+_PROJECT_VERSION_SUBJECT_RE = re.compile(
+    r"\b(?:require(?:s|d|ing)?|support(?:s|ed|ing)?|install(?:s|ed|ing)?)\b",
+    re.I,
+)
 
 
 def github_slug(heading_text: str) -> str:
@@ -682,11 +686,17 @@ def _extract_config_keys(lang: str, block_text: str) -> list[str]:
 
 
 def _extract_versions_from_text(
-    text: str, doc_path: str, line_num: int, claims: list[Claim]
+    text: str,
+    doc_path: str,
+    line_num: int,
+    claims: list[Claim],
+    context: str = "",
 ) -> None:
     """Extract runtime version claims from prose when stated as requirements."""
     # Skip prose describing language history ("in Python 3.12", "added in Node 18")
     lower = text.lower()
+    subject_text = context or text
+    project_subject = bool(_PROJECT_VERSION_SUBJECT_RE.search(subject_text))
     if (
         re.search(r"\b(added in|introduced in|since python|in python \d)\b", lower)
         and "require" not in lower
@@ -746,6 +756,7 @@ def _extract_versions_from_text(
                         "runtime": runtime,
                         "version": ver,
                         "operator": op or ("+" if plus else ""),
+                        "project_subject": project_subject,
                     },
                 )
             )
@@ -976,7 +987,12 @@ def extract_claims_from_file(
                                     raw_text=src,
                                     normalized=f"{rt}:>={ver}" if has_plus else f"{rt}:=={ver}",
                                     confidence=0.95,
-                                    metadata={"runtime": rt, "version": ver, "badge": True},
+                                    metadata={
+                                        "runtime": rt,
+                                        "version": ver,
+                                        "badge": True,
+                                        "project_subject": True,
+                                    },
                                 )
                             )
                 elif child.type == "code_inline":
@@ -995,7 +1011,10 @@ def extract_claims_from_file(
                                     raw_text=code_txt,
                                     normalized=cli_cmd,
                                     confidence=0.95,
-                                    metadata={"cli": matched_cli or ""},
+                                    metadata={
+                                        "cli": matched_cli or "",
+                                        "heading": current_heading,
+                                    },
                                 )
                             )
                         for fl in flags:
@@ -1008,7 +1027,10 @@ def extract_claims_from_file(
                                     raw_text=code_txt,
                                     normalized=fl,
                                     confidence=0.95,
-                                    metadata={"cli": matched_cli or ""},
+                                    metadata={
+                                        "cli": matched_cli or "",
+                                        "heading": current_heading,
+                                    },
                                 )
                             )
                         if cli_cmd or flags:
@@ -1110,7 +1132,9 @@ def extract_claims_from_file(
                             )
                         )
                 elif child.type == "text" and not is_changelog:
-                    _extract_versions_from_text(child.content, rel_doc, cur_line, claims)
+                    _extract_versions_from_text(
+                        child.content, rel_doc, cur_line, claims, context=line_text
+                    )
 
         i += 1
 
@@ -1228,7 +1252,7 @@ def _extract_rst_claims(
         if _is_suppressed(ignored_lines, ln, ln):
             continue
         if not is_changelog:
-            _extract_versions_from_text(line, rel_doc, ln, claims)
+            _extract_versions_from_text(line, rel_doc, ln, claims, context=line)
         for m in rst_link_re.finditer(line):
             href = m.group(1).strip()
             # Skip RST named hyperlink targets like `<contrib_>` (`.. _contrib: https://...`)

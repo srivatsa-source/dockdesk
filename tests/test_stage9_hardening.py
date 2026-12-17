@@ -361,7 +361,8 @@ def test_stage9_placeholder_env_vars_and_paired_cli_near_misses(tmp_path: Path) 
     (tmp_path / "README.md").write_text(
         "Pass `ENV_VAR` or `VAR_NAME` as your env var name; e.g. `MISSING_APP_KEY`.\n"
         'Say "where `CUSTOM_VAR` is defined in `app.py`".\n'
-        "Use `myhttp --bogus-opt` and `bun not-installed-bin`.\n",
+        "Use `myhttp --bogus-opt`, `bun not-installed-bin`, and "
+        "`npm run not-installed-script`.\n",
         encoding="utf-8",
     )
     res = _check(tmp_path)
@@ -371,7 +372,8 @@ def test_stage9_placeholder_env_vars_and_paired_cli_near_misses(tmp_path: Path) 
     assert ("env_var", "CUSTOM_VAR") not in broken
     assert ("env_var", "MISSING_APP_KEY") in broken
     assert ("cli_flag", "--bogus-opt") in broken
-    assert ("cli_command", "bun not-installed-bin") in broken
+    assert ("cli_command", "bun not-installed-bin") not in broken
+    assert ("cli_command", "npm run not-installed-script") in broken
 
 
 def test_product_file_fact_cache_survives_doc_env_var_edit(tmp_path: Path) -> None:

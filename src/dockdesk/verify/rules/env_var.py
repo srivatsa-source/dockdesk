@@ -9,6 +9,7 @@ from dockdesk.extract.claims import Claim
 from dockdesk.facts.index import FactIndex
 from dockdesk.facts.treesitter import is_non_product_path
 from dockdesk.models import EditSuggestion, Finding
+from dockdesk.verify.similarity import token_set_matches
 
 _COMMON_ENV_SUFFIXES = (
     "_ACCESS_TOKEN",
@@ -43,7 +44,9 @@ _FRAMEWORK_ENV_PREFIXES = ("NUXT_", "NEXT_PUBLIC_", "VITE_", "EXPO_PUBLIC_", "RE
 
 def _close_env_match(name: str, all_env: list[str], index: FactIndex) -> list[str]:
     cutoff = 0.84 if index.has_dynamic_env else 0.78
-    close = difflib.get_close_matches(name, all_env, n=1, cutoff=cutoff)
+    close = token_set_matches(name, all_env)[:1]
+    if not close:
+        close = difflib.get_close_matches(name, all_env, n=1, cutoff=cutoff)
     if close:
         best = close[0]
         if any(name == f"{pfx}{best}" for pfx in _FRAMEWORK_ENV_PREFIXES):
