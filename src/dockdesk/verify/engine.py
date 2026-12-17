@@ -15,10 +15,7 @@ from dockdesk.discovery import ALWAYS_SKIP_DIRS, load_gitignore_spec
 from dockdesk.extract.claims import Claim, ClaimKind
 from dockdesk.facts.index import FactIndex
 from dockdesk.models import Finding
-from dockdesk.verify.rules.agent_file import (
-    find_agent_staleness_warnings,
-    verify_agent_lockfile,
-)
+from dockdesk.verify.rules.agent_file import verify_agent_lockfile
 from dockdesk.verify.rules.cli_command import verify_cli_command
 from dockdesk.verify.rules.cli_flag import verify_cli_flag
 from dockdesk.verify.rules.config_key import verify_config_key
@@ -167,8 +164,6 @@ def verify_claims(
             continue
 
         all_outcomes.append(finding)
-
-    all_outcomes.extend(find_agent_staleness_warnings(all_outcomes, index))
 
     if use_strict:
         all_outcomes.extend(find_undocumented_facts(claims, index, env_ignore))

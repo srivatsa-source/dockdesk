@@ -65,7 +65,7 @@ def test_agent_file_lockfile_mismatch_and_near_miss(tmp_path: Path) -> None:
     assert finding["suggestion"]["new_text"] == "pnpm"
 
 
-def test_agent_file_git_staleness_warning(tmp_path: Path) -> None:
+def test_agent_file_verified_claim_has_no_staleness_warning(tmp_path: Path) -> None:
     _init_git_repo(tmp_path)
     (tmp_path / "pyproject.toml").write_text(
         '[project]\nname = "demo"\n[project.scripts]\ndemo = "cli:main"\n',
@@ -96,28 +96,12 @@ def test_agent_file_git_staleness_warning(tmp_path: Path) -> None:
         },
     )
 
-    # Same-commit check has no staleness warning
     runner = CliRunner()
     r_clean = runner.invoke(main, ["check", "-C", str(tmp_path), "--fail-on", "warning"])
     assert r_clean.exit_code == 0
 
-    # Updating a living doc file (HANDOFF.md) does not trigger code staleness
-    (tmp_path / "HANDOFF.md").write_text("# Handoff updated\n", encoding="utf-8")
-    _git(tmp_path, "add", "HANDOFF.md")
-    _git(
-        tmp_path,
-        "commit",
-        "-m",
-        "update handoff doc",
-        env={
-            "GIT_AUTHOR_DATE": "2025-01-15T00:00:00Z",
-            "GIT_COMMITTER_DATE": "2025-01-15T00:00:00Z",
-        },
-    )
-    r_doc_only = runner.invoke(main, ["check", "-C", str(tmp_path), "--fail-on", "warning"])
-    assert r_doc_only.exit_code == 0
-
-    # Later commit modifies cli.py without updating AGENTS.md
+    # Later commit modifies cli.py without removing --fast: no finding may be emitted
+    # for a claim whose evidence still exists.
     (tmp_path / "cli.py").write_text(
         "import click\n@click.command()\n@click.option('--fast', is_flag=True)\n"
         "@click.option('--extra', is_flag=True)\n"
@@ -136,13 +120,13 @@ def test_agent_file_git_staleness_warning(tmp_path: Path) -> None:
         },
     )
 
-    r_stale = runner.invoke(
+    r_after = runner.invoke(
         main, ["check", "-C", str(tmp_path), "--fail-on", "warning", "--format", "json"]
     )
-    assert r_stale.exit_code == 1
-    payload = json.loads(r_stale.output)
-    assert payload["summary"]["warnings"] == 1
-    assert "stale" in payload["findings"][0]["message"]
+    assert r_after.exit_code == 0
+    payload = json.loads(r_after.output)
+    assert payload["summary"]["warnings"] == 0
+    assert payload["findings"] == []
 
 
 def test_impact_since_staged_and_link_store(tmp_path: Path) -> None:

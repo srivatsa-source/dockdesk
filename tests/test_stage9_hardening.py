@@ -206,7 +206,7 @@ def test_code_side_decoys_in_comments_and_strings_still_flagged(tmp_path: Path) 
 
 def test_treesitter_helpers_git_renames_large_fuzzy_and_warm_cache(tmp_path: Path) -> None:
     # Exercise parse_source, iter_nodes, strip_quotes, parallel >8 files, cache hit,
-    # >400 paths _fast_close_path / _fast_close_link, and multi-commit git staleness/renames.
+    # >400 paths _fast_close_path / _fast_close_link, and multi-commit git renames.
     assert strip_quotes("f'hello'") == "hello"
     assert strip_quotes('rf"raw"') == "raw"
 
@@ -249,7 +249,7 @@ def test_treesitter_helpers_git_renames_large_fuzzy_and_warm_cache(tmp_path: Pat
     js_dummy.write_text("process.env.FOO;\n", encoding="utf-8")
     assert extract_js_facts(js_dummy, "tests/dummy.js", env_tokens=(b"NO_HIT",)) == []
 
-    # Initialize git repo with 2 commits so git_renames & agent staleness run
+    # Initialize git repo with 2 commits so git_renames runs
     git_env = {
         "GIT_AUTHOR_DATE": "2024-01-01T00:00:00Z",
         "GIT_COMMITTER_DATE": "2024-01-01T00:00:00Z",
