@@ -7,19 +7,18 @@ every work session. Never claim a result here without the command that proves it
 
 ## Current commit / publication state
 
-- Local branch `main` is at `26acfaa` (the Step 5 eval-results commit) on top of frozen ruleset commit/tag `postgate-rules-frozen` (`d6c9454`); the four post-gate code commits since `f1c309d` are:
+- Frozen ruleset: `postgate-rules-frozen` (`d6c945455df67b0a48826e4ec0e583236fe7874e`, tag and commit). The four post-gate code commits since `f1c309d` are:
   - `464a841` — Action and pre-commit hooks advisory by default
   - `6bbece1` — remove agent-file recency staleness heuristic
   - `c06e9e6` — TUNED near-miss fixes for `version`, `cli_command`, token-set suggestions
   - `d6c9454` — diff-driven `--since` / `--staged` identifier scanner (no full `FactIndex` in this mode)
-- The Step 6 eval-results commit touches only `eval/` and `HANDOFF.md`; the frozen ruleset is `postgate-rules-frozen` at `d6c9454`. Existing `rules-frozen` (`ee08d25`), `v3.3.0-legacy`, `round3-frozen`, `round3-measured`, and branch `legacy-v3` are untouched.
-- Pushed to `origin/v4` and tag `postgate-rules-frozen` in the post-gate autopsy:
+- `69bad05` = `eval(postgate): complete frozen-ruleset autopsy and stop recommendation`; touches only `HANDOFF.md`, `eval/postgate_autopsy_*`, and `eval/human_review_fp_sample.csv`. Pushed to `origin/v4` only (pasted output):
   ```
   To https://github.com/srivatsa-source/dockdesk.git
-     f1c309d..26acfaa  HEAD -> v4
-   * [new tag]         postgate-rules-frozen -> postgate-rules-frozen
+     26acfaa..69bad05  69bad05fd81c973c286345d015b3666ec8979e2d -> v4
   ```
-  Remote verification: `refs/heads/v4` = `26acfaa91239207888f2a42707ccbc51f971f422`; `refs/tags/postgate-rules-frozen` = `d6c945455df67b0a48826e4ec0e583236fe7874e`. Nothing was pushed to `main`.
+  Remote verification: `refs/heads/v4` = `69bad05fd81c973c286345d015b3666ec8979e2d`; `refs/tags/postgate-rules-frozen` = `d6c945455df67b0a48826e4ec0e583236fe7874e`; `refs/tags/v3.3.0-legacy` = `927a2e906ccd57ae999985677e76a9f010f09503`. Nothing was pushed to `main`; remote `main` remains `927a2e9`. Local branch `main` is the working branch for the v4 line; the push target is `origin/v4` only.
+- Wrap-up docs commit on top of `69bad05` (docs/eval only, pushed to `origin/v4` only): `README.md`, `POSTMORTEM.md`, `BENCHMARK.md`, `BRANCH_PLAN.md`, `HANDOFF.md`, `eval/human_review_fp_sample.csv`, `eval/human_review_fp_sample_summary.json`, `eval/postgate_per_commit_precision.json`. No `src/`, test, or rule changes. Existing `rules-frozen` (`ee08d25`), `v3.3.0-legacy`, `round3-frozen`, `round3-measured`, and branch `legacy-v3` are untouched.
 - Step 5 finished; Step 6 kill criteria applied; post-gate autopsy completed (analysis only). Stopped after Step 5: no Phase 3 and no new rules were added.
 
 ## Post-gate remediation (Steps 1–4)
@@ -72,13 +71,21 @@ every work session. Never claim a result here without the command that proves it
   - `generic_flag_env_collision`: `3` (uv Docker `--progress` `1`, task schema `NODE_ENV` `2`)
 - Hypothesis tests: (a) generic/ambiguous identifiers confirmed and dominant (`67` generic stem + `13` moved-link suffix + `3` collision + `36` flag-literal lookup misses); (b) moved-doc rename/updated links confirmed (`13` rows; old basename matches inside new relative link because path regex treats `/` and `.` as boundaries); (c) same-PR later doc update not confirmed: whole-PR rerun reduced `45` side-branch sample commits from `11` original findings to `1` surviving finding (`pre-commit` TP); pydantic `5285ff99af` `10` original (3 agent-TP + 7 FP) -> `0` at merge `521fa9948d` because the merged PR adds `src/pydantic_clai2/pyproject.toml` at `>=3.10` rather than changing `>=3.11`; next-10 first-parent check on all `15` finding commits found `15` doc-touching descendants, none same-PR, flagged lines unchanged at merge; (d) historical/example/context confirmed (`76/192`, including `62` example template + `4` historical + `3` flag/env collision + `7` sibling-package runtime scope).
 - PR-level rerun: checked out full merge `M` in read-only analysis worktree and ran frozen scanner with `--since M^1` for all `45` side-branch sample commits across `9` repos (`0` errors): `11` original findings -> `1` (`pre-commit/pre-commit d3883ce7f7` TP survives). Combined sample after rerun: `1666` findings, `5` TP, `1661` FP, raw precision `5/1666 = 0.3001%` (Wilson 95% `0.1283%-0.7007%`), still far below `90%`. Artifacts: `eval/postgate_autopsy_pr_rerun.json`, `eval/postgate_autopsy_pr_rerun_rows.csv`, `eval/postgate_autopsy_topology.json`, `eval/postgate_autopsy_followup_commits.json`.
-- Human-review sample: `eval/human_review_fp_sample.csv` has `30` deterministic random non-llm FP rows (seed `20261218`, pool `192`, sorted before sampling); columns omit `agent_label`, `agent_confidence`, `agent_notes`; `verdict` blank on all `30` rows.
+- Human-review sample: `eval/human_review_fp_sample.csv` has `30` deterministic random non-llm FP rows (seed `20261218`, pool `192`, sorted before sampling); columns omit `agent_label`, `agent_confidence`, `agent_notes`. Independent human-in-the-loop check (Claude as second labeler) labeled `29` FP, `1` UNCLEAR, `0` TP (Wilson 95% upper bound for TP rate `11.4%`); the `30` rows come from `8` commits in `5` repos, so they are clustered. Root cause groups: generic path stem or word `14`, moved documentation link suffix `2`, completion-script flag literal `3`, user-repo template path `7`, historical or plugin-migration context `3`, runtime version scope (UNCLEAR) `1`. CSV has `verdict`, `review_note`, and `root_cause_group`; summary in `eval/human_review_fp_sample_summary.json`.
 - Fixability under 2 days: `116/192 = 60.42%` plausibly fixable (generic path stem `67`, flag literal lookup `36`, moved-link suffix `13`); `76/192 = 39.58%` inherent/context-dependent (example template `62`, runtime scope `7`, historical `4`, flag/env collision `3`). Even fixing all `1476` parse-failure rows plus all `116` bounded non-llm FPs leaves `8` TP / (`8` TP + `76` inherent FP) = `8/84 = 9.52%` raw precision, still below the `90%` kill threshold.
 - **Autopsy recommendation: STOP and wait. No bounded retry.** Kill decision stands; frozen ruleset remains `postgate-rules-frozen` at `d6c9454`. Summary artifact: `eval/postgate_autopsy_summary.json`.
 
+## Wrap-up documentation and branch plan (docs/eval only)
+
+- `POSTMORTEM.md`: plain postmortem with what DockDesk was; method (frozen ruleset, tuned vs untuned, pre-registered kill criteria); results table with per-commit (PR-comment) precision next to row-level precision, each row with n, rate, Wilson 95% CI, and an `eval/` source path; what worked; what failed and why; base-rate argument; human FP-sample check (`29` FP, `1` UNCLEAR, `0` TP; Wilson upper `11.4%`; `8` commits in `5` repos; lesson "path matching needs path-shaped tokens, not words"); and what I would do differently. Every tuned number is marked TUNED; numbers come from `eval/`.
+- `BENCHMARK.md`: consolidated precision and recall tables with n and Wilson CIs, all `22` precision repos, `23` fresh recall repos, `6` TUNED recall repos, TUNED labels, and links to `eval/` artifacts.
+- `README.md`: leads with "research prototype, advisory only, not recommended as a CI gate"; 3-line quickstart; links to `POSTMORTEM.md` and `BENCHMARK.md`; honest limitations. Stale v3 claims removed (Ollama/dashboard/TUI/Discord description, `93.4%`, "seamless", blocking-gate wording).
+- `BRANCH_PLAN.md`: prepared only, not merged. Confirms remote tag `v3.3.0-legacy` exists at `927a2e9` (pushed during wrap-up); local `legacy-v3` stays at `927a2e9`; no remote `legacy-v3` branch exists. `main` would lose `132` v3 files / `6,598,611` bytes (v3 CLI, TUI, dashboard, Discord, tests, root files). v4 tracked content at `69bad05`: `221` files / `6,590,004` bytes, of which `eval/` is `157` files / `6,115,146` bytes; largest tracked file is `eval/human_review.csv` (`1,116,631` bytes). Ignored local `.eval-cache/` is `4949.52` MiB.
+- New eval artifacts: `eval/postgate_per_commit_precision.json` (per-commit `3/15` finding commits with any TP; TP base `3/176`; pure-FP false alarms `12/176` all or `11/176` excluding the parse-failure commit) and `eval/human_review_fp_sample_summary.json`. Frozen ruleset untouched (`postgate-rules-frozen` = `d6c9454`).
+
 ## Final verification
 
-- `python -m pytest -o addopts="" -q` → `98 passed in 11.61s`
+- `python -m pytest -o addopts="" -q` → `98 passed in 10.10s`
 - `python -m ruff check .` → `All checks passed!`
 - `python -m mypy src` → `Success: no issues found in 40 source files`
-- `python -m dockdesk check . --fail-on never` → `0 error(s), 0 warning(s) across 2 doc file(s) in 0.33s`
+- `python -m dockdesk check . --fail-on never` → `0 error(s), 0 warning(s) across 2 doc file(s) in 0.03s`

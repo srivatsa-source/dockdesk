@@ -1,0 +1,75 @@
+{
+  "source_files": [
+    "eval/human_review.csv",
+    "eval/postgate_since_fresh_commits.json",
+    "eval/postgate_step5_summary.json"
+  ],
+  "sample_commits": 176,
+  "same_repos": 22,
+  "commits_with_findings": 15,
+  "per_commit_precision_any_tp_over_commits_with_findings": {
+    "caught": 3,
+    "n": 15,
+    "rate": 0.2,
+    "wilson_95": [
+      0.07047420643610414,
+      0.4518593533465045
+    ]
+  },
+  "per_commit_tp_base_rate": {
+    "caught": 3,
+    "n": 176,
+    "rate": 0.017045454545454544,
+    "wilson_95": [
+      0.0058135373431719845,
+      0.048910175079315346
+    ]
+  },
+  "false_alarm_only_commits_all": {
+    "count": 12,
+    "n": 176,
+    "rate": 0.06818181818181818,
+    "wilson_95": [
+      0.0394293955633289,
+      0.11538239436736565
+    ]
+  },
+  "false_alarm_only_commits_excluding_parse_failure": {
+    "count": 11,
+    "n": 176,
+    "rate": 0.0625,
+    "wilson_95": [
+      0.03525364896634978,
+      0.10843724346343286
+    ]
+  },
+  "nonllm_commits_with_findings": 14,
+  "nonllm_per_commit_precision": {
+    "caught": 3,
+    "n": 14,
+    "rate": 0.21428571428571427,
+    "wilson_95": [
+      0.0757124833691637,
+      0.4758972377320828
+    ]
+  },
+  "row_level_precision": {
+    "caught": 8,
+    "n": 1676,
+    "rate": 0.00477326968973747,
+    "wilson_95": [
+      0.002420624234880862,
+      0.009390965619781623
+    ]
+  },
+  "nonllm_row_level_precision": {
+    "caught": 8,
+    "n": 200,
+    "rate": 0.04,
+    "wilson_95": [
+      0.02040538715065641,
+      0.07693293829419882
+    ]
+  },
+  "base_rate_argument": "3/176 TP commits (1.70%) implies a <= 0.19% per-commit false-alarm rate for 90% comment precision; measured 12/176 (6.82%) all pure-FP commits or 11/176 (6.25%) excluding the parse-failure commit."
+}

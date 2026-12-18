@@ -1,0 +1,26 @@
+{
+  "source": "eval/human_review_fp_sample.csv",
+  "labeler": "independent human-in-the-loop check (Claude as second labeler)",
+  "sample_rows": 30,
+  "tp": 0,
+  "fp": 29,
+  "unclear": 1,
+  "tp_rate": 0.0,
+  "wilson_95_for_tp": [
+    -0.0,
+    0.113517
+  ],
+  "wilson_95_upper_tp": 0.113517,
+  "commits": 8,
+  "repos": 5,
+  "root_cause_groups": {
+    "completion_script_flag_literal": 3,
+    "generic_path_stem_or_word": 14,
+    "historical_or_plugin_context": 3,
+    "moved_doc_link_suffix": 2,
+    "runtime_version_scope_unclear": 1,
+    "user_repo_template_path": 7
+  },
+  "clustering_caveat": "30 rows come from 8 commits in 5 repos; rows are clustered by commit, so they are not 30 independent observations.",
+  "lesson": "path matching needs path-shaped tokens, not words"
+}
