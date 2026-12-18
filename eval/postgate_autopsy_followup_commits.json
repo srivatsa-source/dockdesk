@@ -1,0 +1,2250 @@
+{
+  "finding_commits": [
+    {
+      "repo": "openai/openai-agents-python",
+      "sha": "12ce34d8438d6f1f7c964a261b89e069e8a0b3d3",
+      "short": "12ce34d8438d",
+      "subject": "feat(sandbox): remove Runloop provider (#5369)",
+      "topology": "squash_pr_subject",
+      "merge_sha": null,
+      "flagged_docs": 4,
+      "flagged_rows": 4,
+      "mainline_ref": "origin/main",
+      "mainline_tip": "6afdd47b4fab14d61e0e6f7c002e6ec9b36fcd71",
+      "later_in_pr": [],
+      "next10_all": [
+        {
+          "sha": "64cd5dfc5a1579870dcbed0ea42b27aa84033fee",
+          "date": "2026-10-19 17:14:50 +0000",
+          "subject": "docs(sandbox): remove Runloop provider guidance (#5370)"
+        },
+        {
+          "sha": "841dfdd938bfd4ca052475eb76d6245a356868e0",
+          "date": "2026-10-22 00:26:59 +0000",
+          "subject": "[sandbox-hardening] Avoid loading startup files during workspace operations (#5406)"
+        },
+        {
+          "sha": "97c8288bc6e97d69f45fc3732f1cf236b321d125",
+          "date": "2026-10-22 19:47:19 +0000",
+          "subject": "fix(deps): bump mcp from 2.0.0 to 2.2.0 (#5393)"
+        },
+        {
+          "sha": "452c5bda2e481fe21120ec69232e87c83a7d66f5",
+          "date": "2026-10-22 19:56:51 +0000",
+          "subject": "fix(deps): update twilio requirement from <10,>=9.11.2 to >=9.12.0,<10 in /examples/realtime/twilio (#5397)"
+        },
+        {
+          "sha": "0e54e4b6ce2aaa96ff917a978ec8774eb7ab85f1",
+          "date": "2026-10-22 19:56:58 +0000",
+          "subject": "fix(deps): update openai requirement from <4,>=3.26.0 to >=3.29.0,<4 in /examples/realtime/twilio_sip (#5398)"
+        },
+        {
+          "sha": "6bfa5ff5be83d80bb3de4be4a61bd589289c99f2",
+          "date": "2026-10-22 19:57:04 +0000",
+          "subject": "fix(deps): update fastapi requirement from >=0.142.2 to >=0.143.0 in /examples/realtime/twilio_sip (#5399)"
+        },
+        {
+          "sha": "442d0ea112e62e3423d3e93478532424f71b3f8a",
+          "date": "2026-10-22 19:57:16 +0000",
+          "subject": "fix(deps-dev): bump aiohttp from 3.14.3 to 3.14.5 (#5403)"
+        },
+        {
+          "sha": "e2de6a8f2c61ea3818f582fc74c8f8a8da9830b2",
+          "date": "2026-10-22 20:30:09 +0000",
+          "subject": "fix(deps): bump mcp from 2.0.0 to 2.3.0 (#5404)"
+        },
+        {
+          "sha": "0dc4cf152bff1f50bdc0e41f28808563406545b2",
+          "date": "2026-10-22 21:39:28 +0000",
+          "subject": "fix(deps-dev): bump playwright from 1.50.0 to 1.63.0 (#5402)"
+        },
+        {
+          "sha": "e00ea5c2d416fb723c66d741b2bd67c541c454a0",
+          "date": "2026-10-26 20:56:30 +0000",
+          "subject": "docs(mcp): clarify timeouts and constructor options (#5417)"
+        }
+      ],
+      "next10_touching_docs": [
+        {
+          "sha": "64cd5dfc5a1579870dcbed0ea42b27aa84033fee",
+          "subject": "docs(sandbox): remove Runloop provider guidance (#5370)",
+          "docs": [
+            "docs/sandbox/clients.md"
+          ]
+        },
+        {
+          "sha": "841dfdd938bfd4ca052475eb76d6245a356868e0",
+          "subject": "[sandbox-hardening] Avoid loading startup files during workspace operations (#5406)",
+          "docs": []
+        },
+        {
+          "sha": "97c8288bc6e97d69f45fc3732f1cf236b321d125",
+          "subject": "fix(deps): bump mcp from 2.0.0 to 2.2.0 (#5393)",
+          "docs": []
+        },
+        {
+          "sha": "452c5bda2e481fe21120ec69232e87c83a7d66f5",
+          "subject": "fix(deps): update twilio requirement from <10,>=9.11.2 to >=9.12.0,<10 in /examples/realtime/twilio (#5397)",
+          "docs": []
+        },
+        {
+          "sha": "0e54e4b6ce2aaa96ff917a978ec8774eb7ab85f1",
+          "subject": "fix(deps): update openai requirement from <4,>=3.26.0 to >=3.29.0,<4 in /examples/realtime/twilio_sip (#5398)",
+          "docs": []
+        },
+        {
+          "sha": "6bfa5ff5be83d80bb3de4be4a61bd589289c99f2",
+          "subject": "fix(deps): update fastapi requirement from >=0.142.2 to >=0.143.0 in /examples/realtime/twilio_sip (#5399)",
+          "docs": []
+        },
+        {
+          "sha": "442d0ea112e62e3423d3e93478532424f71b3f8a",
+          "subject": "fix(deps-dev): bump aiohttp from 3.14.3 to 3.14.5 (#5403)",
+          "docs": []
+        },
+        {
+          "sha": "e2de6a8f2c61ea3818f582fc74c8f8a8da9830b2",
+          "subject": "fix(deps): bump mcp from 2.0.0 to 2.3.0 (#5404)",
+          "docs": []
+        },
+        {
+          "sha": "0dc4cf152bff1f50bdc0e41f28808563406545b2",
+          "subject": "fix(deps-dev): bump playwright from 1.50.0 to 1.63.0 (#5402)",
+          "docs": []
+        },
+        {
+          "sha": "e00ea5c2d416fb723c66d741b2bd67c541c454a0",
+          "subject": "docs(mcp): clarify timeouts and constructor options (#5417)",
+          "docs": []
+        }
+      ],
+      "pr_later_touching_docs": [],
+      "next10_first_parent_count": 10,
+      "next10_total_available": 126
+    },
+    {
+      "repo": "modelcontextprotocol/python-sdk",
+      "sha": "220d36211200d7fc5298173567d6273909a613e0",
+      "short": "220d36211200",
+      "subject": "docs: restructure into topical sections and add the four most-asked-for pages (#3044)",
+      "topology": "squash_pr_subject",
+      "merge_sha": null,
+      "flagged_docs": 10,
+      "flagged_rows": 14,
+      "mainline_ref": "origin/main",
+      "mainline_tip": "ef34c57c9cf1f517ec48cab55b097bf805b10bbb",
+      "later_in_pr": [],
+      "next10_all": [
+        {
+          "sha": "e4d95e0d44496059dbbc62fc39a17f5db12336eb",
+          "date": "2026-07-02 15:01:30 +0100",
+          "subject": "docs: add a \"What's new in v2\" page (#3054)"
+        },
+        {
+          "sha": "2359b40285850c6f8aac24c99c3756d7893166f7",
+          "date": "2026-07-02 16:17:33 +0100",
+          "subject": "docs: modernize the site theme (#3057)"
+        },
+        {
+          "sha": "bf4402725dbc38d555008794920d7bb243cf7afc",
+          "date": "2026-07-02 18:54:21 +0100",
+          "subject": "docs: restructure the migration guide around topical groups with a navigation layer (#3058)"
+        },
+        {
+          "sha": "53117cb3a9011da841112a569bbd8fdcfd6dcfd2",
+          "date": "2026-07-02 19:21:04 +0100",
+          "subject": "Make client-side cancellation work over the 2026 transports (#3046)"
+        },
+        {
+          "sha": "d287c9868f0d6fefadb2c868323a8aa3850730a9",
+          "date": "2026-07-06 18:25:57 +0100",
+          "subject": "Extend resolver DI to sampling and roots requests (#3049)"
+        },
+        {
+          "sha": "867bba62630b2c0ac5451467b9b8eb0e1176a761",
+          "date": "2026-07-07 13:19:04 +0100",
+          "subject": "Share one event loop per test module to stop Windows socketpair churn (#3070)"
+        },
+        {
+          "sha": "6d2e908f2bd7935fb8a3f1d1013f99d6d18e2e68",
+          "date": "2026-07-07 13:45:30 +0100",
+          "subject": "docs: pin mkdocs<2 and silence the mkdocs-material advisory banner in CI (#3072)"
+        },
+        {
+          "sha": "9bdc03d54e59e28f08307c2dba0e429a64b171c9",
+          "date": "2026-07-07 14:26:09 +0100",
+          "subject": "Add the client-side subscriptions/listen driver (#3047)"
+        },
+        {
+          "sha": "148278e07fbb316cdcf2a4624677f03abe8703bd",
+          "date": "2026-07-09 12:32:53 +0100",
+          "subject": "Gate the test matrix and retry setup-uv's flaky manifest fetch (#3080)"
+        },
+        {
+          "sha": "74a242ae7f52aee21cce7128a54ae8522c2f7c50",
+          "date": "2026-07-09 13:57:14 +0100",
+          "subject": "ci: pick the docs-preview toolchain from the PR checkout (#3081)"
+        }
+      ],
+      "next10_touching_docs": [
+        {
+          "sha": "e4d95e0d44496059dbbc62fc39a17f5db12336eb",
+          "subject": "docs: add a \"What's new in v2\" page (#3054)",
+          "docs": [
+            "docs/index.md"
+          ]
+        },
+        {
+          "sha": "2359b40285850c6f8aac24c99c3756d7893166f7",
+          "subject": "docs: modernize the site theme (#3057)",
+          "docs": []
+        },
+        {
+          "sha": "bf4402725dbc38d555008794920d7bb243cf7afc",
+          "subject": "docs: restructure the migration guide around topical groups with a navigation layer (#3058)",
+          "docs": []
+        },
+        {
+          "sha": "53117cb3a9011da841112a569bbd8fdcfd6dcfd2",
+          "subject": "Make client-side cancellation work over the 2026 transports (#3046)",
+          "docs": []
+        },
+        {
+          "sha": "d287c9868f0d6fefadb2c868323a8aa3850730a9",
+          "subject": "Extend resolver DI to sampling and roots requests (#3049)",
+          "docs": [
+            "docs/client/callbacks.md"
+          ]
+        },
+        {
+          "sha": "867bba62630b2c0ac5451467b9b8eb0e1176a761",
+          "subject": "Share one event loop per test module to stop Windows socketpair churn (#3070)",
+          "docs": []
+        },
+        {
+          "sha": "6d2e908f2bd7935fb8a3f1d1013f99d6d18e2e68",
+          "subject": "docs: pin mkdocs<2 and silence the mkdocs-material advisory banner in CI (#3072)",
+          "docs": []
+        },
+        {
+          "sha": "9bdc03d54e59e28f08307c2dba0e429a64b171c9",
+          "subject": "Add the client-side subscriptions/listen driver (#3047)",
+          "docs": [
+            "docs/client/caching.md",
+            "docs/client/index.md"
+          ]
+        },
+        {
+          "sha": "148278e07fbb316cdcf2a4624677f03abe8703bd",
+          "subject": "Gate the test matrix and retry setup-uv's flaky manifest fetch (#3080)",
+          "docs": []
+        },
+        {
+          "sha": "74a242ae7f52aee21cce7128a54ae8522c2f7c50",
+          "subject": "ci: pick the docs-preview toolchain from the PR checkout (#3081)",
+          "docs": []
+        }
+      ],
+      "pr_later_touching_docs": [],
+      "next10_first_parent_count": 10,
+      "next10_total_available": 238
+    },
+    {
+      "repo": "simonw/llm",
+      "sha": "3c9608d0edff8eb1b0f8a6c1ee9da9504e47f1a0",
+      "short": "3c9608d0edff",
+      "subject": "Only package llm",
+      "topology": "direct_first_parent",
+      "merge_sha": null,
+      "flagged_docs": 28,
+      "flagged_rows": 1476,
+      "mainline_ref": "origin/main",
+      "mainline_tip": "46f0461d9b1ea9e898cac8a1d7333ab9bc6c8f7f",
+      "later_in_pr": [],
+      "next10_all": [
+        {
+          "sha": "512659547241a61e30116e9ada4db34a624062ae",
+          "date": "2026-06-21 17:09:44 -0700",
+          "subject": "Revert \"Only package llm\""
+        },
+        {
+          "sha": "a66a38f16e197af8b1979c11536ec7f4b6a97787",
+          "date": "2026-06-21 17:12:32 -0700",
+          "subject": "Apply pytest fix again, refs #1024"
+        },
+        {
+          "sha": "94769b8b076cde9392059d76bd766453cf900180",
+          "date": "2026-06-21 17:19:59 -0700",
+          "subject": "Fix for test that fails with sqlite-utils 4.0rc1"
+        },
+        {
+          "sha": "556c1eaa14f0289b9966f9cba90d2a63223510aa",
+          "date": "2026-07-05 10:00:06 -0700",
+          "subject": "Dedupe tool descriptions in logs, better argument display, closes #1515"
+        },
+        {
+          "sha": "2462813aa0242fa1a1d332623f3e6e436312ab0c",
+          "date": "2026-07-05 10:05:45 -0700",
+          "subject": "Show just first 7 characters of tool hashes"
+        },
+        {
+          "sha": "67adad2c10be5c1898e3e1a664adb573f5d032cf",
+          "date": "2026-07-05 10:17:34 -0700",
+          "subject": "Use db.execute() not db.query()"
+        },
+        {
+          "sha": "ba46960fe9e36dce612833f5bbd66aea61e7bdde",
+          "date": "2026-07-05 10:19:23 -0700",
+          "subject": "Test against sqlite-utils 4.0rc2"
+        },
+        {
+          "sha": "ef2eadf768602d20447fc7b7a392d7bd1cd01c1f",
+          "date": "2026-07-05 10:32:16 -0700",
+          "subject": "Only run cog check on sqlite-utils 4.0rc2"
+        },
+        {
+          "sha": "dfe12787577945137c4ad7ee6a242a229fe90c8e",
+          "date": "2026-07-05 22:47:41 -0700",
+          "subject": "Test against sqlite-utils 4.0rc3"
+        },
+        {
+          "sha": "16870b77d28f5dd3b3c4c6e7ee419e74d1372879",
+          "date": "2026-07-06 22:42:01 -0700",
+          "subject": "Test LLM against sqlite-utils>=4.0rc4"
+        }
+      ],
+      "next10_touching_docs": [
+        {
+          "sha": "512659547241a61e30116e9ada4db34a624062ae",
+          "subject": "Revert \"Only package llm\"",
+          "docs": []
+        },
+        {
+          "sha": "a66a38f16e197af8b1979c11536ec7f4b6a97787",
+          "subject": "Apply pytest fix again, refs #1024",
+          "docs": []
+        },
+        {
+          "sha": "94769b8b076cde9392059d76bd766453cf900180",
+          "subject": "Fix for test that fails with sqlite-utils 4.0rc1",
+          "docs": []
+        },
+        {
+          "sha": "556c1eaa14f0289b9966f9cba90d2a63223510aa",
+          "subject": "Dedupe tool descriptions in logs, better argument display, closes #1515",
+          "docs": []
+        },
+        {
+          "sha": "2462813aa0242fa1a1d332623f3e6e436312ab0c",
+          "subject": "Show just first 7 characters of tool hashes",
+          "docs": []
+        },
+        {
+          "sha": "67adad2c10be5c1898e3e1a664adb573f5d032cf",
+          "subject": "Use db.execute() not db.query()",
+          "docs": []
+        },
+        {
+          "sha": "ba46960fe9e36dce612833f5bbd66aea61e7bdde",
+          "subject": "Test against sqlite-utils 4.0rc2",
+          "docs": []
+        },
+        {
+          "sha": "ef2eadf768602d20447fc7b7a392d7bd1cd01c1f",
+          "subject": "Only run cog check on sqlite-utils 4.0rc2",
+          "docs": [
+            "docs/embeddings/python-api.md",
+            "docs/logging.md"
+          ]
+        },
+        {
+          "sha": "dfe12787577945137c4ad7ee6a242a229fe90c8e",
+          "subject": "Test against sqlite-utils 4.0rc3",
+          "docs": []
+        },
+        {
+          "sha": "16870b77d28f5dd3b3c4c6e7ee419e74d1372879",
+          "subject": "Test LLM against sqlite-utils>=4.0rc4",
+          "docs": []
+        }
+      ],
+      "pr_later_touching_docs": [],
+      "next10_first_parent_count": 10,
+      "next10_total_available": 197
+    },
+    {
+      "repo": "astral-sh/uv",
+      "sha": "3e9e182602f68872c797a13c6c17dc4e8fb1ecdf",
+      "short": "3e9e182602f6",
+      "subject": "Use bundled `lld` in x86-64 Linux CI (#19648)",
+      "topology": "squash_pr_subject",
+      "merge_sha": null,
+      "flagged_docs": 1,
+      "flagged_rows": 1,
+      "mainline_ref": "origin/main",
+      "mainline_tip": "48b0225da22099b4dbe9fe0fe09cfcdad14f9245",
+      "later_in_pr": [],
+      "next10_all": [
+        {
+          "sha": "02cad35aef11974f04827eca26e00184f0ad61f0",
+          "date": "2026-10-22 14:36:06 -0700",
+          "subject": "Make Git benchmark fixtures reproducible (#22852)"
+        },
+        {
+          "sha": "8b7edb87b9cf22b465139cce232f82f9ad1e6e7f",
+          "date": "2026-10-23 00:14:23 +0200",
+          "subject": "Implement a vendored nvidia variant provider (#22690)"
+        },
+        {
+          "sha": "f8bc5d19484d4ea8edb54c49dac7e2810e5c343b",
+          "date": "2026-10-22 22:30:45 +0000",
+          "subject": "Remove noisy marker benchmarks (#22853)"
+        },
+        {
+          "sha": "63fd7764eb3026d9411ff469c9ae03b3196872f1",
+          "date": "2026-10-22 23:43:51 +0000",
+          "subject": "Update uv to 0.13.5 (#22856)"
+        },
+        {
+          "sha": "d077860ff08dd29fbf389d67683ad5db152f4b48",
+          "date": "2026-10-23 11:42:09 +0200",
+          "subject": "Stabilize TestPyPI authentication snapshots (#22859)"
+        },
+        {
+          "sha": "27a9ee00e3d30ccd063915f97aa9d12f84d40052",
+          "date": "2026-10-23 09:55:33 +0000",
+          "subject": "Better description for nvidia wheel variant provider (#22858)"
+        },
+        {
+          "sha": "f80822fb6c0f8d6ef15beb152e6ddef1973188c7",
+          "date": "2026-10-23 13:55:54 +0200",
+          "subject": "Report unsupported wheel variant properties (#22719)"
+        },
+        {
+          "sha": "be3713a55ad84657b2bd8cdb1cab7305811e6e69",
+          "date": "2026-10-23 08:28:55 -0400",
+          "subject": "Box full-wheel futures during metadata resolution (#22860)"
+        },
+        {
+          "sha": "21c46b276dabbd90e788c3702b42221bd0e29ac8",
+          "date": "2026-10-23 15:11:55 +0200",
+          "subject": "Add static constructors for wheel variant identifiers (#22862)"
+        },
+        {
+          "sha": "a7aa382e69a6fd455cc515f7926fe1202dc2ad8e",
+          "date": "2026-10-23 13:41:33 +0000",
+          "subject": "Box workspace discovery on cache misses (#22864)"
+        }
+      ],
+      "next10_touching_docs": [
+        {
+          "sha": "02cad35aef11974f04827eca26e00184f0ad61f0",
+          "subject": "Make Git benchmark fixtures reproducible (#22852)",
+          "docs": []
+        },
+        {
+          "sha": "8b7edb87b9cf22b465139cce232f82f9ad1e6e7f",
+          "subject": "Implement a vendored nvidia variant provider (#22690)",
+          "docs": []
+        },
+        {
+          "sha": "f8bc5d19484d4ea8edb54c49dac7e2810e5c343b",
+          "subject": "Remove noisy marker benchmarks (#22853)",
+          "docs": []
+        },
+        {
+          "sha": "63fd7764eb3026d9411ff469c9ae03b3196872f1",
+          "subject": "Update uv to 0.13.5 (#22856)",
+          "docs": []
+        },
+        {
+          "sha": "d077860ff08dd29fbf389d67683ad5db152f4b48",
+          "subject": "Stabilize TestPyPI authentication snapshots (#22859)",
+          "docs": []
+        },
+        {
+          "sha": "27a9ee00e3d30ccd063915f97aa9d12f84d40052",
+          "subject": "Better description for nvidia wheel variant provider (#22858)",
+          "docs": []
+        },
+        {
+          "sha": "f80822fb6c0f8d6ef15beb152e6ddef1973188c7",
+          "subject": "Report unsupported wheel variant properties (#22719)",
+          "docs": []
+        },
+        {
+          "sha": "be3713a55ad84657b2bd8cdb1cab7305811e6e69",
+          "subject": "Box full-wheel futures during metadata resolution (#22860)",
+          "docs": []
+        },
+        {
+          "sha": "21c46b276dabbd90e788c3702b42221bd0e29ac8",
+          "subject": "Add static constructors for wheel variant identifiers (#22862)",
+          "docs": []
+        },
+        {
+          "sha": "a7aa382e69a6fd455cc515f7926fe1202dc2ad8e",
+          "subject": "Box workspace discovery on cache misses (#22864)",
+          "docs": []
+        }
+      ],
+      "pr_later_touching_docs": [],
+      "next10_first_parent_count": 10,
+      "next10_total_available": 521
+    },
+    {
+      "repo": "pydantic/pydantic-ai",
+      "sha": "5285ff99afe76d62f8006e020b208e3cc60293a2",
+      "short": "5285ff99afe7",
+      "subject": "CLAI2: support Python 3.10 and floor termflow-md at 0.9.3 (pydantic/pydantic-ai-harness#1080)",
+      "topology": "side_branch_pr",
+      "merge_sha": "521fa9948d34dba0f9b895c2bf18bf472c9705db",
+      "flagged_docs": 8,
+      "flagged_rows": 10,
+      "mainline_ref": "origin/main",
+      "mainline_tip": "acbd14a6c7e1712a95addc50b5dddfb10f6f04b5",
+      "later_in_pr": [
+        {
+          "sha": "ea6a7fde97104710997f4a1fa06e322435ca8fff",
+          "date": "2026-09-24 14:46:41 -0400",
+          "subject": "Add `/spinner` to CLAI2 with the Code Puppy catalogue, `host.spinner`, and `spinners.json` (pydantic/pydantic-ai-harness#1083)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "da0a813f3da7c53d150f256d94adb83090fd9b31",
+          "date": "2026-09-24 15:22:16 -0400",
+          "subject": "Let CLAI2 settings menus open mid-turn and hold the stream while they are on screen (pydantic/pydantic-ai-harness#1086)",
+          "touches_flagged_doc": [
+            "docs/harness/clai2.md"
+          ],
+          "touch_count": 1
+        },
+        {
+          "sha": "652dfec1c0ab287623488133c00580ae144147f7",
+          "date": "2026-09-24 16:15:08 -0400",
+          "subject": "perf(clai2): warm deferred imports in the background once the prompt is ready (pydantic/pydantic-ai-harness#1087)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "c70cbc199a0d5bcf96d98cd3615f243808d7f5b5",
+          "date": "2026-09-24 16:57:02 -0400",
+          "subject": "fix(clai2): keep output under short history when the editor opens or a menu closes (pydantic/pydantic-ai-harness#1093)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "a2382648b8b3bd9cb6fffc763a8395b1352ad88c",
+          "date": "2026-09-24 17:21:31 -0400",
+          "subject": "Run `!command` input in the shell instead of starting a CLAI2 agent turn (pydantic/pydantic-ai-harness#1082)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "8de4a53c420b4e54f51941365db285b96fcb89a9",
+          "date": "2026-09-24 17:36:57 -0400",
+          "subject": "Add `/fork` and `/forks` to CLAI2 for background conversation forks (pydantic/pydantic-ai-harness#1084)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "c0689bf5756233ce28dec929093346367c498293",
+          "date": "2026-09-24 17:52:43 -0400",
+          "subject": "Limit the CLAI2 speculative sandbox mount to what the run's `FileSystem` allows (pydantic/pydantic-ai-harness#1094)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "4beca6d98c7ae9852bc62f179edbd8cdc99eb61d",
+          "date": "2026-09-24 19:10:33 -0400",
+          "subject": "Drop the `pydantic-clai2` git pin on `pydantic-ai-slim` now that v2.49.0 is released (pydantic/pydantic-ai-harness#1097)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "4ef7ea88eb23224e04a853fc05a16bd701ed77cb",
+          "date": "2026-09-24 20:06:30 -0400",
+          "subject": "docs: sharpen the Harness page descriptions for search (pydantic/pydantic-ai-harness#1098)",
+          "touches_flagged_doc": [
+            "docs/harness/aws-lambda.md",
+            "docs/harness/browser-use.md",
+            "docs/harness/prompt-injection-defender.md"
+          ],
+          "touch_count": 3
+        },
+        {
+          "sha": "28bcbc2822d3a2eb5529a02948187c7961b8f2f1",
+          "date": "2026-09-24 18:29:20 -0600",
+          "subject": "Compare serialized event usage with pydantic-ai's own serialization (pydantic/pydantic-ai-harness#1100)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "e25971817d790d91f0973ce351d91029bedb80ad",
+          "date": "2026-09-25 11:25:00 +0530",
+          "subject": "Keep hosted MCP integration tests to one behavior each (pydantic/pydantic-ai-harness#1092)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "ad9f6015bb7f5618f2c440de0245ba35dee3fadc",
+          "date": "2026-09-25 11:27:45 +0530",
+          "subject": "Add hosted MCP tools with `Grain` (pydantic/pydantic-ai-harness#1088)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "77a52e1eeb767eacb3cf389ee5c70187e8290797",
+          "date": "2026-09-25 11:39:49 +0530",
+          "subject": "Add hosted MCP tools with `DayAI` (pydantic/pydantic-ai-harness#1089)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "eb3b09d922e2e8c007f5bb9b24c2234beb094293",
+          "date": "2026-09-25 11:49:36 +0530",
+          "subject": "Add hosted MCP tools with `PostHog` (pydantic/pydantic-ai-harness#1090)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "f5c77cbd2c6ca2f83b8548fdf0c1bb4e5c5c88d6",
+          "date": "2026-09-25 11:57:25 +0530",
+          "subject": "Add hosted MCP tools with `Pylon` (pydantic/pydantic-ai-harness#1091)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "86e74c62f05ccff1edd97b6a849215945e781e47",
+          "date": "2026-09-25 09:33:02 -0400",
+          "subject": "chore: bump the gh-aw engine pin to 0.35.0 (pydantic/pydantic-ai-harness#1103)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "840bcdd98d0272e146549ec9fb1bbaa340f228be",
+          "date": "2026-09-25 11:05:32 -0400",
+          "subject": "fix(clai2): keep the CLAI 2.0 logo in Pydantic brand colours under every theme (pydantic/pydantic-ai-harness#1106)",
+          "touches_flagged_doc": [
+            "docs/harness/clai2.md"
+          ],
+          "touch_count": 1
+        },
+        {
+          "sha": "962a1751076dc79db3ce979b342d17f816eeb569",
+          "date": "2026-09-25 11:06:43 -0400",
+          "subject": "fix(clai2): ship pydantic-monty so speculative execution works on a plain install (pydantic/pydantic-ai-harness#1108)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "834a204fff5ac5c16635abf674ba1e23d052fc2d",
+          "date": "2026-09-25 11:07:05 -0400",
+          "subject": "fix(clai2): post mid-turn commands to the turn task instead of spawning from key callbacks (pydantic/pydantic-ai-harness#1110)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "a5c4196cc7d235bae035344fd598c7ad4b81f3ae",
+          "date": "2026-09-25 11:10:25 -0400",
+          "subject": "fix(clai2): show queue and steer hints only when something is queued (pydantic/pydantic-ai-harness#1107)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "014a50a6b40564fb7400d1555b3482f81fea84d6",
+          "date": "2026-09-25 11:19:36 -0400",
+          "subject": "Load a repository's Claude Code-style `.mcp.json` in `clai2` `/mcp` (pydantic/pydantic-ai-harness#1109)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "22efa8de2fbc84dc443d3a59889a8aa6a7bf2dce",
+          "date": "2026-09-25 11:58:27 -0400",
+          "subject": "fix(clai2): stop offering every harness capability for blind enable in /plugins (pydantic/pydantic-ai-harness#1112)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "054097206c3f64e3e51a5886cb2c8af1a3b6f696",
+          "date": "2026-09-25 12:13:15 -0400",
+          "subject": "Let Up recall queued CLAI2 messages for editing before history (pydantic/pydantic-ai-harness#1111)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "971dd8f3108809e92167856b486730f7c79391fa",
+          "date": "2026-09-26 02:13:44 +0530",
+          "subject": "Add support for `pydantic-monty>=1` (pydantic/pydantic-ai-harness#524)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "de2466cc90ed91cef819021f718b7659a9a9cde5",
+          "date": "2026-09-25 16:50:32 -0600",
+          "subject": "Resolve the compaction window from `Model.context_window`, and ask for a summarizer model on a text-less run (pydantic/pydantic-ai-harness#1101)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        },
+        {
+          "sha": "39837db8f8389a10819a6ff7df923016f60346b3",
+          "date": "2026-09-25 17:09:01 -0600",
+          "subject": "Make `Coder` delegate to the agent it is bound to, via `SubAgents(include_self=True)` (pydantic/pydantic-ai-harness#1061)",
+          "touches_flagged_doc": [],
+          "touch_count": 0
+        }
+      ],
+      "next10_all": [
+        {
+          "sha": "497ca3a620a28d43c94d26dab7979b8758e5cf98",
+          "date": "2026-09-26 09:34:46 +0200",
+          "subject": "Merge pull request #8818 from pydantic/move-harness-into-monorepo"
+        },
+        {
+          "sha": "62c4c4a4ab5da7ebe275f8725d8129be543ead82",
+          "date": "2026-09-26 19:00:41 +0200",
+          "subject": "Lint `pydantic-ai-harness` and `pydantic-clai2` with the root Ruff config (#8829)"
+        },
+        {
+          "sha": "a2ddd7436c79edec01ed27862e187126aa1fa127",
+          "date": "2026-09-26 19:26:14 +0200",
+          "subject": "Point the harness docs at the monorepo (#8830)"
+        },
+        {
+          "sha": "078099e8d87b7be5321f1abb3dfd0e5464d428fe",
+          "date": "2026-09-26 20:05:06 +0200",
+          "subject": "Make `pydantic-ai-harness` and `pydantic-clai2` workspace members (#8831)"
+        },
+        {
+          "sha": "3da4b9fd89945f440a7e79887b844a89628d489c",
+          "date": "2026-09-26 20:22:24 +0200",
+          "subject": "Type-check `pydantic-ai-harness` and `pydantic-clai2` with the root Pyright config (#8832)"
+        },
+        {
+          "sha": "7a1a98adb6ff2aab90ef230f88666fddc2e4eb05",
+          "date": "2026-09-26 20:52:07 +0200",
+          "subject": "Run the `pydantic-ai-harness` and `pydantic-clai2` test suites under the root pytest config (#8834)"
+        },
+        {
+          "sha": "a383d75c05419c41cfb1f86adaf43b643b7dcf06",
+          "date": "2026-09-26 20:55:12 +0200",
+          "subject": "Remove the harness compatibility and navigation checks (#8836)"
+        },
+        {
+          "sha": "ed2ff7bdd8a62a309dec5be03082cde7c28ea308",
+          "date": "2026-09-27 11:03:57 +0200",
+          "subject": "Resolve `browser-use` outside the workspace lock (#8853)"
+        },
+        {
+          "sha": "69eb81bde23c8db52ee8617217bdaf46bf0468df",
+          "date": "2026-09-27 10:39:32 +0000",
+          "subject": "Test `pydantic-ai-harness` and `pydantic-clai2` in CI (#8837)"
+        },
+        {
+          "sha": "277ef62fb40ba3106021c9424ded60310956d0b5",
+          "date": "2026-09-28 09:31:07 +0200",
+          "subject": "Disable Temporal deadlock detection in the background-tools replay test (#8873)"
+        }
+      ],
+      "next10_touching_docs": [
+        {
+          "sha": "497ca3a620a28d43c94d26dab7979b8758e5cf98",
+          "subject": "Merge pull request #8818 from pydantic/move-harness-into-monorepo",
+          "docs": []
+        },
+        {
+          "sha": "62c4c4a4ab5da7ebe275f8725d8129be543ead82",
+          "subject": "Lint `pydantic-ai-harness` and `pydantic-clai2` with the root Ruff config (#8829)",
+          "docs": []
+        },
+        {
+          "sha": "a2ddd7436c79edec01ed27862e187126aa1fa127",
+          "subject": "Point the harness docs at the monorepo (#8830)",
+          "docs": [
+            "docs/harness/aws-lambda.md",
+            "docs/harness/browser-use.md",
+            "docs/harness/clai2.md",
+            "docs/harness/prompt-injection-defender.md",
+            "src/pydantic_ai_harness/pydantic_ai_harness/aws_lambda/README.md",
+            "src/pydantic_ai_harness/pydantic_ai_harness/browser_use/README.md",
+            "src/pydantic_ai_harness/pydantic_ai_harness/prompt_injection_defender/README.md"
+          ]
+        },
+        {
+          "sha": "078099e8d87b7be5321f1abb3dfd0e5464d428fe",
+          "subject": "Make `pydantic-ai-harness` and `pydantic-clai2` workspace members (#8831)",
+          "docs": []
+        },
+        {
+          "sha": "3da4b9fd89945f440a7e79887b844a89628d489c",
+          "subject": "Type-check `pydantic-ai-harness` and `pydantic-clai2` with the root Pyright config (#8832)",
+          "docs": []
+        },
+        {
+          "sha": "7a1a98adb6ff2aab90ef230f88666fddc2e4eb05",
+          "subject": "Run the `pydantic-ai-harness` and `pydantic-clai2` test suites under the root pytest config (#8834)",
+          "docs": []
+        },
+        {
+          "sha": "a383d75c05419c41cfb1f86adaf43b643b7dcf06",
+          "subject": "Remove the harness compatibility and navigation checks (#8836)",
+          "docs": []
+        },
+        {
+          "sha": "ed2ff7bdd8a62a309dec5be03082cde7c28ea308",
+          "subject": "Resolve `browser-use` outside the workspace lock (#8853)",
+          "docs": []
+        },
+        {
+          "sha": "69eb81bde23c8db52ee8617217bdaf46bf0468df",
+          "subject": "Test `pydantic-ai-harness` and `pydantic-clai2` in CI (#8837)",
+          "docs": []
+        },
+        {
+          "sha": "277ef62fb40ba3106021c9424ded60310956d0b5",
+          "subject": "Disable Temporal deadlock detection in the background-tools replay test (#8873)",
+          "docs": []
+        }
+      ],
+      "pr_later_touching_docs": [
+        {
+          "sha": "da0a813f3da7c53d150f256d94adb83090fd9b31",
+          "subject": "Let CLAI2 settings menus open mid-turn and hold the stream while they are on screen (pydantic/pydantic-ai-harness#1086)",
+          "docs": [
+            "docs/harness/clai2.md"
+          ]
+        },
+        {
+          "sha": "4ef7ea88eb23224e04a853fc05a16bd701ed77cb",
+          "subject": "docs: sharpen the Harness page descriptions for search (pydantic/pydantic-ai-harness#1098)",
+          "docs": [
+            "docs/harness/aws-lambda.md",
+            "docs/harness/browser-use.md",
+            "docs/harness/prompt-injection-defender.md"
+          ]
+        },
+        {
+          "sha": "840bcdd98d0272e146549ec9fb1bbaa340f228be",
+          "subject": "fix(clai2): keep the CLAI 2.0 logo in Pydantic brand colours under every theme (pydantic/pydantic-ai-harness#1106)",
+          "docs": [
+            "docs/harness/clai2.md"
+          ]
+        }
+      ],
+      "next10_first_parent_count": 10,
+      "next10_total_available": 2586
+    },
+    {
+      "repo": "simonw/llm",
+      "sha": "54f54efcbe24231c1501297edd69d8f851063d49",
+      "short": "54f54efcbe24",
+      "subject": "Convert from setup.py to pyproject.toml (#908)",
+      "topology": "squash_pr_subject",
+      "merge_sha": null,
+      "flagged_docs": 3,
+      "flagged_rows": 5,
+      "mainline_ref": "origin/main",
+      "mainline_tip": "46f0461d9b1ea9e898cac8a1d7333ab9bc6c8f7f",
+      "later_in_pr": [],
+      "next10_all": [
+        {
+          "sha": "e9b002d9976e40e67c99b169480341ed1f432c91",
+          "date": "2025-04-10 17:19:36 -0700",
+          "subject": "py.typed marker file"
+        },
+        {
+          "sha": "6273bc79ff51761f36508ccd1b6f3c696a5c7d53",
+          "date": "2025-04-10 17:28:36 -0700",
+          "subject": "Release 0.25a0"
+        },
+        {
+          "sha": "4279df23a470f5972d3ffc7ea845e57a99938f17",
+          "date": "2025-04-13 20:27:41 -0700",
+          "subject": "Allow -t and --system to be used together, refs #916"
+        },
+        {
+          "sha": "3f25bb8bc954bb7ec524fcedf5919cd27055388f",
+          "date": "2025-04-13 20:50:26 -0700",
+          "subject": "Document difference between templates and fragments, cloess #918"
+        },
+        {
+          "sha": "e78e1fceb273aeed467d80ec6c1c710a1433d3c1",
+          "date": "2025-04-19 20:41:24 -0700",
+          "subject": "LLM_MODEL and LLM_EMBEDDING_MODEL environment vars, closes #932"
+        },
+        {
+          "sha": "c9f64096c92c44f05d8eabd1805138928f776b5c",
+          "date": "2025-04-20 07:56:27 -0700",
+          "subject": "llm fragments loaders, closes #941"
+        },
+        {
+          "sha": "fa34d7d45279f176bde19eeb78d20135227bbc52",
+          "date": "2025-04-20 08:01:58 -0700",
+          "subject": "Match example output to reality"
+        },
+        {
+          "sha": "963d85325d335e84b06fce0d9be63f2321c2a52a",
+          "date": "2025-04-23 07:52:17 -0700",
+          "subject": "Files not file"
+        },
+        {
+          "sha": "9a39af82cdbd064edff99e753e506e03bb0b0796",
+          "date": "2025-04-23 10:55:13 -0700",
+          "subject": "Tip about lazy loading dependencies, closes #949"
+        },
+        {
+          "sha": "16770611ca280536062b64849c41cfc673cf8fca",
+          "date": "2025-05-04 09:30:44 -0700",
+          "subject": "Fixed bug with model default options and aliases, closes #968"
+        }
+      ],
+      "next10_touching_docs": [
+        {
+          "sha": "e9b002d9976e40e67c99b169480341ed1f432c91",
+          "subject": "py.typed marker file",
+          "docs": []
+        },
+        {
+          "sha": "6273bc79ff51761f36508ccd1b6f3c696a5c7d53",
+          "subject": "Release 0.25a0",
+          "docs": []
+        },
+        {
+          "sha": "4279df23a470f5972d3ffc7ea845e57a99938f17",
+          "subject": "Allow -t and --system to be used together, refs #916",
+          "docs": []
+        },
+        {
+          "sha": "3f25bb8bc954bb7ec524fcedf5919cd27055388f",
+          "subject": "Document difference between templates and fragments, cloess #918",
+          "docs": []
+        },
+        {
+          "sha": "e78e1fceb273aeed467d80ec6c1c710a1433d3c1",
+          "subject": "LLM_MODEL and LLM_EMBEDDING_MODEL environment vars, closes #932",
+          "docs": []
+        },
+        {
+          "sha": "c9f64096c92c44f05d8eabd1805138928f776b5c",
+          "subject": "llm fragments loaders, closes #941",
+          "docs": [
+            "docs/fragments.md"
+          ]
+        },
+        {
+          "sha": "fa34d7d45279f176bde19eeb78d20135227bbc52",
+          "subject": "Match example output to reality",
+          "docs": [
+            "docs/fragments.md"
+          ]
+        },
+        {
+          "sha": "963d85325d335e84b06fce0d9be63f2321c2a52a",
+          "subject": "Files not file",
+          "docs": [
+            "docs/fragments.md"
+          ]
+        },
+        {
+          "sha": "9a39af82cdbd064edff99e753e506e03bb0b0796",
+          "subject": "Tip about lazy loading dependencies, closes #949",
+          "docs": []
+        },
+        {
+          "sha": "16770611ca280536062b64849c41cfc673cf8fca",
+          "subject": "Fixed bug with model default options and aliases, closes #968",
+          "docs": []
+        }
+      ],
+      "pr_later_touching_docs": [],
+      "next10_first_parent_count": 10,
+      "next10_total_available": 469
+    },
+    {
+      "repo": "go-task/task",
+      "sha": "72680fa43c8c781ac5368226d0d26df28691480a",
+      "short": "72680fa43c8c",
+      "subject": "feat(completion): unify shell completions behind `task __complete` (#2897)",
+      "topology": "squash_pr_subject",
+      "merge_sha": null,
+      "flagged_docs": 12,
+      "flagged_rows": 36,
+      "mainline_ref": "origin/main",
+      "mainline_tip": "84fa80987d1aaf9a3f60d0f628ac954c92fcd1d4",
+      "later_in_pr": [],
+      "next10_all": [
+        {
+          "sha": "7a8121af909749c0ae774cf0d49885e8d2a8d9bf",
+          "date": "2026-10-01 22:00:48 +0200",
+          "subject": "release: automatically date new blog posts (#3056)"
+        },
+        {
+          "sha": "610f963997169e0d08a98b665ab93f7d628677a1",
+          "date": "2026-10-01 22:05:04 +0200",
+          "subject": "docs(blog): announce the new completion engine (#3053)"
+        },
+        {
+          "sha": "b17fc4ddddb878039eda1be2bd1d380b7bef4915",
+          "date": "2026-10-01 22:08:47 +0200",
+          "subject": "fix(remote): isolate Git Taskfile clones in a private cache"
+        },
+        {
+          "sha": "54db90d7127f40ac0e9473c03a94704ed9646706",
+          "date": "2026-10-01 22:18:15 +0200",
+          "subject": "chore: changelog for GHSA-679p-658w-m3wr"
+        },
+        {
+          "sha": "b5aef1c287a9be8038347a17646bdf4bc7185bce",
+          "date": "2026-10-01 22:21:39 +0200",
+          "subject": "v3.54.0"
+        },
+        {
+          "sha": "871da1618956bcd45bd1156294df2dcae2bd075b",
+          "date": "2026-10-06 10:43:07 -0300",
+          "subject": "ci: pin 2 extra workflow dependencies"
+        },
+        {
+          "sha": "5c1528fc77a11b7dd58eb51b360477705613eeb1",
+          "date": "2026-10-12 22:04:52 +0200",
+          "subject": "fix(website): allow crawling next docs to read noindex (#3066)"
+        },
+        {
+          "sha": "e62e47f5e6c805b8c0f86dd64ac9ec0ab81cafca",
+          "date": "2026-10-12 22:05:39 +0200",
+          "subject": "chore(deps): update all non-major dependencies (#3063)"
+        },
+        {
+          "sha": "fb932e90aaf9f0cdfea35b8e067609a4c18e31d2",
+          "date": "2026-10-12 22:13:13 +0200",
+          "subject": "docs: mention exeExt in the platform information variables (#3065)"
+        },
+        {
+          "sha": "ad2782e1709f0bcf8fbbe0d8e00c2d239141e099",
+          "date": "2026-10-13 22:44:40 +0200",
+          "subject": "fix(website): improve DocSearch relevance and crawler compatibility"
+        }
+      ],
+      "next10_touching_docs": [
+        {
+          "sha": "7a8121af909749c0ae774cf0d49885e8d2a8d9bf",
+          "subject": "release: automatically date new blog posts (#3056)",
+          "docs": []
+        },
+        {
+          "sha": "610f963997169e0d08a98b665ab93f7d628677a1",
+          "subject": "docs(blog): announce the new completion engine (#3053)",
+          "docs": []
+        },
+        {
+          "sha": "b17fc4ddddb878039eda1be2bd1d380b7bef4915",
+          "subject": "fix(remote): isolate Git Taskfile clones in a private cache",
+          "docs": []
+        },
+        {
+          "sha": "54db90d7127f40ac0e9473c03a94704ed9646706",
+          "subject": "chore: changelog for GHSA-679p-658w-m3wr",
+          "docs": []
+        },
+        {
+          "sha": "b5aef1c287a9be8038347a17646bdf4bc7185bce",
+          "subject": "v3.54.0",
+          "docs": [
+            "website/src/latest/docs/changelog.md",
+            "website/src/latest/docs/guide.md",
+            "website/src/latest/docs/reference/cli.md",
+            "website/src/latest/docs/reference/config.md",
+            "website/src/latest/docs/reference/templating.md",
+            "website/src/latest/docs/remote-taskfiles.md",
+            "website/src/next/docs/changelog.md"
+          ]
+        },
+        {
+          "sha": "871da1618956bcd45bd1156294df2dcae2bd075b",
+          "subject": "ci: pin 2 extra workflow dependencies",
+          "docs": []
+        },
+        {
+          "sha": "5c1528fc77a11b7dd58eb51b360477705613eeb1",
+          "subject": "fix(website): allow crawling next docs to read noindex (#3066)",
+          "docs": []
+        },
+        {
+          "sha": "e62e47f5e6c805b8c0f86dd64ac9ec0ab81cafca",
+          "subject": "chore(deps): update all non-major dependencies (#3063)",
+          "docs": []
+        },
+        {
+          "sha": "fb932e90aaf9f0cdfea35b8e067609a4c18e31d2",
+          "subject": "docs: mention exeExt in the platform information variables (#3065)",
+          "docs": [
+            "website/src/next/docs/reference/templating.md"
+          ]
+        },
+        {
+          "sha": "ad2782e1709f0bcf8fbbe0d8e00c2d239141e099",
+          "subject": "fix(website): improve DocSearch relevance and crawler compatibility",
+          "docs": []
+        }
+      ],
+      "pr_later_touching_docs": [],
+      "next10_first_parent_count": 10,
+      "next10_total_available": 70
+    },
+    {
+      "repo": "go-task/task",
+      "sha": "936b90c625b1e8005eb555f2a0ea5f254ae9c9ff",
+      "short": "936b90c625b1",
+      "subject": "feat(website): serve the released docs from a versioned copy (#2979)",
+      "topology": "squash_pr_subject",
+      "merge_sha": null,
+      "flagged_docs": 2,
+      "flagged_rows": 2,
+      "mainline_ref": "origin/main",
+      "mainline_tip": "84fa80987d1aaf9a3f60d0f628ac954c92fcd1d4",
+      "later_in_pr": [],
+      "next10_all": [
+        {
+          "sha": "d9d0e44cf4c21494d327dd999df722d3cd956a83",
+          "date": "2026-08-18 16:58:43 +0200",
+          "subject": "chore(deps): update all non-major dependencies (#2978)"
+        },
+        {
+          "sha": "4bcc01fb1e8821017043361b1138b5d61f5d1b07",
+          "date": "2026-08-18 16:59:59 +0200",
+          "subject": "feat: add blog post for remote taskfiles (#2974)"
+        },
+        {
+          "sha": "ed98857afcce47108eb84398e6fa82fb2b63542f",
+          "date": "2026-08-18 17:00:39 +0200",
+          "subject": "docs: credit JetBrains for the open source licenses (#2984)"
+        },
+        {
+          "sha": "2449247e16b2ca6290a3e1db1db53321258f7de8",
+          "date": "2026-08-18 17:11:28 +0200",
+          "subject": "feat(homebrew): migrate from Formula to Cask (#2702)"
+        },
+        {
+          "sha": "1530114bcaa53105a33e9946de7a9b4a34f0f4b8",
+          "date": "2026-08-18 17:14:13 +0200",
+          "subject": "v3.53.0"
+        },
+        {
+          "sha": "3ae5b31b902378566577e35aee426247e86d84c3",
+          "date": "2026-08-18 17:16:46 +0200",
+          "subject": "chore: remove accidentally committed worktree gitlink"
+        },
+        {
+          "sha": "beed208fd3fa86968c856d2ddec367d287d99b5e",
+          "date": "2026-08-18 17:20:25 +0200",
+          "subject": "fix(ci): run pnpm install from the website directory"
+        },
+        {
+          "sha": "ff3372fc50a47348610d722616f1a073aace0513",
+          "date": "2026-08-18 17:23:38 +0200",
+          "subject": "v3.53.1"
+        },
+        {
+          "sha": "6170794c9f012877c41022656bdb8f7206aa52e6",
+          "date": "2026-08-18 18:08:21 +0200",
+          "subject": "chore: re-write changelog for 3.53.1"
+        },
+        {
+          "sha": "325e3188f0bdaff39265bdb5100237ed703b9b22",
+          "date": "2026-08-20 12:24:03 +0200",
+          "subject": "chore(deps): update golangci-lint to 2.13.0 (#2991)"
+        }
+      ],
+      "next10_touching_docs": [
+        {
+          "sha": "d9d0e44cf4c21494d327dd999df722d3cd956a83",
+          "subject": "chore(deps): update all non-major dependencies (#2978)",
+          "docs": []
+        },
+        {
+          "sha": "4bcc01fb1e8821017043361b1138b5d61f5d1b07",
+          "subject": "feat: add blog post for remote taskfiles (#2974)",
+          "docs": []
+        },
+        {
+          "sha": "ed98857afcce47108eb84398e6fa82fb2b63542f",
+          "subject": "docs: credit JetBrains for the open source licenses (#2984)",
+          "docs": []
+        },
+        {
+          "sha": "2449247e16b2ca6290a3e1db1db53321258f7de8",
+          "subject": "feat(homebrew): migrate from Formula to Cask (#2702)",
+          "docs": []
+        },
+        {
+          "sha": "1530114bcaa53105a33e9946de7a9b4a34f0f4b8",
+          "subject": "v3.53.0",
+          "docs": [
+            "website/src/latest/docs/reference/schema.md"
+          ]
+        },
+        {
+          "sha": "3ae5b31b902378566577e35aee426247e86d84c3",
+          "subject": "chore: remove accidentally committed worktree gitlink",
+          "docs": []
+        },
+        {
+          "sha": "beed208fd3fa86968c856d2ddec367d287d99b5e",
+          "subject": "fix(ci): run pnpm install from the website directory",
+          "docs": []
+        },
+        {
+          "sha": "ff3372fc50a47348610d722616f1a073aace0513",
+          "subject": "v3.53.1",
+          "docs": []
+        },
+        {
+          "sha": "6170794c9f012877c41022656bdb8f7206aa52e6",
+          "subject": "chore: re-write changelog for 3.53.1",
+          "docs": []
+        },
+        {
+          "sha": "325e3188f0bdaff39265bdb5100237ed703b9b22",
+          "subject": "chore(deps): update golangci-lint to 2.13.0 (#2991)",
+          "docs": []
+        }
+      ],
+      "pr_later_touching_docs": [],
+      "next10_first_parent_count": 10,
+      "next10_total_available": 113
+    },
+    {
+      "repo": "fastapi/fastapi",
+      "sha": "a19f8226e7873c5e45a5e878dc9cde93e45437ea",
+      "short": "a19f8226e787",
+      "subject": "✨ Add lifespan dependencies (#16891)",
+      "topology": "squash_pr_subject",
+      "merge_sha": null,
+      "flagged_docs": 5,
+      "flagged_rows": 10,
+      "mainline_ref": "origin/master",
+      "mainline_tip": "fa942656050bc6f5db4b0191f8edb54cabc8a7af",
+      "later_in_pr": [],
+      "next10_all": [
+        {
+          "sha": "74357c48806a6888bff0a47ba8e8fe51c2b94179",
+          "date": "2026-12-09 00:04:56 +0000",
+          "subject": "📝 Update release notes"
+        },
+        {
+          "sha": "23f37aecf66e23d027c0603f9f04b40a400b9f1b",
+          "date": "2026-12-09 01:19:13 +0100",
+          "subject": "🔖 Release version 0.166.0 (#16893)"
+        },
+        {
+          "sha": "0a4f9e16ad71368f7d88c5ce28fd72918d888d12",
+          "date": "2026-12-09 11:56:36 +0100",
+          "subject": "📝 Show how to share an HTTP client with lifespan dependencies (#16894)"
+        },
+        {
+          "sha": "91a970723a78d4d7fc0ec91f67a143c5eb61a616",
+          "date": "2026-12-09 10:56:40 +0000",
+          "subject": "📝 Update release notes"
+        },
+        {
+          "sha": "a28c7cc0e1785a88618e8275100bb778df06b334",
+          "date": "2026-12-10 18:47:23 +0100",
+          "subject": "✨ Support `Annotated` dependencies in `dependencies=` lists (#16900)"
+        },
+        {
+          "sha": "864b3afd4d8c241f0842030e7bc69fb48f9ff543",
+          "date": "2026-12-10 17:47:29 +0000",
+          "subject": "📝 Update release notes"
+        },
+        {
+          "sha": "db70c3c1a3369c2a0ae26ceb92239abaf305e17b",
+          "date": "2026-12-10 19:06:02 +0100",
+          "subject": "🔖 Release version 0.167.0 (#16901)"
+        },
+        {
+          "sha": "deddb98ff24b5123941711ccd0612137c3638d5a",
+          "date": "2026-12-11 23:31:29 +0100",
+          "subject": "✨ Support `@contextmanager` and `@asynccontextmanager` dependencies (#16904)"
+        },
+        {
+          "sha": "ee3b1913edba2160f795549ac61dd515420215c6",
+          "date": "2026-12-11 22:31:33 +0000",
+          "subject": "📝 Update release notes"
+        },
+        {
+          "sha": "a11076c7e22a1d756f3641e7e4a8d8b4b886b229",
+          "date": "2026-12-11 23:44:10 +0100",
+          "subject": "🔖 Release version 0.168.0 (#16905)"
+        }
+      ],
+      "next10_touching_docs": [
+        {
+          "sha": "74357c48806a6888bff0a47ba8e8fe51c2b94179",
+          "subject": "📝 Update release notes",
+          "docs": []
+        },
+        {
+          "sha": "23f37aecf66e23d027c0603f9f04b40a400b9f1b",
+          "subject": "🔖 Release version 0.166.0 (#16893)",
+          "docs": []
+        },
+        {
+          "sha": "0a4f9e16ad71368f7d88c5ce28fd72918d888d12",
+          "subject": "📝 Show how to share an HTTP client with lifespan dependencies (#16894)",
+          "docs": [
+            "docs/en/docs/advanced/lifespan.md",
+            "docs/en/docs/advanced/testing-lifespan.md"
+          ]
+        },
+        {
+          "sha": "91a970723a78d4d7fc0ec91f67a143c5eb61a616",
+          "subject": "📝 Update release notes",
+          "docs": []
+        },
+        {
+          "sha": "a28c7cc0e1785a88618e8275100bb778df06b334",
+          "subject": "✨ Support `Annotated` dependencies in `dependencies=` lists (#16900)",
+          "docs": []
+        },
+        {
+          "sha": "864b3afd4d8c241f0842030e7bc69fb48f9ff543",
+          "subject": "📝 Update release notes",
+          "docs": []
+        },
+        {
+          "sha": "db70c3c1a3369c2a0ae26ceb92239abaf305e17b",
+          "subject": "🔖 Release version 0.167.0 (#16901)",
+          "docs": []
+        },
+        {
+          "sha": "deddb98ff24b5123941711ccd0612137c3638d5a",
+          "subject": "✨ Support `@contextmanager` and `@asynccontextmanager` dependencies (#16904)",
+          "docs": []
+        },
+        {
+          "sha": "ee3b1913edba2160f795549ac61dd515420215c6",
+          "subject": "📝 Update release notes",
+          "docs": []
+        },
+        {
+          "sha": "a11076c7e22a1d756f3641e7e4a8d8b4b886b229",
+          "subject": "🔖 Release version 0.168.0 (#16905)",
+          "docs": []
+        }
+      ],
+      "pr_later_touching_docs": [],
+      "next10_first_parent_count": 10,
+      "next10_total_available": 17
+    },
+    {
+      "repo": "sst/opencode",
+      "sha": "b2f83b580f9389d4c7ffece1ac47c9bbc6b0a72f",
+      "short": "b2f83b580f93",
+      "subject": "ci: remove the /oc workflow from this repository (#57798)",
+      "topology": "squash_pr_subject",
+      "merge_sha": null,
+      "flagged_docs": 19,
+      "flagged_rows": 55,
+      "mainline_ref": "origin/dev",
+      "mainline_tip": "2b8f912c8623a79688e236aa94d1e384fac3a325",
+      "later_in_pr": [],
+      "next10_all": [
+        {
+          "sha": "0c6be8694894dc96b87c5a7b773d52e57ddaa1b2",
+          "date": "2026-10-21 15:54:11 +0200",
+          "subject": "chore(function): remove unauthenticated feishu bridge route (#57792)"
+        },
+        {
+          "sha": "f7577a1f65b465b35b0dcb30b23f22c14e3b5460",
+          "date": "2026-10-21 09:55:15 -0500",
+          "subject": "feat(server): start hosted GPT-Live on the connected OpenCode Console (#57735)"
+        },
+        {
+          "sha": "f9098c96105bf5f6cbdb859c6e9f2045666d07d7",
+          "date": "2026-10-21 11:19:47 -0400",
+          "subject": "fix(function): scope GitHub App installation token to the verified repository (#57827)"
+        },
+        {
+          "sha": "870ab9dc5f2eb97c82024f56278f168353a0b068",
+          "date": "2026-10-21 15:20:59 +0000",
+          "subject": "fix(core): let configured provider baseURL override catalog model endpoints (#57810)"
+        },
+        {
+          "sha": "002d7bd8115beddd458f6521acd2eb9a60f0bb94",
+          "date": "2026-10-21 11:37:26 -0400",
+          "subject": "fix(app): stop following the timeline end while dragging the scrollbar (#57831)"
+        },
+        {
+          "sha": "ab249a9684f60179b5ebe0bb401b23fa0988e733",
+          "date": "2026-10-21 11:05:59 -0500",
+          "subject": "fix(ai): skip non-cacheable content parts when placing cache breakpoints (#57610)"
+        },
+        {
+          "sha": "93bf002401506f22163439656a0a82489cecc28b",
+          "date": "2026-10-21 11:18:38 -0500",
+          "subject": "refactor(core): reuse shared isRecord and stringify helpers (#57826)"
+        },
+        {
+          "sha": "9c8e9e4bca433339e06aba8caf4c57b38f636ec9",
+          "date": "2026-10-21 11:19:08 -0500",
+          "subject": "refactor(core): remove unused NamedError, ConfigErrorV1, and iife helpers (#57822)"
+        },
+        {
+          "sha": "2fde77c9a0a442024469a6e56f5130c993865e5b",
+          "date": "2026-10-21 09:38:21 -0700",
+          "subject": "feat(app): animate the Go upsell hero in the free-limit dialog (#57694)"
+        },
+        {
+          "sha": "3108505b2fdd159ed3fb0ce78b6d340776391c35",
+          "date": "2026-10-21 10:06:17 -0700",
+          "subject": "docs(console): add Flint 40B Free (#57862)"
+        }
+      ],
+      "next10_touching_docs": [
+        {
+          "sha": "0c6be8694894dc96b87c5a7b773d52e57ddaa1b2",
+          "subject": "chore(function): remove unauthenticated feishu bridge route (#57792)",
+          "docs": []
+        },
+        {
+          "sha": "f7577a1f65b465b35b0dcb30b23f22c14e3b5460",
+          "subject": "feat(server): start hosted GPT-Live on the connected OpenCode Console (#57735)",
+          "docs": []
+        },
+        {
+          "sha": "f9098c96105bf5f6cbdb859c6e9f2045666d07d7",
+          "subject": "fix(function): scope GitHub App installation token to the verified repository (#57827)",
+          "docs": []
+        },
+        {
+          "sha": "870ab9dc5f2eb97c82024f56278f168353a0b068",
+          "subject": "fix(core): let configured provider baseURL override catalog model endpoints (#57810)",
+          "docs": []
+        },
+        {
+          "sha": "002d7bd8115beddd458f6521acd2eb9a60f0bb94",
+          "subject": "fix(app): stop following the timeline end while dragging the scrollbar (#57831)",
+          "docs": []
+        },
+        {
+          "sha": "ab249a9684f60179b5ebe0bb401b23fa0988e733",
+          "subject": "fix(ai): skip non-cacheable content parts when placing cache breakpoints (#57610)",
+          "docs": []
+        },
+        {
+          "sha": "93bf002401506f22163439656a0a82489cecc28b",
+          "subject": "refactor(core): reuse shared isRecord and stringify helpers (#57826)",
+          "docs": []
+        },
+        {
+          "sha": "9c8e9e4bca433339e06aba8caf4c57b38f636ec9",
+          "subject": "refactor(core): remove unused NamedError, ConfigErrorV1, and iife helpers (#57822)",
+          "docs": []
+        },
+        {
+          "sha": "2fde77c9a0a442024469a6e56f5130c993865e5b",
+          "subject": "feat(app): animate the Go upsell hero in the free-limit dialog (#57694)",
+          "docs": []
+        },
+        {
+          "sha": "3108505b2fdd159ed3fb0ce78b6d340776391c35",
+          "subject": "docs(console): add Flint 40B Free (#57862)",
+          "docs": []
+        }
+      ],
+      "pr_later_touching_docs": [],
+      "next10_first_parent_count": 10,
+      "next10_total_available": 2390
+    },
+    {
+      "repo": "go-task/task",
+      "sha": "b5aef1c287a9be8038347a17646bdf4bc7185bce",
+      "short": "b5aef1c287a9",
+      "subject": "v3.54.0",
+      "topology": "direct_first_parent",
+      "merge_sha": null,
+      "flagged_docs": 10,
+      "flagged_rows": 28,
+      "mainline_ref": "origin/main",
+      "mainline_tip": "84fa80987d1aaf9a3f60d0f628ac954c92fcd1d4",
+      "later_in_pr": [],
+      "next10_all": [
+        {
+          "sha": "871da1618956bcd45bd1156294df2dcae2bd075b",
+          "date": "2026-10-06 10:43:07 -0300",
+          "subject": "ci: pin 2 extra workflow dependencies"
+        },
+        {
+          "sha": "5c1528fc77a11b7dd58eb51b360477705613eeb1",
+          "date": "2026-10-12 22:04:52 +0200",
+          "subject": "fix(website): allow crawling next docs to read noindex (#3066)"
+        },
+        {
+          "sha": "e62e47f5e6c805b8c0f86dd64ac9ec0ab81cafca",
+          "date": "2026-10-12 22:05:39 +0200",
+          "subject": "chore(deps): update all non-major dependencies (#3063)"
+        },
+        {
+          "sha": "fb932e90aaf9f0cdfea35b8e067609a4c18e31d2",
+          "date": "2026-10-12 22:13:13 +0200",
+          "subject": "docs: mention exeExt in the platform information variables (#3065)"
+        },
+        {
+          "sha": "ad2782e1709f0bcf8fbbe0d8e00c2d239141e099",
+          "date": "2026-10-13 22:44:40 +0200",
+          "subject": "fix(website): improve DocSearch relevance and crawler compatibility"
+        },
+        {
+          "sha": "b3b679aa9a4ea6ed75f97cbe81b3d29631468a41",
+          "date": "2026-10-30 17:17:06 +0100",
+          "subject": "chore(deps): update all non-major dependencies (#3075)"
+        },
+        {
+          "sha": "25e8850098860083c4f432eac48450064a8a6cfc",
+          "date": "2026-10-30 17:37:15 +0100",
+          "subject": "chore(deps): update module github.com/go-jose/go-jose/v4 to v4.1.6 [security] (#3082)"
+        },
+        {
+          "sha": "30770f27a45af7ca5ea94450aaa2c62e6010b820",
+          "date": "2026-11-01 11:36:37 +0100",
+          "subject": "chore(deps): update module golang.org/x/net to v0.62.0 [security] (#3083)"
+        },
+        {
+          "sha": "4b5f9fe593f229734432c416a2ade7837fb903de",
+          "date": "2026-11-01 11:37:33 +0100",
+          "subject": "fix: resolve dynamic enum refs in interactive prompts (#3070)"
+        },
+        {
+          "sha": "aa1ce259a2df34a244c8355e1ceddf4fd8e4c5f4",
+          "date": "2026-11-01 12:33:55 +0100",
+          "subject": "feat(input): add search and scrolling to choice prompts (#3071)"
+        }
+      ],
+      "next10_touching_docs": [
+        {
+          "sha": "871da1618956bcd45bd1156294df2dcae2bd075b",
+          "subject": "ci: pin 2 extra workflow dependencies",
+          "docs": []
+        },
+        {
+          "sha": "5c1528fc77a11b7dd58eb51b360477705613eeb1",
+          "subject": "fix(website): allow crawling next docs to read noindex (#3066)",
+          "docs": []
+        },
+        {
+          "sha": "e62e47f5e6c805b8c0f86dd64ac9ec0ab81cafca",
+          "subject": "chore(deps): update all non-major dependencies (#3063)",
+          "docs": []
+        },
+        {
+          "sha": "fb932e90aaf9f0cdfea35b8e067609a4c18e31d2",
+          "subject": "docs: mention exeExt in the platform information variables (#3065)",
+          "docs": []
+        },
+        {
+          "sha": "ad2782e1709f0bcf8fbbe0d8e00c2d239141e099",
+          "subject": "fix(website): improve DocSearch relevance and crawler compatibility",
+          "docs": []
+        },
+        {
+          "sha": "b3b679aa9a4ea6ed75f97cbe81b3d29631468a41",
+          "subject": "chore(deps): update all non-major dependencies (#3075)",
+          "docs": []
+        },
+        {
+          "sha": "25e8850098860083c4f432eac48450064a8a6cfc",
+          "subject": "chore(deps): update module github.com/go-jose/go-jose/v4 to v4.1.6 [security] (#3082)",
+          "docs": []
+        },
+        {
+          "sha": "30770f27a45af7ca5ea94450aaa2c62e6010b820",
+          "subject": "chore(deps): update module golang.org/x/net to v0.62.0 [security] (#3083)",
+          "docs": []
+        },
+        {
+          "sha": "4b5f9fe593f229734432c416a2ade7837fb903de",
+          "subject": "fix: resolve dynamic enum refs in interactive prompts (#3070)",
+          "docs": []
+        },
+        {
+          "sha": "aa1ce259a2df34a244c8355e1ceddf4fd8e4c5f4",
+          "subject": "feat(input): add search and scrolling to choice prompts (#3071)",
+          "docs": []
+        }
+      ],
+      "pr_later_touching_docs": [],
+      "next10_first_parent_count": 10,
+      "next10_total_available": 65
+    },
+    {
+      "repo": "go-task/task",
+      "sha": "bd5d0cc86555b6634f0785540f537394f063d1ca",
+      "short": "bd5d0cc86555",
+      "subject": "docs: split guide into multiple pages (#3016)",
+      "topology": "squash_pr_subject",
+      "merge_sha": null,
+      "flagged_docs": 10,
+      "flagged_rows": 28,
+      "mainline_ref": "origin/main",
+      "mainline_tip": "84fa80987d1aaf9a3f60d0f628ac954c92fcd1d4",
+      "later_in_pr": [],
+      "next10_all": [
+        {
+          "sha": "05c4708d874ac779eaec162daa3353cd32d9188b",
+          "date": "2026-09-19 12:07:30 +0200",
+          "subject": "feat(site): add versioned Algolia search and configuration export (#3031)"
+        },
+        {
+          "sha": "2ac05e7ab653e32aaec2a8f48e3e291e4aebf681",
+          "date": "2026-09-19 12:18:21 +0200",
+          "subject": "feat(remote): add remote.headers to use HTTP Header (#2976)"
+        },
+        {
+          "sha": "79d0fcbc585c3ac76797c6dd34188a185d41daf3",
+          "date": "2026-09-19 12:52:39 +0200",
+          "subject": "chore(deps): update all non-major dependencies (#3033)"
+        },
+        {
+          "sha": "2ecc2d275cd3a89c2d30a8c4e2c9eb682a6c2657",
+          "date": "2026-09-20 09:26:24 +0200",
+          "subject": "fix(docs): deploy next channel on main"
+        },
+        {
+          "sha": "4ac77269fb0748cfc52edd7d2e6dd4c1210198de",
+          "date": "2026-09-26 16:09:27 +0000",
+          "subject": "refactor: functional options (#3037)"
+        },
+        {
+          "sha": "2ec5ffa2624455671a50f1d51d27eb1641cf80a8",
+          "date": "2026-09-26 16:11:16 +0000",
+          "subject": "chore: changelog for #3037"
+        },
+        {
+          "sha": "f34e517e43b26d78514edd7a98cb115e6c9ae0da",
+          "date": "2026-09-26 18:34:18 +0200",
+          "subject": "chore(deps): update all non-major dependencies (#3043)"
+        },
+        {
+          "sha": "24c4ee6caaacb1f5a219957e709a3ef01e35c9c8",
+          "date": "2026-09-26 18:35:22 +0200",
+          "subject": "fix: unwrap inner TaskError code from TaskRunError (#3041)"
+        },
+        {
+          "sha": "490d7799735ff785757993a673f5e5d07b39c65e",
+          "date": "2026-09-26 17:38:27 +0100",
+          "subject": "feat: use mvdan/sh's BashOpts (#3035)"
+        },
+        {
+          "sha": "91ce51a8625845dce108e543aa504c0a08fa541d",
+          "date": "2026-09-26 16:41:52 +0000",
+          "subject": "chore: changelog for #3035"
+        }
+      ],
+      "next10_touching_docs": [
+        {
+          "sha": "05c4708d874ac779eaec162daa3353cd32d9188b",
+          "subject": "feat(site): add versioned Algolia search and configuration export (#3031)",
+          "docs": []
+        },
+        {
+          "sha": "2ac05e7ab653e32aaec2a8f48e3e291e4aebf681",
+          "subject": "feat(remote): add remote.headers to use HTTP Header (#2976)",
+          "docs": [
+            "website/src/next/docs/remote-taskfiles.md"
+          ]
+        },
+        {
+          "sha": "79d0fcbc585c3ac76797c6dd34188a185d41daf3",
+          "subject": "chore(deps): update all non-major dependencies (#3033)",
+          "docs": []
+        },
+        {
+          "sha": "2ecc2d275cd3a89c2d30a8c4e2c9eb682a6c2657",
+          "subject": "fix(docs): deploy next channel on main",
+          "docs": []
+        },
+        {
+          "sha": "4ac77269fb0748cfc52edd7d2e6dd4c1210198de",
+          "subject": "refactor: functional options (#3037)",
+          "docs": []
+        },
+        {
+          "sha": "2ec5ffa2624455671a50f1d51d27eb1641cf80a8",
+          "subject": "chore: changelog for #3037",
+          "docs": []
+        },
+        {
+          "sha": "f34e517e43b26d78514edd7a98cb115e6c9ae0da",
+          "subject": "chore(deps): update all non-major dependencies (#3043)",
+          "docs": []
+        },
+        {
+          "sha": "24c4ee6caaacb1f5a219957e709a3ef01e35c9c8",
+          "subject": "fix: unwrap inner TaskError code from TaskRunError (#3041)",
+          "docs": []
+        },
+        {
+          "sha": "490d7799735ff785757993a673f5e5d07b39c65e",
+          "subject": "feat: use mvdan/sh's BashOpts (#3035)",
+          "docs": []
+        },
+        {
+          "sha": "91ce51a8625845dce108e543aa504c0a08fa541d",
+          "subject": "chore: changelog for #3035",
+          "docs": []
+        }
+      ],
+      "pr_later_touching_docs": [],
+      "next10_first_parent_count": 10,
+      "next10_total_available": 82
+    },
+    {
+      "repo": "modelcontextprotocol/python-sdk",
+      "sha": "c4492554da517f93ddd52b072d9c4d07292f1161",
+      "short": "c4492554da51",
+      "subject": "Drop support for Python 3.10 (#3690)",
+      "topology": "squash_pr_subject",
+      "merge_sha": null,
+      "flagged_docs": 1,
+      "flagged_rows": 1,
+      "mainline_ref": "origin/main",
+      "mainline_tip": "ef34c57c9cf1f517ec48cab55b097bf805b10bbb",
+      "later_in_pr": [],
+      "next10_all": [
+        {
+          "sha": "c9356a2a8fb805ac2202e44c05371cf005edc923",
+          "date": "2026-10-12 14:37:35 +0200",
+          "subject": "Update httpx2 and datamodel-code-generator (#3645)"
+        },
+        {
+          "sha": "9db497ed31e7b8a87febe0f3bb8c2ba35e4f21dc",
+          "date": "2026-10-13 10:59:41 +0200",
+          "subject": "Read MCP Apps tool results from notification params (#3679)"
+        },
+        {
+          "sha": "754254c08fe1c3eda18b69da3d336106fe8d72d6",
+          "date": "2026-10-13 11:20:58 +0200",
+          "subject": "Return invalid params for unknown prompts and missing arguments (#3696)"
+        },
+        {
+          "sha": "9f66f376d486e84e9810b368cf8be9d5908661ab",
+          "date": "2026-10-16 13:08:26 +0200",
+          "subject": "Add cache fields to directory read and `_meta` to `Skill` (#3719)"
+        },
+        {
+          "sha": "2af9e3089ac66b35c1550c500aae86a82efb1e17",
+          "date": "2026-10-17 15:54:35 +0200",
+          "subject": "Give each SSE response its own header list (#3726)"
+        },
+        {
+          "sha": "910efd9497057f0c636afaebf52a2b9f8bf0c3b8",
+          "date": "2026-10-24 07:48:34 -0700",
+          "subject": "Bump the python-security group across 1 directory with 4 updates (#3752)"
+        },
+        {
+          "sha": "86ca12b4e977fe4739b478430e2b86018126ed6e",
+          "date": "2026-10-24 09:46:22 -0700",
+          "subject": "Resolve open code scanning alerts (#3755)"
+        },
+        {
+          "sha": "72ff38cb5cb7c0f6d5024d1b185e5bf0c05f0cb0",
+          "date": "2026-10-24 10:39:29 -0700",
+          "subject": "Drop generated titles from tool input and output schemas (#3757)"
+        },
+        {
+          "sha": "5a3a23af65def4d636864d55701ff9395cad92d0",
+          "date": "2026-10-24 10:53:50 -0700",
+          "subject": "Treat `typing.Dict[str, X]` return annotations like `dict[str, X]` (#3756)"
+        },
+        {
+          "sha": "a525a3d9bece967d91534b746a6c842931b7b4ec",
+          "date": "2026-10-24 13:19:26 -0700",
+          "subject": "Give bare `dict`, `set` and `frozenset` return annotations structured output (#3758)"
+        }
+      ],
+      "next10_touching_docs": [
+        {
+          "sha": "c9356a2a8fb805ac2202e44c05371cf005edc923",
+          "subject": "Update httpx2 and datamodel-code-generator (#3645)",
+          "docs": []
+        },
+        {
+          "sha": "9db497ed31e7b8a87febe0f3bb8c2ba35e4f21dc",
+          "subject": "Read MCP Apps tool results from notification params (#3679)",
+          "docs": []
+        },
+        {
+          "sha": "754254c08fe1c3eda18b69da3d336106fe8d72d6",
+          "subject": "Return invalid params for unknown prompts and missing arguments (#3696)",
+          "docs": []
+        },
+        {
+          "sha": "9f66f376d486e84e9810b368cf8be9d5908661ab",
+          "subject": "Add cache fields to directory read and `_meta` to `Skill` (#3719)",
+          "docs": []
+        },
+        {
+          "sha": "2af9e3089ac66b35c1550c500aae86a82efb1e17",
+          "subject": "Give each SSE response its own header list (#3726)",
+          "docs": []
+        },
+        {
+          "sha": "910efd9497057f0c636afaebf52a2b9f8bf0c3b8",
+          "subject": "Bump the python-security group across 1 directory with 4 updates (#3752)",
+          "docs": []
+        },
+        {
+          "sha": "86ca12b4e977fe4739b478430e2b86018126ed6e",
+          "subject": "Resolve open code scanning alerts (#3755)",
+          "docs": []
+        },
+        {
+          "sha": "72ff38cb5cb7c0f6d5024d1b185e5bf0c05f0cb0",
+          "subject": "Drop generated titles from tool input and output schemas (#3757)",
+          "docs": []
+        },
+        {
+          "sha": "5a3a23af65def4d636864d55701ff9395cad92d0",
+          "subject": "Treat `typing.Dict[str, X]` return annotations like `dict[str, X]` (#3756)",
+          "docs": []
+        },
+        {
+          "sha": "a525a3d9bece967d91534b746a6c842931b7b4ec",
+          "subject": "Give bare `dict`, `set` and `frozenset` return annotations structured output (#3758)",
+          "docs": []
+        }
+      ],
+      "pr_later_touching_docs": [],
+      "next10_first_parent_count": 10,
+      "next10_total_available": 108
+    },
+    {
+      "repo": "pre-commit/pre-commit",
+      "sha": "d3883ce7f77f6cb88b622326de23c09cf8552cf6",
+      "short": "d3883ce7f77f",
+      "subject": "move languages.all and languages.helpers out of languages",
+      "topology": "side_branch_pr",
+      "merge_sha": "c3402e66489f16f4d815640707d504bbfb444a3f",
+      "flagged_docs": 1,
+      "flagged_rows": 1,
+      "mainline_ref": "origin/main",
+      "mainline_tip": "ba5c4209a6d561b0dff5db24620778d2133d068e",
+      "later_in_pr": [],
+      "next10_all": [
+        {
+          "sha": "4f6ba18cadeaf5e6a6820fbf9cb728ab5eb95df6",
+          "date": "2023-02-20 18:52:11 -0500",
+          "subject": "Merge pull request #2767 from pre-commit/test-more-directly"
+        },
+        {
+          "sha": "ccbf15150f7e6df0c470ca2880786a6c8d09499f",
+          "date": "2023-02-20 21:39:08 -0500",
+          "subject": "Merge pull request #2769 from pre-commit/pre-commit-ci-update-config"
+        },
+        {
+          "sha": "4666b6956f5e426ce828a27070ff8c518eb3706b",
+          "date": "2023-02-20 21:59:10 -0500",
+          "subject": "Merge pull request #2770 from pre-commit/lang_base_unit_tests"
+        },
+        {
+          "sha": "51b14c2b37266019a4896b36e63ee991007e60de",
+          "date": "2023-02-20 22:17:20 -0500",
+          "subject": "Merge pull request #2771 from pre-commit/ruby-is-the-only-bytesio"
+        },
+        {
+          "sha": "1054afd97861accf7abf9f1d75458fd460451308",
+          "date": "2023-02-20 22:49:55 -0500",
+          "subject": "Merge pull request #2772 from pre-commit/run-language-for-repository-test"
+        },
+        {
+          "sha": "8ba9bc6d890092e81f0b46253bfa22da73ba4759",
+          "date": "2023-02-21 11:31:14 -0500",
+          "subject": "Merge pull request #2768 from pre-commit/per-language-tests"
+        },
+        {
+          "sha": "192be6079b7854d8b163d8c8265fad8605177eb6",
+          "date": "2023-02-21 12:30:33 -0500",
+          "subject": "Merge pull request #2774 from pre-commit/diff-must-succeed"
+        },
+        {
+          "sha": "cdd360645a10935bcca6190e5be978e17fe9cb49",
+          "date": "2023-02-21 13:02:50 -0500",
+          "subject": "Merge pull request #2775 from pre-commit/called-process-error-trailing-whitespace"
+        },
+        {
+          "sha": "7bfa7e15c6625068eb268a68e3825d2e144e454b",
+          "date": "2023-02-22 20:42:44 -0500",
+          "subject": "Merge pull request #2776 from pre-commit/unsorted-additional-deps"
+        },
+        {
+          "sha": "294590fd124484a786ba90423fa5d89536a6de98",
+          "date": "2023-02-22 20:53:02 -0500",
+          "subject": "v3.1.0"
+        }
+      ],
+      "next10_touching_docs": [
+        {
+          "sha": "4f6ba18cadeaf5e6a6820fbf9cb728ab5eb95df6",
+          "subject": "Merge pull request #2767 from pre-commit/test-more-directly",
+          "docs": []
+        },
+        {
+          "sha": "ccbf15150f7e6df0c470ca2880786a6c8d09499f",
+          "subject": "Merge pull request #2769 from pre-commit/pre-commit-ci-update-config",
+          "docs": []
+        },
+        {
+          "sha": "4666b6956f5e426ce828a27070ff8c518eb3706b",
+          "subject": "Merge pull request #2770 from pre-commit/lang_base_unit_tests",
+          "docs": []
+        },
+        {
+          "sha": "51b14c2b37266019a4896b36e63ee991007e60de",
+          "subject": "Merge pull request #2771 from pre-commit/ruby-is-the-only-bytesio",
+          "docs": []
+        },
+        {
+          "sha": "1054afd97861accf7abf9f1d75458fd460451308",
+          "subject": "Merge pull request #2772 from pre-commit/run-language-for-repository-test",
+          "docs": []
+        },
+        {
+          "sha": "8ba9bc6d890092e81f0b46253bfa22da73ba4759",
+          "subject": "Merge pull request #2768 from pre-commit/per-language-tests",
+          "docs": []
+        },
+        {
+          "sha": "192be6079b7854d8b163d8c8265fad8605177eb6",
+          "subject": "Merge pull request #2774 from pre-commit/diff-must-succeed",
+          "docs": []
+        },
+        {
+          "sha": "cdd360645a10935bcca6190e5be978e17fe9cb49",
+          "subject": "Merge pull request #2775 from pre-commit/called-process-error-trailing-whitespace",
+          "docs": []
+        },
+        {
+          "sha": "7bfa7e15c6625068eb268a68e3825d2e144e454b",
+          "subject": "Merge pull request #2776 from pre-commit/unsorted-additional-deps",
+          "docs": []
+        },
+        {
+          "sha": "294590fd124484a786ba90423fa5d89536a6de98",
+          "subject": "v3.1.0",
+          "docs": []
+        }
+      ],
+      "pr_later_touching_docs": [],
+      "next10_first_parent_count": 10,
+      "next10_total_available": 222
+    },
+    {
+      "repo": "tj/commander.js",
+      "sha": "f4bd4700021c7f0258834c803f354f06241518be",
+      "short": "f4bd4700021c",
+      "subject": "Switching to esm-only (#2464)",
+      "topology": "squash_pr_subject",
+      "merge_sha": null,
+      "flagged_docs": 3,
+      "flagged_rows": 5,
+      "mainline_ref": "origin/master",
+      "mainline_tip": "a5a7dc084d4d2b7932e85ca049c5204e50a2c721",
+      "later_in_pr": [],
+      "next10_all": [
+        {
+          "sha": "26e3ba341af46e4ac5c5fded41485a97771858c4",
+          "date": "2026-02-20 15:31:02 +1300",
+          "subject": "Merge from develop into release/15.x (with minor conflicts and test migrations)"
+        },
+        {
+          "sha": "3f00f5bc8240bcac963654530c590895fb585884",
+          "date": "2026-02-21 17:03:02 +1300",
+          "subject": "Update changelog and version and engine for prerelease (#2484)"
+        },
+        {
+          "sha": "7c6fd250543b6c46bcceb8b065feefc8a42402e2",
+          "date": "2026-02-22 14:34:57 +1300",
+          "subject": "Use prerelease version so example can work before release (#2488)"
+        },
+        {
+          "sha": "0ea3bb3e883eaa909f1056d0d13a06cc31ec2c3c",
+          "date": "2026-02-27 18:54:26 +1300",
+          "subject": "Update dependecies and lint (#2489)"
+        },
+        {
+          "sha": "987f28966c71baecb0ef4a36780e727bcd575b31",
+          "date": "2026-03-07 15:37:24 +1300",
+          "subject": "Use simple match in test (to avoid warning about expensive regex) (#2485)"
+        },
+        {
+          "sha": "373f660f6febb720b82635220eea72dd9b7e0cba",
+          "date": "2026-03-07 15:38:09 +1300",
+          "subject": "Use node:util stripVTControlCharacters instead of own code (#2486)"
+        },
+        {
+          "sha": "9098b4863ef7678b9d138ae0f04afd949287510c",
+          "date": "2026-04-14 10:33:18 +1200",
+          "subject": "Update dependencies (#2506)"
+        },
+        {
+          "sha": "d785d8b3b9448952ef023a8cd26a0a3923a90458",
+          "date": "2026-05-22 17:14:05 +1200",
+          "subject": "Update dependencies (#2518)"
+        },
+        {
+          "sha": "01ce5d0cd7e845d6ed749ab57616ec9c173cf91f",
+          "date": "2026-05-22 17:14:52 +1200",
+          "subject": "Remove jest esm examples (#2517)"
+        },
+        {
+          "sha": "6df9b68b75ad8df1532ad3572e1d5a1c53bde6cd",
+          "date": "2026-05-22 18:10:20 +1200",
+          "subject": "Update details for 15.0.0 release (#2519)"
+        }
+      ],
+      "next10_touching_docs": [
+        {
+          "sha": "26e3ba341af46e4ac5c5fded41485a97771858c4",
+          "subject": "Merge from develop into release/15.x (with minor conflicts and test migrations)",
+          "docs": []
+        },
+        {
+          "sha": "3f00f5bc8240bcac963654530c590895fb585884",
+          "subject": "Update changelog and version and engine for prerelease (#2484)",
+          "docs": []
+        },
+        {
+          "sha": "7c6fd250543b6c46bcceb8b065feefc8a42402e2",
+          "subject": "Use prerelease version so example can work before release (#2488)",
+          "docs": []
+        },
+        {
+          "sha": "0ea3bb3e883eaa909f1056d0d13a06cc31ec2c3c",
+          "subject": "Update dependecies and lint (#2489)",
+          "docs": []
+        },
+        {
+          "sha": "987f28966c71baecb0ef4a36780e727bcd575b31",
+          "subject": "Use simple match in test (to avoid warning about expensive regex) (#2485)",
+          "docs": []
+        },
+        {
+          "sha": "373f660f6febb720b82635220eea72dd9b7e0cba",
+          "subject": "Use node:util stripVTControlCharacters instead of own code (#2486)",
+          "docs": []
+        },
+        {
+          "sha": "9098b4863ef7678b9d138ae0f04afd949287510c",
+          "subject": "Update dependencies (#2506)",
+          "docs": []
+        },
+        {
+          "sha": "d785d8b3b9448952ef023a8cd26a0a3923a90458",
+          "subject": "Update dependencies (#2518)",
+          "docs": []
+        },
+        {
+          "sha": "01ce5d0cd7e845d6ed749ab57616ec9c173cf91f",
+          "subject": "Remove jest esm examples (#2517)",
+          "docs": [
+            "examples/using-esm-from-commonjs/jest-javascript/README.md",
+            "examples/using-esm-from-commonjs/jest-typescript/README.md"
+          ]
+        },
+        {
+          "sha": "6df9b68b75ad8df1532ad3572e1d5a1c53bde6cd",
+          "subject": "Update details for 15.0.0 release (#2519)",
+          "docs": []
+        }
+      ],
+      "pr_later_touching_docs": [],
+      "next10_first_parent_count": 10,
+      "next10_total_available": 62
+    }
+  ],
+  "pr_later_doc_commits": [
+    {
+      "repo": "pydantic/pydantic-ai",
+      "sample": "5285ff99afe7",
+      "later_sha": "da0a813f3da7c53d150f256d94adb83090fd9b31",
+      "subject": "Let CLAI2 settings menus open mid-turn and hold the stream while they are on screen (pydantic/pydantic-ai-harness#1086)",
+      "docs": [
+        "docs/harness/clai2.md"
+      ]
+    },
+    {
+      "repo": "pydantic/pydantic-ai",
+      "sample": "5285ff99afe7",
+      "later_sha": "4ef7ea88eb23224e04a853fc05a16bd701ed77cb",
+      "subject": "docs: sharpen the Harness page descriptions for search (pydantic/pydantic-ai-harness#1098)",
+      "docs": [
+        "docs/harness/aws-lambda.md",
+        "docs/harness/browser-use.md",
+        "docs/harness/prompt-injection-defender.md"
+      ]
+    },
+    {
+      "repo": "pydantic/pydantic-ai",
+      "sample": "5285ff99afe7",
+      "later_sha": "840bcdd98d0272e146549ec9fb1bbaa340f228be",
+      "subject": "fix(clai2): keep the CLAI 2.0 logo in Pydantic brand colours under every theme (pydantic/pydantic-ai-harness#1106)",
+      "docs": [
+        "docs/harness/clai2.md"
+      ]
+    }
+  ],
+  "next10_doc_commits": [
+    {
+      "repo": "openai/openai-agents-python",
+      "sample": "12ce34d8438d",
+      "next_sha": "64cd5dfc5a1579870dcbed0ea42b27aa84033fee",
+      "subject": "docs(sandbox): remove Runloop provider guidance (#5370)",
+      "docs": [
+        "docs/sandbox/clients.md"
+      ]
+    },
+    {
+      "repo": "modelcontextprotocol/python-sdk",
+      "sample": "220d36211200",
+      "next_sha": "e4d95e0d44496059dbbc62fc39a17f5db12336eb",
+      "subject": "docs: add a \"What's new in v2\" page (#3054)",
+      "docs": [
+        "docs/index.md"
+      ]
+    },
+    {
+      "repo": "modelcontextprotocol/python-sdk",
+      "sample": "220d36211200",
+      "next_sha": "d287c9868f0d6fefadb2c868323a8aa3850730a9",
+      "subject": "Extend resolver DI to sampling and roots requests (#3049)",
+      "docs": [
+        "docs/client/callbacks.md"
+      ]
+    },
+    {
+      "repo": "modelcontextprotocol/python-sdk",
+      "sample": "220d36211200",
+      "next_sha": "9bdc03d54e59e28f08307c2dba0e429a64b171c9",
+      "subject": "Add the client-side subscriptions/listen driver (#3047)",
+      "docs": [
+        "docs/client/caching.md",
+        "docs/client/index.md"
+      ]
+    },
+    {
+      "repo": "simonw/llm",
+      "sample": "3c9608d0edff",
+      "next_sha": "ef2eadf768602d20447fc7b7a392d7bd1cd01c1f",
+      "subject": "Only run cog check on sqlite-utils 4.0rc2",
+      "docs": [
+        "docs/embeddings/python-api.md",
+        "docs/logging.md"
+      ]
+    },
+    {
+      "repo": "pydantic/pydantic-ai",
+      "sample": "5285ff99afe7",
+      "next_sha": "a2ddd7436c79edec01ed27862e187126aa1fa127",
+      "subject": "Point the harness docs at the monorepo (#8830)",
+      "docs": [
+        "docs/harness/aws-lambda.md",
+        "docs/harness/browser-use.md",
+        "docs/harness/clai2.md",
+        "docs/harness/prompt-injection-defender.md",
+        "src/pydantic_ai_harness/pydantic_ai_harness/aws_lambda/README.md",
+        "src/pydantic_ai_harness/pydantic_ai_harness/browser_use/README.md",
+        "src/pydantic_ai_harness/pydantic_ai_harness/prompt_injection_defender/README.md"
+      ]
+    },
+    {
+      "repo": "simonw/llm",
+      "sample": "54f54efcbe24",
+      "next_sha": "c9f64096c92c44f05d8eabd1805138928f776b5c",
+      "subject": "llm fragments loaders, closes #941",
+      "docs": [
+        "docs/fragments.md"
+      ]
+    },
+    {
+      "repo": "simonw/llm",
+      "sample": "54f54efcbe24",
+      "next_sha": "fa34d7d45279f176bde19eeb78d20135227bbc52",
+      "subject": "Match example output to reality",
+      "docs": [
+        "docs/fragments.md"
+      ]
+    },
+    {
+      "repo": "simonw/llm",
+      "sample": "54f54efcbe24",
+      "next_sha": "963d85325d335e84b06fce0d9be63f2321c2a52a",
+      "subject": "Files not file",
+      "docs": [
+        "docs/fragments.md"
+      ]
+    },
+    {
+      "repo": "go-task/task",
+      "sample": "72680fa43c8c",
+      "next_sha": "b5aef1c287a9be8038347a17646bdf4bc7185bce",
+      "subject": "v3.54.0",
+      "docs": [
+        "website/src/latest/docs/changelog.md",
+        "website/src/latest/docs/guide.md",
+        "website/src/latest/docs/reference/cli.md",
+        "website/src/latest/docs/reference/config.md",
+        "website/src/latest/docs/reference/templating.md",
+        "website/src/latest/docs/remote-taskfiles.md",
+        "website/src/next/docs/changelog.md"
+      ]
+    },
+    {
+      "repo": "go-task/task",
+      "sample": "72680fa43c8c",
+      "next_sha": "fb932e90aaf9f0cdfea35b8e067609a4c18e31d2",
+      "subject": "docs: mention exeExt in the platform information variables (#3065)",
+      "docs": [
+        "website/src/next/docs/reference/templating.md"
+      ]
+    },
+    {
+      "repo": "go-task/task",
+      "sample": "936b90c625b1",
+      "next_sha": "1530114bcaa53105a33e9946de7a9b4a34f0f4b8",
+      "subject": "v3.53.0",
+      "docs": [
+        "website/src/latest/docs/reference/schema.md"
+      ]
+    },
+    {
+      "repo": "fastapi/fastapi",
+      "sample": "a19f8226e787",
+      "next_sha": "0a4f9e16ad71368f7d88c5ce28fd72918d888d12",
+      "subject": "📝 Show how to share an HTTP client with lifespan dependencies (#16894)",
+      "docs": [
+        "docs/en/docs/advanced/lifespan.md",
+        "docs/en/docs/advanced/testing-lifespan.md"
+      ]
+    },
+    {
+      "repo": "go-task/task",
+      "sample": "bd5d0cc86555",
+      "next_sha": "2ac05e7ab653e32aaec2a8f48e3e291e4aebf681",
+      "subject": "feat(remote): add remote.headers to use HTTP Header (#2976)",
+      "docs": [
+        "website/src/next/docs/remote-taskfiles.md"
+      ]
+    },
+    {
+      "repo": "tj/commander.js",
+      "sample": "f4bd4700021c",
+      "next_sha": "01ce5d0cd7e845d6ed749ab57616ec9c173cf91f",
+      "subject": "Remove jest esm examples (#2517)",
+      "docs": [
+        "examples/using-esm-from-commonjs/jest-javascript/README.md",
+        "examples/using-esm-from-commonjs/jest-typescript/README.md"
+      ]
+    }
+  ],
+  "notes": "next 10 commits are first-parent descendants on origin/HEAD tip (origin/dev for sst/opencode), not detached clone HEAD"
+}

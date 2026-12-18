@@ -1,0 +1,808 @@
+{
+  "method": "checkout merge commit M and run frozen dockdesk check --since M^1 (diff M^1...M = full merged PR diff); GIT_NO_LAZY_FETCH=1; read-only target analysis via worktrees under .eval-cache",
+  "side_branch_commits": 45,
+  "side_branch_repos": 9,
+  "total_orig_findings_on_sample_commits": 11,
+  "total_pr_findings": 1,
+  "results": [
+    {
+      "repo": "pydantic/pydantic-ai",
+      "sha": "5285ff99afe76d62f8006e020b208e3cc60293a2",
+      "subject": "CLAI2: support Python 3.10 and floor termflow-md at 0.9.3 (pydantic/pydantic-ai-harness#1080)",
+      "sample_categories": [
+        "version"
+      ],
+      "merge_sha": "521fa9948d34dba0f9b895c2bf18bf472c9705db",
+      "merge_subject": "CLAI2: support Python 3.10 and floor termflow-md at 0.9.3 (pydantic/pydantic-ai-harness#1080)",
+      "base_parent": "521fa9948d34dba0f9b895c2bf18bf472c9705db^1",
+      "orig_findings": 10,
+      "pr_findings": 0,
+      "elapsed_s": 1.97,
+      "pr_rows": [],
+      "orig_tp": 3,
+      "orig_fp": 7
+    },
+    {
+      "repo": "pydantic/pydantic-ai",
+      "sha": "e129b8b4a2349332e5f6ac9cddb1eaac5d1ec40b",
+      "subject": "Redesign `Coder` around six tools and persistent shell commands (pydantic/pydantic-ai-harness#870)",
+      "sample_categories": [
+        "flag"
+      ],
+      "merge_sha": "521fa9948d34dba0f9b895c2bf18bf472c9705db",
+      "merge_subject": "Redesign `Coder` around six tools and persistent shell commands (pydantic/pydantic-ai-harness#870)",
+      "base_parent": "521fa9948d34dba0f9b895c2bf18bf472c9705db^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 1.69,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "simonw/llm",
+      "sha": "7090c1a0f2127a90bf4c9d85766c9659eaaf8cc0",
+      "subject": "Cleanup: cog pins to sqlite-utils 4.1.1, drop conversation-views.sql",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "eec14f9a6426cc4aa844bda028f1794bdb9b2c8d",
+      "merge_subject": "Cleanup: cog pins to sqlite-utils 4.1.1, drop conversation-views.sql",
+      "base_parent": "eec14f9a6426cc4aa844bda028f1794bdb9b2c8d^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.68,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "simonw/llm",
+      "sha": "564889512594554e7bc573b50e1a1a774f899faf",
+      "subject": "Remove accidentally committed build/ directory and gitignore it",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "6567b600059a901ad572dffd799301515360fe9e",
+      "merge_subject": "Remove accidentally committed build/ directory and gitignore it",
+      "base_parent": "6567b600059a901ad572dffd799301515360fe9e^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.76,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "tj/commander.js",
+      "sha": "0ae5b2fbaad3c1afe774ae2904a1d71ebd94a51a",
+      "subject": "Support showing global options in help (#1828)",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "2bdd63110ac2d15cc7ec633e391d433603f5ce10",
+      "merge_subject": "Support showing global options in help (#1828)",
+      "base_parent": "2bdd63110ac2d15cc7ec633e391d433603f5ce10^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.87,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pallets/click",
+      "sha": "7a81527cb44fad28614e214b9c1089a6b0757659",
+      "subject": "Apply patches, add tests, fix typos to get branch to mergeable state",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "4f776f287abe8ccccad8085ecfd8e1dbf33466f0",
+      "merge_subject": "Apply patches, add tests, fix typos to get branch to mergeable state",
+      "base_parent": "4f776f287abe8ccccad8085ecfd8e1dbf33466f0^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 1.13,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pallets/click",
+      "sha": "b8a4486d52083981babc1642449420db6b09662e",
+      "subject": "Split out types tests.",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "7ecc8d7ee4a2e5c0732d6551baeb7597b7a73ade",
+      "merge_subject": "Split out types tests.",
+      "base_parent": "7ecc8d7ee4a2e5c0732d6551baeb7597b7a73ade^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.8,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pallets/click",
+      "sha": "47cc96fb1fcaca88f55c1937afc50ba518d0ca8a",
+      "subject": "Add files for _detect_program_name, _expand_args, and make_default_short_help.",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "9ab346f6b57f2c99388b4e9db58a0961bc3027c8",
+      "merge_subject": "Add files for _detect_program_name, _expand_args, and make_default_short_help.",
+      "base_parent": "9ab346f6b57f2c99388b4e9db58a0961bc3027c8^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.85,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pallets/click",
+      "sha": "97b300c41b6b241570f598f387e2e018844be0f4",
+      "subject": "add zizmor to scan workflows",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "a9e62f548af4934a109eae38b588a228102d7058",
+      "merge_subject": "add zizmor to scan workflows",
+      "base_parent": "a9e62f548af4934a109eae38b588a228102d7058^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.83,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pallets/click",
+      "sha": "777a89e232d5771141be545ff749a7ad2eaa5fc2",
+      "subject": "Add regular and stress tests for ``CliRunner`` stream lifecycle and ownership",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "ae46cfd6bc997804893adc799589248eadcdbc29",
+      "merge_subject": "Add regular and stress tests for ``CliRunner`` stream lifecycle and ownership",
+      "base_parent": "ae46cfd6bc997804893adc799589248eadcdbc29^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.74,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pallets/click",
+      "sha": "b55b5e23b195bd63c63610333f8fe16fa5b71791",
+      "subject": "Remove more deprecated functionality",
+      "sample_categories": [
+        "flag"
+      ],
+      "merge_sha": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+      "merge_subject": "Remove more deprecated functionality",
+      "base_parent": "656c391b60c93f2cb052967f7e9c66a8d678900d^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.85,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pallets/click",
+      "sha": "50b6889be925ae4959814d09749f7fcdfaa9a1ff",
+      "subject": "Rip out old parser.",
+      "sample_categories": [
+        "flag"
+      ],
+      "merge_sha": "51054b8472203ddb65c607945d007344be1301d8",
+      "merge_subject": "Rip out old parser.",
+      "base_parent": "51054b8472203ddb65c607945d007344be1301d8^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 1.3,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pallets/click",
+      "sha": "a2b9b2f29580aa253fdbc210718f047a1e98b916",
+      "subject": "Drop support for Python 3.10",
+      "sample_categories": [
+        "version"
+      ],
+      "merge_sha": "e38188e9e205005d5af5f9e59df51904c984586a",
+      "merge_subject": "Drop support for Python 3.10",
+      "base_parent": "e38188e9e205005d5af5f9e59df51904c984586a^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 1.21,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "simonw/datasette",
+      "sha": "79b3eba0bf9777bedb26420e514b266f1a76ea47",
+      "subject": "Remove the \"Showing at most 10 of the N many-to-many relationships\" notice",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "8feff8809156416e20154966dcf8bc40f3ddf1c2",
+      "merge_subject": "Remove the \"Showing at most 10 of the N many-to-many relationships\" notice",
+      "base_parent": "8feff8809156416e20154966dcf8bc40f3ddf1c2^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 1.54,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "simonw/datasette",
+      "sha": "3cde5259c666759e894347dbb2ef51815b1378f7",
+      "subject": "Remove the many-to-many demo scripts and working notes",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "e6cf1ff88353e923062aea44ed68bdc887d60246",
+      "merge_subject": "Remove the many-to-many demo scripts and working notes",
+      "base_parent": "e6cf1ff88353e923062aea44ed68bdc887d60246^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 1.87,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "simonw/datasette",
+      "sha": "bd2e05e692649c6a4e643f142860fb192988ec4d",
+      "subject": "Remove TestClient",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "51badf97d930b456e0e8337ea85849a322e5846c",
+      "merge_subject": "Remove TestClient",
+      "base_parent": "51badf97d930b456e0e8337ea85849a322e5846c^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 1.54,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "simonw/datasette",
+      "sha": "38a1c48b17c3fbd4c065d387d973f6e9ee5a7bda",
+      "subject": "Remove the table style prototypes",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "6f8f2ce0e809896e39893f802bdc0250843d3008",
+      "merge_subject": "Remove the table style prototypes",
+      "base_parent": "6f8f2ce0e809896e39893f802bdc0250843d3008^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 1.24,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pre-commit/pre-commit",
+      "sha": "b1cc920ebb5ac01a86a32149dfa0644e496b44ec",
+      "subject": "install via git for `language: node`",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "b2b91195d7618d61d8973fefa4e5e084fc160d8d",
+      "merge_subject": "install via git for `language: node`",
+      "base_parent": "b2b91195d7618d61d8973fefa4e5e084fc160d8d^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.69,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pre-commit/pre-commit",
+      "sha": "725acc969a28a6bc9a7e2260f035426bc932e8da",
+      "subject": "rename system and script languages to unsupported / unsupported_script",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "9143fc35457adb0a2d28022b1149b131c40c0490",
+      "merge_subject": "rename system and script languages to unsupported / unsupported_script",
+      "base_parent": "9143fc35457adb0a2d28022b1149b131c40c0490^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.67,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pre-commit/pre-commit",
+      "sha": "95eec7500464500d2ca0cc13d0986000508830e5",
+      "subject": "rm python3_hooks_repo",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "46297f7cd6e4f2615c3b5d50f09c6ea264679c6b",
+      "merge_subject": "rm python3_hooks_repo",
+      "base_parent": "46297f7cd6e4f2615c3b5d50f09c6ea264679c6b^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.75,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pre-commit/pre-commit",
+      "sha": "8bbfcf1f82ed7d1970e21a9c0323030805fdba3f",
+      "subject": "remove redundant system spaces test",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "5e4b3546f30fc9b15ed71515d979e4a644d850f6",
+      "merge_subject": "remove redundant system spaces test",
+      "base_parent": "5e4b3546f30fc9b15ed71515d979e4a644d850f6^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.66,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pre-commit/pre-commit",
+      "sha": "801b956304e2ad2738bdb76d9c65ed52e967bb57",
+      "subject": "remove deprecated python_venv alias",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "d07e52901ccd9ceecb0b8c17627b2803a974669b",
+      "merge_subject": "remove deprecated python_venv alias",
+      "base_parent": "d07e52901ccd9ceecb0b8c17627b2803a974669b^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.68,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pre-commit/pre-commit",
+      "sha": "08b670ff9e32e6c0fca2c5d22180b8b686b3d985",
+      "subject": "swift is included in github actions",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "f5a98eb152947c71b98b5e6062ebd3b0c2db00b6",
+      "merge_subject": "swift is included in github actions",
+      "base_parent": "f5a98eb152947c71b98b5e6062ebd3b0c2db00b6^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.66,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pre-commit/pre-commit",
+      "sha": "d3883ce7f77f6cb88b622326de23c09cf8552cf6",
+      "subject": "move languages.all and languages.helpers out of languages",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "c3402e66489f16f4d815640707d504bbfb444a3f",
+      "merge_subject": "move languages.all and languages.helpers out of languages",
+      "base_parent": "c3402e66489f16f4d815640707d504bbfb444a3f^1",
+      "orig_findings": 1,
+      "pr_findings": 1,
+      "elapsed_s": 0.71,
+      "pr_rows": [
+        {
+          "repo": "pre-commit/pre-commit",
+          "sample_sha": "d3883ce7f77f6cb88b622326de23c09cf8552cf6",
+          "merge_sha": "c3402e66489f16f4d815640707d504bbfb444a3f",
+          "doc_path": "CONTRIBUTING.md",
+          "line": 95,
+          "kind": "file_path",
+          "severity": "warning",
+          "condition": "",
+          "raw_text": "Note that these are also documented in [`pre_commit/languages/all.py`](https://github.com/pre-commit/pre-commit/blob/main/pre_commit/languages/all.py)",
+          "normalized": "pre_commit/languages/all.py",
+          "message": "this change removed pre_commit/languages/all.py (pre_commit/languages/all.py:1); CONTRIBUTING.md:95 still references it",
+          "diff_file": "pre_commit/languages/all.py",
+          "diff_line": 1,
+          "diff_line_text": "from __future__ import annotations",
+          "doc_line_text": "Note that these are also documented in [`pre_commit/languages/all.py`](https://github.com/pre-commit/pre-commit/blob/main/pre_commit/languages/all.py)",
+          "evidence": "pre_commit/languages/all.py:1"
+        }
+      ],
+      "orig_tp": 1,
+      "orig_fp": 0
+    },
+    {
+      "repo": "Textualize/rich",
+      "sha": "69536ecb33644e5abf8a40d18ab2d4f39ab2c529",
+      "subject": "Bump Python, switch to uv",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "4a9a4637c91640fded310bc657af57f4ffd86bdc",
+      "merge_subject": "Bump Python, switch to uv",
+      "base_parent": "4a9a4637c91640fded310bc657af57f4ffd86bdc^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 1.46,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "Textualize/rich",
+      "sha": "3c8d89cf6b126b73c7fea89d93d6ab5f50a45a6d",
+      "subject": "old code",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "f000c3149166cc2091b801b63b0a55e806c5d49b",
+      "merge_subject": "old code",
+      "base_parent": "f000c3149166cc2091b801b63b0a55e806c5d49b^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 1.36,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "Textualize/rich",
+      "sha": "7001a52a356f8e51a3e1cc2ac48192ecb3b46d9d",
+      "subject": "move to cells.py",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "f000c3149166cc2091b801b63b0a55e806c5d49b",
+      "merge_subject": "move to cells.py",
+      "base_parent": "f000c3149166cc2091b801b63b0a55e806c5d49b^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.96,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "Textualize/rich",
+      "sha": "3bf4e2c17457809a8bdd47b87be0a8caf0f7a2d3",
+      "subject": "Drop a test that has not been used since it was committed",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "cf9f331d4900831e425407b0dc0140b0c34e9e18",
+      "merge_subject": "Drop a test that has not been used since it was committed",
+      "base_parent": "cf9f331d4900831e425407b0dc0140b0c34e9e18^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 1.08,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "Textualize/rich",
+      "sha": "7ef74e524b370c94b0eac81b7da3b4207de20927",
+      "subject": "Update ASV instructions, results, and pin setuptools in asv config",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "8b6e26f0882dca8b706f919ce3c0325fb27f1714",
+      "merge_subject": "Update ASV instructions, results, and pin setuptools in asv config",
+      "base_parent": "8b6e26f0882dca8b706f919ce3c0325fb27f1714^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 1.11,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "Textualize/rich",
+      "sha": "cf50586523de19eaf611d42e014c9cdfaf988d5a",
+      "subject": "Rename",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "65227ba120a3ddcba72af4cd253ed2eabc053c87",
+      "merge_subject": "Rename",
+      "base_parent": "65227ba120a3ddcba72af4cd253ed2eabc053c87^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.83,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pypa/pip",
+      "sha": "b95c41a579e8dd1cbe06fd2ecd290599acd77d08",
+      "subject": "Bump for release",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "1afae4499d3b7b03ebb74aa5199a6f98a342b00d",
+      "merge_subject": "Bump for release",
+      "base_parent": "1afae4499d3b7b03ebb74aa5199a6f98a342b00d^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 1.4,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pypa/pip",
+      "sha": "191854fba83d1c69534f974564af85632372d995",
+      "subject": "Bump for release",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "42f71db0668896db06742a89f975c7d5f3132677",
+      "merge_subject": "Bump for release",
+      "base_parent": "42f71db0668896db06742a89f975c7d5f3132677^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.82,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pypa/pip",
+      "sha": "fa213be046bbede403b8a6007aa4435adf37eb8d",
+      "subject": "Upgrade rich to 15.0.0",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "6e5c3ecd15b0cc6cbd9f469398b3797f38111008",
+      "merge_subject": "Upgrade rich to 15.0.0",
+      "base_parent": "6e5c3ecd15b0cc6cbd9f469398b3797f38111008^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 1.01,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pypa/pip",
+      "sha": "b3b696fe2122f2339d782517559bfade2cb6b879",
+      "subject": "Bump for release",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "a70d2aa6eaf4143b50ed767f06ef287d65f0603c",
+      "merge_subject": "Bump for release",
+      "base_parent": "a70d2aa6eaf4143b50ed767f06ef287d65f0603c^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 1.53,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pypa/pip",
+      "sha": "83cbbc5cdb6b424d5f125f0074f233646077ea1b",
+      "subject": "refactor: Rename exceptions.build_env to build",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "0268b0aa084332f5d3cc044810b5958d0c2d1894",
+      "merge_subject": "refactor: Rename exceptions.build_env to build",
+      "base_parent": "0268b0aa084332f5d3cc044810b5958d0c2d1894^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.77,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pypa/pip",
+      "sha": "634a6ec1a5d9dcc2433571cdb2f4c58a4bb29caf",
+      "subject": "Bump for release",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "e33e748a5996abd5fcdded477eb0567d4cfa3b46",
+      "merge_subject": "Bump for release",
+      "base_parent": "e33e748a5996abd5fcdded477eb0567d4cfa3b46^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.76,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pypa/pip",
+      "sha": "4b6ae5c4d7d63a61a99fbecbead8dbc35cc8b357",
+      "subject": "Bump for release",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "6236392d41f0623476b9dbca2f1c55b832ee7e43",
+      "merge_subject": "Bump for release",
+      "base_parent": "6236392d41f0623476b9dbca2f1c55b832ee7e43^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.85,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pypa/pip",
+      "sha": "0090e0065ae0087d5d6c171a4eb1821e127aa120",
+      "subject": "Address a variety of typos detected in code review",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "6576b7596c97bb95ce02098303d25bf82dd44943",
+      "merge_subject": "Address a variety of typos detected in code review",
+      "base_parent": "6576b7596c97bb95ce02098303d25bf82dd44943^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.74,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pytest-dev/pytest",
+      "sha": "1fd3c8223a486b1e66943324d2e254788299f959",
+      "subject": "Match filesystem collector paths as pytest keywords",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "15a837dff1d8572f63eeb380abe6aa9e59dad0ac",
+      "merge_subject": "Match filesystem collector paths as pytest keywords",
+      "base_parent": "15a837dff1d8572f63eeb380abe6aa9e59dad0ac^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.69,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pytest-dev/pytest",
+      "sha": "b69f740f4d75fb7c30efc1361ac3951bec72e1ee",
+      "subject": "assertion: test a dataclass class held in a field, widen changelog wording",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "40fc92398414395d33294e2051137531179d78c0",
+      "merge_subject": "assertion: test a dataclass class held in a field, widen changelog wording",
+      "base_parent": "40fc92398414395d33294e2051137531179d78c0^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.71,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pytest-dev/pytest",
+      "sha": "ed37b231eca058c1680bc6fc39723015f8784fcd",
+      "subject": "Cherry-pick 9.2.0 release notes",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "4abdff385dfe09a7630f90dd86f077ab8528a702",
+      "merge_subject": "Cherry-pick 9.2.0 release notes",
+      "base_parent": "4abdff385dfe09a7630f90dd86f077ab8528a702^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.82,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pytest-dev/pytest",
+      "sha": "f86f2879e1fc74aa6b8db493b24a321711414565",
+      "subject": "[pre-commit.ci] pre-commit autoupdate",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "27601124ffba478ab1a8e3758f335234686a16e3",
+      "merge_subject": "[pre-commit.ci] pre-commit autoupdate",
+      "base_parent": "27601124ffba478ab1a8e3758f335234686a16e3^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.84,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pytest-dev/pytest",
+      "sha": "13dd9d24529339b537b7070baebd127c373bdd7d",
+      "subject": "Raise UsageError from getini for invalid configuration values",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "1d5c40392ea42db38582b096f639eb762a5527c8",
+      "merge_subject": "Raise UsageError from getini for invalid configuration values",
+      "base_parent": "1d5c40392ea42db38582b096f639eb762a5527c8^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.75,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pytest-dev/pytest",
+      "sha": "449b3f177d05f859169cb9b63b1460490a3a6af9",
+      "subject": "Point developer installs at the dependency group via pytest[dev]",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "849fbda3ce87e3829b30d005979bee59928c01ff",
+      "merge_subject": "Point developer installs at the dependency group via pytest[dev]",
+      "base_parent": "849fbda3ce87e3829b30d005979bee59928c01ff^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.77,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    },
+    {
+      "repo": "pytest-dev/pytest",
+      "sha": "03da9f0ccb88c27630146cfc296d51be4ad9d389",
+      "subject": "Rename `python_api.py` to `approx.py`",
+      "sample_categories": [
+        "path"
+      ],
+      "merge_sha": "32e3ddb2379865c24201f9391086bfefd940b8e8",
+      "merge_subject": "Rename `python_api.py` to `approx.py`",
+      "base_parent": "32e3ddb2379865c24201f9391086bfefd940b8e8^1",
+      "orig_findings": 0,
+      "pr_findings": 0,
+      "elapsed_s": 0.73,
+      "pr_rows": [],
+      "orig_tp": 0,
+      "orig_fp": 0
+    }
+  ],
+  "total_orig_tp": 4,
+  "total_orig_fp": 7,
+  "sample_pr_level_projection": {
+    "note": "111 squash-PR sample commits already measure the whole PR diff; 20 direct first-parent (no PR token) are standalone; 45 side-branch PR commits were rerun on full merged PR diff M^1...M.",
+    "all_sample_commits": 176,
+    "squash_pr_commits": 111,
+    "direct_first_parent_commits": 20,
+    "side_branch_pr_commits": 45,
+    "sidebranch_orig_findings": 11,
+    "sidebranch_pr_findings": 1,
+    "combined_findings_after_pr_rerun": 1666,
+    "combined_tp_after_pr_rerun": 5,
+    "combined_fp_after_pr_rerun": 1661,
+    "raw_precision_after_pr_rerun": "5/1666 = 0.3001%"
+  }
+}

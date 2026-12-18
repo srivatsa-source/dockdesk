@@ -1,0 +1,383 @@
+{
+  "frozen_ruleset": {
+    "tag": "postgate-rules-frozen",
+    "sha": "d6c945455df67b0a48826e4ec0e583236fe7874e",
+    "head_eval_commit": "26acfaa91239207888f2a42707ccbc51f971f422"
+  },
+  "scope": {
+    "human_review_rows": 1676,
+    "json_findings_only": true,
+    "total_tp": 8,
+    "total_fp": 1668,
+    "duplicate_toml_rows": 1476,
+    "nonllm_rows": 200,
+    "nonllm_tp": 8,
+    "nonllm_fp": 192
+  },
+  "root_causes": [
+    {
+      "id": "generic_extensionless_path_stem",
+      "count": 67,
+      "mechanism": "Old doc path loses its extension (`guide.md` -> `guide`, `events.md` -> `events`) and the bare stem matches ordinary prose, external URLs, or code/doc directory names; `guide/` also matches new directory links because path matching allows `/` after prefix.",
+      "breakdown": {
+        "go-task guide latest b5aef1c287": 28,
+        "go-task guide next bd5d0cc865": 28,
+        "fastapi events->lifespan a19f8226e7": 10,
+        "python-sdk deprecated.md prose": 1
+      },
+      "examples": [
+        {
+          "repo": "go-task/task",
+          "sha": "b5aef1c287a9",
+          "doc_path": "website/src/latest/docs/changelog.md",
+          "line": 393,
+          "kind": "link",
+          "normalized": "website/src/latest/docs/guide.md",
+          "doc_line_text": "[configuration guide](https://taskfile.dev/docs/reference/config) for more",
+          "diff_file": "website/src/latest/docs/guide.md",
+          "diff_line": 1,
+          "diff_line_text": "---"
+        },
+        {
+          "repo": "fastapi/fastapi",
+          "sha": "a19f8226e787",
+          "doc_path": "docs/en/docs/advanced/lifespan.md",
+          "line": 19,
+          "kind": "link",
+          "normalized": "docs/en/docs/advanced/events.md",
+          "doc_line_text": "{* ../../docs_src/events/catalog/main.py hl[29,31,34] *}",
+          "diff_file": "docs/en/docs/advanced/events.md",
+          "diff_line": 1,
+          "diff_line_text": "# Lifespan Events { #lifespan-events }"
+        }
+      ]
+    },
+    {
+      "id": "moved_doc_link_suffix",
+      "count": 13,
+      "mechanism": "Doc page moved to a new directory and the same PR updated relative links, but old path variants match a suffix/substring of the new relative path (e.g. `deprecated.md` in `../deprecated.md`, `./protocol-versions.md` in `../protocol-versions.md`, `installation.md` in `get-started/installation.md`). Every matched link target exists at the new path.",
+      "breakdown": {
+        "modelcontextprotocol/python-sdk 220d362112 restructure": 13
+      },
+      "examples": [
+        {
+          "repo": "modelcontextprotocol/python-sdk",
+          "sha": "220d36211200",
+          "doc_path": "docs/advanced/index.md",
+          "line": 27,
+          "kind": "link",
+          "normalized": "docs/advanced/deprecated.md",
+          "doc_line_text": "**[Deprecated features](../deprecated.md)** each have their own top-level page.",
+          "diff_file": "docs/advanced/deprecated.md",
+          "diff_line": 1,
+          "diff_line_text": "# Deprecated features"
+        },
+        {
+          "repo": "modelcontextprotocol/python-sdk",
+          "sha": "220d36211200",
+          "doc_path": "docs/client/callbacks.md",
+          "line": 62,
+          "kind": "link",
+          "normalized": "docs/client/protocol-versions.md",
+          "doc_line_text": "to answer one; every test behind this page does. **[Protocol versions](../protocol-versions.md)** has the whole story.",
+          "diff_file": "docs/client/protocol-versions.md",
+          "diff_line": 1,
+          "diff_line_text": "# Protocol versions"
+        }
+      ]
+    },
+    {
+      "id": "flag_implemented_literal_not_found",
+      "count": 36,
+      "mechanism": "Completion script rewrite removed explicit `--silent`, `--cacert`, `--remote-cache-dir` literals. Flags remain implemented in Go (`internal/flags/flags.go:145,172,173`), but `_token_exists_in_worktree` greps literal `--flag`; Go pflag declarations contain bare names (`\"silent\"`, `\"cacert\"`, `\"remote-cache-dir\"`), so literal grep finds no code file and the flags are treated as removed.",
+      "breakdown": {
+        "--silent": 20,
+        "--cacert": 8,
+        "--remote-cache-dir": 8
+      },
+      "examples": [
+        {
+          "repo": "go-task/task",
+          "sha": "72680fa43c8c",
+          "doc_path": "website/src/latest/docs/guide.md",
+          "line": 2633,
+          "kind": "cli_flag",
+          "normalized": "--silent",
+          "doc_line_text": "- Or globally with `--silent` or `-s` flag",
+          "diff_file": "completion/bash/task.bash",
+          "diff_line": 53,
+          "diff_line_text": "local tasks=( $( \"${words[@]}\" --silent $_GO_TASK_COMPLETION_LIST_OPTION 2> /dev/null ) )"
+        },
+        {
+          "repo": "go-task/task",
+          "sha": "72680fa43c8c",
+          "doc_path": "website/src/latest/docs/remote-taskfiles.md",
+          "line": 270,
+          "kind": "cli_flag",
+          "normalized": "--cacert",
+          "doc_line_text": "task --taskfile https://internal.example.com/Taskfile.yml --cacert /path/to/ca.crt",
+          "diff_file": "completion/bash/task.bash",
+          "diff_line": 29,
+          "diff_line_text": "--cacert|--cert|--cert-key)"
+        }
+      ]
+    },
+    {
+      "id": "runtime_version_scope",
+      "count": 7,
+      "mechanism": "A requires-python change in one subpackage (`src/pydantic_clai2/pyproject.toml`) is matched against Python 3.11+ statements for sibling harness packages/extras whose own requirements are unchanged; version findings have no package/doc scope.",
+      "breakdown": {
+        "pydantic/pydantic-ai 5285ff99af": 7
+      },
+      "examples": [
+        {
+          "repo": "pydantic/pydantic-ai",
+          "sha": "5285ff99afe7",
+          "doc_path": "docs/harness/aws-lambda.md",
+          "line": 24,
+          "kind": "version",
+          "normalized": "Python >=3.11",
+          "doc_line_text": "The AWS Durable Execution SDK requires Python 3.11 or newer.",
+          "diff_file": "src/pydantic_clai2/pyproject.toml",
+          "diff_line": 10,
+          "diff_line_text": "requires-python = '>=3.11'"
+        },
+        {
+          "repo": "pydantic/pydantic-ai",
+          "sha": "5285ff99afe7",
+          "doc_path": "src/pydantic_ai_harness/pydantic_ai_harness/browser_use/README.md",
+          "line": 34,
+          "kind": "version",
+          "normalized": "Python >=3.11",
+          "doc_line_text": "The extra needs Python 3.11+ (browser-use's floor; the rest of the harness",
+          "diff_file": "src/pydantic_clai2/pyproject.toml",
+          "diff_line": 10,
+          "diff_line_text": "requires-python = '>=3.11'"
+        }
+      ]
+    },
+    {
+      "id": "historical_deprecated_context",
+      "count": 4,
+      "mechanism": "Docs intentionally describe historical/migration behavior or a deprecated compatibility path; the old version/path mention is not a current repo claim.",
+      "breakdown": {
+        "modelcontextprotocol/python-sdk c449 migration Python 3.10 history": 1,
+        "tj/commander.js f4bd docs/deprecated.md esm.mjs": 3
+      },
+      "examples": [
+        {
+          "repo": "modelcontextprotocol/python-sdk",
+          "sha": "c4492554da51",
+          "doc_path": "docs/migration.md",
+          "line": 2249,
+          "kind": "version",
+          "normalized": "Python >=3.10",
+          "doc_line_text": "specific to Python 3.11+; on Python 3.10 and the trio backend the old wait already",
+          "diff_file": "examples/clients/simple-auth-client/pyproject.toml",
+          "diff_line": 6,
+          "diff_line_text": "requires-python = \">=3.10\""
+        },
+        {
+          "repo": "tj/commander.js",
+          "sha": "f4bd4700021c",
+          "doc_path": "docs/deprecated.md",
+          "line": 249,
+          "kind": "file_path",
+          "normalized": "esm.mjs",
+          "doc_line_text": "import { Command } from 'commander/esm.mjs';",
+          "diff_file": "esm.mjs",
+          "diff_line": 1,
+          "diff_line_text": "import commander from './index.js';"
+        }
+      ]
+    },
+    {
+      "id": "example_template_path",
+      "count": 62,
+      "mechanism": "Docs use a generic path or example-local filename rather than a repo-root claim: `.github/workflows/opencode.yml` is a file users add to their own repo; `setup.py` is a sample CLI input; `jest.config.js` is an unqualified filename in example READMEs whose own local `examples/using-esm-from-commonjs/jest-{javascript,typescript}/jest.config.js` exists (only the repo-root copy was removed). Deleting the target repo's own copy does not make these instructions stale.",
+      "breakdown": {
+        "sst/opencode b2f83b580f user workflow template": 55,
+        "simonw/llm 54f54efcbe setup.py example": 5,
+        "tj/commander.js f4bd470002 jest.config.js example": 2
+      },
+      "examples": [
+        {
+          "repo": "sst/opencode",
+          "sha": "b2f83b580f93",
+          "doc_path": "github/README.md",
+          "line": 64,
+          "kind": "file_path",
+          "normalized": ".github/workflows/opencode.yml",
+          "doc_line_text": "2. Add the following workflow file to `.github/workflows/opencode.yml` in your repo. Set the appropriate `model` and required API keys in `env`.",
+          "diff_file": ".github/workflows/opencode.yml",
+          "diff_line": 1,
+          "diff_line_text": "name: opencode"
+        },
+        {
+          "repo": "simonw/llm",
+          "sha": "54f54efcbe24",
+          "doc_path": "docs/fragments.md",
+          "line": 32,
+          "kind": "file_path",
+          "normalized": "setup.py",
+          "doc_line_text": "llm -f setup.py 'extract the metadata'",
+          "diff_file": "setup.py",
+          "diff_line": 1,
+          "diff_line_text": "from setuptools import setup, find_packages"
+        }
+      ]
+    },
+    {
+      "id": "generic_flag_env_collision",
+      "count": 3,
+      "mechanism": "Generic flag/env token removed from one context collides with an unrelated tool command or a schema example in docs (`--progress` for Docker build; `NODE_ENV` as schema example).",
+      "breakdown": {
+        "astral-sh/uv 3e9e182602 --progress": 1,
+        "go-task/task 936b90c625 NODE_ENV": 2
+      },
+      "examples": [
+        {
+          "repo": "astral-sh/uv",
+          "sha": "3e9e182602f6",
+          "doc_path": "docs/reference/troubleshooting/reproducible-examples.md",
+          "line": 105,
+          "kind": "cli_flag",
+          "normalized": "--progress",
+          "doc_line_text": "docker build . --progress plain --no-cache",
+          "diff_file": "scripts/install-mold.sh",
+          "diff_line": 40,
+          "diff_line_text": "--progress=dot:mega \\"
+        },
+        {
+          "repo": "go-task/task",
+          "sha": "936b90c625b1",
+          "doc_path": "website/src/latest/docs/reference/schema.md",
+          "line": 118,
+          "kind": "env_var",
+          "normalized": "NODE_ENV",
+          "doc_line_text": "NODE_ENV: production",
+          "diff_file": "website/.vitepress/config.ts",
+          "diff_line": 57,
+          "diff_line_text": "process.env.NODE_ENV === 'development'"
+        }
+      ]
+    }
+  ],
+  "hypotheses": {
+    "a_generic_or_ambiguous_identifiers": "CONFIRMED and dominant: 80/192 rows are generic path stem/link matching (67 generic stem + 13 moved-link suffix) and 3/192 are generic flag/env collisions; 36/192 are completion-script flag literals whose implementation exists under a bare flag name.",
+    "b_rename_treated_as_removal_where_new_path_exists": "CONFIRMED for moved-doc links: 13/192 rows in python-sdk 220d362112 are updated relative links whose targets all exist at the new paths. `_collect_path_removals` records the moved old path with new_path, but `_path_variants` emits the old basename/relative old ref (e.g. `deprecated.md`, `protocol-versions.md`), and `_path_reference` regex boundaries treat `/` and `.` as delimiters, so the old basename matches as a substring inside the new relative link (`../deprecated.md`, `../protocol-versions.md`). The 56 go-task guide rows also include slash-prefixed matches against new `guide/` paths, though 38 of those 56 are bare `guide` prose/YAML matches rather than moved-link substring matches.",
+    "c_doc_updated_later_same_pr": "PR-boundary rerun (45 side-branch sample commits, full merged PR diff M^1...M; 0 errors): original 11 findings collapse to 1 surviving finding (pre-commit TP). pydantic 5285ff99af original 10 (3 agent-TP + 7 FP) -> 0 at merge 521fa9948d because the whole PR adds src/pydantic_clai2/pyproject.toml at >=3.10 rather than changing >=3.11; 26 later branch commits exist (3 touch flagged docs; flagged doc lines are unchanged at the merge), but the removal-scoped rule fires 0 on an added file. pre-commit d3883ce7f7 has 0 later PR commits and its 1 TP survives. Checked next 10 first-parent descendants on origin/HEAD for all 15 finding commits: 15 doc-touching commits observed, none in the same squashed/direct commit PR. openai 12ce34d8438d's next commit 64cd5dfc5a (separate PR #5370) removes stale Runloop guidance (its 4 TP were valid at the sampled commit); commander f4bd470002's next commit 01ce5d0cd7 removes the example READMEs; 3c9608d0edff's next commit 5126595472 reverts the duplicate-TOML change and TOML parses again. No finding in the sample is explained by a doc update later in the same PR.",
+    "d_changelog_historical_example_context": "CONFIRMED: 76/192 rows are example/historical/context-dependent or ambiguous-scope: example_template_path 62 + historical_deprecated_context 4 + generic flag/env example collisions 3 + runtime_version_scope sibling-package statements 7. Of the 62 example_template_path rows, 2 are example-local `jest.config.js` filenames whose own local file exists and 60 are user-template/sample-input paths. The parse-failure row group is separate (1476 rows)."
+  },
+  "manifest_and_doc_parse_failures": {
+    "finding_commits_checked": 15,
+    "changed_manifests_checked": 58,
+    "changed_and_finding_docs_checked": 339,
+    "manifest_parse_failures": [
+      {
+        "repo": "simonw/llm",
+        "sha": "3c9608d0edff8eb1b0f8a6c1ee9da9504e47f1a0",
+        "subject": "Only package llm",
+        "side": "new",
+        "path": "pyproject.toml",
+        "error": "Cannot declare ('tool', 'setuptools', 'packages', 'find') twice (at line 88, column 31)",
+        "duplicate_table_lines": [
+          81,
+          88
+        ],
+        "old_scripts": {
+          "llm": "llm.cli:cli"
+        },
+        "new_scripts": {},
+        "rows_produced": 1476,
+        "correct_behavior": "No finding / UNVERIFIABLE because new manifest failed to parse; do not infer removed scripts. Next commit 5126595472 reverts the change and TOML parses."
+      }
+    ],
+    "doc_parse_failures": [],
+    "other_manifest_or_doc_parse_failures": 0,
+    "artifact": "eval/postgate_autopsy_parse_failures.json"
+  },
+  "pr_level_rerun": {
+    "note": "111 squash-PR sample commits already measure the whole PR diff; 20 direct first-parent (no PR token) are standalone; 45 side-branch PR commits were rerun on full merged PR diff M^1...M.",
+    "all_sample_commits": 176,
+    "squash_pr_commits": 111,
+    "direct_first_parent_commits": 20,
+    "side_branch_pr_commits": 45,
+    "sidebranch_orig_findings": 11,
+    "sidebranch_pr_findings": 1,
+    "combined_findings_after_pr_rerun": 1666,
+    "combined_tp_after_pr_rerun": 5,
+    "combined_fp_after_pr_rerun": 1661,
+    "raw_precision_after_pr_rerun": "5/1666 = 0.3001%"
+  },
+  "pr_level_detail": {
+    "artifact": "eval/postgate_autopsy_pr_rerun.json",
+    "rows": "eval/postgate_autopsy_pr_rerun_rows.csv",
+    "sidebranch_commits": 45,
+    "sidebranch_orig_rows": 11,
+    "sidebranch_pr_rows": 1,
+    "nonzero_sidebranch": [
+      {
+        "repo": "pre-commit/pre-commit",
+        "sha": "d3883ce7f77f",
+        "merge": "c3402e6648",
+        "orig": 1,
+        "pr": 1,
+        "surviving": "TP"
+      },
+      {
+        "repo": "pydantic/pydantic-ai",
+        "sha": "5285ff99afe7",
+        "merge": "521fa9948d",
+        "orig": 10,
+        "pr": 0,
+        "surviving": "none"
+      }
+    ]
+  },
+  "followup_artifact": "eval/postgate_autopsy_followup_commits.json",
+  "fixability": {
+    "nonllm_fp_total": 192,
+    "plausibly_fixable_under_2_days": 116,
+    "plausibly_fixable_rows": [
+      {
+        "cause": "flag_implemented_literal_not_found",
+        "rows": 36,
+        "fix": "Strip leading `--` / recognize bare pflag declarations in existence check, or skip completion-script-only flag removals"
+      },
+      {
+        "cause": "generic_extensionless_path_stem",
+        "rows": 67,
+        "fix": "Stop probing bare extension-stripped stems as plain words and require path/link boundary; keep `.md`/slash paths"
+      },
+      {
+        "cause": "moved_doc_link_suffix",
+        "rows": 13,
+        "fix": "Require path boundary and skip old path variants when the matched text resolves to an existing moved target"
+      }
+    ],
+    "inherent_or_context_dependent": 76,
+    "inherent_rows": [
+      {
+        "cause": "example_template_path",
+        "rows": 62
+      },
+      {
+        "cause": "runtime_version_scope",
+        "rows": 7
+      },
+      {
+        "cause": "historical_deprecated_context",
+        "rows": 4
+      },
+      {
+        "cause": "generic_flag_env_collision",
+        "rows": 3
+      }
+    ],
+    "fraction_under_2_days": "116/192 = 60.42%; inherent/context-dependent 76/192 = 39.58%",
+    "including_parse_failure": "1476/1668 all FPs are parse-failure (88.49%), plus 116/192 non-llm bounded; all-FP row-level potentially fixable 1592/1668 = 95.44%, inherent 76/1668 = 4.56%",
+    "precision_ceiling_if_bounded_fixes_only": "even fixing all 1476 parse-failure FPs and all 116 bounded non-llm FPs leaves 8 TP / (8 TP + 76 inherent FP) = 8/84 = 9.52% raw precision, still below the 90% kill threshold"
+  },
+  "recommendation": "STOP and wait. Do not spend a bounded retry. Kill decision stands: frozen ruleset stays `postgate-rules-frozen` at d6c9454; no code/rule changes; no push to main."
+}
