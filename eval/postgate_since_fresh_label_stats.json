@@ -1,0 +1,87 @@
+{
+  "rows": 1676,
+  "tp": 8,
+  "fp": 1668,
+  "raw_precision": 0.00477326968973747,
+  "raw_wilson_95": [
+    0.002420653350801398,
+    0.009390853453313024
+  ],
+  "root_causes": 24,
+  "root_cause_tp": 3,
+  "deduped_precision": 0.125,
+  "deduped_wilson_95": [
+    0.04344334080123444,
+    0.31003881270500067
+  ],
+  "tp_rows": [
+    {
+      "repo": "openai/openai-agents-python",
+      "sha": "12ce34d8438d",
+      "doc_path": "docs/ja/sandbox/clients.md",
+      "line": "156",
+      "message": "this change removed examples/sandbox/extensions/runloop/runner.py (examples/sandbox/extensions/runloop/runner.py:1); docs/ja/sandbox/clients.md:156 still references it"
+    },
+    {
+      "repo": "openai/openai-agents-python",
+      "sha": "12ce34d8438d",
+      "doc_path": "docs/ko/sandbox/clients.md",
+      "line": "156",
+      "message": "this change removed examples/sandbox/extensions/runloop/runner.py (examples/sandbox/extensions/runloop/runner.py:1); docs/ko/sandbox/clients.md:156 still references it"
+    },
+    {
+      "repo": "openai/openai-agents-python",
+      "sha": "12ce34d8438d",
+      "doc_path": "docs/sandbox/clients.md",
+      "line": "152",
+      "message": "this change removed examples/sandbox/extensions/runloop/runner.py (examples/sandbox/extensions/runloop/runner.py:1); docs/sandbox/clients.md:152 still references it"
+    },
+    {
+      "repo": "openai/openai-agents-python",
+      "sha": "12ce34d8438d",
+      "doc_path": "docs/zh/sandbox/clients.md",
+      "line": "156",
+      "message": "this change removed examples/sandbox/extensions/runloop/runner.py (examples/sandbox/extensions/runloop/runner.py:1); docs/zh/sandbox/clients.md:156 still references it"
+    },
+    {
+      "repo": "pydantic/pydantic-ai",
+      "sha": "5285ff99afe7",
+      "doc_path": "docs/harness/clai2.md",
+      "line": "4",
+      "message": "this change removed Python >=3.11 (src/pydantic_clai2/pyproject.toml:10); docs/harness/clai2.md:4 still references it"
+    },
+    {
+      "repo": "pydantic/pydantic-ai",
+      "sha": "5285ff99afe7",
+      "doc_path": "docs/harness/clai2.md",
+      "line": "41",
+      "message": "this change removed Python >=3.11 (src/pydantic_clai2/pyproject.toml:10); docs/harness/clai2.md:41 still references it"
+    },
+    {
+      "repo": "pydantic/pydantic-ai",
+      "sha": "5285ff99afe7",
+      "doc_path": "src/pydantic_ai_harness/AGENTS.md",
+      "line": "162",
+      "message": "this change removed Python >=3.11 (src/pydantic_clai2/pyproject.toml:10); src/pydantic_ai_harness/AGENTS.md:162 still references it"
+    },
+    {
+      "repo": "pre-commit/pre-commit",
+      "sha": "d3883ce7f77f",
+      "doc_path": "CONTRIBUTING.md",
+      "line": "95",
+      "message": "this change removed pre_commit/languages/all.py (pre_commit/languages/all.py:1); CONTRIBUTING.md:95 still references it"
+    }
+  ],
+  "by_repo": {
+    "openai/openai-agents-python": 4,
+    "pydantic/pydantic-ai": 10,
+    "simonw/llm": 1481,
+    "sst/opencode": 55,
+    "tj/commander.js": 5,
+    "pre-commit/pre-commit": 1,
+    "modelcontextprotocol/python-sdk": 15,
+    "fastapi/fastapi": 10,
+    "astral-sh/uv": 1,
+    "go-task/task": 94
+  }
+}

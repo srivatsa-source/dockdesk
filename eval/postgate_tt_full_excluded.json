@@ -1,0 +1,12 @@
+[
+  {
+    "repo_slug": "psf/requests",
+    "clone_rel": ".eval-cache/freshrecall/psf__requests",
+    "fix_sha": "92b88fcffb312630dd3e8b94b44be8a746fd585b",
+    "doc_path": "README.md",
+    "line": 23,
+    "token": "https://github.com/psf/requests/blob/master/ext/flourish.png",
+    "reason": "external_url",
+    "rem_sha": "a025522d086cd85e364ffb18ab7ca636a60a14fd"
+  }
+]

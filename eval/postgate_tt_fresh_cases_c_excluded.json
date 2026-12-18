@@ -1,0 +1,32 @@
+[
+  {
+    "repo_slug": "python-attrs/attrs",
+    "clone_rel": ".eval-cache/freshrecall/python-attrs__attrs",
+    "fix_sha": "e4c9f2796c70cc25a74198cdbd7c9a6f9e1c548f",
+    "doc_path": ".github/CONTRIBUTING.md",
+    "line": 208,
+    "token": "https://github.com/python-attrs/attrs/blob/main/docs/examples.rst",
+    "reason": "external_url",
+    "rem_sha": "1bb28648248e1bed63c1c6b077e7fe4b8260efc8"
+  },
+  {
+    "repo_slug": "python-trio/trio",
+    "clone_rel": ".eval-cache/freshrecall/python-trio__trio",
+    "fix_sha": "64035c288bb1c6f6f80bee61369030dcf8a0a08a",
+    "doc_path": "docs/source/reference-io.rst",
+    "line": 559,
+    "token": "https://github.com/python-trio/trio/blob/v0.27.0/notes-to-self/file-read-latency.py",
+    "reason": "external_url",
+    "rem_sha": "97200580306772a484b4206f385c54504307b0f8"
+  },
+  {
+    "repo_slug": "expressjs/express",
+    "clone_rel": ".eval-cache/freshrecall/expressjs__express",
+    "fix_sha": "b52ff7ca60103673367b2e04c3b48cfd09751388",
+    "doc_path": "Readme.md",
+    "line": 272,
+    "token": "https://github.com/expressjs/express/blob/master/Code-Of-Conduct.md",
+    "reason": "external_url",
+    "rem_sha": "52872b84caf8426492108f59c1c229ac991396da"
+  }
+]

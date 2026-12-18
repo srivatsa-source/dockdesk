@@ -1,0 +1,141 @@
+{
+  "frozen_ruleset": {
+    "tag": "postgate-rules-frozen",
+    "sha": "d6c945455df67b0a48826e4ec0e583236fe7874e",
+    "head": "d6c945455df67b0a48826e4ec0e583236fe7874e"
+  },
+  "step_5a_precision_fresh_sample": {
+    "commits": 176,
+    "repos": 22,
+    "category_counts": {
+      "path": 158,
+      "flag": 8,
+      "env": 5,
+      "script": 3,
+      "version": 3
+    },
+    "commits_with_findings": 15,
+    "worktree_errors": 8,
+    "findings_rows": 1676,
+    "findings_total_summary": 1676,
+    "findings_by_kind": {
+      "file_path": 70,
+      "version": 11,
+      "cli_command": 1476,
+      "link": 80,
+      "cli_flag": 37,
+      "env_var": 2
+    },
+    "findings_by_repo": {
+      "openai/openai-agents-python": 4,
+      "pydantic/pydantic-ai": 10,
+      "simonw/llm": 1481,
+      "sst/opencode": 55,
+      "tj/commander.js": 5,
+      "pre-commit/pre-commit": 1,
+      "modelcontextprotocol/python-sdk": 15,
+      "fastapi/fastapi": 10,
+      "astral-sh/uv": 1,
+      "go-task/task": 94
+    },
+    "verdict_blank_rows": 1676,
+    "agent_labels": {
+      "TP": 8,
+      "FP": 1668
+    },
+    "tp": 8,
+    "fp": 1668,
+    "raw_precision": 0.00477326968973747,
+    "raw_wilson_95": [
+      0.002420653350801398,
+      0.009390853453313024
+    ],
+    "root_causes": 24,
+    "root_cause_tp": 3,
+    "deduped_precision": 0.125,
+    "deduped_wilson_95": [
+      0.04344334080123444,
+      0.31003881270500067
+    ]
+  },
+  "step_5b_recall": {
+    "fresh_verified_cases": 39,
+    "fresh_repos": 23,
+    "tuned_original_cases": 15,
+    "total_verified_cases": 54,
+    "in_scope_verified_cases": 51,
+    "external_url_excluded_original_tuned": [
+      "TT04",
+      "TT10",
+      "TT15"
+    ],
+    "external_url_skipped_raw_candidates": {
+      "eval/postgate_tt_full_excluded.json": 1,
+      "eval/postgate_tt_fresh_cases_c_excluded.json": 3,
+      "eval/postgate_tt_fresh_cases_d_excluded.json": 428
+    },
+    "excluded_candidate_reasons": {
+      "historical_changelog_or_release_notes": 22,
+      "generic_user_project_filename": 5,
+      "generic_user_config_filename": 1,
+      "generic_config_format_example": 1,
+      "generic_user_filename": 2,
+      "coincidental_basename_match": 1,
+      "generated_test_fixture_not_docs": 2
+    },
+    "results": {
+      "fresh_in_scope": {
+        "caught": 27,
+        "n": 39,
+        "rate": 0.6923076923076923,
+        "wilson_95": [
+          0.5357874562585069,
+          0.8143406769308886
+        ]
+      },
+      "tuned_in_scope": {
+        "caught": 3,
+        "n": 12,
+        "rate": 0.25,
+        "wilson_95": [
+          0.08894166839405471,
+          0.5323053349335657
+        ]
+      },
+      "combined_in_scope": {
+        "caught": 30,
+        "n": 51,
+        "rate": 0.5882352941176471,
+        "wilson_95": [
+          0.4516533720637157,
+          0.7124560479541906
+        ]
+      },
+      "fresh_all": {
+        "caught": 27,
+        "n": 39,
+        "rate": 0.6923076923076923,
+        "wilson_95": [
+          0.5357874562585069,
+          0.8143406769308886
+        ]
+      },
+      "tuned_all": {
+        "caught": 4,
+        "n": 15,
+        "rate": 0.26666666666666666,
+        "wilson_95": [
+          0.10897453325692374,
+          0.5195043405598057
+        ]
+      }
+    }
+  },
+  "kill_criteria": {
+    "precision_threshold": "untuned precision < 90% with n >= 15 findings",
+    "recall_threshold": "in-scope recall < 50% with n >= 30",
+    "precision_triggered": true,
+    "recall_triggered": false,
+    "decision": "KILL after Step 5; no Phase 3 and no new rules (precision criterion fails: 8/1676 = 0.48% raw)."
+  }
+}

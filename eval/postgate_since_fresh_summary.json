@@ -1,0 +1,1939 @@
+[
+  {
+    "repo": "httpie/cli",
+    "sha": "dd2c9513f3d0ede22252435a791285c073f127da",
+    "subject": "Single binary executables (#1330)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.12,
+    "findings_count": 0,
+    "doc_files_scanned": 17
+  },
+  {
+    "repo": "httpie/cli",
+    "sha": "ff6f1887b0c316b43a8ab4f040f99d1ea862268b",
+    "subject": "[Major] UI Enhancements (#1321)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.04,
+    "findings_count": 0,
+    "doc_files_scanned": 16
+  },
+  {
+    "repo": "httpie/cli",
+    "sha": "d03e3f4e146aae641e25de911d6ab5f13b552a11",
+    "subject": "Implement support for multiple headers with the same name in sessions (#1335)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.91,
+    "findings_count": 0,
+    "doc_files_scanned": 16
+  },
+  {
+    "repo": "httpie/cli",
+    "sha": "c15794853188d56af7a1d53473e1ad821f3ec861",
+    "subject": "Add `httpie cli plugins` in favor of the new cli namespace. (#1320)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.93,
+    "findings_count": 0,
+    "doc_files_scanned": 16
+  },
+  {
+    "repo": "httpie/cli",
+    "sha": "a5288f0cd6fd84da655ef6c1366ba93f2ccd5ada",
+    "subject": "Integrate automatic releases. (#1315)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.91,
+    "findings_count": 0,
+    "doc_files_scanned": 16
+  },
+  {
+    "repo": "httpie/cli",
+    "sha": "0f9fd7685288f2f1b2cea4f0ccb4f5f479e563a4",
+    "subject": "Deprecate --history-print (#1380)",
+    "categories": [
+      "flag"
+    ],
+    "elapsed_s": 1.07,
+    "findings_count": 0,
+    "doc_files_scanned": 17
+  },
+  {
+    "repo": "httpie/cli",
+    "sha": "14677bd25d3570f74d2d5c8507a93b4f7938f7d8",
+    "subject": "Cleanup inline to-dos",
+    "categories": [
+      "flag"
+    ],
+    "elapsed_s": 0.95,
+    "findings_count": 0,
+    "doc_files_scanned": 3
+  },
+  {
+    "repo": "httpie/cli",
+    "sha": "3e20ade6457eea46345b89994c0f9391dd9fd04a",
+    "subject": "Cleanup & refactor XDG_CONFIG_HOME support",
+    "categories": [
+      "env"
+    ],
+    "elapsed_s": 0.96,
+    "findings_count": 0,
+    "doc_files_scanned": 3
+  },
+  {
+    "repo": "openai/openai-agents-python",
+    "sha": "12ce34d8438d6f1f7c964a261b89e069e8a0b3d3",
+    "subject": "feat(sandbox): remove Runloop provider (#5369)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 5.07,
+    "findings_count": 4,
+    "doc_files_scanned": 443
+  },
+  {
+    "repo": "openai/openai-agents-python",
+    "sha": "f9da374e17a6ee09c5831e8a0075e7b6e9f1081b",
+    "subject": "build(release): use local maintainer review with release-please (#5274)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.21,
+    "findings_count": 0,
+    "doc_files_scanned": 444
+  },
+  {
+    "repo": "openai/openai-agents-python",
+    "sha": "3e0e89374f629c974929054e56e823a43c91a013",
+    "subject": "chore: simplify repository guidance and adjust review skill details",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 2.18,
+    "findings_count": 0,
+    "doc_files_scanned": 439
+  },
+  {
+    "repo": "openai/openai-agents-python",
+    "sha": "f1a806ad35071053f5248b38b58b8c0c40f67350",
+    "subject": "fix(ci): harden PyPI publishing and require manual release tags (#4726)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.96,
+    "findings_count": 0,
+    "doc_files_scanned": 438
+  },
+  {
+    "repo": "openai/openai-agents-python",
+    "sha": "a40ae9803e6b7a79faa246293f56adb100d5868b",
+    "subject": "fix(ci): consolidate Docker-backed integration tests (#4667)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.05,
+    "findings_count": 0,
+    "doc_files_scanned": 438
+  },
+  {
+    "repo": "openai/openai-agents-python",
+    "sha": "a575a6e637feb9aea1b591237b007dd4991ddfba",
+    "subject": "test: restrict default runs to OpenAI credentials (#5277)",
+    "categories": [
+      "env"
+    ],
+    "elapsed_s": 2.11,
+    "findings_count": 0,
+    "doc_files_scanned": 444
+  },
+  {
+    "repo": "openai/openai-agents-python",
+    "sha": "c0b876379e82095b164c78cec65fb659a699a98d",
+    "subject": "perf: limit mypy to runtime source",
+    "categories": [
+      "script"
+    ],
+    "elapsed_s": 2.54,
+    "findings_count": 0,
+    "doc_files_scanned": 427
+  },
+  {
+    "repo": "openai/openai-agents-python",
+    "sha": "82e3571fc55a8583239c74a0cec8c5497f0d7a2c",
+    "subject": "refactor: move workflow execution out of repository skills",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 2.39,
+    "findings_count": 0,
+    "doc_files_scanned": 437
+  },
+  {
+    "repo": "pydantic/pydantic-ai",
+    "sha": "51cacdcb10d0efbb6b1907173d666e2cf079e95a",
+    "subject": "Organize `pydantic_clai2` into cohesive source packages (#9430)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 5.35,
+    "findings_count": 0,
+    "doc_files_scanned": 420
+  },
+  {
+    "repo": "pydantic/pydantic-ai",
+    "sha": "d673fe1a722d59c812ec25afbbab55d6d9e2f999",
+    "subject": "Default `AnthropicModel`'s `max_tokens` to the model's maximum output, streaming such requests behind the scenes (#9298)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.71,
+    "findings_count": 0,
+    "doc_files_scanned": 420
+  },
+  {
+    "repo": "pydantic/pydantic-ai",
+    "sha": "4b552ca735db5007ffc7c706eb2d98aa924dbeda",
+    "subject": "Raise `AnthropicModel`'s default `max_tokens` from 4096 to 16384 on Claude Sonnet 4.5 and later (#9025)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.95,
+    "findings_count": 0,
+    "doc_files_scanned": 409
+  },
+  {
+    "repo": "pydantic/pydantic-ai",
+    "sha": "aa4175cc11791d2e943671ab4f4d6aea2e662eeb",
+    "subject": "Remove sandbox live tests from pull request, push, and tag CI (#9027)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.41,
+    "findings_count": 0,
+    "doc_files_scanned": 409
+  },
+  {
+    "repo": "pydantic/pydantic-ai",
+    "sha": "e28e9cf53f3ebdaaee7c7646652a0f4b04690fe9",
+    "subject": "Combine the OpenAI gpt-realtime and GPT-Live realtime docs into one page (#8811)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.95,
+    "findings_count": 0,
+    "doc_files_scanned": 409
+  },
+  {
+    "repo": "pydantic/pydantic-ai",
+    "sha": "5285ff99afe76d62f8006e020b208e3cc60293a2",
+    "subject": "CLAI2: support Python 3.10 and floor termflow-md at 0.9.3 (pydantic/pydantic-ai-harness#1080)",
+    "categories": [
+      "version"
+    ],
+    "elapsed_s": 2.17,
+    "findings_count": 10,
+    "doc_files_scanned": 104
+  },
+  {
+    "repo": "pydantic/pydantic-ai",
+    "sha": "e129b8b4a2349332e5f6ac9cddb1eaac5d1ec40b",
+    "subject": "Redesign `Coder` around six tools and persistent shell commands (pydantic/pydantic-ai-harness#870)",
+    "categories": [
+      "flag"
+    ],
+    "elapsed_s": 1.72,
+    "findings_count": 0,
+    "doc_files_scanned": 81
+  },
+  {
+    "repo": "pydantic/pydantic-ai",
+    "sha": "6877fc5b6d3b41354fdde97838e4070ed8a0674f",
+    "subject": "ci: avoid `gh-proxy` stalls and duplicate workflow retries (#6509)",
+    "categories": [
+      "env",
+      "flag"
+    ],
+    "elapsed_s": 2.52,
+    "findings_count": 0,
+    "doc_files_scanned": 222
+  },
+  {
+    "repo": "simonw/llm",
+    "sha": "7090c1a0f2127a90bf4c9d85766c9659eaaf8cc0",
+    "subject": "Cleanup: cog pins to sqlite-utils 4.1.1, drop conversation-views.sql",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.08,
+    "findings_count": 0,
+    "doc_files_scanned": 30
+  },
+  {
+    "repo": "simonw/llm",
+    "sha": "564889512594554e7bc573b50e1a1a774f899faf",
+    "subject": "Remove accidentally committed build/ directory and gitignore it",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 6.21,
+    "findings_count": 0,
+    "doc_files_scanned": 30
+  },
+  {
+    "repo": "simonw/llm",
+    "sha": "54f54efcbe24231c1501297edd69d8f851063d49",
+    "subject": "Convert from setup.py to pyproject.toml (#908)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.08,
+    "findings_count": 5,
+    "doc_files_scanned": 28
+  },
+  {
+    "repo": "simonw/llm",
+    "sha": "b4248df72ab24e4dd766af33367c9281becb207e",
+    "subject": "Markov plugin now lives in llm-markov repo",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.88,
+    "findings_count": 0,
+    "doc_files_scanned": 11
+  },
+  {
+    "repo": "simonw/llm",
+    "sha": "183b647351287405e2872bb38cb27b0325be2060",
+    "subject": "Removed PaLM 2 vertex model",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.82,
+    "findings_count": 0,
+    "doc_files_scanned": 11
+  },
+  {
+    "repo": "simonw/llm",
+    "sha": "3c9608d0edff8eb1b0f8a6c1ee9da9504e47f1a0",
+    "subject": "Only package llm",
+    "categories": [
+      "script"
+    ],
+    "elapsed_s": 1.24,
+    "findings_count": 1476,
+    "doc_files_scanned": 30
+  },
+  {
+    "repo": "simonw/llm",
+    "sha": "dd227cdcd18b3e26853d494f4d0115963b797a9d",
+    "subject": "Drop Python 3.9, add 3.14",
+    "categories": [
+      "version"
+    ],
+    "elapsed_s": 1.0,
+    "findings_count": 0,
+    "doc_files_scanned": 30
+  },
+  {
+    "repo": "simonw/llm",
+    "sha": "1e3c7f0cfdaaef6d3b7c6b373e62551a39737b2c",
+    "subject": "uv and dependency-groups, refs #1318",
+    "categories": [
+      "script"
+    ],
+    "elapsed_s": 0.92,
+    "findings_count": 0,
+    "doc_files_scanned": 30
+  },
+  {
+    "repo": "sst/opencode",
+    "sha": "9c8e9e4bca433339e06aba8caf4c57b38f636ec9",
+    "subject": "refactor(core): remove unused NamedError, ConfigErrorV1, and iife helpers (#57822)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 2.76,
+    "findings_count": 0,
+    "doc_files_scanned": 715
+  },
+  {
+    "repo": "sst/opencode",
+    "sha": "b2f83b580f9389d4c7ffece1ac47c9bbc6b0a72f",
+    "subject": "ci: remove the /oc workflow from this repository (#57798)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.79,
+    "findings_count": 55,
+    "doc_files_scanned": 715
+  },
+  {
+    "repo": "sst/opencode",
+    "sha": "c3712e0c7a2d7f8d288f8b9875ae026146910a4c",
+    "subject": "ci: remove the duplicate-issues workflow (#57793)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.11,
+    "findings_count": 0,
+    "doc_files_scanned": 715
+  },
+  {
+    "repo": "sst/opencode",
+    "sha": "914136348d51c7c92fe65d218498329de1e5c430",
+    "subject": "ci: scope pr-management down to the contributor label (#57795)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 2.28,
+    "findings_count": 0,
+    "doc_files_scanned": 715
+  },
+  {
+    "repo": "sst/opencode",
+    "sha": "578d422ee601ff3694fb2eedfa72eff0858e5415",
+    "subject": "ci: remove the /review workflow (#57796)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.27,
+    "findings_count": 0,
+    "doc_files_scanned": 715
+  },
+  {
+    "repo": "sst/opencode",
+    "sha": "17ebb66d2557be741275b8d14f4e0997885f80d0",
+    "subject": "chore(function): remove exchange_github_app_token_with_pat route (#57630)",
+    "categories": [
+      "env"
+    ],
+    "elapsed_s": 1.23,
+    "findings_count": 0,
+    "doc_files_scanned": 715
+  },
+  {
+    "repo": "sst/opencode",
+    "sha": "6bac3b9ad8a3bed5ac01b8f6a3c30850a4d04685",
+    "subject": "refactor(desktop): drop Drive-specific service handling (#57189)",
+    "categories": [
+      "env"
+    ],
+    "elapsed_s": 1.84,
+    "findings_count": 0,
+    "doc_files_scanned": 715
+  },
+  {
+    "repo": "sst/opencode",
+    "sha": "17229d24f5659ee1f7c27159ffdf08afc1a2aeb1",
+    "subject": "chore(ci): speed up and stabilize the test workflow (#55866)",
+    "categories": [
+      "flag"
+    ],
+    "elapsed_s": 2.86,
+    "findings_count": 0,
+    "doc_files_scanned": 709
+  },
+  {
+    "repo": "tj/commander.js",
+    "sha": "01ce5d0cd7e845d6ed749ab57616ec9c173cf91f",
+    "subject": "Remove jest esm examples (#2517)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.99,
+    "findings_count": 0,
+    "doc_files_scanned": 12
+  },
+  {
+    "repo": "tj/commander.js",
+    "sha": "373f660f6febb720b82635220eea72dd9b7e0cba",
+    "subject": "Use node:util stripVTControlCharacters instead of own code (#2486)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.78,
+    "findings_count": 0,
+    "doc_files_scanned": 14
+  },
+  {
+    "repo": "tj/commander.js",
+    "sha": "f4bd4700021c7f0258834c803f354f06241518be",
+    "subject": "Switching to esm-only (#2464)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.09,
+    "findings_count": 5,
+    "doc_files_scanned": 14
+  },
+  {
+    "repo": "tj/commander.js",
+    "sha": "b3e6795dcffbf4d8df957b8d15908da2163d1d66",
+    "subject": "Add describe wrappers so test output makes sense without filenames (#2472)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.83,
+    "findings_count": 0,
+    "doc_files_scanned": 11
+  },
+  {
+    "repo": "tj/commander.js",
+    "sha": "3dd608610b4e064b4d5d1ae133c3b3d5b469a198",
+    "subject": "Switch from Jest to Node.js built-in test runner (#2463)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.93,
+    "findings_count": 0,
+    "doc_files_scanned": 11
+  },
+  {
+    "repo": "tj/commander.js",
+    "sha": "5629947a2ff3e8f04ce593b50b26de4de16b8504",
+    "subject": "Support color ansi code sequences in custom help (#2251)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.81,
+    "findings_count": 0,
+    "doc_files_scanned": 10
+  },
+  {
+    "repo": "tj/commander.js",
+    "sha": "6fc933e3bb89c485dc62a6bcd2db499b2f16fad2",
+    "subject": "ESLint changes preparing for Prettier (#2153)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.9,
+    "findings_count": 0,
+    "doc_files_scanned": 10
+  },
+  {
+    "repo": "tj/commander.js",
+    "sha": "0ae5b2fbaad3c1afe774ae2904a1d71ebd94a51a",
+    "subject": "Support showing global options in help (#1828)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.81,
+    "findings_count": 0,
+    "doc_files_scanned": 9
+  },
+  {
+    "repo": "vercel/ai",
+    "sha": "0a5c786ef65bcd835328fb543685f6d8ef233dae",
+    "subject": "Version Packages (#23572)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 18.08,
+    "findings_count": 0,
+    "doc_files_scanned": 422
+  },
+  {
+    "repo": "vercel/ai",
+    "sha": "9d13c4dbad9307727de5b1023059975579d6c9a4",
+    "subject": "feat(minimax): add the new minimax m3.1 model (#23551)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.31,
+    "findings_count": 0,
+    "doc_files_scanned": 420
+  },
+  {
+    "repo": "vercel/ai",
+    "sha": "be27becffe7bbc9861fbf959c3a1359e88ca4969",
+    "subject": "Version Packages (#23565)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 9.58,
+    "findings_count": 0,
+    "doc_files_scanned": 420
+  },
+  {
+    "repo": "vercel/ai",
+    "sha": "92d9e2d1d721533981b67f8671d745d194facd9f",
+    "subject": "Version Packages (#23472)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 17.75,
+    "findings_count": 0,
+    "doc_files_scanned": 420
+  },
+  {
+    "repo": "vercel/ai",
+    "sha": "b7f6255acaae7724adc0fd37aac3dae3f3466578",
+    "subject": "Version Packages (#23426)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 17.86,
+    "findings_count": 0,
+    "doc_files_scanned": 420
+  },
+  {
+    "repo": "vercel/ai",
+    "sha": "70a63988fcaf5feb786d410082950db5e6da4b10",
+    "subject": "chore: deprecate webSearchPreview for azure (#23458)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.5,
+    "findings_count": 0,
+    "doc_files_scanned": 420
+  },
+  {
+    "repo": "vercel/ai",
+    "sha": "ffcd52f0ec6939d57ba3f80dd1608e2840b30b57",
+    "subject": "Version Packages (#23414)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 2.32,
+    "findings_count": 0,
+    "doc_files_scanned": 419
+  },
+  {
+    "repo": "vercel/ai",
+    "sha": "a0cd44215ea3500fe1e8bd872398578b920aa434",
+    "subject": "feat(harness-fx): reimplement adapter to use `libfx`, achieving clean host-sandbox separation and unlocking additional capabilities (#23362)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.68,
+    "findings_count": 0,
+    "doc_files_scanned": 419
+  },
+  {
+    "repo": "psf/black",
+    "sha": "0dea347acd18b77fcfa0c6b5ed7845aedd4634cb",
+    "subject": "Cleanup integrations docs (#5706)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.29,
+    "findings_count": 0,
+    "doc_files_scanned": 31
+  },
+  {
+    "repo": "psf/black",
+    "sha": "df91c53c8683ae8fa36f16592fe9ee8559fe17e0",
+    "subject": "Ensure `parenthesize_expressions_with_comments` is in preview (#5657)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.07,
+    "findings_count": 0,
+    "doc_files_scanned": 31
+  },
+  {
+    "repo": "psf/black",
+    "sha": "4ef88cd219c3e6c86b21de2d37425ebcc333b387",
+    "subject": "Expand guidance for adopting Black in existing projects (#5472)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.06,
+    "findings_count": 0,
+    "doc_files_scanned": 31
+  },
+  {
+    "repo": "psf/black",
+    "sha": "d078e8eee2824b01e1c4b841f0affc273e198d35",
+    "subject": "Refactor release process to be more automated and use immutable releases (#5296)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.23,
+    "findings_count": 0,
+    "doc_files_scanned": 31
+  },
+  {
+    "repo": "psf/black",
+    "sha": "ef60933a73efec306e7cef8ef8775e86676c728e",
+    "subject": "Delete scripts/migrate-black.py (#5319)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.13,
+    "findings_count": 0,
+    "doc_files_scanned": 31
+  },
+  {
+    "repo": "psf/black",
+    "sha": "4d817500a36d50cf505ca049287ab920648e1cd8",
+    "subject": "Remove gallery/ (#5030)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.41,
+    "findings_count": 0,
+    "doc_files_scanned": 30
+  },
+  {
+    "repo": "psf/black",
+    "sha": "6305bf1ae645ab7541be4f5028a86239316178eb",
+    "subject": "Prepare 2026.1.0 release (#4892)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.19,
+    "findings_count": 0,
+    "doc_files_scanned": 30
+  },
+  {
+    "repo": "psf/black",
+    "sha": "b41acd6ebbe76e18b49286166924f73f01c3fd02",
+    "subject": "Various CI and doc refactors (#4928)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.13,
+    "findings_count": 0,
+    "doc_files_scanned": 30
+  },
+  {
+    "repo": "pallets/click",
+    "sha": "7a81527cb44fad28614e214b9c1089a6b0757659",
+    "subject": "Apply patches, add tests, fix typos to get branch to mergeable state",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.99,
+    "findings_count": 0,
+    "doc_files_scanned": 50
+  },
+  {
+    "repo": "pallets/click",
+    "sha": "b8a4486d52083981babc1642449420db6b09662e",
+    "subject": "Split out types tests.",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.04,
+    "findings_count": 0,
+    "doc_files_scanned": 49
+  },
+  {
+    "repo": "pallets/click",
+    "sha": "47cc96fb1fcaca88f55c1937afc50ba518d0ca8a",
+    "subject": "Add files for _detect_program_name, _expand_args, and make_default_short_help.",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.07,
+    "findings_count": 0,
+    "doc_files_scanned": 49
+  },
+  {
+    "repo": "pallets/click",
+    "sha": "97b300c41b6b241570f598f387e2e018844be0f4",
+    "subject": "add zizmor to scan workflows",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.04,
+    "findings_count": 0,
+    "doc_files_scanned": 47
+  },
+  {
+    "repo": "pallets/click",
+    "sha": "777a89e232d5771141be545ff749a7ad2eaa5fc2",
+    "subject": "Add regular and stress tests for ``CliRunner`` stream lifecycle and ownership",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.97,
+    "findings_count": 0,
+    "doc_files_scanned": 47
+  },
+  {
+    "repo": "pallets/click",
+    "sha": "b55b5e23b195bd63c63610333f8fe16fa5b71791",
+    "subject": "Remove more deprecated functionality",
+    "categories": [
+      "flag"
+    ],
+    "elapsed_s": 1.13,
+    "findings_count": 0,
+    "doc_files_scanned": 50
+  },
+  {
+    "repo": "pallets/click",
+    "sha": "50b6889be925ae4959814d09749f7fcdfaa9a1ff",
+    "subject": "Rip out old parser.",
+    "categories": [
+      "flag"
+    ],
+    "elapsed_s": 1.15,
+    "findings_count": 0,
+    "doc_files_scanned": 50
+  },
+  {
+    "repo": "pallets/click",
+    "sha": "a2b9b2f29580aa253fdbc210718f047a1e98b916",
+    "subject": "Drop support for Python 3.10",
+    "categories": [
+      "version"
+    ],
+    "elapsed_s": 1.59,
+    "findings_count": 0,
+    "doc_files_scanned": 50
+  },
+  {
+    "repo": "simonw/datasette",
+    "sha": "8c282473e12cd10e1266429a74938496440e36e6",
+    "subject": "Move column actions into the Columns dialog (#3208)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.68,
+    "findings_count": 0,
+    "doc_files_scanned": 39
+  },
+  {
+    "repo": "simonw/datasette",
+    "sha": "a8ff6292608bd94cf43cb10d33d5bd725f14e70b",
+    "subject": "Remove unused jQuery custom.js from docs",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.31,
+    "findings_count": 0,
+    "doc_files_scanned": 39
+  },
+  {
+    "repo": "simonw/datasette",
+    "sha": "07335939f315d143cc1f819684c884793a92988b",
+    "subject": "Split Playwright tests into tests/browser/, closes #3175 (#3177)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.56,
+    "findings_count": 0,
+    "doc_files_scanned": 39
+  },
+  {
+    "repo": "simonw/datasette",
+    "sha": "79b3eba0bf9777bedb26420e514b266f1a76ea47",
+    "subject": "Remove the \"Showing at most 10 of the N many-to-many relationships\" notice",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.31,
+    "findings_count": 0,
+    "doc_files_scanned": 39
+  },
+  {
+    "repo": "simonw/datasette",
+    "sha": "3cde5259c666759e894347dbb2ef51815b1378f7",
+    "subject": "Remove the many-to-many demo scripts and working notes",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 2.15,
+    "findings_count": 0,
+    "doc_files_scanned": 39
+  },
+  {
+    "repo": "simonw/datasette",
+    "sha": "bd2e05e692649c6a4e643f142860fb192988ec4d",
+    "subject": "Remove TestClient",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.41,
+    "findings_count": 0,
+    "doc_files_scanned": 38
+  },
+  {
+    "repo": "simonw/datasette",
+    "sha": "38a1c48b17c3fbd4c065d387d973f6e9ee5a7bda",
+    "subject": "Remove the table style prototypes",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 2.12,
+    "findings_count": 0,
+    "doc_files_scanned": 37
+  },
+  {
+    "repo": "simonw/datasette",
+    "sha": "d0836ddedc50a9b8f33149953490eb00f26aca3e",
+    "subject": "Remove shutil.copytree backport",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.27,
+    "findings_count": 0,
+    "doc_files_scanned": 37
+  },
+  {
+    "repo": "pre-commit/pre-commit",
+    "sha": "b1cc920ebb5ac01a86a32149dfa0644e496b44ec",
+    "subject": "install via git for `language: node`",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.92,
+    "findings_count": 0,
+    "doc_files_scanned": 2
+  },
+  {
+    "repo": "pre-commit/pre-commit",
+    "sha": "725acc969a28a6bc9a7e2260f035426bc932e8da",
+    "subject": "rename system and script languages to unsupported / unsupported_script",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.95,
+    "findings_count": 0,
+    "doc_files_scanned": 2
+  },
+  {
+    "repo": "pre-commit/pre-commit",
+    "sha": "95eec7500464500d2ca0cc13d0986000508830e5",
+    "subject": "rm python3_hooks_repo",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.95,
+    "findings_count": 0,
+    "doc_files_scanned": 2
+  },
+  {
+    "repo": "pre-commit/pre-commit",
+    "sha": "8bbfcf1f82ed7d1970e21a9c0323030805fdba3f",
+    "subject": "remove redundant system spaces test",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.9,
+    "findings_count": 0,
+    "doc_files_scanned": 2
+  },
+  {
+    "repo": "pre-commit/pre-commit",
+    "sha": "801b956304e2ad2738bdb76d9c65ed52e967bb57",
+    "subject": "remove deprecated python_venv alias",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.96,
+    "findings_count": 0,
+    "doc_files_scanned": 2
+  },
+  {
+    "repo": "pre-commit/pre-commit",
+    "sha": "08b670ff9e32e6c0fca2c5d22180b8b686b3d985",
+    "subject": "swift is included in github actions",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.81,
+    "findings_count": 0,
+    "doc_files_scanned": 2
+  },
+  {
+    "repo": "pre-commit/pre-commit",
+    "sha": "d3883ce7f77f6cb88b622326de23c09cf8552cf6",
+    "subject": "move languages.all and languages.helpers out of languages",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.95,
+    "findings_count": 1,
+    "doc_files_scanned": 2
+  },
+  {
+    "repo": "pre-commit/pre-commit",
+    "sha": "16869444cae5ebea1917a2442e37eff381c44c76",
+    "subject": "git mv .github/ISSUE_TEMPLATE/config.{yaml,yml}",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.9,
+    "findings_count": 0,
+    "doc_files_scanned": 2
+  },
+  {
+    "repo": "modelcontextprotocol/python-sdk",
+    "sha": "c4492554da517f93ddd52b072d9c4d07292f1161",
+    "subject": "Drop support for Python 3.10 (#3690)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 2.88,
+    "findings_count": 1,
+    "doc_files_scanned": 113
+  },
+  {
+    "repo": "modelcontextprotocol/python-sdk",
+    "sha": "10dc17363762b5438368f2d8969d8cf3046d7673",
+    "subject": "Exercise the SEP-2575 stateless probes and SEP-2243 resource/prompt headers in the conformance fixtures (#3442)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.96,
+    "findings_count": 0,
+    "doc_files_scanned": 110
+  },
+  {
+    "repo": "modelcontextprotocol/python-sdk",
+    "sha": "b9422f1c9b5757d4033baa41e236b5cc5c174086",
+    "subject": "Make the per-version wire packages private (`mcp_types._v*`) (#3191)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.41,
+    "findings_count": 0,
+    "doc_files_scanned": 108
+  },
+  {
+    "repo": "modelcontextprotocol/python-sdk",
+    "sha": "814072c94d3008cc76934742f2e4cbae3229b3cb",
+    "subject": "Narrow message_handler's parameter to notifications and exceptions (#3168)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.99,
+    "findings_count": 0,
+    "doc_files_scanned": 108
+  },
+  {
+    "repo": "modelcontextprotocol/python-sdk",
+    "sha": "4fc8882c0239ecfbe5659f0a9faf7e5cfdc07e5c",
+    "subject": "docs: replace MkDocs with Zensical (#3073)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.36,
+    "findings_count": 0,
+    "doc_files_scanned": 108
+  },
+  {
+    "repo": "modelcontextprotocol/python-sdk",
+    "sha": "220d36211200d7fc5298173567d6273909a613e0",
+    "subject": "docs: restructure into topical sections and add the four most-asked-for pages (#3044)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.34,
+    "findings_count": 14,
+    "doc_files_scanned": 105
+  },
+  {
+    "repo": "modelcontextprotocol/python-sdk",
+    "sha": "f2e63c979a2feff5c19914396699135f86b7001f",
+    "subject": "Promote the v2 README to README.md ahead of the first v2 beta (#3014)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.41,
+    "findings_count": 0,
+    "doc_files_scanned": 96
+  },
+  {
+    "repo": "modelcontextprotocol/python-sdk",
+    "sha": "3a8da8c0c3c87f63171bdaa023dbee71502bdb11",
+    "subject": "Fix docs/release follow-ups from the mcp-types package split (#2977)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.17,
+    "findings_count": 0,
+    "doc_files_scanned": 88
+  },
+  {
+    "repo": "mitmproxy/mitmproxy",
+    "sha": "55693767ddd05553d052d1d3be50bcdd9dcd91ac",
+    "subject": "mitmproxy 12.3.2",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.95,
+    "findings_count": 0,
+    "doc_files_scanned": 78
+  },
+  {
+    "repo": "mitmproxy/mitmproxy",
+    "sha": "6afd44ceed700eb48db2a44690b02b113cbd934d",
+    "subject": "Drop Intel macOS (x86_64) support (#8706)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.91,
+    "findings_count": 0,
+    "doc_files_scanned": 78
+  },
+  {
+    "repo": "mitmproxy/mitmproxy",
+    "sha": "b296f60a2c0c99a6e9be18798a185ec3920e7b42",
+    "subject": "Validate mitmweb flow filters on the backend (#8331)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.01,
+    "findings_count": 0,
+    "doc_files_scanned": 78
+  },
+  {
+    "repo": "mitmproxy/mitmproxy",
+    "sha": "ac4f4cf7eab63effeb4b53b6bc09b5143aa42ae4",
+    "subject": "mitmproxy 12.3.0",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.0,
+    "findings_count": 0,
+    "doc_files_scanned": 78
+  },
+  {
+    "repo": "mitmproxy/mitmproxy",
+    "sha": "d3df6b956732888eb0c6081c31bc194846e9edae",
+    "subject": "mitmweb: use SVG icons for flow table resource types (#8337)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.01,
+    "findings_count": 0,
+    "doc_files_scanned": 78
+  },
+  {
+    "repo": "mitmproxy/mitmproxy",
+    "sha": "2bb021371653b1379a30cb1454d2d44be81da80a",
+    "subject": "Web: Remove FontAwesome dependency (#8236)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.1,
+    "findings_count": 0,
+    "doc_files_scanned": 78
+  },
+  {
+    "repo": "mitmproxy/mitmproxy",
+    "sha": "e33503dbd8f2b1cf623601f883799ab8c756d089",
+    "subject": "Web: Remove Bootstrap dependency and keep mitmweb styling parity (#8147)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.1,
+    "findings_count": 0,
+    "doc_files_scanned": 79
+  },
+  {
+    "repo": "mitmproxy/mitmproxy",
+    "sha": "6c09d56e4c29a92f5ad01b03199977584b8ea14f",
+    "subject": "mitmproxy 12.2.3",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.97,
+    "findings_count": 0,
+    "doc_files_scanned": 79
+  },
+  {
+    "repo": "modelcontextprotocol/typescript-sdk",
+    "sha": "afbf9de8303246c7af7a60fa5baa5c85fe6e20db",
+    "subject": "Version Packages (#3106)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.0,
+    "findings_count": -1,
+    "error": "worktree: worktree add failed for modelcontextprotocol/typescript-sdk"
+  },
+  {
+    "repo": "modelcontextprotocol/typescript-sdk",
+    "sha": "951fe5603a7ec0b2dcb6a0b95d92cd86f93ad9e5",
+    "subject": "Version Packages (#2959)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.0,
+    "findings_count": -1,
+    "error": "worktree: worktree add failed for modelcontextprotocol/typescript-sdk"
+  },
+  {
+    "repo": "modelcontextprotocol/typescript-sdk",
+    "sha": "fcef852f6cdafea07f36cf6fae69b37c8adf85be",
+    "subject": "Version Packages (#2953)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.0,
+    "findings_count": -1,
+    "error": "worktree: worktree add failed for modelcontextprotocol/typescript-sdk"
+  },
+  {
+    "repo": "modelcontextprotocol/typescript-sdk",
+    "sha": "a202a3621fcb97918e09fa45d0f9efd2dbdee19b",
+    "subject": "Version Packages (#2896)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.0,
+    "findings_count": -1,
+    "error": "worktree: worktree add failed for modelcontextprotocol/typescript-sdk"
+  },
+  {
+    "repo": "modelcontextprotocol/typescript-sdk",
+    "sha": "9350fe0dc91693bd1de8e2d1810859597f179205",
+    "subject": "fix(spec): freeze 2026-07-28 release references (#2858)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.0,
+    "findings_count": -1,
+    "error": "worktree: worktree add failed for modelcontextprotocol/typescript-sdk"
+  },
+  {
+    "repo": "modelcontextprotocol/typescript-sdk",
+    "sha": "dd22ba25ddbe7cd8822e1fe9c738a974996a28f6",
+    "subject": "Version Packages (#2849)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.0,
+    "findings_count": -1,
+    "error": "worktree: worktree add failed for modelcontextprotocol/typescript-sdk"
+  },
+  {
+    "repo": "modelcontextprotocol/typescript-sdk",
+    "sha": "9517506618c443bce85950d71d7b5e8333d4725b",
+    "subject": "Version Packages (#2808)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.0,
+    "findings_count": -1,
+    "error": "worktree: worktree add failed for modelcontextprotocol/typescript-sdk"
+  },
+  {
+    "repo": "modelcontextprotocol/typescript-sdk",
+    "sha": "cc4b41617ce3601b1290d67216ea0b194a3cd9ac",
+    "subject": "Version Packages (#2555)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.0,
+    "findings_count": -1,
+    "error": "worktree: worktree add failed for modelcontextprotocol/typescript-sdk"
+  },
+  {
+    "repo": "Textualize/rich",
+    "sha": "69536ecb33644e5abf8a40d18ab2d4f39ab2c529",
+    "subject": "Bump Python, switch to uv",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.93,
+    "findings_count": 0,
+    "doc_files_scanned": 86
+  },
+  {
+    "repo": "Textualize/rich",
+    "sha": "3c8d89cf6b126b73c7fea89d93d6ab5f50a45a6d",
+    "subject": "old code",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.44,
+    "findings_count": 0,
+    "doc_files_scanned": 86
+  },
+  {
+    "repo": "Textualize/rich",
+    "sha": "7001a52a356f8e51a3e1cc2ac48192ecb3b46d9d",
+    "subject": "move to cells.py",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.98,
+    "findings_count": 0,
+    "doc_files_scanned": 86
+  },
+  {
+    "repo": "Textualize/rich",
+    "sha": "aebc1158fcb457f5e1a691591a121613a5417322",
+    "subject": "faqs",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.22,
+    "findings_count": 0,
+    "doc_files_scanned": 85
+  },
+  {
+    "repo": "Textualize/rich",
+    "sha": "3bf4e2c17457809a8bdd47b87be0a8caf0f7a2d3",
+    "subject": "Drop a test that has not been used since it was committed",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.78,
+    "findings_count": 0,
+    "doc_files_scanned": 85
+  },
+  {
+    "repo": "Textualize/rich",
+    "sha": "7ef74e524b370c94b0eac81b7da3b4207de20927",
+    "subject": "Update ASV instructions, results, and pin setuptools in asv config",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.29,
+    "findings_count": 0,
+    "doc_files_scanned": 82
+  },
+  {
+    "repo": "Textualize/rich",
+    "sha": "d4e55f7629236085241ec46109631c010bd313dc",
+    "subject": "imports",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.94,
+    "findings_count": 0,
+    "doc_files_scanned": 82
+  },
+  {
+    "repo": "Textualize/rich",
+    "sha": "cf50586523de19eaf611d42e014c9cdfaf988d5a",
+    "subject": "Rename",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.26,
+    "findings_count": 0,
+    "doc_files_scanned": 81
+  },
+  {
+    "repo": "pypa/pip",
+    "sha": "b95c41a579e8dd1cbe06fd2ecd290599acd77d08",
+    "subject": "Bump for release",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.99,
+    "findings_count": 0,
+    "doc_files_scanned": 118
+  },
+  {
+    "repo": "pypa/pip",
+    "sha": "191854fba83d1c69534f974564af85632372d995",
+    "subject": "Bump for release",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.87,
+    "findings_count": 0,
+    "doc_files_scanned": 118
+  },
+  {
+    "repo": "pypa/pip",
+    "sha": "fa213be046bbede403b8a6007aa4435adf37eb8d",
+    "subject": "Upgrade rich to 15.0.0",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.14,
+    "findings_count": 0,
+    "doc_files_scanned": 118
+  },
+  {
+    "repo": "pypa/pip",
+    "sha": "b3b696fe2122f2339d782517559bfade2cb6b879",
+    "subject": "Bump for release",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.92,
+    "findings_count": 0,
+    "doc_files_scanned": 118
+  },
+  {
+    "repo": "pypa/pip",
+    "sha": "83cbbc5cdb6b424d5f125f0074f233646077ea1b",
+    "subject": "refactor: Rename exceptions.build_env to build",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.87,
+    "findings_count": 0,
+    "doc_files_scanned": 118
+  },
+  {
+    "repo": "pypa/pip",
+    "sha": "634a6ec1a5d9dcc2433571cdb2f4c58a4bb29caf",
+    "subject": "Bump for release",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.85,
+    "findings_count": 0,
+    "doc_files_scanned": 118
+  },
+  {
+    "repo": "pypa/pip",
+    "sha": "4b6ae5c4d7d63a61a99fbecbead8dbc35cc8b357",
+    "subject": "Bump for release",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.88,
+    "findings_count": 0,
+    "doc_files_scanned": 118
+  },
+  {
+    "repo": "pypa/pip",
+    "sha": "0090e0065ae0087d5d6c171a4eb1821e127aa120",
+    "subject": "Address a variety of typos detected in code review",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.98,
+    "findings_count": 0,
+    "doc_files_scanned": 118
+  },
+  {
+    "repo": "pytest-dev/pytest",
+    "sha": "1fd3c8223a486b1e66943324d2e254788299f959",
+    "subject": "Match filesystem collector paths as pytest keywords",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.1,
+    "findings_count": 0,
+    "doc_files_scanned": 6
+  },
+  {
+    "repo": "pytest-dev/pytest",
+    "sha": "31c93e405dc606df16555c12e75f86052e58a2ec",
+    "subject": "Remove Tidelift from the documentation and funding (#15600)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.95,
+    "findings_count": 0,
+    "doc_files_scanned": 6
+  },
+  {
+    "repo": "pytest-dev/pytest",
+    "sha": "b69f740f4d75fb7c30efc1361ac3951bec72e1ee",
+    "subject": "assertion: test a dataclass class held in a field, widen changelog wording",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.93,
+    "findings_count": 0,
+    "doc_files_scanned": 6
+  },
+  {
+    "repo": "pytest-dev/pytest",
+    "sha": "ed37b231eca058c1680bc6fc39723015f8784fcd",
+    "subject": "Cherry-pick 9.2.0 release notes",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.04,
+    "findings_count": 0,
+    "doc_files_scanned": 6
+  },
+  {
+    "repo": "pytest-dev/pytest",
+    "sha": "f86f2879e1fc74aa6b8db493b24a321711414565",
+    "subject": "[pre-commit.ci] pre-commit autoupdate",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.06,
+    "findings_count": 0,
+    "doc_files_scanned": 6
+  },
+  {
+    "repo": "pytest-dev/pytest",
+    "sha": "13dd9d24529339b537b7070baebd127c373bdd7d",
+    "subject": "Raise UsageError from getini for invalid configuration values",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.94,
+    "findings_count": 0,
+    "doc_files_scanned": 6
+  },
+  {
+    "repo": "pytest-dev/pytest",
+    "sha": "449b3f177d05f859169cb9b63b1460490a3a6af9",
+    "subject": "Point developer installs at the dependency group via pytest[dev]",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.02,
+    "findings_count": 0,
+    "doc_files_scanned": 6
+  },
+  {
+    "repo": "pytest-dev/pytest",
+    "sha": "03da9f0ccb88c27630146cfc296d51be4ad9d389",
+    "subject": "Rename `python_api.py` to `approx.py`",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.95,
+    "findings_count": 0,
+    "doc_files_scanned": 6
+  },
+  {
+    "repo": "python/mypy",
+    "sha": "d027c7c8c7f90e4b64e252476aa24eb34fadae5e",
+    "subject": "Remove typeshed patch for dict.__or__ (#22371)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.55,
+    "findings_count": 0,
+    "doc_files_scanned": 46
+  },
+  {
+    "repo": "python/mypy",
+    "sha": "5004eae4add3a8fd0be58597b98acdf18963a1e4",
+    "subject": "Sync typeshed (#21507)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.44,
+    "findings_count": 0,
+    "doc_files_scanned": 46
+  },
+  {
+    "repo": "python/mypy",
+    "sha": "965dd31224bc2a0694e7343f927ff9c164b4b673",
+    "subject": "[mypyc] Add `librt.strings.isidentifier` codepoint primitive (#21522)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.95,
+    "findings_count": 0,
+    "doc_files_scanned": 46
+  },
+  {
+    "repo": "python/mypy",
+    "sha": "ea8efbd19ac763a7ee467246514feffba7c4ed98",
+    "subject": "Start moving away from named_type callback architecture (#21201)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.31,
+    "findings_count": 0,
+    "doc_files_scanned": 46
+  },
+  {
+    "repo": "python/mypy",
+    "sha": "8615d8269e2f14f76f257e9439fa596b83e3c9d1",
+    "subject": "[librt] Move librt submodule files to dedicated subdirectories (#20629)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.06,
+    "findings_count": 0,
+    "doc_files_scanned": 46
+  },
+  {
+    "repo": "python/mypy",
+    "sha": "f2ebd79f2484402967f5206b9fc6ce014b6760dd",
+    "subject": "Rename native_internal to librt.internal (#20014)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.33,
+    "findings_count": 0,
+    "doc_files_scanned": 46
+  },
+  {
+    "repo": "python/mypy",
+    "sha": "536f3df8a5cddd949bd6acaa9d89c892888afbb9",
+    "subject": "Rename remaining refs to mypy-native to librt (#19989)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.0,
+    "findings_count": 0,
+    "doc_files_scanned": 46
+  },
+  {
+    "repo": "python/mypy",
+    "sha": "f0b0fe7a8138a2cf13a303323d0ea66f6abce0a8",
+    "subject": "Remove --force-uppercase-builtins flag (#20410)",
+    "categories": [
+      "flag"
+    ],
+    "elapsed_s": 1.13,
+    "findings_count": 0,
+    "doc_files_scanned": 46
+  },
+  {
+    "repo": "fastapi/fastapi",
+    "sha": "0a4f9e16ad71368f7d88c5ce28fd72918d888d12",
+    "subject": "\ud83d\udcdd Show how to share an HTTP client with lifespan dependencies (#16894)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.66,
+    "findings_count": 0,
+    "doc_files_scanned": 1708
+  },
+  {
+    "repo": "fastapi/fastapi",
+    "sha": "a19f8226e7873c5e45a5e878dc9cde93e45437ea",
+    "subject": "\u2728 Add lifespan dependencies (#16891)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.47,
+    "findings_count": 10,
+    "doc_files_scanned": 1708
+  },
+  {
+    "repo": "fastapi/fastapi",
+    "sha": "26236510996a0101ac2f164a40ee1c35cf68d6e0",
+    "subject": "\ud83d\udd27 Publish coverage reports with Artifact Viewer (#16880)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.57,
+    "findings_count": 0,
+    "doc_files_scanned": 1708
+  },
+  {
+    "repo": "fastapi/fastapi",
+    "sha": "b0a616d9fa301a50bf5809c64f97e5f2d6ae941d",
+    "subject": "\u2728 Add configurable form parsing limits (#16784)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.39,
+    "findings_count": 0,
+    "doc_files_scanned": 1696
+  },
+  {
+    "repo": "fastapi/fastapi",
+    "sha": "993400812ce9f21a2a424e8366984b49b11f25f5",
+    "subject": "\ud83d\udcdd Adopt unversioned snippets and `_non_an` variants (#16707)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 11.1,
+    "findings_count": 0,
+    "doc_files_scanned": 1671
+  },
+  {
+    "repo": "fastapi/fastapi",
+    "sha": "65beb779cf67d09cd83b3195ce8700e9d1837a45",
+    "subject": "\ud83d\udd25 Remove conference rail component and related styles (#16679)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 13.05,
+    "findings_count": 0,
+    "doc_files_scanned": 1669
+  },
+  {
+    "repo": "fastapi/fastapi",
+    "sha": "8972a2d1638ef1ee800579938f57cc005393cab2",
+    "subject": "\ud83d\udc77 Remove translation notifications and approval labeling (#16570)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 3.73,
+    "findings_count": 0,
+    "doc_files_scanned": 1669
+  },
+  {
+    "repo": "fastapi/fastapi",
+    "sha": "a37a162de602049ab65595a98d88a75996ee6814",
+    "subject": "\ud83d\udd25 Remove deprecated `openapi_prefix` and unused `**extra` from `FastAPI` (#16518)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.38,
+    "findings_count": 0,
+    "doc_files_scanned": 1669
+  },
+  {
+    "repo": "astral-sh/uv",
+    "sha": "9cb8001d817c5f2116f656739774cac1b0eb715f",
+    "subject": "Replace Prettier with rumdl for Markdown formatting (#23400)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 2.6,
+    "findings_count": 0,
+    "doc_files_scanned": 171
+  },
+  {
+    "repo": "astral-sh/uv",
+    "sha": "d255266593ee65b51c88fe3553e7592363d351a3",
+    "subject": "Remove `scripts/popular_packages` (#23286)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 2.27,
+    "findings_count": 0,
+    "doc_files_scanned": 171
+  },
+  {
+    "repo": "astral-sh/uv",
+    "sha": "8e83a4ce2a2c55b968b78a24d6932a3ab75a84e8",
+    "subject": "Invalidate the interpreter cache when libc changes (#23214)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.21,
+    "findings_count": 0,
+    "doc_files_scanned": 171
+  },
+  {
+    "repo": "astral-sh/uv",
+    "sha": "7e5c20f2eec6a420f94b8ec5a1572ded267eb069",
+    "subject": "Use the shared Cargo dependency cooldown check (#23084)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 2.28,
+    "findings_count": 0,
+    "doc_files_scanned": 171
+  },
+  {
+    "repo": "astral-sh/uv",
+    "sha": "14b875a88d4e88048f7c0a412dff25c4909744eb",
+    "subject": "Use local fixtures for outdated listings and cyclic build dependencies (#23009)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.87,
+    "findings_count": 0,
+    "doc_files_scanned": 171
+  },
+  {
+    "repo": "astral-sh/uv",
+    "sha": "3e9e182602f68872c797a13c6c17dc4e8fb1ecdf",
+    "subject": "Use bundled `lld` in x86-64 Linux CI (#19648)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 2.36,
+    "findings_count": 1,
+    "doc_files_scanned": 171
+  },
+  {
+    "repo": "astral-sh/uv",
+    "sha": "5d9b0108d831a8d797de0c79623a87a077faa03e",
+    "subject": "Use the shared Rust workspace cache action (#22797)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.22,
+    "findings_count": 0,
+    "doc_files_scanned": 171
+  },
+  {
+    "repo": "astral-sh/uv",
+    "sha": "a03d0cd8a603d69a5bfc9df5ed079f00cb949394",
+    "subject": "Remove the repository Codex hooks (#22636)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.95,
+    "findings_count": 0,
+    "doc_files_scanned": 171
+  },
+  {
+    "repo": "vitejs/vite",
+    "sha": "9a95c1878fb46f888150c3e456dfade2e2c5cc83",
+    "subject": "fix(deps): update rolldown-related dependencies (#24432)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 2.87,
+    "findings_count": 0,
+    "doc_files_scanned": 80
+  },
+  {
+    "repo": "vitejs/vite",
+    "sha": "f2943ba173394d48484e5f3dadf1268489ec7624",
+    "subject": "test(glob-import): commit the symlink to git (#24255)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.03,
+    "findings_count": 0,
+    "doc_files_scanned": 80
+  },
+  {
+    "repo": "vitejs/vite",
+    "sha": "5ff255e5b9f1460dd844ccf7a82d6f59f8899033",
+    "subject": "feat: support bundled dev mode in ssr (#21626)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.21,
+    "findings_count": 0,
+    "doc_files_scanned": 79
+  },
+  {
+    "repo": "vitejs/vite",
+    "sha": "ac67ede773f4cfee32b6cef4fbcadd072f26f248",
+    "subject": "test: move the dynamic-import cases of optimize-deps to dynamic-import (#23877)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 2.3,
+    "findings_count": 0,
+    "doc_files_scanned": 77
+  },
+  {
+    "repo": "vitejs/vite",
+    "sha": "5b73935881424ed5919571036dd89d3868590f92",
+    "subject": "chore: migrate to Oxlint (#23746)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.26,
+    "findings_count": 0,
+    "doc_files_scanned": 77
+  },
+  {
+    "repo": "vitejs/vite",
+    "sha": "e57f4da9c6fde10034106cb6a43b40dc4a38c211",
+    "subject": "test: replace native config loader incompatible code (#23605)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.27,
+    "findings_count": 0,
+    "doc_files_scanned": 77
+  },
+  {
+    "repo": "vitejs/vite",
+    "sha": "931ad65735d73e7a765baec59a69501109d50f61",
+    "subject": "docs: update viteconf link on the sidebar to 2026 and add banner (#23569)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 0.96,
+    "findings_count": 0,
+    "doc_files_scanned": 77
+  },
+  {
+    "repo": "vitejs/vite",
+    "sha": "9aecbbfa5fb5da4b9981c099cb9746a9fd210806",
+    "subject": "fix(deps): update rolldown-related dependencies (#23483)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.85,
+    "findings_count": 0,
+    "doc_files_scanned": 77
+  },
+  {
+    "repo": "go-task/task",
+    "sha": "847c43976e4a55dbc05c4119923ab87ddc270288",
+    "subject": "refactor(watch): detect filesystem changes with fsbroker (#3064)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.59,
+    "findings_count": 0,
+    "doc_files_scanned": 97
+  },
+  {
+    "repo": "go-task/task",
+    "sha": "b5aef1c287a9be8038347a17646bdf4bc7185bce",
+    "subject": "v3.54.0",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.0,
+    "findings_count": 28,
+    "doc_files_scanned": 97
+  },
+  {
+    "repo": "go-task/task",
+    "sha": "72680fa43c8c781ac5368226d0d26df28691480a",
+    "subject": "feat(completion): unify shell completions behind `task __complete` (#2897)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 2.73,
+    "findings_count": 36,
+    "doc_files_scanned": 80
+  },
+  {
+    "repo": "go-task/task",
+    "sha": "79d0fcbc585c3ac76797c6dd34188a185d41daf3",
+    "subject": "chore(deps): update all non-major dependencies (#3033)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.08,
+    "findings_count": 0,
+    "doc_files_scanned": 80
+  },
+  {
+    "repo": "go-task/task",
+    "sha": "bd5d0cc86555b6634f0785540f537394f063d1ca",
+    "subject": "docs: split guide into multiple pages (#3016)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.13,
+    "findings_count": 28,
+    "doc_files_scanned": 80
+  },
+  {
+    "repo": "go-task/task",
+    "sha": "3ae5b31b902378566577e35aee426247e86d84c3",
+    "subject": "chore: remove accidentally committed worktree gitlink",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.1,
+    "findings_count": 0,
+    "doc_files_scanned": 63
+  },
+  {
+    "repo": "go-task/task",
+    "sha": "936b90c625b1e8005eb555f2a0ea5f254ae9c9ff",
+    "subject": "feat(website): serve the released docs from a versioned copy (#2979)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.74,
+    "findings_count": 2,
+    "doc_files_scanned": 62
+  },
+  {
+    "repo": "go-task/task",
+    "sha": "fc49c726471eb2210de2fc95319684ee41e0a15d",
+    "subject": "refactor: centralize fingerprint method resolution in a Fingerprinter (#2924)",
+    "categories": [
+      "path"
+    ],
+    "elapsed_s": 1.19,
+    "findings_count": 0,
+    "doc_files_scanned": 31
+  }
+]

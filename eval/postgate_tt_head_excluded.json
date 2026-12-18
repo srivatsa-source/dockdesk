@@ -1,0 +1,127 @@
+[
+  {
+    "repo_slug": "openai/openai-agents-python",
+    "clone_rel": ".eval-cache/timetravel/openai__openai-agents-python",
+    "rem_sha": "12ce34d8438d6f1f7c964a261b89e069e8a0b3d3",
+    "category": "path",
+    "kind": "file_path",
+    "token": "examples/sandbox/extensions/runloop/runner.py",
+    "matched_text": "examples/sandbox/extensions/runloop/runner.py",
+    "new_token": null,
+    "doc_path": "docs/ja/sandbox/clients.md",
+    "line": 156,
+    "line_text": "| `RunloopSandboxClient` | `openai-agents[runloop]` | [Runloop \u30e9\u30f3\u30ca\u30fc](https://github.com/openai/openai-agents-python/blob/main/examples/sandbox/extensions/runloop/runner.py) |",
+    "diff_file": "examples/sandbox/extensions/runloop/runner.py",
+    "diff_line": 1,
+    "probes": [
+      "examples/sandbox/extensions/runloop/runner.py",
+      "runner.py",
+      "runner"
+    ],
+    "external_url_line": true
+  },
+  {
+    "repo_slug": "openai/openai-agents-python",
+    "clone_rel": ".eval-cache/timetravel/openai__openai-agents-python",
+    "rem_sha": "12ce34d8438d6f1f7c964a261b89e069e8a0b3d3",
+    "category": "path",
+    "kind": "file_path",
+    "token": "examples/sandbox/extensions/runloop/runner.py",
+    "matched_text": "examples/sandbox/extensions/runloop/runner.py",
+    "new_token": null,
+    "doc_path": "docs/ko/sandbox/clients.md",
+    "line": 156,
+    "line_text": "| `RunloopSandboxClient` | `openai-agents[runloop]` | [Runloop \uc2e4\ud589 \uc608\uc81c](https://github.com/openai/openai-agents-python/blob/main/examples/sandbox/extensions/runloop/runner.py) |",
+    "diff_file": "examples/sandbox/extensions/runloop/runner.py",
+    "diff_line": 1,
+    "probes": [
+      "examples/sandbox/extensions/runloop/runner.py",
+      "runner.py",
+      "runner"
+    ],
+    "external_url_line": true
+  },
+  {
+    "repo_slug": "openai/openai-agents-python",
+    "clone_rel": ".eval-cache/timetravel/openai__openai-agents-python",
+    "rem_sha": "12ce34d8438d6f1f7c964a261b89e069e8a0b3d3",
+    "category": "path",
+    "kind": "file_path",
+    "token": "examples/sandbox/extensions/runloop/runner.py",
+    "matched_text": "examples/sandbox/extensions/runloop/runner.py",
+    "new_token": null,
+    "doc_path": "docs/sandbox/clients.md",
+    "line": 152,
+    "line_text": "| `RunloopSandboxClient` | `openai-agents[runloop]` | [Runloop runner](https://github.com/openai/openai-agents-python/blob/main/examples/sandbox/extensions/runloop/runner.py) |",
+    "diff_file": "examples/sandbox/extensions/runloop/runner.py",
+    "diff_line": 1,
+    "probes": [
+      "examples/sandbox/extensions/runloop/runner.py",
+      "runner.py",
+      "runner"
+    ],
+    "external_url_line": true
+  },
+  {
+    "repo_slug": "openai/openai-agents-python",
+    "clone_rel": ".eval-cache/timetravel/openai__openai-agents-python",
+    "rem_sha": "12ce34d8438d6f1f7c964a261b89e069e8a0b3d3",
+    "category": "path",
+    "kind": "file_path",
+    "token": "examples/sandbox/extensions/runloop/runner.py",
+    "matched_text": "examples/sandbox/extensions/runloop/runner.py",
+    "new_token": null,
+    "doc_path": "docs/zh/sandbox/clients.md",
+    "line": 156,
+    "line_text": "| `RunloopSandboxClient` | `openai-agents[runloop]` | [Runloop \u8fd0\u884c\u5668](https://github.com/openai/openai-agents-python/blob/main/examples/sandbox/extensions/runloop/runner.py) |",
+    "diff_file": "examples/sandbox/extensions/runloop/runner.py",
+    "diff_line": 1,
+    "probes": [
+      "examples/sandbox/extensions/runloop/runner.py",
+      "runner.py",
+      "runner"
+    ],
+    "external_url_line": true
+  },
+  {
+    "repo_slug": "simonw/llm",
+    "clone_rel": ".eval-cache/timetravel/simonw__llm",
+    "rem_sha": "54f54efcbe24231c1501297edd69d8f851063d49",
+    "category": "path",
+    "kind": "file_path",
+    "token": "setup.py",
+    "matched_text": "setup.py",
+    "new_token": null,
+    "doc_path": "docs/plugins/directory.md",
+    "line": 66,
+    "line_text": "- **[llm-templates-fabric](https://github.com/simonw/llm-templates-fabric)** provides access to the [Fabric](https://github.com/danielmiessler/fabric) collection of prompts: `cat setup.py | llm -t fabric:explain_code`.",
+    "diff_file": "setup.py",
+    "diff_line": 1,
+    "probes": [
+      "setup.py",
+      "setup"
+    ],
+    "external_url_line": true
+  },
+  {
+    "repo_slug": "modelcontextprotocol/python-sdk",
+    "clone_rel": ".eval-cache/postgate/modelcontextprotocol__python-sdk",
+    "rem_sha": "220d36211200d7fc5298173567d6273909a613e0",
+    "category": "path",
+    "kind": "link",
+    "token": "docs/advanced/caching.md",
+    "matched_text": "caching",
+    "new_token": "../client/caching",
+    "doc_path": "docs/advanced/skills.md",
+    "line": 132,
+    "line_text": "protocol's caching fields, [`ttlMs` and `cacheScope`](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/2549) \u2014",
+    "diff_file": "docs/advanced/caching.md",
+    "diff_line": 1,
+    "probes": [
+      "docs/advanced/caching.md",
+      "caching.md",
+      "caching"
+    ],
+    "external_url_line": true
+  }
+]

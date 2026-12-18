@@ -1,0 +1,4282 @@
+[
+  {
+    "repo_slug": "axios/axios",
+    "clone_rel": ".eval-cache/freshrecall/axios__axios",
+    "fix_sha": "dfa30a76dcaedaeec7f7e53153d46ee9a14987da",
+    "doc_path": "docs/es/pages/advanced/interceptors.md",
+    "line": 186,
+    "token": "https://github.com/axios/axios/blob/v1.x/test/specs/interceptors.spec.js",
+    "reason": "external_url",
+    "rem_sha": "a7f41f5bb574826ae411e28ba495776442e57614"
+  },
+  {
+    "repo_slug": "axios/axios",
+    "clone_rel": ".eval-cache/freshrecall/axios__axios",
+    "fix_sha": "dfa30a76dcaedaeec7f7e53153d46ee9a14987da",
+    "doc_path": "docs/fr/pages/advanced/interceptors.md",
+    "line": 186,
+    "token": "https://github.com/axios/axios/blob/v1.x/test/specs/interceptors.spec.js",
+    "reason": "external_url",
+    "rem_sha": "a7f41f5bb574826ae411e28ba495776442e57614"
+  },
+  {
+    "repo_slug": "axios/axios",
+    "clone_rel": ".eval-cache/freshrecall/axios__axios",
+    "fix_sha": "dfa30a76dcaedaeec7f7e53153d46ee9a14987da",
+    "doc_path": "docs/pages/advanced/interceptors.md",
+    "line": 188,
+    "token": "https://github.com/axios/axios/blob/v1.x/test/specs/interceptors.spec.js",
+    "reason": "external_url",
+    "rem_sha": "a7f41f5bb574826ae411e28ba495776442e57614"
+  },
+  {
+    "repo_slug": "axios/axios",
+    "clone_rel": ".eval-cache/freshrecall/axios__axios",
+    "fix_sha": "dfa30a76dcaedaeec7f7e53153d46ee9a14987da",
+    "doc_path": "docs/zh/pages/advanced/interceptors.md",
+    "line": 186,
+    "token": "https://github.com/axios/axios/blob/v1.x/test/specs/interceptors.spec.js",
+    "reason": "external_url",
+    "rem_sha": "a7f41f5bb574826ae411e28ba495776442e57614"
+  },
+  {
+    "repo_slug": "axios/axios",
+    "clone_rel": ".eval-cache/freshrecall/axios__axios",
+    "fix_sha": "6d367b9e2c9be19ab4c4afce7981ff47c4b33eca",
+    "doc_path": "README.md",
+    "line": 1300,
+    "token": "https://github.com/axios/axios/blob/v1.x/UPGRADE_GUIDE.md",
+    "reason": "external_url",
+    "rem_sha": "bbee032b792d459830465f57f05be80013c5fa2a"
+  },
+  {
+    "repo_slug": "axios/axios",
+    "clone_rel": ".eval-cache/freshrecall/axios__axios",
+    "fix_sha": "2750eb077145793f4ec85f5a96230f6780432785",
+    "doc_path": "README.md",
+    "line": 1291,
+    "token": "https://github.com/axios/axios/blob/master/UPGRADE_GUIDE.md",
+    "reason": "external_url",
+    "rem_sha": "bbee032b792d459830465f57f05be80013c5fa2a"
+  },
+  {
+    "repo_slug": "axios/axios",
+    "clone_rel": ".eval-cache/freshrecall/axios__axios",
+    "fix_sha": "484443f2512268e4682081eeb0b05daa983554f2",
+    "doc_path": "README.md",
+    "line": 585,
+    "token": "https://github.com/axios/axios/blob/master/lib/defaults.js",
+    "reason": "external_url",
+    "rem_sha": "170588f3d78f855450d1ce50968651a54cda7386"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "db86ef6eccb2ed5ae16d3035982907692ecb10ef",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.11/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "db86ef6eccb2ed5ae16d3035982907692ecb10ef",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.11/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "db86ef6eccb2ed5ae16d3035982907692ecb10ef",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.11/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "db86ef6eccb2ed5ae16d3035982907692ecb10ef",
+    "doc_path": "clap_lex/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v1.1.1/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "db86ef6eccb2ed5ae16d3035982907692ecb10ef",
+    "doc_path": "clap_lex/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v1.1.1/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "db86ef6eccb2ed5ae16d3035982907692ecb10ef",
+    "doc_path": "clap_lex/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v1.1.1/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "db86ef6eccb2ed5ae16d3035982907692ecb10ef",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.3.3/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "db86ef6eccb2ed5ae16d3035982907692ecb10ef",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.3.3/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "db86ef6eccb2ed5ae16d3035982907692ecb10ef",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.3.3/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "8542fea5f9bd1de89fcac7eeb5724b565743c6fb",
+    "doc_path": "CHANGELOG.md",
+    "line": 1242,
+    "token": "https://github.com/clap-rs/clap/blob/v3-master/CHANGELOG.md",
+    "reason": "external_url",
+    "rem_sha": "44fad54b2f801b7acea02fd33e2e89c73338f673"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "2cb76fdf385396f86f37af49784504da560b6e47",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.10/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "2cb76fdf385396f86f37af49784504da560b6e47",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.10/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "2cb76fdf385396f86f37af49784504da560b6e47",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.10/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "13f2db5072d600c11d8d6298e4e9ba53ffc6c1ab",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.9/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "13f2db5072d600c11d8d6298e4e9ba53ffc6c1ab",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.9/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "13f2db5072d600c11d8d6298e4e9ba53ffc6c1ab",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.9/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "13f2db5072d600c11d8d6298e4e9ba53ffc6c1ab",
+    "doc_path": "clap_lex/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v1.1.0/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "13f2db5072d600c11d8d6298e4e9ba53ffc6c1ab",
+    "doc_path": "clap_lex/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v1.1.0/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "13f2db5072d600c11d8d6298e4e9ba53ffc6c1ab",
+    "doc_path": "clap_lex/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v1.1.0/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "5b81f1012da19f1474decfe7ffcfb437f59ccba4",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.3.2/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "5b81f1012da19f1474decfe7ffcfb437f59ccba4",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.3.2/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "5b81f1012da19f1474decfe7ffcfb437f59ccba4",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.3.2/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4a622b4340d5e1fffff60c0ecefdc6882f738159",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.3.1/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4a622b4340d5e1fffff60c0ecefdc6882f738159",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.3.1/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4a622b4340d5e1fffff60c0ecefdc6882f738159",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.3.1/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "715b812f3b72ebca1d5ce257e0495e1e76aea56f",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.8/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "715b812f3b72ebca1d5ce257e0495e1e76aea56f",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.8/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "715b812f3b72ebca1d5ce257e0495e1e76aea56f",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.8/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4684d7abc545cef1d78708864cfe8c7668ed49c1",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.3.0/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4684d7abc545cef1d78708864cfe8c7668ed49c1",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.3.0/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4684d7abc545cef1d78708864cfe8c7668ed49c1",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.3.0/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d93a00d64e3c697cef06cb7ff875d1a98d73d2f6",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.7/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d93a00d64e3c697cef06cb7ff875d1a98d73d2f6",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.7/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d93a00d64e3c697cef06cb7ff875d1a98d73d2f6",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.7/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d3e59a9ab214910b9dad02921b7ef42c6400de9b",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.6/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d3e59a9ab214910b9dad02921b7ef42c6400de9b",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.6/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d3e59a9ab214910b9dad02921b7ef42c6400de9b",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.6/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "348cff3fc4d42d09a2ed1ad07b9b2cb79efc233a",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.5/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "348cff3fc4d42d09a2ed1ad07b9b2cb79efc233a",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.5/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "348cff3fc4d42d09a2ed1ad07b9b2cb79efc233a",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.5/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "c8c935504a3f1a015470199ae82c3cb124b5b1d5",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.4/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "c8c935504a3f1a015470199ae82c3cb124b5b1d5",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.4/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "c8c935504a3f1a015470199ae82c3cb124b5b1d5",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.4/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "87ec1ad80dc174563cba130772823562e4427560",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.3/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "87ec1ad80dc174563cba130772823562e4427560",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.3/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "87ec1ad80dc174563cba130772823562e4427560",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.3/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "7e0bccab8cf7be047fc84d804d19c7b30715d3fb",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.2/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "7e0bccab8cf7be047fc84d804d19c7b30715d3fb",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.2/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "7e0bccab8cf7be047fc84d804d19c7b30715d3fb",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.2/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "0fe0be302726f4253b9bee27eed48438c92917aa",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.1/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "0fe0be302726f4253b9bee27eed48438c92917aa",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.1/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "0fe0be302726f4253b9bee27eed48438c92917aa",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.1/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "14202755e52802a3d294c4ceeadd703d24b21fe6",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.0/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "14202755e52802a3d294c4ceeadd703d24b21fe6",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.0/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "14202755e52802a3d294c4ceeadd703d24b21fe6",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.6.0/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f0d30d961d26f8fb636b33242256fca73a717f77",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.33/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f0d30d961d26f8fb636b33242256fca73a717f77",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.33/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f0d30d961d26f8fb636b33242256fca73a717f77",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.33/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "70f3bb31874ff24233f18c394982407ca90d0dcc",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.32/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "70f3bb31874ff24233f18c394982407ca90d0dcc",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.32/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "70f3bb31874ff24233f18c394982407ca90d0dcc",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.32/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9ab6dee710aa384e02ec5e9e2cfeadb2f35abf2a",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.67/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9ab6dee710aa384e02ec5e9e2cfeadb2f35abf2a",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.67/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9ab6dee710aa384e02ec5e9e2cfeadb2f35abf2a",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.67/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9ab6dee710aa384e02ec5e9e2cfeadb2f35abf2a",
+    "doc_path": "clap_lex/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v1.0.1/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9ab6dee710aa384e02ec5e9e2cfeadb2f35abf2a",
+    "doc_path": "clap_lex/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v1.0.1/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9ab6dee710aa384e02ec5e9e2cfeadb2f35abf2a",
+    "doc_path": "clap_lex/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v1.0.1/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "8b41d0b8497ccaa0fb0d1d8a51f91ea2f62b3aa8",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.66/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "8b41d0b8497ccaa0fb0d1d8a51f91ea2f62b3aa8",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.66/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "8b41d0b8497ccaa0fb0d1d8a51f91ea2f62b3aa8",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.66/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "8b41d0b8497ccaa0fb0d1d8a51f91ea2f62b3aa8",
+    "doc_path": "clap_lex/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v1.0.0/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "8b41d0b8497ccaa0fb0d1d8a51f91ea2f62b3aa8",
+    "doc_path": "clap_lex/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v1.0.0/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "8b41d0b8497ccaa0fb0d1d8a51f91ea2f62b3aa8",
+    "doc_path": "clap_lex/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v1.0.0/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "8b41d0b8497ccaa0fb0d1d8a51f91ea2f62b3aa8",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.31/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "8b41d0b8497ccaa0fb0d1d8a51f91ea2f62b3aa8",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.31/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "8b41d0b8497ccaa0fb0d1d8a51f91ea2f62b3aa8",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.31/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "05bac738ebc886143cceb80dd6905a41b42952bf",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.65/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "05bac738ebc886143cceb80dd6905a41b42952bf",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.65/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "05bac738ebc886143cceb80dd6905a41b42952bf",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.65/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d37483586ff582e07a3fc62b10fa98ce7d227b4f",
+    "doc_path": "clap_lex/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.7/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d37483586ff582e07a3fc62b10fa98ce7d227b4f",
+    "doc_path": "clap_lex/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.7/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d37483586ff582e07a3fc62b10fa98ce7d227b4f",
+    "doc_path": "clap_lex/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.7/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "087edda9a49679295f6439f74492ede89347187d",
+    "doc_path": "clap_lex/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.6/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "087edda9a49679295f6439f74492ede89347187d",
+    "doc_path": "clap_lex/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.6/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "087edda9a49679295f6439f74492ede89347187d",
+    "doc_path": "clap_lex/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.6/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "a99bd421a5f6ea8259f378380b44335ee54cc30c",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.64/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "a99bd421a5f6ea8259f378380b44335ee54cc30c",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.64/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "a99bd421a5f6ea8259f378380b44335ee54cc30c",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.64/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "e1152433694b253bc1fe048b5b2eda96aff79aa0",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.63/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "e1152433694b253bc1fe048b5b2eda96aff79aa0",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.63/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "e1152433694b253bc1fe048b5b2eda96aff79aa0",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.63/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "06a23115862a255be323695812e1feba8f675d45",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.62/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "06a23115862a255be323695812e1feba8f675d45",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.62/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "06a23115862a255be323695812e1feba8f675d45",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.62/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "ca0aeba31fdd9b431d71e0706611e00d85436f55",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.61/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "ca0aeba31fdd9b431d71e0706611e00d85436f55",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.61/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "ca0aeba31fdd9b431d71e0706611e00d85436f55",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.61/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "8d87e70789ed7832aa93473779d248090712d66b",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.60/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "8d87e70789ed7832aa93473779d248090712d66b",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.60/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "8d87e70789ed7832aa93473779d248090712d66b",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.60/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "33d24d844b11c0e926ae132e1af338ff070bdf4a",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.59/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "33d24d844b11c0e926ae132e1af338ff070bdf4a",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.59/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "33d24d844b11c0e926ae132e1af338ff070bdf4a",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.59/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "df7bdfc4996ba2f4388e2c01a6ab4cbe26b2e4df",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.30/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "df7bdfc4996ba2f4388e2c01a6ab4cbe26b2e4df",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.30/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "df7bdfc4996ba2f4388e2c01a6ab4cbe26b2e4df",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.30/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "0bb3ad7e12e729be9f152391558689ac4fdd31ec",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.58/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "0bb3ad7e12e729be9f152391558689ac4fdd31ec",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.58/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "0bb3ad7e12e729be9f152391558689ac4fdd31ec",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.58/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "0bb3ad7e12e729be9f152391558689ac4fdd31ec",
+    "doc_path": "clap_lex/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.5/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "0bb3ad7e12e729be9f152391558689ac4fdd31ec",
+    "doc_path": "clap_lex/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.5/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "0bb3ad7e12e729be9f152391558689ac4fdd31ec",
+    "doc_path": "clap_lex/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.5/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "0bb3ad7e12e729be9f152391558689ac4fdd31ec",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.29/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "0bb3ad7e12e729be9f152391558689ac4fdd31ec",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.29/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "0bb3ad7e12e729be9f152391558689ac4fdd31ec",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.29/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "88f13cb4b0eed760139de41ecf80aefd19a707c1",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.57/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "88f13cb4b0eed760139de41ecf80aefd19a707c1",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.57/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "88f13cb4b0eed760139de41ecf80aefd19a707c1",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.57/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "69c0ddbbfb56db1bccbb5954b62bb89a567a3c8d",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.56/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "69c0ddbbfb56db1bccbb5954b62bb89a567a3c8d",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.56/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "69c0ddbbfb56db1bccbb5954b62bb89a567a3c8d",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.56/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9cec1007acdc3cd990feded4322a4bccd2fd471c",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.55/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9cec1007acdc3cd990feded4322a4bccd2fd471c",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.55/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9cec1007acdc3cd990feded4322a4bccd2fd471c",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.55/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "7f164521b29e547cef396608246f977edbe3b616",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.28/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "7f164521b29e547cef396608246f977edbe3b616",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.28/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "7f164521b29e547cef396608246f977edbe3b616",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.28/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4c039309b614ee4523c67a243afc38af11860de9",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.54/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4c039309b614ee4523c67a243afc38af11860de9",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.54/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4c039309b614ee4523c67a243afc38af11860de9",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.54/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4c039309b614ee4523c67a243afc38af11860de9",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.27/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4c039309b614ee4523c67a243afc38af11860de9",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.27/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4c039309b614ee4523c67a243afc38af11860de9",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.27/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "194c676f60b916506f94f70decdbf319af5d1ec6",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.53/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "194c676f60b916506f94f70decdbf319af5d1ec6",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.53/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "194c676f60b916506f94f70decdbf319af5d1ec6",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.53/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "3716f9f4289594b43abec42b2538efd1a90ff897",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.52/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "3716f9f4289594b43abec42b2538efd1a90ff897",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.52/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "3716f9f4289594b43abec42b2538efd1a90ff897",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.52/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "3716f9f4289594b43abec42b2538efd1a90ff897",
+    "doc_path": "clap_lex/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.4/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "3716f9f4289594b43abec42b2538efd1a90ff897",
+    "doc_path": "clap_lex/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.4/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "3716f9f4289594b43abec42b2538efd1a90ff897",
+    "doc_path": "clap_lex/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.4/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "3716f9f4289594b43abec42b2538efd1a90ff897",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.26/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "3716f9f4289594b43abec42b2538efd1a90ff897",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.26/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "3716f9f4289594b43abec42b2538efd1a90ff897",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.26/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "783b291358fddc046984adb27d7cd12b57e423d8",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.51/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "783b291358fddc046984adb27d7cd12b57e423d8",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.51/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "783b291358fddc046984adb27d7cd12b57e423d8",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.51/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "b49dae25ec3124ac8b8c1b05a7bcc0645cf0cdc4",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.50/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "b49dae25ec3124ac8b8c1b05a7bcc0645cf0cdc4",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.50/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "b49dae25ec3124ac8b8c1b05a7bcc0645cf0cdc4",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.50/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d8acd4729878ca72d305e6cf7adf7acc0da36738",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.49/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d8acd4729878ca72d305e6cf7adf7acc0da36738",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.49/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d8acd4729878ca72d305e6cf7adf7acc0da36738",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.49/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "6abe2f8c61e31d8d43fee42c18414926c60893be",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.48/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "6abe2f8c61e31d8d43fee42c18414926c60893be",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.48/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "6abe2f8c61e31d8d43fee42c18414926c60893be",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.48/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "c3a1ddc1182fa7cf2cfe6d6dba4f76db83d48178",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.47/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "c3a1ddc1182fa7cf2cfe6d6dba4f76db83d48178",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.47/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "c3a1ddc1182fa7cf2cfe6d6dba4f76db83d48178",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.47/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f046ca6a2b2da2ee0a46cb46544cebaba9f9a45a",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.46/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f046ca6a2b2da2ee0a46cb46544cebaba9f9a45a",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.46/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f046ca6a2b2da2ee0a46cb46544cebaba9f9a45a",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.46/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "acf9abbc1b564cac24ed45b1b5906c90d688f4f0",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.45/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "acf9abbc1b564cac24ed45b1b5906c90d688f4f0",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.45/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "acf9abbc1b564cac24ed45b1b5906c90d688f4f0",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.45/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "246d972a6c5bef724ce5fbaac4a97cffa10a77c8",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.44/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "246d972a6c5bef724ce5fbaac4a97cffa10a77c8",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.44/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "246d972a6c5bef724ce5fbaac4a97cffa10a77c8",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.44/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "8e2c2c5678f73c0eb61daca15b14aa98f43b69d7",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.43/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "8e2c2c5678f73c0eb61daca15b14aa98f43b69d7",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.43/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "8e2c2c5678f73c0eb61daca15b14aa98f43b69d7",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.43/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "c4105bd90c314ac21dd9e008de8b88ab0175fdf7",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.42/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "c4105bd90c314ac21dd9e008de8b88ab0175fdf7",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.42/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "c4105bd90c314ac21dd9e008de8b88ab0175fdf7",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.42/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "aa01c51514a5f6bd8328edd7f4ee80f942f77c08",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.25/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "aa01c51514a5f6bd8328edd7f4ee80f942f77c08",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.25/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "aa01c51514a5f6bd8328edd7f4ee80f942f77c08",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.25/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "27cc4b7f59f4b9658881514ccf4e4ab3c41c9af5",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.41/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "27cc4b7f59f4b9658881514ccf4e4ab3c41c9af5",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.41/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "27cc4b7f59f4b9658881514ccf4e4ab3c41c9af5",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.41/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "be8e8d404a0e623073ef5dabd59ba5c27be8129c",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.24/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "be8e8d404a0e623073ef5dabd59ba5c27be8129c",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.24/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "be8e8d404a0e623073ef5dabd59ba5c27be8129c",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.24/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "92fcd83b7687a16005f91465ad64ca647929e76f",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.40/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "92fcd83b7687a16005f91465ad64ca647929e76f",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.40/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "92fcd83b7687a16005f91465ad64ca647929e76f",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.40/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "cff27dbf5749777b380abb0f3627ef3d3147844a",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.39/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "cff27dbf5749777b380abb0f3627ef3d3147844a",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.39/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "cff27dbf5749777b380abb0f3627ef3d3147844a",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.39/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "ed2360f9cdf9bb51477ace5cd79ac47794758086",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.38/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "ed2360f9cdf9bb51477ace5cd79ac47794758086",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.38/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "ed2360f9cdf9bb51477ace5cd79ac47794758086",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.38/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4b82b97cd9069dba864185d5c6147232f8ad4942",
+    "doc_path": "clap_lex/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.3/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4b82b97cd9069dba864185d5c6147232f8ad4942",
+    "doc_path": "clap_lex/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.3/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4b82b97cd9069dba864185d5c6147232f8ad4942",
+    "doc_path": "clap_lex/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.3/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "2920fb082c987acb72ed1d1f47991c4d157e380d",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.37/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "2920fb082c987acb72ed1d1f47991c4d157e380d",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.37/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "2920fb082c987acb72ed1d1f47991c4d157e380d",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.37/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "2920fb082c987acb72ed1d1f47991c4d157e380d",
+    "doc_path": "clap_lex/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.2/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "2920fb082c987acb72ed1d1f47991c4d157e380d",
+    "doc_path": "clap_lex/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.2/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "2920fb082c987acb72ed1d1f47991c4d157e380d",
+    "doc_path": "clap_lex/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.2/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "c54ffa17f5f42aa805342a97ade74bb224f68d0c",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.36/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "c54ffa17f5f42aa805342a97ade74bb224f68d0c",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.36/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "c54ffa17f5f42aa805342a97ade74bb224f68d0c",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.36/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "7a6475e3c1ac68f810c50c6c1507a85bc9aa82fa",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.35/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "7a6475e3c1ac68f810c50c6c1507a85bc9aa82fa",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.35/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "7a6475e3c1ac68f810c50c6c1507a85bc9aa82fa",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.35/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "55a18f518bc00886a6c1d88ea02df157f013cdd9",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.34/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "55a18f518bc00886a6c1d88ea02df157f013cdd9",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.34/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "55a18f518bc00886a6c1d88ea02df157f013cdd9",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.34/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "5d2cdac3e6a7aa5fc720f911a2a5a7671e610758",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.33/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "5d2cdac3e6a7aa5fc720f911a2a5a7671e610758",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.33/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "5d2cdac3e6a7aa5fc720f911a2a5a7671e610758",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.33/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "61f5ee514f8f60ed8f04c6494bdf36c19e7a8126",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.32/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "61f5ee514f8f60ed8f04c6494bdf36c19e7a8126",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.32/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "61f5ee514f8f60ed8f04c6494bdf36c19e7a8126",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.32/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "61f5ee514f8f60ed8f04c6494bdf36c19e7a8126",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.23/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "61f5ee514f8f60ed8f04c6494bdf36c19e7a8126",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.23/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "61f5ee514f8f60ed8f04c6494bdf36c19e7a8126",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.23/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "81b9db2da0a769283c796b6c52e0fa38d06c2bec",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.31/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "81b9db2da0a769283c796b6c52e0fa38d06c2bec",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.31/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "81b9db2da0a769283c796b6c52e0fa38d06c2bec",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.31/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "361114ef0fa351e5c2c674da6ecaa98e12c693c8",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.30/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "361114ef0fa351e5c2c674da6ecaa98e12c693c8",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.30/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "361114ef0fa351e5c2c674da6ecaa98e12c693c8",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.30/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f40b37f1d849dc0446e4ebfb8430f142c370903b",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.29/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f40b37f1d849dc0446e4ebfb8430f142c370903b",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.29/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f40b37f1d849dc0446e4ebfb8430f142c370903b",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.29/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "1f74b0178d222d393e5ab641e934d196cbde70f4",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.28/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "1f74b0178d222d393e5ab641e934d196cbde70f4",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.28/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "1f74b0178d222d393e5ab641e934d196cbde70f4",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.28/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "257d7812b9d6e60192c395598c1acfc41fd75a5a",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.27/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "257d7812b9d6e60192c395598c1acfc41fd75a5a",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.27/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "257d7812b9d6e60192c395598c1acfc41fd75a5a",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.27/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "21c9892efec76ea231f67de092472280bbf49cb7",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.26/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "21c9892efec76ea231f67de092472280bbf49cb7",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.26/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "21c9892efec76ea231f67de092472280bbf49cb7",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.26/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "df1efca03509f736e26d2f16766b7ea06acc3ecf",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.25/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "df1efca03509f736e26d2f16766b7ea06acc3ecf",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.25/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "df1efca03509f736e26d2f16766b7ea06acc3ecf",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.25/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "64e37904615c3e2df85fd38370beb5961a31d557",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.24/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "64e37904615c3e2df85fd38370beb5961a31d557",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.24/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "64e37904615c3e2df85fd38370beb5961a31d557",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.24/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "8d64c4c62441a6b37bf66a4dc1958afaff9fa261",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.23/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "8d64c4c62441a6b37bf66a4dc1958afaff9fa261",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.23/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "8d64c4c62441a6b37bf66a4dc1958afaff9fa261",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.23/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "7916028a902b1d5505a95e6064cc187fe8eaa49d",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.22/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "7916028a902b1d5505a95e6064cc187fe8eaa49d",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.22/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "7916028a902b1d5505a95e6064cc187fe8eaa49d",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.22/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "0e28259e55d46154f7c126020800b6a66f474a22",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.21/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "0e28259e55d46154f7c126020800b6a66f474a22",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.21/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "0e28259e55d46154f7c126020800b6a66f474a22",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.21/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "03d722625a9c7f396c5843926e79c7299b7f914c",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.20/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "03d722625a9c7f396c5843926e79c7299b7f914c",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.20/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "03d722625a9c7f396c5843926e79c7299b7f914c",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.20/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "5034cabe54870a0b95145167543d8ef5e80ad8a0",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.19/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "5034cabe54870a0b95145167543d8ef5e80ad8a0",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.19/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "5034cabe54870a0b95145167543d8ef5e80ad8a0",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.19/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "108907385c0b79199c14e5ce1b8888a5ee9c95d2",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.18/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "108907385c0b79199c14e5ce1b8888a5ee9c95d2",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.18/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "108907385c0b79199c14e5ce1b8888a5ee9c95d2",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.18/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d81158599f5b3a2434845a1731377eae84780b9a",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.17/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d81158599f5b3a2434845a1731377eae84780b9a",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.17/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d81158599f5b3a2434845a1731377eae84780b9a",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.17/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "6013ad4f676dd25c5b5150557a5fb5698c3de020",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.16/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "6013ad4f676dd25c5b5150557a5fb5698c3de020",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.16/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "6013ad4f676dd25c5b5150557a5fb5698c3de020",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.16/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "cedb1f01d14cc7cdbda14cba61368263c98d12ab",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.15/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "cedb1f01d14cc7cdbda14cba61368263c98d12ab",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.15/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "cedb1f01d14cc7cdbda14cba61368263c98d12ab",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.15/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "050b6c5ca5442896811630b8aab5d7fbe0f696c9",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.14/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "050b6c5ca5442896811630b8aab5d7fbe0f696c9",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.14/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "050b6c5ca5442896811630b8aab5d7fbe0f696c9",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.14/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "e3188215ca4abc9e38e8d078579b2a43f0932fe6",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.13/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "e3188215ca4abc9e38e8d078579b2a43f0932fe6",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.13/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "e3188215ca4abc9e38e8d078579b2a43f0932fe6",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.13/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d222ae4cb62d08b4d8f635aa80ddb3c880b82e6e",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.12/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d222ae4cb62d08b4d8f635aa80ddb3c880b82e6e",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.12/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d222ae4cb62d08b4d8f635aa80ddb3c880b82e6e",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.12/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d18615dfc04efa4e034b304664963fc5d1fd3f39",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.11/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d18615dfc04efa4e034b304664963fc5d1fd3f39",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.11/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "d18615dfc04efa4e034b304664963fc5d1fd3f39",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.11/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "349ed304cf1705bd8727d68e9a2a6fcd1fa80c92",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.10/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "349ed304cf1705bd8727d68e9a2a6fcd1fa80c92",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.10/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "349ed304cf1705bd8727d68e9a2a6fcd1fa80c92",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.10/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4a006770245ff0225db86fff3ac0d107099d694f",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.9/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4a006770245ff0225db86fff3ac0d107099d694f",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.9/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4a006770245ff0225db86fff3ac0d107099d694f",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.9/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4a006770245ff0225db86fff3ac0d107099d694f",
+    "doc_path": "clap_lex/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.1/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4a006770245ff0225db86fff3ac0d107099d694f",
+    "doc_path": "clap_lex/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.1/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4a006770245ff0225db86fff3ac0d107099d694f",
+    "doc_path": "clap_lex/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.1/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4a006770245ff0225db86fff3ac0d107099d694f",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.22/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4a006770245ff0225db86fff3ac0d107099d694f",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.22/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "4a006770245ff0225db86fff3ac0d107099d694f",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.22/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "5efa52ad4501393d50e236d10a979313a61d4929",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.8/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "5efa52ad4501393d50e236d10a979313a61d4929",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.8/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "5efa52ad4501393d50e236d10a979313a61d4929",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.8/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "44189f3388d4c1610c3ff1758694b25f0ebda4e9",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.7/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "44189f3388d4c1610c3ff1758694b25f0ebda4e9",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.7/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "44189f3388d4c1610c3ff1758694b25f0ebda4e9",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.7/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "469d847d35731a987235d320517700c07ba729a4",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.6/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "469d847d35731a987235d320517700c07ba729a4",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.6/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "469d847d35731a987235d320517700c07ba729a4",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.6/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "469d847d35731a987235d320517700c07ba729a4",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.21/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "469d847d35731a987235d320517700c07ba729a4",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.21/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "469d847d35731a987235d320517700c07ba729a4",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.21/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9c1153d6b4b68de72249693ec6b75497d4ce9793",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.5/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9c1153d6b4b68de72249693ec6b75497d4ce9793",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.5/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9c1153d6b4b68de72249693ec6b75497d4ce9793",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.5/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "2f645d3e81c783a4e76ad17f1ccf283a58b75660",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.4/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "2f645d3e81c783a4e76ad17f1ccf283a58b75660",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.4/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "2f645d3e81c783a4e76ad17f1ccf283a58b75660",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.4/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "ff3713d770b2c6f973854c0d59fc114dbe4cf886",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.3/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "ff3713d770b2c6f973854c0d59fc114dbe4cf886",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.3/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "ff3713d770b2c6f973854c0d59fc114dbe4cf886",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.3/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f087c39884103e10a68297231fdb5be76c1b1c2b",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.2/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f087c39884103e10a68297231fdb5be76c1b1c2b",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.2/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f087c39884103e10a68297231fdb5be76c1b1c2b",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.2/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f087c39884103e10a68297231fdb5be76c1b1c2b",
+    "doc_path": "clap_lex/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.0/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f087c39884103e10a68297231fdb5be76c1b1c2b",
+    "doc_path": "clap_lex/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.0/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f087c39884103e10a68297231fdb5be76c1b1c2b",
+    "doc_path": "clap_lex/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.7.0/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f087c39884103e10a68297231fdb5be76c1b1c2b",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.20/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f087c39884103e10a68297231fdb5be76c1b1c2b",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.20/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f087c39884103e10a68297231fdb5be76c1b1c2b",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.20/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "3092aa4a0d0ef0e06a61ca0246887895d809cb7a",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.1/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "3092aa4a0d0ef0e06a61ca0246887895d809cb7a",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.1/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "3092aa4a0d0ef0e06a61ca0246887895d809cb7a",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.1/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "0c01b5558de0a1a513a2af429981099e550d1a78",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.0/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "0c01b5558de0a1a513a2af429981099e550d1a78",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.0/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "0c01b5558de0a1a513a2af429981099e550d1a78",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.5.0/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9295e322e8a7bfd00a7038bb7301bc4b8d913b5d",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.19/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9295e322e8a7bfd00a7038bb7301bc4b8d913b5d",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.19/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9295e322e8a7bfd00a7038bb7301bc4b8d913b5d",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.19/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "a751c5fe65cd33cb09e85ff3039b4fd0182cdb6e",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.10/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "a751c5fe65cd33cb09e85ff3039b4fd0182cdb6e",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.10/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "a751c5fe65cd33cb09e85ff3039b4fd0182cdb6e",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.10/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9ec6c942b81c370a8c14652e42295933244555ac",
+    "doc_path": "clap_lex/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.6.0/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9ec6c942b81c370a8c14652e42295933244555ac",
+    "doc_path": "clap_lex/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.6.0/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9ec6c942b81c370a8c14652e42295933244555ac",
+    "doc_path": "clap_lex/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.6.0/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "7425ee74e8136949071e92c27304dbc52e551c39",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.18/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "7425ee74e8136949071e92c27304dbc52e551c39",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.18/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "7425ee74e8136949071e92c27304dbc52e551c39",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.18/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "708afa33ef390e888e4b750423d5a674f490500d",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.9/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "708afa33ef390e888e4b750423d5a674f490500d",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.9/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "708afa33ef390e888e4b750423d5a674f490500d",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.9/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "ba2d1112d1bbea498b186cb79c24e6f52bb80d31",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.17/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "ba2d1112d1bbea498b186cb79c24e6f52bb80d31",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.17/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "ba2d1112d1bbea498b186cb79c24e6f52bb80d31",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.17/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "bd9583059be6db26ef07eacbfbd31d634c2cbec6",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.8/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "bd9583059be6db26ef07eacbfbd31d634c2cbec6",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.8/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "bd9583059be6db26ef07eacbfbd31d634c2cbec6",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.8/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "6a2b3bf4fa939c237c4cf684dc9b2f47c1d55cc9",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.7/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "6a2b3bf4fa939c237c4cf684dc9b2f47c1d55cc9",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.7/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "6a2b3bf4fa939c237c4cf684dc9b2f47c1d55cc9",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.7/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f524d84c1d3eca1c980c5150c750d9e00cbbdb0c",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.6/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f524d84c1d3eca1c980c5150c750d9e00cbbdb0c",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.6/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f524d84c1d3eca1c980c5150c750d9e00cbbdb0c",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.6/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "12b5c39d467ea147c21f5eb3063fc0bc2538e9b7",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.16/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "12b5c39d467ea147c21f5eb3063fc0bc2538e9b7",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.16/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "12b5c39d467ea147c21f5eb3063fc0bc2538e9b7",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.16/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "48d28aa689bfd0fb44ec025244b30ba261e2515a",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.5/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "48d28aa689bfd0fb44ec025244b30ba261e2515a",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.5/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "48d28aa689bfd0fb44ec025244b30ba261e2515a",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.5/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "6d601e6f312857d78f47741268f1748840484d4a",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.15/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "6d601e6f312857d78f47741268f1748840484d4a",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.15/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "6d601e6f312857d78f47741268f1748840484d4a",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.15/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "28763ebb6d8714f6ca588bf477729040e0e760b0",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.4/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "28763ebb6d8714f6ca588bf477729040e0e760b0",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.4/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "28763ebb6d8714f6ca588bf477729040e0e760b0",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.4/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9bfa5a338c6532419e2477e89708395fbb02ca06",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.3/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9bfa5a338c6532419e2477e89708395fbb02ca06",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.3/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9bfa5a338c6532419e2477e89708395fbb02ca06",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.3/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9bfa5a338c6532419e2477e89708395fbb02ca06",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.14/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9bfa5a338c6532419e2477e89708395fbb02ca06",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.14/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9bfa5a338c6532419e2477e89708395fbb02ca06",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.14/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "38b5a2f956f889baa0a8b2ec975566b0ae27fcb1",
+    "doc_path": "clap_lex/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.5.1/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "38b5a2f956f889baa0a8b2ec975566b0ae27fcb1",
+    "doc_path": "clap_lex/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.5.1/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "38b5a2f956f889baa0a8b2ec975566b0ae27fcb1",
+    "doc_path": "clap_lex/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.5.1/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "39f5e807af1c08acedbf7343ce9ec379a4308636",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.2/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "39f5e807af1c08acedbf7343ce9ec379a4308636",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.2/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "39f5e807af1c08acedbf7343ce9ec379a4308636",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.2/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "204552890d316ec9ae0b21f85298ba1d5d0786f8",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.1/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "204552890d316ec9ae0b21f85298ba1d5d0786f8",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.1/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "204552890d316ec9ae0b21f85298ba1d5d0786f8",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.1/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "e6e539660f36487e3521ab6835ef1381a21785a4",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.13/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "e6e539660f36487e3521ab6835ef1381a21785a4",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.13/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "e6e539660f36487e3521ab6835ef1381a21785a4",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.13/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "6eac61154bda701f64b511035a8343118a142cd3",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.0/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "6eac61154bda701f64b511035a8343118a142cd3",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.0/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "6eac61154bda701f64b511035a8343118a142cd3",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.4.0/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f66484153a40ade5a2d78186181658de2acbcabf",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.12/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f66484153a40ade5a2d78186181658de2acbcabf",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.12/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "f66484153a40ade5a2d78186181658de2acbcabf",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.12/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "2e4964541886a524992b08b2adb823850d59b669",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.3.2/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "2e4964541886a524992b08b2adb823850d59b669",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.3.2/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "2e4964541886a524992b08b2adb823850d59b669",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.3.2/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9c93ea717c5f35da05e6b9393368cd86e14fc779",
+    "doc_path": "clap_lex/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.5.0/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9c93ea717c5f35da05e6b9393368cd86e14fc779",
+    "doc_path": "clap_lex/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.5.0/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "9c93ea717c5f35da05e6b9393368cd86e14fc779",
+    "doc_path": "clap_lex/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_lex-v0.5.0/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "1289534b19adf1225de7ac2807be31bc51190377",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.3.1/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "1289534b19adf1225de7ac2807be31bc51190377",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.3.1/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "1289534b19adf1225de7ac2807be31bc51190377",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.3.1/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "50f0e6bffbe28ba0d245c1789010592764a7d80d",
+    "doc_path": "clap_complete/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.3.0/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "50f0e6bffbe28ba0d245c1789010592764a7d80d",
+    "doc_path": "clap_complete/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.3.0/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "50f0e6bffbe28ba0d245c1789010592764a7d80d",
+    "doc_path": "clap_complete/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_complete-v4.3.0/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "50f0e6bffbe28ba0d245c1789010592764a7d80d",
+    "doc_path": "clap_mangen/README.md",
+    "line": 8,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.11/LICENSE-APACHE",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "50f0e6bffbe28ba0d245c1789010592764a7d80d",
+    "doc_path": "clap_mangen/README.md",
+    "line": 9,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.11/LICENSE-MIT",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "50f0e6bffbe28ba0d245c1789010592764a7d80d",
+    "doc_path": "clap_mangen/README.md",
+    "line": 17,
+    "token": "https://github.com/clap-rs/clap/blob/clap_mangen-v0.2.11/README.md",
+    "reason": "external_url",
+    "rem_sha": "bd163098e122bb65e053a61b773931c8f36d2e7d"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "614b0a2376b9ae6d95a1b768b93d06057f4b82d6",
+    "doc_path": "CONTRIBUTING.md",
+    "line": 70,
+    "token": "https://github.com/ORG/PROJECT/blob/master/.travis.yml",
+    "reason": "external_url",
+    "rem_sha": "469aacda7ec3783d421b36023b9a86ed98b83527"
+  },
+  {
+    "repo_slug": "hapijs/hapi",
+    "clone_rel": ".eval-cache/freshrecall/hapijs__hapi",
+    "fix_sha": "1926019aa3e9d236f84e1788387672c5ca9291a1",
+    "doc_path": "CONTRIBUTING.md",
+    "line": 11,
+    "token": "https://github.com/hapijs/hapi/blob/master/docs/Style.md",
+    "reason": "external_url",
+    "rem_sha": "0abcd298b1124dfe6446488dd3926889d6fcdc8a"
+  },
+  {
+    "repo_slug": "moment/moment",
+    "clone_rel": ".eval-cache/freshrecall/moment__moment",
+    "fix_sha": "a4e6691de4aad2843f425c036b0e012d90953704",
+    "doc_path": "CONTRIBUTING.md",
+    "line": 24,
+    "token": "https://github.com/moment/moment/blob/develop/test/locale/en-gb.js",
+    "reason": "external_url",
+    "rem_sha": "d77c2fe2baddf5255b822e2c6f4860003060476a"
+  },
+  {
+    "repo_slug": "python-telegram-bot/python-telegram-bot",
+    "clone_rel": ".eval-cache/freshrecall/python-telegram-bot__python-telegram-bot",
+    "fix_sha": "f93f827e337cec1412e504a4d92577f816b847a2",
+    "doc_path": "tests/README.rst",
+    "line": 100,
+    "token": "https://github.com/python-telegram-bot/python-telegram-bot/blob/master/.github/workflows/test.yml",
+    "reason": "external_url",
+    "rem_sha": "8cb177cb2cbdc73850a73d8517bec5d3c5044cec"
+  },
+  {
+    "repo_slug": "python-telegram-bot/python-telegram-bot",
+    "clone_rel": ".eval-cache/freshrecall/python-telegram-bot__python-telegram-bot",
+    "fix_sha": "11007c17154e874716cdb99f6fdcd04c1724c8df",
+    "doc_path": "examples/README.md",
+    "line": 10,
+    "token": "https://github.com/python-telegram-bot/python-telegram-bot/blob/master/examples/echobot.py",
+    "reason": "external_url",
+    "rem_sha": "2a2b679362e57f7fbf740281573ab71fd4e49a2a"
+  },
+  {
+    "repo_slug": "python-telegram-bot/python-telegram-bot",
+    "clone_rel": ".eval-cache/freshrecall/python-telegram-bot__python-telegram-bot",
+    "fix_sha": "3013870c1f873f9ff49692eca035b122a19d817f",
+    "doc_path": "examples/README.md",
+    "line": 9,
+    "token": "https://github.com/python-telegram-bot/python-telegram-bot/blob/master/examples/echobot.py",
+    "reason": "external_url",
+    "rem_sha": "2a2b679362e57f7fbf740281573ab71fd4e49a2a"
+  },
+  {
+    "repo_slug": "python-telegram-bot/python-telegram-bot",
+    "clone_rel": ".eval-cache/freshrecall/python-telegram-bot__python-telegram-bot",
+    "fix_sha": "d6f8077a50bdcc9d5aa0a4c0621d713521386ae8",
+    "doc_path": "examples/README.md",
+    "line": 50,
+    "token": "https://github.com/python-telegram-bot/python-telegram-bot/blob/master/examples/echobot.py",
+    "reason": "external_url",
+    "rem_sha": "2a2b679362e57f7fbf740281573ab71fd4e49a2a"
+  },
+  {
+    "repo_slug": "python-telegram-bot/python-telegram-bot",
+    "clone_rel": ".eval-cache/freshrecall/python-telegram-bot__python-telegram-bot",
+    "fix_sha": "264de2b7c1ea5dc4224892833f0b42b80000c61c",
+    "doc_path": "examples/README.md",
+    "line": 38,
+    "token": "https://github.com/python-telegram-bot/python-telegram-bot/blob/master/examples/echobot.py",
+    "reason": "external_url",
+    "rem_sha": "2a2b679362e57f7fbf740281573ab71fd4e49a2a"
+  },
+  {
+    "repo_slug": "urfave/cli",
+    "clone_rel": ".eval-cache/freshrecall/urfave__cli",
+    "fix_sha": "6d8650f98d8d6eb3666cdea45db03c901ac3b7ee",
+    "doc_path": "docs/CONTRIBUTING.md",
+    "line": 66,
+    "token": "https://github.com/urfave/cli/blob/main/.github/workflows/cli.yml",
+    "reason": "external_url",
+    "rem_sha": "7a8e19eb62ac33a4587a7cfc3c15006decc8976a"
+  },
+  {
+    "repo_slug": "urfave/cli",
+    "clone_rel": ".eval-cache/freshrecall/urfave__cli",
+    "fix_sha": "6d8650f98d8d6eb3666cdea45db03c901ac3b7ee",
+    "doc_path": "docs/index.md",
+    "line": 97,
+    "token": "https://github.com/urfave/cli/blob/main/.github/workflows/cli.yml",
+    "reason": "external_url",
+    "rem_sha": "7a8e19eb62ac33a4587a7cfc3c15006decc8976a"
+  },
+  {
+    "repo_slug": "urfave/cli",
+    "clone_rel": ".eval-cache/freshrecall/urfave__cli",
+    "fix_sha": "29063208a7c3e55ecc0cc7906d61c00aadab115d",
+    "doc_path": ".github/ISSUE_TEMPLATE/v1-bug-report.md",
+    "line": 17,
+    "token": "https://github.com/urfave/cli/blob/main/docs/v1/manual.md",
+    "reason": "external_url",
+    "rem_sha": "1ae70fcaddd091dac0023829b99da5af6cc2fcf3"
+  },
+  {
+    "repo_slug": "urfave/cli",
+    "clone_rel": ".eval-cache/freshrecall/urfave__cli",
+    "fix_sha": "29063208a7c3e55ecc0cc7906d61c00aadab115d",
+    "doc_path": ".github/ISSUE_TEMPLATE/v2-bug-report.md",
+    "line": 17,
+    "token": "https://github.com/urfave/cli/blob/main/docs/v2/manual.md",
+    "reason": "external_url",
+    "rem_sha": "edaf885773813e3f086a53cd83413e444a53663c"
+  }
+]

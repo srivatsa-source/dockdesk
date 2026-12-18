@@ -1,0 +1,612 @@
+[
+  {
+    "cid": "TT01",
+    "source": "stage10_tuned",
+    "repo": "httpie/cli",
+    "kind": "cli_command (Makefile target)",
+    "fix_sha": "fe8b547cc7b67c9ca7982ada55de6dc5d072037e",
+    "rem_sha": "2ffd8d9d9bad9529f01dcbc433fc3b7a1e62f7e1",
+    "parent_sha": "5aa9ed795ea85eba4f28d53279f0b92365f6a2fe",
+    "since_ref": "7f8040894537e51bf0fe9efdb1d1b1a0f32ef19d",
+    "doc_path": "CONTRIBUTING.rst",
+    "tokens": [
+      "make init",
+      "init"
+    ],
+    "deleted_lines": [
+      50
+    ],
+    "external_url": false,
+    "since_caught": true,
+    "since_findings_total": 1,
+    "since_seconds": 1.17,
+    "hits": [
+      {
+        "id": "58304aa002471108",
+        "kind": "cli_command",
+        "status": "BROKEN",
+        "severity": "warning",
+        "doc_path": "CONTRIBUTING.rst",
+        "line_start": 50,
+        "line_end": 50,
+        "raw_text": "make init",
+        "normalized": "init",
+        "message": "this change removed init (Makefile:14); CONTRIBUTING.rst:50 still references it",
+        "evidence": [
+          {
+            "file": "Makefile",
+            "line": 14
+          }
+        ],
+        "suggestion": {
+          "file": "CONTRIBUTING.rst",
+          "line_start": 50,
+          "line_end": 50,
+          "old_text": "init",
+          "new_text": "install",
+          "description": "Replace removed `init` with renamed `install`"
+        }
+      }
+    ]
+  },
+  {
+    "cid": "TT02",
+    "source": "stage10_tuned",
+    "repo": "httpie/cli",
+    "kind": "cli_flag",
+    "fix_sha": "a15fd6f966a72c0d40e8a65f0d91779d6963a516",
+    "rem_sha": "4f1c9441c5b98bb36b542023555457ccfe479448",
+    "parent_sha": "19691bba68eea8ca5f8b9b73ba22e5cd9883a00a",
+    "since_ref": "7989e438d2806e97f85f90c76a450bda1cf0fec2",
+    "doc_path": "docs/README.md",
+    "tokens": [
+      "--response-as"
+    ],
+    "deleted_lines": [
+      1428,
+      1429,
+      1431,
+      1487,
+      1488,
+      1489,
+      1490,
+      1491,
+      1492,
+      1493,
+      1494,
+      1495,
+      1496,
+      1497,
+      1498,
+      1499,
+      1500,
+      1501,
+      1502,
+      1503,
+      1504,
+      1505,
+      1506,
+      1507,
+      1508,
+      1509,
+      1572,
+      1575,
+      1576,
+      1577,
+      1578,
+      1579,
+      1580,
+      1582,
+      1583,
+      1584,
+      1585
+    ],
+    "external_url": false,
+    "since_caught": false,
+    "since_findings_total": 0,
+    "since_seconds": 1.17,
+    "hits": []
+  },
+  {
+    "cid": "TT03",
+    "source": "stage10_tuned",
+    "repo": "httpie/cli",
+    "kind": "cli_flag",
+    "fix_sha": "c7657e3c4b51d86be9d62c2b9d05f5371a2b02fc",
+    "rem_sha": "923a8b71bd68c56b2dc1c39e26b9605fe16be495",
+    "parent_sha": "4615011f2e930a0daea7eb49e4be43abbd46a9be",
+    "since_ref": "6eed0d92ebfbde42aa90f4295ffba26d536a1e58",
+    "doc_path": "README.rst",
+    "tokens": [
+      "--traceback"
+    ],
+    "deleted_lines": [
+      82,
+      230,
+      231,
+      233,
+      235,
+      269,
+      285,
+      294
+    ],
+    "external_url": false,
+    "since_caught": false,
+    "since_findings_total": 0,
+    "since_seconds": 1.29,
+    "hits": []
+  },
+  {
+    "cid": "TT04",
+    "source": "stage10_tuned",
+    "repo": "httpie/cli",
+    "kind": "link/file_path (workflow)",
+    "fix_sha": "dd2c9513f3d0ede22252435a791285c073f127da",
+    "rem_sha": "a5288f0cd6fd84da655ef6c1366ba93f2ccd5ada",
+    "parent_sha": "278dfc487dd096a043a0a4bf03c5082d566febac",
+    "since_ref": "8efa7cb04d95f61d4c4569c8e170cfeb62dd04f8",
+    "doc_path": "docs/packaging/README.md",
+    "tokens": [
+      "release.yml"
+    ],
+    "deleted_lines": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      39,
+      41,
+      42
+    ],
+    "external_url": true,
+    "since_caught": false,
+    "since_findings_total": 0,
+    "since_seconds": 1.38,
+    "hits": []
+  },
+  {
+    "cid": "TT05",
+    "source": "stage10_tuned",
+    "repo": "pallets/click",
+    "kind": "file_path (workflow)",
+    "fix_sha": "3ee9309b9c1804528842392c461526760bff0035",
+    "rem_sha": "97b300c41b6b241570f598f387e2e018844be0f4",
+    "parent_sha": "8b44edfff7d9a6c895fa804148c16b3a0bc9efb5",
+    "since_ref": "e4dbb3e8f4878a80a3a6b8380216f5f49eb7e6a7",
+    "doc_path": "docs/contributing.md",
+    "tokens": [
+      ".github/workflows/test-flask.yaml"
+    ],
+    "deleted_lines": [
+      28,
+      29
+    ],
+    "external_url": false,
+    "since_caught": true,
+    "since_findings_total": 119,
+    "since_seconds": 1.67,
+    "hits": [
+      {
+        "id": "d0ad83820fddd2fb",
+        "kind": "file_path",
+        "status": "BROKEN",
+        "severity": "warning",
+        "doc_path": "docs/contributing.md",
+        "line_start": 28,
+        "line_end": 28,
+        "raw_text": "-   A CI workflow (`.github/workflows/test-flask.yaml`)",
+        "normalized": ".github/workflows/test-flask.yaml",
+        "message": "this change removed .github/workflows/test-flask.yaml (.github/workflows/test-flask.yaml:1); docs/contributing.md:28 still references it",
+        "evidence": [
+          {
+            "file": ".github/workflows/test-flask.yaml",
+            "line": 1
+          }
+        ],
+        "suggestion": null
+      }
+    ]
+  },
+  {
+    "cid": "TT06",
+    "source": "stage10_tuned",
+    "repo": "pallets/click",
+    "kind": "file_path (workflow)",
+    "fix_sha": "32ac271a8c566945c6b60d8ee4c74f82284594cb",
+    "rem_sha": "97b300c41b6b241570f598f387e2e018844be0f4",
+    "parent_sha": "4a352253c9ff013e36d11e4a6820d36d00ff2cd4",
+    "since_ref": "e4dbb3e8f4878a80a3a6b8380216f5f49eb7e6a7",
+    "doc_path": "docs/contributing.md",
+    "tokens": [
+      ".github/workflows/test-flask.yaml"
+    ],
+    "deleted_lines": [
+      3,
+      9,
+      15,
+      21
+    ],
+    "external_url": false,
+    "since_caught": true,
+    "since_findings_total": 99,
+    "since_seconds": 1.45,
+    "hits": [
+      {
+        "id": "d0ad83820fddd2fb",
+        "kind": "file_path",
+        "status": "BROKEN",
+        "severity": "warning",
+        "doc_path": "docs/contributing.md",
+        "line_start": 21,
+        "line_end": 21,
+        "raw_text": "-   A CI workflow (`.github/workflows/test-flask.yaml`) runs Flask's test suite to catch downstream regressions.",
+        "normalized": ".github/workflows/test-flask.yaml",
+        "message": "this change removed .github/workflows/test-flask.yaml (.github/workflows/test-flask.yaml:1); docs/contributing.md:21 still references it",
+        "evidence": [
+          {
+            "file": ".github/workflows/test-flask.yaml",
+            "line": 1
+          }
+        ],
+        "suggestion": null
+      }
+    ]
+  },
+  {
+    "cid": "TT07",
+    "source": "stage10_tuned",
+    "repo": "psf/black",
+    "kind": "file_path",
+    "fix_sha": "74371e2041a3120a049ced8f1cab0e7a6bc8ecd3",
+    "rem_sha": "a57ab326b20b720518ab6f513bd0f8ba357d8d86",
+    "parent_sha": "928f50354512b3857ca07c1085076286035e4a56",
+    "since_ref": "9ce3c806e402abdc8a5383df0f0d1f82d930bd2e",
+    "doc_path": "docs/usage_and_configuration/the_basics.md",
+    "tokens": [
+      "src/black_primer/cli.py"
+    ],
+    "deleted_lines": [
+      356,
+      374,
+      452
+    ],
+    "external_url": false,
+    "since_caught": false,
+    "since_findings_total": 0,
+    "since_seconds": 1.72,
+    "hits": []
+  },
+  {
+    "cid": "TT08",
+    "source": "stage10_tuned",
+    "repo": "psf/black",
+    "kind": "file_path",
+    "fix_sha": "c7fc2438cbd8ef66f2b9899e6b5094a8c89af63c",
+    "rem_sha": "a57ab326b20b720518ab6f513bd0f8ba357d8d86",
+    "parent_sha": "55003e64e8193fd95061aa541f59c3180fba4b13",
+    "since_ref": "9ce3c806e402abdc8a5383df0f0d1f82d930bd2e",
+    "doc_path": "docs/usage_and_configuration/the_basics.md",
+    "tokens": [
+      "src/black_primer/cli.py"
+    ],
+    "deleted_lines": [
+      356,
+      371,
+      446
+    ],
+    "external_url": false,
+    "since_caught": false,
+    "since_findings_total": 0,
+    "since_seconds": 1.58,
+    "hits": []
+  },
+  {
+    "cid": "TT09",
+    "source": "stage10_tuned",
+    "repo": "psf/black",
+    "kind": "version (Python 3.7+)",
+    "fix_sha": "e974fc3c52959e9f01bf62bdcd0d8c100ce78985",
+    "rem_sha": "b4dca26c7d93f930bbd5a7b552807370b60d4298",
+    "parent_sha": "7316a793187eedd94c288f1df648ecca0d8763dd",
+    "since_ref": "cf4cc2981900565ab931aada176abf08a1f5782d",
+    "doc_path": "README.md",
+    "tokens": [
+      "Python 3.7+",
+      "3.7"
+    ],
+    "deleted_lines": [
+      41
+    ],
+    "external_url": false,
+    "since_caught": false,
+    "since_findings_total": 0,
+    "since_seconds": 1.77,
+    "hits": []
+  },
+  {
+    "cid": "TT10",
+    "source": "stage10_tuned",
+    "repo": "openai/openai-agents-python",
+    "kind": "link/file_path",
+    "fix_sha": "64cd5dfc5a1579870dcbed0ea42b27aa84033fee",
+    "rem_sha": "12ce34d8438d6f1f7c964a261b89e069e8a0b3d3",
+    "parent_sha": "12ce34d8438d6f1f7c964a261b89e069e8a0b3d3",
+    "since_ref": "970db99b1f97594b30496b9b75031f0c7f4f36ba",
+    "doc_path": "docs/sandbox/clients.md",
+    "tokens": [
+      "runloop",
+      "runner.py",
+      "RunloopSandboxClient"
+    ],
+    "deleted_lines": [
+      152,
+      185,
+      220
+    ],
+    "external_url": true,
+    "since_caught": true,
+    "since_findings_total": 4,
+    "since_seconds": 6.67,
+    "hits": [
+      {
+        "id": "b8d53e8a88de48d1",
+        "kind": "file_path",
+        "status": "BROKEN",
+        "severity": "warning",
+        "doc_path": "docs/sandbox/clients.md",
+        "line_start": 152,
+        "line_end": 152,
+        "raw_text": "| `RunloopSandboxClient` | `openai-agents[runloop]` | [Runloop runner](https://github.com/openai/openai-agents-python/blob/main/examples/sandbox/extensions/runloop/runner.py) |",
+        "normalized": "examples/sandbox/extensions/runloop/runner.py",
+        "message": "this change removed examples/sandbox/extensions/runloop/runner.py (examples/sandbox/extensions/runloop/runner.py:1); docs/sandbox/clients.md:152 still references it",
+        "evidence": [
+          {
+            "file": "examples/sandbox/extensions/runloop/runner.py",
+            "line": 1
+          }
+        ],
+        "suggestion": null
+      }
+    ]
+  },
+  {
+    "cid": "TT11",
+    "source": "stage10_tuned",
+    "repo": "pydantic/pydantic-ai",
+    "kind": "file_path (AGENTS.md moved pkg)",
+    "fix_sha": "829a1dabab065a3665babb3b580979b3c77aef99",
+    "rem_sha": "ef13bc118077307771a6455c86d8fabeb93363a8",
+    "parent_sha": "69b4105c768dacc112f38c505af81e880a592d37",
+    "since_ref": "e6df9225accea77f7e61a20a568164b19c49dcfe",
+    "doc_path": "src/pydantic_ai_harness/AGENTS.md",
+    "tokens": [
+      "agent_docs/index.md",
+      "agent_docs/"
+    ],
+    "deleted_lines": [
+      3,
+      27,
+      28,
+      34,
+      35,
+      43,
+      44,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      77,
+      78,
+      82,
+      100,
+      138,
+      139,
+      148,
+      149,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246
+    ],
+    "external_url": false,
+    "since_caught": false,
+    "since_findings_total": 0,
+    "since_seconds": 9.52,
+    "hits": []
+  },
+  {
+    "cid": "TT12",
+    "source": "stage10_tuned",
+    "repo": "vercel/ai",
+    "kind": "link (moved API ref)",
+    "fix_sha": "d0e75d137d15adf362e164222c2844f3c2a9d67e",
+    "rem_sha": "c65f654be0e3764b5dec17858c0e01892a658ad3",
+    "parent_sha": "268cf5c8764a14f6239cbd518bec870fc9d233a7",
+    "since_ref": "1d0a0cc4f1c4a412891880edc0b4b535c94cc42c",
+    "doc_path": "docs/pages/docs/api-reference.mdx",
+    "tokens": [
+      "create-ai",
+      "./api-reference/create-ai"
+    ],
+    "deleted_lines": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "external_url": false,
+    "since_caught": false,
+    "since_findings_total": 0,
+    "since_seconds": 6.86,
+    "hits": []
+  },
+  {
+    "cid": "TT13",
+    "source": "stage10_tuned",
+    "repo": "vercel/ai",
+    "kind": "link (moved API ref)",
+    "fix_sha": "391124ef4144593fa6c975e844629768ab0993cf",
+    "rem_sha": "c65f654be0e3764b5dec17858c0e01892a658ad3",
+    "parent_sha": "e477c8e9a031b8f19b4106f107119c08331f51f7",
+    "since_ref": "1d0a0cc4f1c4a412891880edc0b4b535c94cc42c",
+    "doc_path": "docs/pages/docs/api-reference.mdx",
+    "tokens": [
+      "huggingface-stream",
+      "./api-reference/huggingface-stream"
+    ],
+    "deleted_lines": [
+      26,
+      27,
+      28,
+      29
+    ],
+    "external_url": false,
+    "since_caught": false,
+    "since_findings_total": 0,
+    "since_seconds": 6.73,
+    "hits": []
+  },
+  {
+    "cid": "TT14",
+    "source": "stage10_tuned",
+    "repo": "vercel/ai",
+    "kind": "link (moved API ref)",
+    "fix_sha": "bb80c3d82c5f01bf7f6d4c46265ed2b4946ee777",
+    "rem_sha": "c65f654be0e3764b5dec17858c0e01892a658ad3",
+    "parent_sha": "209dde7dfb379ebdfb41b8ecc3bbc546854f08b2",
+    "since_ref": "1d0a0cc4f1c4a412891880edc0b4b535c94cc42c",
+    "doc_path": "docs/pages/docs/api-reference/ai-stream.mdx",
+    "tokens": [
+      "openai-stream",
+      "./openai-stream"
+    ],
+    "deleted_lines": [
+      11,
+      68,
+      70
+    ],
+    "external_url": false,
+    "since_caught": false,
+    "since_findings_total": 0,
+    "since_seconds": 6.48,
+    "hits": []
+  },
+  {
+    "cid": "TT15",
+    "source": "stage10_tuned",
+    "repo": "vercel/ai",
+    "kind": "link (moved guide)",
+    "fix_sha": "61ec9f49a4d8a1f70c5f5db0cdb0067eb03cdaf5",
+    "rem_sha": "df3f9069427be94e3a7d1a6c143772b58e4583e6",
+    "parent_sha": "6490d6760977f65615fcf6b69f4d3875c28cbe48",
+    "since_ref": "ab4aa171f191544ee47073637341396e42b77b1b",
+    "doc_path": "docs/pages/docs/getting-started.mdx",
+    "tokens": [
+      "guides/openai"
+    ],
+    "deleted_lines": [
+      19
+    ],
+    "external_url": true,
+    "since_caught": false,
+    "since_findings_total": 0,
+    "since_seconds": 6.95,
+    "hits": []
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "repo_slug": "psf/requests",
+    "clone_rel": ".eval-cache/freshrecall/psf__requests",
+    "fix_sha": "08300621004a76dcacf03ed6538bcf2e592ac521",
+    "subject": "Remove images, analytics, 'keep up to date'",
+    "doc_path": "docs/index.rst",
+    "line": 100,
+    "token": "community/sponsors",
+    "tokens": [
+      "community/sponsors"
+    ],
+    "variants": [
+      "community/sponsors",
+      "community/sponsors.md",
+      "community/sponsors.mdx",
+      "community/sponsors.rst",
+      "community/sponsors.markdown",
+      "community/sponsors/index.md",
+      "community/sponsors/index.mdx",
+      "docs/community/sponsors",
+      "docs/community/sponsors.md",
+      "docs/community/sponsors.mdx",
+      "docs/community/sponsors.rst",
+      "docs/community/sponsors.markdown",
+      "docs/community/sponsors/index.md",
+      "docs/community/sponsors/index.mdx"
+    ],
+    "rem_sha": "d258b20eba81447a94ea17a40a7e3b45854eb9ab",
+    "kind": "file_path",
+    "removed_line": "community/sponsors"
+  },
+  {
+    "repo_slug": "psf/requests",
+    "clone_rel": ".eval-cache/freshrecall/psf__requests",
+    "fix_sha": "a1f4e62aa4724bffbc3e35b960afc26302442af1",
+    "subject": "fix broken HISTORY.md reference",
+    "doc_path": "docs/community/updates.rst",
+    "line": 31,
+    "token": "../../HISTORY.rst",
+    "tokens": [
+      "../../HISTORY.rst"
+    ],
+    "variants": [
+      "HISTORY.rst",
+      "HISTORY"
+    ],
+    "rem_sha": "efc4ea6ed717c2085a7aee3e185680a2b06bc3f4",
+    "kind": "link",
+    "removed_line": ".. include:: ../../HISTORY.rst"
+  },
+  {
+    "repo_slug": "urllib3/urllib3",
+    "clone_rel": ".eval-cache/freshrecall/urllib3__urllib3",
+    "fix_sha": "2beb67e95a7fd908cd75648817c1ab99b1a4588e",
+    "subject": "Define version with hatch-vcs (#3412)",
+    "doc_path": "docs/contributing.rst",
+    "line": 196,
+    "token": "urllib3/__init__.py",
+    "tokens": [
+      "urllib3/__init__.py"
+    ],
+    "variants": [
+      "urllib3/__init__.py",
+      "urllib3/__init__.py.md",
+      "urllib3/__init__.py.mdx",
+      "urllib3/__init__.py.rst",
+      "urllib3/__init__.py.markdown",
+      "urllib3/__init__.py/index.md",
+      "urllib3/__init__.py/index.mdx",
+      "docs/urllib3/__init__.py",
+      "docs/urllib3/__init__.py.md",
+      "docs/urllib3/__init__.py.mdx",
+      "docs/urllib3/__init__.py.rst",
+      "docs/urllib3/__init__.py.markdown",
+      "docs/urllib3/__init__.py/index.md",
+      "docs/urllib3/__init__.py/index.mdx"
+    ],
+    "rem_sha": "3ed13276437eab7ddd534a3fb0048db7d73ab6d1",
+    "kind": "file_path",
+    "removed_line": "- Update ``urllib3/__init__.py`` with the proper version number"
+  },
+  {
+    "repo_slug": "urllib3/urllib3",
+    "clone_rel": ".eval-cache/freshrecall/urllib3__urllib3",
+    "fix_sha": "8e94754f85c59d826ac0604d0dd2a0b41874bb36",
+    "subject": "Remove outdated reference in LICENSE.txt",
+    "doc_path": "LICENSE.txt",
+    "line": 3,
+    "token": "CONTRIBUTORS.txt",
+    "tokens": [
+      "CONTRIBUTORS.txt"
+    ],
+    "variants": [
+      "CONTRIBUTORS.txt",
+      "CONTRIBUTORS"
+    ],
+    "rem_sha": "50f763e4d665356d9cfc70b759e60bc1fd0bfb92",
+    "kind": "link",
+    "removed_line": "Copyright (c) 2008-2020 Andrey Petrov and contributors (see CONTRIBUTORS.txt)"
+  },
+  {
+    "repo_slug": "urllib3/urllib3",
+    "clone_rel": ".eval-cache/freshrecall/urllib3__urllib3",
+    "fix_sha": "6446fef0cf432ca035169602a1447a0d8ef53e80",
+    "subject": "Release 2.0.0",
+    "doc_path": "CHANGES.rst",
+    "line": 4,
+    "token": "setup.py",
+    "tokens": [
+      "setup.py"
+    ],
+    "variants": [
+      "setup.py",
+      "setup.py.md",
+      "setup.py.mdx",
+      "setup.py.rst",
+      "setup.py.markdown",
+      "setup.py/index.md",
+      "setup.py/index.mdx"
+    ],
+    "rem_sha": "2c02fc98c0e2c67be5b79a50f8bc8c7f5cfe6c07",
+    "kind": "file_path",
+    "removed_line": "- Removed the ``setup.py`` shim, ``python setup.py install`` will print ``[Errno 2] No such file or directory`` instead of a warning to use pip (`#2975 <https://github.com/urllib3/urllib3/issues/2975>`__)"
+  },
+  {
+    "repo_slug": "urllib3/urllib3",
+    "clone_rel": ".eval-cache/freshrecall/urllib3__urllib3",
+    "fix_sha": "d6e05c7b5feab33321237afc076b51e13d3972d0",
+    "subject": "Fix banner URL in README (#2077)",
+    "doc_path": "README.rst",
+    "line": 5,
+    "token": "./docs/images/banner.svg",
+    "tokens": [
+      "./docs/images/banner.svg"
+    ],
+    "variants": [
+      "docs/images/banner.svg",
+      "docs/images/banner.svg.md",
+      "docs/images/banner.svg.mdx",
+      "docs/images/banner.svg.rst",
+      "docs/images/banner.svg.markdown",
+      "docs/images/banner.svg/index.md",
+      "docs/images/banner.svg/index.mdx"
+    ],
+    "rem_sha": "993bcb778615116d910ae187c7bdab1389dbb240",
+    "kind": "file_path",
+    "removed_line": "<img src=\"./docs/images/banner.svg\" width=\"60%\" alt=\"urllib3\" />"
+  },
+  {
+    "repo_slug": "encode/starlette",
+    "clone_rel": ".eval-cache/freshrecall/encode__starlette",
+    "fix_sha": "61a0ba5101e726a9a2cf150303ede0650f6ca69c",
+    "subject": "chore: remove reference to publish script, given that it has been removed (#3017)",
+    "doc_path": "docs/contributing.md",
+    "line": 170,
+    "token": "scripts/publish",
+    "tokens": [
+      "scripts/publish"
+    ],
+    "variants": [
+      "scripts/publish",
+      "scripts/publish.md",
+      "scripts/publish.mdx",
+      "scripts/publish.rst",
+      "scripts/publish.markdown",
+      "scripts/publish/index.md",
+      "scripts/publish/index.mdx",
+      "docs/scripts/publish",
+      "docs/scripts/publish.md",
+      "docs/scripts/publish.mdx",
+      "docs/scripts/publish.rst",
+      "docs/scripts/publish.markdown",
+      "docs/scripts/publish/index.md",
+      "docs/scripts/publish/index.mdx"
+    ],
+    "rem_sha": "f2e3ab426d70f5ebe2a669808e4ce3f187cc2225",
+    "kind": "file_path",
+    "removed_line": "`scripts/publish` script."
+  },
+  {
+    "repo_slug": "encode/starlette",
+    "clone_rel": ".eval-cache/freshrecall/encode__starlette",
+    "fix_sha": "61a0ba5101e726a9a2cf150303ede0650f6ca69c",
+    "subject": "chore: remove reference to publish script, given that it has been removed (#3017)",
+    "doc_path": "scripts/README.md",
+    "line": 9,
+    "token": "scripts/publish",
+    "tokens": [
+      "scripts/publish"
+    ],
+    "variants": [
+      "scripts/publish",
+      "scripts/publish.md",
+      "scripts/publish.mdx",
+      "scripts/publish.rst",
+      "scripts/publish.markdown",
+      "scripts/publish/index.md",
+      "scripts/publish/index.mdx",
+      "scripts/scripts/publish",
+      "scripts/scripts/publish.md",
+      "scripts/scripts/publish.mdx",
+      "scripts/scripts/publish.rst",
+      "scripts/scripts/publish.markdown",
+      "scripts/scripts/publish/index.md",
+      "scripts/scripts/publish/index.mdx"
+    ],
+    "rem_sha": "f2e3ab426d70f5ebe2a669808e4ce3f187cc2225",
+    "kind": "file_path",
+    "removed_line": "* `scripts/publish` - Publish the latest version to PyPI."
+  },
+  {
+    "repo_slug": "tiangolo/sqlmodel",
+    "clone_rel": ".eval-cache/freshrecall/tiangolo__sqlmodel",
+    "fix_sha": "1fb8a7a2e54bcf9a13318e66027a8012725f5b64",
+    "subject": "\ud83d\udcdd Recommend uv projects by default in docs (#2050)",
+    "doc_path": "docs/virtual-environments.md",
+    "line": 303,
+    "token": "requirements.txt",
+    "tokens": [
+      "requirements.txt"
+    ],
+    "variants": [
+      "requirements.txt",
+      "requirements",
+      "docs/requirements.txt",
+      "docs/requirements"
+    ],
+    "rem_sha": "00754c4dee529e26981e6d2ad472aa5219e4f4f5",
+    "kind": "link",
+    "removed_line": "It's a (very) good idea to put the packages and versions your program needs in a file (for example `requirements.txt` or `pyproject.toml`)."
+  },
+  {
+    "repo_slug": "tiangolo/sqlmodel",
+    "clone_rel": ".eval-cache/freshrecall/tiangolo__sqlmodel",
+    "fix_sha": "1fb8a7a2e54bcf9a13318e66027a8012725f5b64",
+    "subject": "\ud83d\udcdd Recommend uv projects by default in docs (#2050)",
+    "doc_path": "docs/virtual-environments.md",
+    "line": 336,
+    "token": "requirements.txt",
+    "tokens": [
+      "requirements.txt"
+    ],
+    "variants": [
+      "requirements.txt",
+      "requirements",
+      "docs/requirements.txt",
+      "docs/requirements"
+    ],
+    "rem_sha": "00754c4dee529e26981e6d2ad472aa5219e4f4f5",
+    "kind": "link",
+    "removed_line": "### Install from `requirements.txt`"
+  },
+  {
+    "repo_slug": "tiangolo/sqlmodel",
+    "clone_rel": ".eval-cache/freshrecall/tiangolo__sqlmodel",
+    "fix_sha": "1fb8a7a2e54bcf9a13318e66027a8012725f5b64",
+    "subject": "\ud83d\udcdd Recommend uv projects by default in docs (#2050)",
+    "doc_path": "docs/virtual-environments.md",
+    "line": 338,
+    "token": "requirements.txt",
+    "tokens": [
+      "requirements.txt"
+    ],
+    "variants": [
+      "requirements.txt",
+      "requirements",
+      "docs/requirements.txt",
+      "docs/requirements"
+    ],
+    "rem_sha": "00754c4dee529e26981e6d2ad472aa5219e4f4f5",
+    "kind": "link",
+    "removed_line": "If you have a `requirements.txt`, you can now use it to install its packages."
+  },
+  {
+    "repo_slug": "tiangolo/sqlmodel",
+    "clone_rel": ".eval-cache/freshrecall/tiangolo__sqlmodel",
+    "fix_sha": "1fb8a7a2e54bcf9a13318e66027a8012725f5b64",
+    "subject": "\ud83d\udcdd Recommend uv projects by default in docs (#2050)",
+    "doc_path": "docs/virtual-environments.md",
+    "line": 345,
+    "token": "requirements.txt",
+    "tokens": [
+      "requirements.txt"
+    ],
+    "variants": [
+      "requirements.txt",
+      "requirements",
+      "docs/requirements.txt",
+      "docs/requirements"
+    ],
+    "rem_sha": "00754c4dee529e26981e6d2ad472aa5219e4f4f5",
+    "kind": "link",
+    "removed_line": "$ pip install -r requirements.txt"
+  },
+  {
+    "repo_slug": "tiangolo/sqlmodel",
+    "clone_rel": ".eval-cache/freshrecall/tiangolo__sqlmodel",
+    "fix_sha": "1fb8a7a2e54bcf9a13318e66027a8012725f5b64",
+    "subject": "\ud83d\udcdd Recommend uv projects by default in docs (#2050)",
+    "doc_path": "docs/virtual-environments.md",
+    "line": 360,
+    "token": "requirements.txt",
+    "tokens": [
+      "requirements.txt"
+    ],
+    "variants": [
+      "requirements.txt",
+      "requirements",
+      "docs/requirements.txt",
+      "docs/requirements"
+    ],
+    "rem_sha": "00754c4dee529e26981e6d2ad472aa5219e4f4f5",
+    "kind": "link",
+    "removed_line": "$ uv pip install -r requirements.txt"
+  }
+]

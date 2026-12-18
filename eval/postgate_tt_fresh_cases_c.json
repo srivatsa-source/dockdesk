@@ -1,0 +1,532 @@
+[
+  {
+    "repo_slug": "mkdocs/mkdocs",
+    "clone_rel": ".eval-cache/freshrecall/mkdocs__mkdocs",
+    "fix_sha": "dfb50c9160fe53d6ed1a5839fad2d555ecf25003",
+    "subject": "Remove PyPI Deployment Docs.",
+    "doc_path": "docs/user-guide/deploying-your-docs.md",
+    "line": 86,
+    "token": "mkdocs.yaml",
+    "tokens": [
+      "mkdocs.yaml"
+    ],
+    "variants": [
+      "mkdocs.yaml",
+      "mkdocs.yaml.md",
+      "mkdocs.yaml.mdx",
+      "mkdocs.yaml.rst",
+      "mkdocs.yaml.markdown",
+      "mkdocs.yaml/index.md",
+      "mkdocs.yaml/index.mdx",
+      "docs/user-guide/mkdocs.yaml",
+      "docs/user-guide/mkdocs.yaml.md",
+      "docs/user-guide/mkdocs.yaml.mdx",
+      "docs/user-guide/mkdocs.yaml.rst",
+      "docs/user-guide/mkdocs.yaml.markdown",
+      "docs/user-guide/mkdocs.yaml/index.md",
+      "docs/user-guide/mkdocs.yaml/index.mdx"
+    ],
+    "rem_sha": "9197be3c55dd2cd4d733f43e46ae582d5e31276f",
+    "kind": "file_path",
+    "removed_line": "configuration option in your `mkdocs.yaml` config file. If you have set a"
+  },
+  {
+    "repo_slug": "sphinx-doc/sphinx",
+    "clone_rel": ".eval-cache/freshrecall/sphinx-doc__sphinx",
+    "fix_sha": "9f4c2a9a277a5b4c1b9f0fd0385aeba26c068824",
+    "subject": "Move Sphinx 7.0 CHANGES to a dedicated file",
+    "doc_path": "CHANGES.rst",
+    "line": 1008,
+    "token": "setup.py",
+    "tokens": [
+      "setup.py"
+    ],
+    "variants": [
+      "setup.py",
+      "setup.py.md",
+      "setup.py.mdx",
+      "setup.py.rst",
+      "setup.py.markdown",
+      "setup.py/index.md",
+      "setup.py/index.mdx"
+    ],
+    "rem_sha": "5477ef6675247e1eeb0c7d3842fba41f59147e20",
+    "kind": "file_path",
+    "removed_line": "``setup.py``)."
+  },
+  {
+    "repo_slug": "sphinx-doc/sphinx",
+    "clone_rel": ".eval-cache/freshrecall/sphinx-doc__sphinx",
+    "fix_sha": "c835a3c9d3957cbe516975739c801fc071f7c4d8",
+    "subject": "Move Sphinx 5.0 CHANGES to a dedicated file",
+    "doc_path": "CHANGES.rst",
+    "line": 1584,
+    "token": "setup.py",
+    "tokens": [
+      "setup.py"
+    ],
+    "variants": [
+      "setup.py",
+      "setup.py.md",
+      "setup.py.mdx",
+      "setup.py.rst",
+      "setup.py.markdown",
+      "setup.py/index.md",
+      "setup.py/index.mdx"
+    ],
+    "rem_sha": "5477ef6675247e1eeb0c7d3842fba41f59147e20",
+    "kind": "file_path",
+    "removed_line": "* setuptools integration.  The ``build_sphinx`` sub-command for setup.py is"
+  },
+  {
+    "repo_slug": "sphinx-doc/sphinx",
+    "clone_rel": ".eval-cache/freshrecall/sphinx-doc__sphinx",
+    "fix_sha": "2811d45c917fbbb5cc0d405a1ebe65a3dbe5e12a",
+    "subject": "Move Sphinx 1.5 CHANGES to a dedicated file",
+    "doc_path": "CHANGES.rst",
+    "line": 6009,
+    "token": "setup.py",
+    "tokens": [
+      "setup.py"
+    ],
+    "variants": [
+      "setup.py",
+      "setup.py.md",
+      "setup.py.mdx",
+      "setup.py.rst",
+      "setup.py.markdown",
+      "setup.py/index.md",
+      "setup.py/index.mdx"
+    ],
+    "rem_sha": "5477ef6675247e1eeb0c7d3842fba41f59147e20",
+    "kind": "file_path",
+    "removed_line": "* #2650: Add ``--pdb`` option to setup.py command"
+  },
+  {
+    "repo_slug": "sphinx-doc/sphinx",
+    "clone_rel": ".eval-cache/freshrecall/sphinx-doc__sphinx",
+    "fix_sha": "2811d45c917fbbb5cc0d405a1ebe65a3dbe5e12a",
+    "subject": "Move Sphinx 1.5 CHANGES to a dedicated file",
+    "doc_path": "CHANGES.rst",
+    "line": 6011,
+    "token": "setup.py",
+    "tokens": [
+      "setup.py"
+    ],
+    "variants": [
+      "setup.py",
+      "setup.py.md",
+      "setup.py.mdx",
+      "setup.py.rst",
+      "setup.py.markdown",
+      "setup.py/index.md",
+      "setup.py/index.mdx"
+    ],
+    "rem_sha": "5477ef6675247e1eeb0c7d3842fba41f59147e20",
+    "kind": "file_path",
+    "removed_line": "* #2663: Add ``--warning-is-error`` option to setup.py command"
+  },
+  {
+    "repo_slug": "sphinx-doc/sphinx",
+    "clone_rel": ".eval-cache/freshrecall/sphinx-doc__sphinx",
+    "fix_sha": "0ccf15fae67b9d3486de9baa81b2a25be4f25b2b",
+    "subject": "Move Sphinx 1.4 CHANGES to a dedicated file",
+    "doc_path": "CHANGES.rst",
+    "line": 6185,
+    "token": "sphinx-build.py",
+    "tokens": [
+      "sphinx-build.py"
+    ],
+    "variants": [
+      "sphinx-build.py",
+      "sphinx-build.py.md",
+      "sphinx-build.py.mdx",
+      "sphinx-build.py.rst",
+      "sphinx-build.py.markdown",
+      "sphinx-build.py/index.md",
+      "sphinx-build.py/index.mdx"
+    ],
+    "rem_sha": "bdaab9ef1be3e0d9ee594e659842cb162e147bfe",
+    "kind": "file_path",
+    "removed_line": "* #3068: Allow the '=' character in the -D option of sphinx-build.py"
+  },
+  {
+    "repo_slug": "pydantic/pydantic",
+    "clone_rel": ".eval-cache/freshrecall/pydantic__pydantic",
+    "fix_sha": "0359a21197b950562f8f43e998d79042ab64abdb",
+    "subject": "Rework `mypy` plugin documentation (#10650)",
+    "doc_path": "docs/integrations/mypy.md",
+    "line": 121,
+    "token": "setup.cfg",
+    "tokens": [
+      "setup.cfg"
+    ],
+    "variants": [
+      "setup.cfg",
+      "setup.cfg.md",
+      "setup.cfg.mdx",
+      "setup.cfg.rst",
+      "setup.cfg.markdown",
+      "setup.cfg/index.md",
+      "setup.cfg/index.mdx",
+      "docs/integrations/setup.cfg",
+      "docs/integrations/setup.cfg.md",
+      "docs/integrations/setup.cfg.mdx",
+      "docs/integrations/setup.cfg.rst",
+      "docs/integrations/setup.cfg.markdown",
+      "docs/integrations/setup.cfg/index.md",
+      "docs/integrations/setup.cfg/index.mdx"
+    ],
+    "rem_sha": "f341049b9e5538a125751d75b4e44c1609b53df6",
+    "kind": "file_path",
+    "removed_line": "(this could be `mypy.ini`, `pyproject.toml`, or `setup.cfg`)."
+  },
+  {
+    "repo_slug": "python-attrs/attrs",
+    "clone_rel": ".eval-cache/freshrecall/python-attrs__attrs",
+    "fix_sha": "8a78116883c4584f0abe235c7746757bcd276247",
+    "subject": "De-dup typing examples names; fix PR template",
+    "doc_path": ".github/PULL_REQUEST_TEMPLATE.md",
+    "line": 24,
+    "token": "tests/typing_example.py",
+    "tokens": [
+      "tests/typing_example.py"
+    ],
+    "variants": [
+      "tests/typing_example.py",
+      "tests/typing_example.py.md",
+      "tests/typing_example.py.mdx",
+      "tests/typing_example.py.rst",
+      "tests/typing_example.py.markdown",
+      "tests/typing_example.py/index.md",
+      "tests/typing_example.py/index.mdx",
+      ".github/tests/typing_example.py",
+      ".github/tests/typing_example.py.md",
+      ".github/tests/typing_example.py.mdx",
+      ".github/tests/typing_example.py.rst",
+      ".github/tests/typing_example.py.markdown",
+      ".github/tests/typing_example.py/index.md",
+      ".github/tests/typing_example.py/index.mdx"
+    ],
+    "rem_sha": "b1dc8f673579137e14e44afdf0e40e4b4f1b9e3c",
+    "kind": "file_path",
+    "removed_line": "- [ ] ...and used in the stub test file `tests/typing_example.py`."
+  },
+  {
+    "repo_slug": "pypa/packaging",
+    "clone_rel": ".eval-cache/freshrecall/pypa__packaging",
+    "fix_sha": "f92c8eb22dac0c893bc43ac9099dabd865cf3bcd",
+    "subject": "Document use of pre-commit (#241)",
+    "doc_path": "docs/development/getting-started.rst",
+    "line": 5,
+    "token": "dev-requirements.txt",
+    "tokens": [
+      "dev-requirements.txt"
+    ],
+    "variants": [
+      "dev-requirements.txt",
+      "dev-requirements",
+      "docs/development/dev-requirements.txt",
+      "docs/development/dev-requirements"
+    ],
+    "rem_sha": "cafa1f39d8edd7844430505ec13b58f32525b8dd",
+    "kind": "link",
+    "removed_line": "development dependencies. These are listed in ``dev-requirements.txt`` and they"
+  },
+  {
+    "repo_slug": "pypa/packaging",
+    "clone_rel": ".eval-cache/freshrecall/pypa__packaging",
+    "fix_sha": "f92c8eb22dac0c893bc43ac9099dabd865cf3bcd",
+    "subject": "Document use of pre-commit (#241)",
+    "doc_path": "docs/development/getting-started.rst",
+    "line": 12,
+    "token": "dev-requirements.txt",
+    "tokens": [
+      "dev-requirements.txt"
+    ],
+    "variants": [
+      "dev-requirements.txt",
+      "dev-requirements",
+      "docs/development/dev-requirements.txt",
+      "docs/development/dev-requirements"
+    ],
+    "rem_sha": "cafa1f39d8edd7844430505ec13b58f32525b8dd",
+    "kind": "link",
+    "removed_line": "$ python -m pip install --requirement dev-requirements.txt"
+  },
+  {
+    "repo_slug": "pypa/twine",
+    "clone_rel": ".eval-cache/freshrecall/pypa__twine",
+    "fix_sha": "beecc17a0ef31ece7bb4dcf3890d7da5f95b15ba",
+    "subject": "Tidy up `index.rst` (#798)",
+    "doc_path": "docs/index.rst",
+    "line": 73,
+    "token": "setup.py",
+    "tokens": [
+      "setup.py"
+    ],
+    "variants": [
+      "setup.py",
+      "setup.py.md",
+      "setup.py.mdx",
+      "setup.py.rst",
+      "setup.py.markdown",
+      "setup.py/index.md",
+      "setup.py/index.mdx",
+      "docs/setup.py",
+      "docs/setup.py.md",
+      "docs/setup.py.mdx",
+      "docs/setup.py.rst",
+      "docs/setup.py.markdown",
+      "docs/setup.py/index.md",
+      "docs/setup.py/index.mdx"
+    ],
+    "rem_sha": "6e6cf82ea110c07808afb4059eb26ef03945f450",
+    "kind": "file_path",
+    "removed_line": "python setup.py sdist bdist_wheel"
+  },
+  {
+    "repo_slug": "spf13/cobra",
+    "clone_rel": ".eval-cache/freshrecall/spf13__cobra",
+    "fix_sha": "02326d52c0704d79169819698693b0698e748f55",
+    "subject": "Fix broken links in active_help.md (#2202)",
+    "doc_path": "site/content/active_help.md",
+    "line": 23,
+    "token": "shell_completions.md#bash-completion-v2",
+    "tokens": [
+      "shell_completions.md#bash-completion-v2"
+    ],
+    "variants": [
+      "shell_completions.md",
+      "shell_completions",
+      "site/content/shell_completions.md",
+      "site/content/shell_completions"
+    ],
+    "rem_sha": "dcb405a9399ed307eaa0e50f5cb1c290c8979dd4",
+    "kind": "link",
+    "removed_line": "- Bash (using [bash completion V2](shell_completions.md#bash-completion-v2) only). Note that bash 4.4 or higher is required for the prompt to appear when an Active Help message is printed."
+  },
+  {
+    "repo_slug": "spf13/cobra",
+    "clone_rel": ".eval-cache/freshrecall/spf13__cobra",
+    "fix_sha": "02326d52c0704d79169819698693b0698e748f55",
+    "subject": "Fix broken links in active_help.md (#2202)",
+    "doc_path": "site/content/active_help.md",
+    "line": 23,
+    "token": "shell_completions.md",
+    "tokens": [
+      "shell_completions.md"
+    ],
+    "variants": [
+      "shell_completions.md",
+      "shell_completions",
+      "site/content/shell_completions.md",
+      "site/content/shell_completions"
+    ],
+    "rem_sha": "dcb405a9399ed307eaa0e50f5cb1c290c8979dd4",
+    "kind": "link",
+    "removed_line": "- Bash (using [bash completion V2](shell_completions.md#bash-completion-v2) only). Note that bash 4.4 or higher is required for the prompt to appear when an Active Help message is printed."
+  },
+  {
+    "repo_slug": "spf13/cobra",
+    "clone_rel": ".eval-cache/freshrecall/spf13__cobra",
+    "fix_sha": "02326d52c0704d79169819698693b0698e748f55",
+    "subject": "Fix broken links in active_help.md (#2202)",
+    "doc_path": "site/content/active_help.md",
+    "line": 28,
+    "token": "shell_completions.md",
+    "tokens": [
+      "shell_completions.md"
+    ],
+    "variants": [
+      "shell_completions.md",
+      "shell_completions",
+      "site/content/shell_completions.md",
+      "site/content/shell_completions"
+    ],
+    "rem_sha": "dcb405a9399ed307eaa0e50f5cb1c290c8979dd4",
+    "kind": "link",
+    "removed_line": "As Active Help uses the shell completion system, the implementation of Active Help messages is done by enhancing custom dynamic completions.  If you are not familiar with dynamic completions, please refer to [Shell Completions](shell_completions.md)."
+  },
+  {
+    "repo_slug": "spf13/cobra",
+    "clone_rel": ".eval-cache/freshrecall/spf13__cobra",
+    "fix_sha": "02326d52c0704d79169819698693b0698e748f55",
+    "subject": "Fix broken links in active_help.md (#2202)",
+    "doc_path": "site/content/active_help.md",
+    "line": 151,
+    "token": "shell_completions.md#debugging",
+    "tokens": [
+      "shell_completions.md#debugging"
+    ],
+    "variants": [
+      "shell_completions.md",
+      "shell_completions",
+      "site/content/shell_completions.md",
+      "site/content/shell_completions"
+    ],
+    "rem_sha": "dcb405a9399ed307eaa0e50f5cb1c290c8979dd4",
+    "kind": "link",
+    "removed_line": "Debugging your Active Help code is done in the same way as debugging your dynamic completion code, which is with Cobra's hidden `__complete` command.  Please refer to [debugging shell completion](shell_completions.md#debugging) for details."
+  },
+  {
+    "repo_slug": "spf13/cobra",
+    "clone_rel": ".eval-cache/freshrecall/spf13__cobra",
+    "fix_sha": "02326d52c0704d79169819698693b0698e748f55",
+    "subject": "Fix broken links in active_help.md (#2202)",
+    "doc_path": "site/content/active_help.md",
+    "line": 151,
+    "token": "shell_completions.md",
+    "tokens": [
+      "shell_completions.md"
+    ],
+    "variants": [
+      "shell_completions.md",
+      "shell_completions",
+      "site/content/shell_completions.md",
+      "site/content/shell_completions"
+    ],
+    "rem_sha": "dcb405a9399ed307eaa0e50f5cb1c290c8979dd4",
+    "kind": "link",
+    "removed_line": "Debugging your Active Help code is done in the same way as debugging your dynamic completion code, which is with Cobra's hidden `__complete` command.  Please refer to [debugging shell completion](shell_completions.md#debugging) for details."
+  },
+  {
+    "repo_slug": "BurntSushi/ripgrep",
+    "clone_rel": ".eval-cache/freshrecall/BurntSushi__ripgrep",
+    "fix_sha": "6a4844c6fcbf4b628946ff99bb1fe389967f1da4",
+    "subject": "docs: update guide examples for a more recent release (#3448)",
+    "doc_path": "GUIDE.md",
+    "line": 46,
+    "token": "appveyor.yml",
+    "tokens": [
+      "appveyor.yml"
+    ],
+    "variants": [
+      "appveyor.yml",
+      "appveyor.yml.md",
+      "appveyor.yml.mdx",
+      "appveyor.yml.rst",
+      "appveyor.yml.markdown",
+      "appveyor.yml/index.md",
+      "appveyor.yml/index.mdx"
+    ],
+    "rem_sha": "c0d78240dfe4e67244767296e1f89284925d6d82",
+    "kind": "file_path",
+    "removed_line": "complete    pkg        appveyor.yml  compile          snapcraft.yaml"
+  },
+  {
+    "repo_slug": "BurntSushi/ripgrep",
+    "clone_rel": ".eval-cache/freshrecall/BurntSushi__ripgrep",
+    "fix_sha": "6a4844c6fcbf4b628946ff99bb1fe389967f1da4",
+    "subject": "docs: update guide examples for a more recent release (#3448)",
+    "doc_path": "GUIDE.md",
+    "line": 46,
+    "token": "snapcraft.yaml",
+    "tokens": [
+      "snapcraft.yaml"
+    ],
+    "variants": [
+      "snapcraft.yaml",
+      "snapcraft.yaml.md",
+      "snapcraft.yaml.mdx",
+      "snapcraft.yaml.rst",
+      "snapcraft.yaml.markdown",
+      "snapcraft.yaml/index.md",
+      "snapcraft.yaml/index.mdx"
+    ],
+    "rem_sha": "cbfbe9312faa96d67a68fd61ec3b3fa9d3d74ad8",
+    "kind": "file_path",
+    "removed_line": "complete    pkg        appveyor.yml  compile          snapcraft.yaml"
+  },
+  {
+    "repo_slug": "BurntSushi/ripgrep",
+    "clone_rel": ".eval-cache/freshrecall/BurntSushi__ripgrep",
+    "fix_sha": "6a4844c6fcbf4b628946ff99bb1fe389967f1da4",
+    "subject": "docs: update guide examples for a more recent release (#3448)",
+    "doc_path": "GUIDE.md",
+    "line": 130,
+    "token": "src/printer.rs",
+    "tokens": [
+      "src/printer.rs"
+    ],
+    "variants": [
+      "src/printer.rs",
+      "src/printer.rs.md",
+      "src/printer.rs.mdx",
+      "src/printer.rs.rst",
+      "src/printer.rs.markdown",
+      "src/printer.rs/index.md",
+      "src/printer.rs/index.mdx"
+    ],
+    "rem_sha": "bb110c1ebeeda452046830b3991f705f5759da92",
+    "kind": "file_path",
+    "removed_line": "src/printer.rs"
+  },
+  {
+    "repo_slug": "BurntSushi/ripgrep",
+    "clone_rel": ".eval-cache/freshrecall/BurntSushi__ripgrep",
+    "fix_sha": "6a4844c6fcbf4b628946ff99bb1fe389967f1da4",
+    "subject": "docs: update guide examples for a more recent release (#3448)",
+    "doc_path": "GUIDE.md",
+    "line": 133,
+    "token": "termcolor/src/lib.rs",
+    "tokens": [
+      "termcolor/src/lib.rs"
+    ],
+    "variants": [
+      "termcolor/src/lib.rs",
+      "termcolor/src/lib.rs.md",
+      "termcolor/src/lib.rs.mdx",
+      "termcolor/src/lib.rs.rst",
+      "termcolor/src/lib.rs.markdown",
+      "termcolor/src/lib.rs/index.md",
+      "termcolor/src/lib.rs/index.mdx"
+    ],
+    "rem_sha": "df469fe1b4f723c98a9b4aa4cd96a85a7986fd2c",
+    "kind": "file_path",
+    "removed_line": "termcolor/src/lib.rs"
+  },
+  {
+    "repo_slug": "BurntSushi/ripgrep",
+    "clone_rel": ".eval-cache/freshrecall/BurntSushi__ripgrep",
+    "fix_sha": "6a4844c6fcbf4b628946ff99bb1fe389967f1da4",
+    "subject": "docs: update guide examples for a more recent release (#3448)",
+    "doc_path": "GUIDE.md",
+    "line": 165,
+    "token": "src/printer.rs",
+    "tokens": [
+      "src/printer.rs"
+    ],
+    "variants": [
+      "src/printer.rs",
+      "src/printer.rs.md",
+      "src/printer.rs.mdx",
+      "src/printer.rs.rst",
+      "src/printer.rs.markdown",
+      "src/printer.rs/index.md",
+      "src/printer.rs/index.mdx"
+    ],
+    "rem_sha": "bb110c1ebeeda452046830b3991f705f5759da92",
+    "kind": "file_path",
+    "removed_line": "src/printer.rs"
+  },
+  {
+    "repo_slug": "expressjs/express",
+    "clone_rel": ".eval-cache/freshrecall/expressjs__express",
+    "fix_sha": "b5aae87594502d543e8ac393847a6f091e9b8321",
+    "subject": "doc: fix security.md link to point to security tab",
+    "doc_path": "Readme.md",
+    "line": 157,
+    "token": "SECURITY.md",
+    "tokens": [
+      "SECURITY.md"
+    ],
+    "variants": [
+      "SECURITY.md",
+      "SECURITY"
+    ],
+    "rem_sha": "b8fc000f3116237b2bcc0df41b5b999f95da37ae",
+    "kind": "link",
+    "removed_line": "If you discover a security vulnerability in Express, please see [Security Policies and Procedures](SECURITY.md)."
+  }
+]

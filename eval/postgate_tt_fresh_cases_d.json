@@ -1,0 +1,1127 @@
+[
+  {
+    "repo_slug": "axios/axios",
+    "clone_rel": ".eval-cache/freshrecall/axios__axios",
+    "fix_sha": "f3d3e243a08deb5aa1f9c1e8d66ad6db537a8be9",
+    "subject": "docs: apply v1.21.1/v1.22.0 release notes and docs, clear pre-release files (#11547)",
+    "doc_path": "PRE_RELEASE_CHANGELOG.md",
+    "line": 55,
+    "token": "dist/axios.js",
+    "tokens": [
+      "dist/axios.js"
+    ],
+    "variants": [
+      "dist/axios.js",
+      "dist/axios.js.md",
+      "dist/axios.js.mdx",
+      "dist/axios.js.rst",
+      "dist/axios.js.markdown",
+      "dist/axios.js/index.md",
+      "dist/axios.js/index.mdx"
+    ],
+    "rem_sha": "a0bc91137950f36a1f6b0a2a60d11fd7f245ff0e",
+    "kind": "file_path",
+    "removed_line": "- **Development dependency refresh:** Raised the `package.json` ranges for the development dependencies to the versions in the lockfile, and refreshed the lockfile using only releases at least seven days old, matching the Dependabot cooldown. Vitest and its browser packages move from 4.1 to 5.0, and TypeScript from 5.9 to 7.0. TypeScript 7 at the root is only used by editors; the module type tests keep their pinned TypeScript 4.9 and 5.9. Babel 8 is not adopted because `@rollup/plugin-babel` still requires `@babel/core` 7. `https-proxy-agent` stays on 5.x because later majors need Node.js 20 or newer and the CJS smoke tests still run on Node.js 12. The runtime dependency ranges are unchanged: `follow-redirects` and `form-data` are already on their latest versions (`proxy-from-env` is no longer a dependency; see the proxy environment variables entry under Bug Fixes). The browser UMD bundle (`dist/axios.js` and `dist/axios.min.js`) changes only in Babel's `_toPrimitive` helper, which now checks that `Symbol` exists before using it; the ESM, CJS, and Node.js bundles are byte-identical. No runtime, public API, or type compatibility changes. ([#11426](https://github.com/axios/axios/pull/11426))"
+  },
+  {
+    "repo_slug": "axios/axios",
+    "clone_rel": ".eval-cache/freshrecall/axios__axios",
+    "fix_sha": "f3d3e243a08deb5aa1f9c1e8d66ad6db537a8be9",
+    "subject": "docs: apply v1.21.1/v1.22.0 release notes and docs, clear pre-release files (#11547)",
+    "doc_path": "PRE_RELEASE_CHANGELOG.md",
+    "line": 55,
+    "token": "dist/axios.min.js",
+    "tokens": [
+      "dist/axios.min.js"
+    ],
+    "variants": [
+      "dist/axios.min.js",
+      "dist/axios.min.js.md",
+      "dist/axios.min.js.mdx",
+      "dist/axios.min.js.rst",
+      "dist/axios.min.js.markdown",
+      "dist/axios.min.js/index.md",
+      "dist/axios.min.js/index.mdx"
+    ],
+    "rem_sha": "a0bc91137950f36a1f6b0a2a60d11fd7f245ff0e",
+    "kind": "file_path",
+    "removed_line": "- **Development dependency refresh:** Raised the `package.json` ranges for the development dependencies to the versions in the lockfile, and refreshed the lockfile using only releases at least seven days old, matching the Dependabot cooldown. Vitest and its browser packages move from 4.1 to 5.0, and TypeScript from 5.9 to 7.0. TypeScript 7 at the root is only used by editors; the module type tests keep their pinned TypeScript 4.9 and 5.9. Babel 8 is not adopted because `@rollup/plugin-babel` still requires `@babel/core` 7. `https-proxy-agent` stays on 5.x because later majors need Node.js 20 or newer and the CJS smoke tests still run on Node.js 12. The runtime dependency ranges are unchanged: `follow-redirects` and `form-data` are already on their latest versions (`proxy-from-env` is no longer a dependency; see the proxy environment variables entry under Bug Fixes). The browser UMD bundle (`dist/axios.js` and `dist/axios.min.js`) changes only in Babel's `_toPrimitive` helper, which now checks that `Symbol` exists before using it; the ESM, CJS, and Node.js bundles are byte-identical. No runtime, public API, or type compatibility changes. ([#11426](https://github.com/axios/axios/pull/11426))"
+  },
+  {
+    "repo_slug": "axios/axios",
+    "clone_rel": ".eval-cache/freshrecall/axios__axios",
+    "fix_sha": "ceb4176f5440faebc76c9560798cda010b3f118b",
+    "subject": "docs(readme): fix broken interceptor test link (#11119)",
+    "doc_path": "README.md",
+    "line": 1497,
+    "token": "./test/specs/interceptors.spec.js",
+    "tokens": [
+      "./test/specs/interceptors.spec.js"
+    ],
+    "variants": [
+      "test/specs/interceptors.spec.js",
+      "test/specs/interceptors.spec.js.md",
+      "test/specs/interceptors.spec.js.mdx",
+      "test/specs/interceptors.spec.js.rst",
+      "test/specs/interceptors.spec.js.markdown",
+      "test/specs/interceptors.spec.js/index.md",
+      "test/specs/interceptors.spec.js/index.mdx"
+    ],
+    "rem_sha": "a7f41f5bb574826ae411e28ba495776442e57614",
+    "kind": "file_path",
+    "removed_line": "Read [the interceptor tests](./test/specs/interceptors.spec.js) to see all this in code."
+  },
+  {
+    "repo_slug": "axios/axios",
+    "clone_rel": ".eval-cache/freshrecall/axios__axios",
+    "fix_sha": "cdacd9761c2f035d561bad25ad19273289b64ec1",
+    "subject": "chore(docs): Issue was related to the outdated file path and Permalink in README.md (#5936)",
+    "doc_path": "README.md",
+    "line": 696,
+    "token": "lib/defaults.js",
+    "tokens": [
+      "lib/defaults.js"
+    ],
+    "variants": [
+      "lib/defaults.js",
+      "lib/defaults.js.md",
+      "lib/defaults.js.mdx",
+      "lib/defaults.js.rst",
+      "lib/defaults.js.markdown",
+      "lib/defaults.js/index.md",
+      "lib/defaults.js/index.mdx"
+    ],
+    "rem_sha": "170588f3d78f855450d1ce50968651a54cda7386",
+    "kind": "file_path",
+    "removed_line": "Config will be merged with an order of precedence. The order is library defaults found in [lib/defaults.js](https://github.com/axios/axios/blob/master/lib/defaults/index.js#L28), then `defaults` property of the instance, and finally `config` argument for the request. The latter will take precedence over the former. Here's an example."
+  },
+  {
+    "repo_slug": "axios/axios",
+    "clone_rel": ".eval-cache/freshrecall/axios__axios",
+    "fix_sha": "e90ced495776d0bd0b334830c44b2b49ac87580e",
+    "subject": "docs: upgrade guide and changelog updated",
+    "doc_path": "CHANGELOG.md",
+    "line": 771,
+    "token": "axios.d.ts",
+    "tokens": [
+      "axios.d.ts"
+    ],
+    "variants": [
+      "axios.d.ts",
+      "axios.d.ts.md",
+      "axios.d.ts.mdx",
+      "axios.d.ts.rst",
+      "axios.d.ts.markdown",
+      "axios.d.ts/index.md",
+      "axios.d.ts/index.mdx"
+    ],
+    "rem_sha": "63ee3573c2132bd3ef090e0214f069bd0bc7ad28",
+    "kind": "file_path",
+    "removed_line": "- Renaming `axios.d.ts` to `index.d.ts` ([#519](https://github.com/axios/axios/issues/519))"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "c7c3184f6ddbbd16abf5be0236b79fd79df8772d",
+    "subject": "docs(contrib): Fix broken links",
+    "doc_path": "CONTRIBUTING.md",
+    "line": 168,
+    "token": "./examples/tutorial_builder/README.md#contributing",
+    "tokens": [
+      "./examples/tutorial_builder/README.md#contributing"
+    ],
+    "variants": [
+      "examples/tutorial_builder/README.md",
+      "examples/tutorial_builder/README"
+    ],
+    "rem_sha": "d43f1dbf6f1f7865dccfece0e1605a12efb76670",
+    "kind": "link",
+    "removed_line": "- [Tutorial (builder) CONTRIBUTING](./examples/tutorial_builder/README.md#contributing)"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "c7c3184f6ddbbd16abf5be0236b79fd79df8772d",
+    "subject": "docs(contrib): Fix broken links",
+    "doc_path": "CONTRIBUTING.md",
+    "line": 168,
+    "token": "./examples/tutorial_builder/README.md",
+    "tokens": [
+      "./examples/tutorial_builder/README.md"
+    ],
+    "variants": [
+      "examples/tutorial_builder/README.md",
+      "examples/tutorial_builder/README"
+    ],
+    "rem_sha": "d43f1dbf6f1f7865dccfece0e1605a12efb76670",
+    "kind": "link",
+    "removed_line": "- [Tutorial (builder) CONTRIBUTING](./examples/tutorial_builder/README.md#contributing)"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "c7c3184f6ddbbd16abf5be0236b79fd79df8772d",
+    "subject": "docs(contrib): Fix broken links",
+    "doc_path": "CONTRIBUTING.md",
+    "line": 169,
+    "token": "./examples/tutorial_derive/README.md#contributing",
+    "tokens": [
+      "./examples/tutorial_derive/README.md#contributing"
+    ],
+    "variants": [
+      "examples/tutorial_derive/README.md",
+      "examples/tutorial_derive/README"
+    ],
+    "rem_sha": "d43f1dbf6f1f7865dccfece0e1605a12efb76670",
+    "kind": "link",
+    "removed_line": "- [Tutorial (derive) CONTRIBUTING](./examples/tutorial_derive/README.md#contributing)"
+  },
+  {
+    "repo_slug": "clap-rs/clap",
+    "clone_rel": ".eval-cache/freshrecall/clap-rs__clap",
+    "fix_sha": "c7c3184f6ddbbd16abf5be0236b79fd79df8772d",
+    "subject": "docs(contrib): Fix broken links",
+    "doc_path": "CONTRIBUTING.md",
+    "line": 169,
+    "token": "./examples/tutorial_derive/README.md",
+    "tokens": [
+      "./examples/tutorial_derive/README.md"
+    ],
+    "variants": [
+      "examples/tutorial_derive/README.md",
+      "examples/tutorial_derive/README"
+    ],
+    "rem_sha": "d43f1dbf6f1f7865dccfece0e1605a12efb76670",
+    "kind": "link",
+    "removed_line": "- [Tutorial (derive) CONTRIBUTING](./examples/tutorial_derive/README.md#contributing)"
+  },
+  {
+    "repo_slug": "encode/uvicorn",
+    "clone_rel": ".eval-cache/freshrecall/encode__uvicorn",
+    "fix_sha": "f84661d56eb14bbd29b995af8774c73856e3ce04",
+    "subject": "chore: drop mention to scripts/publish (#2696)",
+    "doc_path": "docs/contributing.md",
+    "line": 179,
+    "token": "scripts/publish",
+    "tokens": [
+      "scripts/publish"
+    ],
+    "variants": [
+      "scripts/publish",
+      "scripts/publish.md",
+      "scripts/publish.mdx",
+      "scripts/publish.rst",
+      "scripts/publish.markdown",
+      "scripts/publish/index.md",
+      "scripts/publish/index.mdx",
+      "docs/scripts/publish",
+      "docs/scripts/publish.md",
+      "docs/scripts/publish.mdx",
+      "docs/scripts/publish.rst",
+      "docs/scripts/publish.markdown",
+      "docs/scripts/publish/index.md",
+      "docs/scripts/publish/index.mdx"
+    ],
+    "rem_sha": "d41737158f9f1dec770f7e1607de000b546d41dd",
+    "kind": "file_path",
+    "removed_line": "`scripts/publish` script."
+  },
+  {
+    "repo_slug": "encode/uvicorn",
+    "clone_rel": ".eval-cache/freshrecall/encode__uvicorn",
+    "fix_sha": "0d26d93e3d1b64ce01797680b0163a9c7904173b",
+    "subject": "Update docs for ASGI3",
+    "doc_path": "README.md",
+    "line": 35,
+    "token": "app.py",
+    "tokens": [
+      "app.py"
+    ],
+    "variants": [
+      "app.py",
+      "app.py.md",
+      "app.py.mdx",
+      "app.py.rst",
+      "app.py.markdown",
+      "app.py/index.md",
+      "app.py/index.mdx"
+    ],
+    "rem_sha": "1a1a87b19cfd3c4b4c6fdc1b667ddec17b7434f8",
+    "kind": "file_path",
+    "removed_line": "Create an application, in `app.py`:"
+  },
+  {
+    "repo_slug": "encode/uvicorn",
+    "clone_rel": ".eval-cache/freshrecall/encode__uvicorn",
+    "fix_sha": "0d26d93e3d1b64ce01797680b0163a9c7904173b",
+    "subject": "Update docs for ASGI3",
+    "doc_path": "docs/index.md",
+    "line": 37,
+    "token": "app.py",
+    "tokens": [
+      "app.py"
+    ],
+    "variants": [
+      "app.py",
+      "app.py.md",
+      "app.py.mdx",
+      "app.py.rst",
+      "app.py.markdown",
+      "app.py/index.md",
+      "app.py/index.mdx",
+      "docs/app.py",
+      "docs/app.py.md",
+      "docs/app.py.mdx",
+      "docs/app.py.rst",
+      "docs/app.py.markdown",
+      "docs/app.py/index.md",
+      "docs/app.py/index.mdx"
+    ],
+    "rem_sha": "1a1a87b19cfd3c4b4c6fdc1b667ddec17b7434f8",
+    "kind": "file_path",
+    "removed_line": "Create an application, in `app.py`:"
+  },
+  {
+    "repo_slug": "gin-gonic/gin",
+    "clone_rel": ".eval-cache/freshrecall/gin-gonic__gin",
+    "fix_sha": "688eb1281c6c027fbf44d9af9aea9abe32794d07",
+    "subject": "update examples link in README (#1789)",
+    "doc_path": "README.md",
+    "line": 729,
+    "token": "examples/custom-validation/server.go",
+    "tokens": [
+      "examples/custom-validation/server.go"
+    ],
+    "variants": [
+      "examples/custom-validation/server.go",
+      "examples/custom-validation/server.go.md",
+      "examples/custom-validation/server.go.mdx",
+      "examples/custom-validation/server.go.rst",
+      "examples/custom-validation/server.go.markdown",
+      "examples/custom-validation/server.go/index.md",
+      "examples/custom-validation/server.go/index.mdx"
+    ],
+    "rem_sha": "0feaf8cbd80da13be634b13fd28bfb2d6e357839",
+    "kind": "file_path",
+    "removed_line": "It is also possible to register custom validators. See the [example code](examples/custom-validation/server.go)."
+  },
+  {
+    "repo_slug": "koajs/koa",
+    "clone_rel": ".eval-cache/freshrecall/koajs__koa",
+    "fix_sha": "e81233903335f5c4573cbc65b2e70cb3cf7828fe",
+    "subject": "docs: create v2 Migration document (#931)",
+    "doc_path": "Readme.md",
+    "line": 139,
+    "token": "test/babel/index.js",
+    "tokens": [
+      "test/babel/index.js"
+    ],
+    "variants": [
+      "test/babel/index.js",
+      "test/babel/index.js.md",
+      "test/babel/index.js.mdx",
+      "test/babel/index.js.rst",
+      "test/babel/index.js.markdown",
+      "test/babel/index.js/index.md",
+      "test/babel/index.js/index.mdx"
+    ],
+    "rem_sha": "9671add57d51d276f34eab898bd661e2be07f95a",
+    "kind": "file_path",
+    "removed_line": "Check out an example in koa's [test](test/babel/index.js)."
+  },
+  {
+    "repo_slug": "labstack/echo",
+    "clone_rel": ".eval-cache/freshrecall/labstack__echo",
+    "fix_sha": "fbf37ec2f4177d256755302c1d1c7d510f62c002",
+    "subject": "Changed standard#WrapMiddleware",
+    "doc_path": "website/content/recipes/website.md",
+    "line": 13,
+    "token": "website/server.go",
+    "tokens": [
+      "website/server.go"
+    ],
+    "variants": [
+      "website/server.go",
+      "website/server.go.md",
+      "website/server.go.mdx",
+      "website/server.go.rst",
+      "website/server.go.markdown",
+      "website/server.go/index.md",
+      "website/server.go/index.mdx",
+      "website/content/recipes/website/server.go",
+      "website/content/recipes/website/server.go.md",
+      "website/content/recipes/website/server.go.mdx",
+      "website/content/recipes/website/server.go.rst",
+      "website/content/recipes/website/server.go.markdown",
+      "website/content/recipes/website/server.go/index.md",
+      "website/content/recipes/website/server.go/index.mdx"
+    ],
+    "rem_sha": "dbd1e8e2306e775826371c43dab7e5f642b4ab57",
+    "kind": "file_path",
+    "removed_line": "{{< embed \"website/server.go\" >}}"
+  },
+  {
+    "repo_slug": "moment/moment",
+    "clone_rel": ".eval-cache/freshrecall/moment__moment",
+    "fix_sha": "5e8b857e492b907da13e4bfd92abb68d73c55715",
+    "subject": "Finishing docs and updating readme for 1.0.0 release",
+    "doc_path": "README.markdown",
+    "line": 586,
+    "token": "underscore.date.js",
+    "tokens": [
+      "underscore.date.js"
+    ],
+    "variants": [
+      "underscore.date.js",
+      "underscore.date.js.md",
+      "underscore.date.js.mdx",
+      "underscore.date.js.rst",
+      "underscore.date.js.markdown",
+      "underscore.date.js/index.md",
+      "underscore.date.js/index.mdx"
+    ],
+    "rem_sha": "32d58a64e28f105289dc7d3f3ff74e0fc5644d8d",
+    "kind": "file_path",
+    "removed_line": "var _date = require('underscore.date.js')"
+  },
+  {
+    "repo_slug": "moment/moment",
+    "clone_rel": ".eval-cache/freshrecall/moment__moment",
+    "fix_sha": "5e8b857e492b907da13e4bfd92abb68d73c55715",
+    "subject": "Finishing docs and updating readme for 1.0.0 release",
+    "doc_path": "README.markdown",
+    "line": 587,
+    "token": "underscore.date.lang/test.js",
+    "tokens": [
+      "underscore.date.lang/test.js"
+    ],
+    "variants": [
+      "underscore.date.lang/test.js",
+      "underscore.date.lang/test.js.md",
+      "underscore.date.lang/test.js.mdx",
+      "underscore.date.lang/test.js.rst",
+      "underscore.date.lang/test.js.markdown",
+      "underscore.date.lang/test.js/index.md",
+      "underscore.date.lang/test.js/index.mdx"
+    ],
+    "rem_sha": "ed3041a51dc2424f084ef33adcf3529561373ab9",
+    "kind": "file_path",
+    "removed_line": "var testLang = require('underscore.date.lang/test.js');"
+  },
+  {
+    "repo_slug": "pypa/setuptools",
+    "clone_rel": ".eval-cache/freshrecall/pypa__setuptools",
+    "fix_sha": "655230560eab3c1bb38cd5ea1dfc824c0d656abc",
+    "subject": "Cleanup `pkg_resources` dependencies and configuration",
+    "doc_path": "docs/development/developer-guide.rst",
+    "line": 126,
+    "token": "pkg_resources/_vendor/vendored.txt",
+    "tokens": [
+      "pkg_resources/_vendor/vendored.txt"
+    ],
+    "variants": [
+      "pkg_resources/_vendor/vendored.txt",
+      "pkg_resources/_vendor/vendored",
+      "docs/development/pkg_resources/_vendor/vendored.txt",
+      "docs/development/pkg_resources/_vendor/vendored"
+    ],
+    "rem_sha": "9234fc35f37bd74a32501f22c698f6a8af26ffed",
+    "kind": "link",
+    "removed_line": "``pkg_resources/_vendor/vendored.txt``."
+  },
+  {
+    "repo_slug": "pypa/virtualenv",
+    "clone_rel": ".eval-cache/freshrecall/pypa__virtualenv",
+    "fix_sha": "f761bce7bbd33b63cfedc3b7987dfce25deb934c",
+    "subject": "update `Automated testing` documentation section (#3016)",
+    "doc_path": "docs/development.rst",
+    "line": 140,
+    "token": "azure-pipelines.yml",
+    "tokens": [
+      "azure-pipelines.yml"
+    ],
+    "variants": [
+      "azure-pipelines.yml",
+      "azure-pipelines.yml.md",
+      "azure-pipelines.yml.mdx",
+      "azure-pipelines.yml.rst",
+      "azure-pipelines.yml.markdown",
+      "azure-pipelines.yml/index.md",
+      "azure-pipelines.yml/index.mdx",
+      "docs/azure-pipelines.yml",
+      "docs/azure-pipelines.yml.md",
+      "docs/azure-pipelines.yml.mdx",
+      "docs/azure-pipelines.yml.rst",
+      "docs/azure-pipelines.yml.markdown",
+      "docs/azure-pipelines.yml/index.md",
+      "docs/azure-pipelines.yml/index.mdx"
+    ],
+    "rem_sha": "f72c69721ee3f4c089be975b55af0779b905ecd2",
+    "kind": "file_path",
+    "removed_line": "``azure-pipelines.yml`` file at the root of the repository). You can find the status and results to the CI runs for your"
+  },
+  {
+    "repo_slug": "pytest-dev/pluggy",
+    "clone_rel": ".eval-cache/freshrecall/pytest-dev__pluggy",
+    "fix_sha": "6283b3b9d24f478f40ec3f4bcc8a7a7742b1e991",
+    "subject": "Rework the docs intro and add another example",
+    "doc_path": "docs/index.rst",
+    "line": 119,
+    "token": "examples/firstexample.py",
+    "tokens": [
+      "examples/firstexample.py"
+    ],
+    "variants": [
+      "examples/firstexample.py",
+      "examples/firstexample.py.md",
+      "examples/firstexample.py.mdx",
+      "examples/firstexample.py.rst",
+      "examples/firstexample.py.markdown",
+      "examples/firstexample.py/index.md",
+      "examples/firstexample.py/index.mdx",
+      "docs/examples/firstexample.py",
+      "docs/examples/firstexample.py.md",
+      "docs/examples/firstexample.py.mdx",
+      "docs/examples/firstexample.py.rst",
+      "docs/examples/firstexample.py.markdown",
+      "docs/examples/firstexample.py/index.md",
+      "docs/examples/firstexample.py/index.mdx"
+    ],
+    "rem_sha": "2b3933998096e0d3af9044a8b626fac2ddad42dd",
+    "kind": "file_path",
+    "removed_line": ".. literalinclude:: examples/firstexample.py"
+  },
+  {
+    "repo_slug": "pytest-dev/pluggy",
+    "clone_rel": ".eval-cache/freshrecall/pytest-dev__pluggy",
+    "fix_sha": "6283b3b9d24f478f40ec3f4bcc8a7a7742b1e991",
+    "subject": "Rework the docs intro and add another example",
+    "doc_path": "docs/index.rst",
+    "line": 123,
+    "token": "docs/examples/firstexample.py",
+    "tokens": [
+      "docs/examples/firstexample.py"
+    ],
+    "variants": [
+      "docs/examples/firstexample.py",
+      "docs/examples/firstexample.py.md",
+      "docs/examples/firstexample.py.mdx",
+      "docs/examples/firstexample.py.rst",
+      "docs/examples/firstexample.py.markdown",
+      "docs/examples/firstexample.py/index.md",
+      "docs/examples/firstexample.py/index.mdx",
+      "docs/docs/examples/firstexample.py",
+      "docs/docs/examples/firstexample.py.md",
+      "docs/docs/examples/firstexample.py.mdx",
+      "docs/docs/examples/firstexample.py.rst",
+      "docs/docs/examples/firstexample.py.markdown",
+      "docs/docs/examples/firstexample.py/index.md",
+      "docs/docs/examples/firstexample.py/index.mdx"
+    ],
+    "rem_sha": "2b3933998096e0d3af9044a8b626fac2ddad42dd",
+    "kind": "file_path",
+    "removed_line": "$ python docs/examples/firstexample.py"
+  },
+  {
+    "repo_slug": "python-hyper/h11",
+    "clone_rel": ".eval-cache/freshrecall/python-hyper__h11",
+    "fix_sha": "72a80d6193e433a0afcd231a63ce8acb288e4e4b",
+    "subject": "Fix filename in README.rst",
+    "doc_path": "README.rst",
+    "line": 154,
+    "token": "tiny-client-demo.py",
+    "tokens": [
+      "tiny-client-demo.py"
+    ],
+    "variants": [
+      "tiny-client-demo.py",
+      "tiny-client-demo.py.md",
+      "tiny-client-demo.py.mdx",
+      "tiny-client-demo.py.rst",
+      "tiny-client-demo.py.markdown",
+      "tiny-client-demo.py/index.md",
+      "tiny-client-demo.py/index.mdx"
+    ],
+    "rem_sha": "33a20fddcf924a22bc5345a2fc11fc1419fcf105",
+    "kind": "file_path",
+    "removed_line": "$ python tiny-client-demo.py"
+  },
+  {
+    "repo_slug": "python-hyper/h11",
+    "clone_rel": ".eval-cache/freshrecall/python-hyper__h11",
+    "fix_sha": "bae935befa292a090b721449b87a6cc57229d51c",
+    "subject": "Fix examples page",
+    "doc_path": "docs/source/examples.rst",
+    "line": 11,
+    "token": "../../examples/tiny-client-demo.py",
+    "tokens": [
+      "../../examples/tiny-client-demo.py"
+    ],
+    "variants": [
+      "examples/tiny-client-demo.py",
+      "examples/tiny-client-demo.py.md",
+      "examples/tiny-client-demo.py.mdx",
+      "examples/tiny-client-demo.py.rst",
+      "examples/tiny-client-demo.py.markdown",
+      "examples/tiny-client-demo.py/index.md",
+      "examples/tiny-client-demo.py/index.mdx"
+    ],
+    "rem_sha": "57c24706d12cfde2e85a64d52db35e3ad3f41ca5",
+    "kind": "file_path",
+    "removed_line": ".. literalinclude:: ../../examples/tiny-client-demo.py"
+  },
+  {
+    "repo_slug": "python-jsonschema/jsonschema",
+    "clone_rel": ".eval-cache/freshrecall/python-jsonschema__jsonschema",
+    "fix_sha": "94feaa939db62fcbd3ee4f38ec184fb40f06c633",
+    "subject": "Remove outdated instructions for benching.",
+    "doc_path": "README.rst",
+    "line": 134,
+    "token": "jsonschema/benchmarks/test_suite.py",
+    "tokens": [
+      "jsonschema/benchmarks/test_suite.py"
+    ],
+    "variants": [
+      "jsonschema/benchmarks/test_suite.py",
+      "jsonschema/benchmarks/test_suite.py.md",
+      "jsonschema/benchmarks/test_suite.py.mdx",
+      "jsonschema/benchmarks/test_suite.py.rst",
+      "jsonschema/benchmarks/test_suite.py.markdown",
+      "jsonschema/benchmarks/test_suite.py/index.md",
+      "jsonschema/benchmarks/test_suite.py/index.mdx"
+    ],
+    "rem_sha": "ecda1b211d29211a5f36b2856e6f6da2f08b3286",
+    "kind": "file_path",
+    "removed_line": "$ python -m pyperf jsonschema/benchmarks/test_suite.py --hist --output results.json"
+  },
+  {
+    "repo_slug": "python-telegram-bot/python-telegram-bot",
+    "clone_rel": ".eval-cache/freshrecall/python-telegram-bot__python-telegram-bot",
+    "fix_sha": "3329e2b296ac27c2f86c1b01e4889d8f50de9961",
+    "subject": "Remove Support for Python 3.9 (#4827)",
+    "doc_path": "tests/README.rst",
+    "line": 97,
+    "token": "setup.cfg",
+    "tokens": [
+      "setup.cfg"
+    ],
+    "variants": [
+      "setup.cfg",
+      "setup.cfg.md",
+      "setup.cfg.mdx",
+      "setup.cfg.rst",
+      "setup.cfg.markdown",
+      "setup.cfg/index.md",
+      "setup.cfg/index.mdx",
+      "tests/setup.cfg",
+      "tests/setup.cfg.md",
+      "tests/setup.cfg.mdx",
+      "tests/setup.cfg.rst",
+      "tests/setup.cfg.markdown",
+      "tests/setup.cfg/index.md",
+      "tests/setup.cfg/index.mdx"
+    ],
+    "rem_sha": "89dd168ab215d57d91fb7d7e261ae643d5792771",
+    "kind": "file_path",
+    "removed_line": "``log_level = DEBUG`` in ``setup.cfg`` or use the ``--log-level=INFO`` flag when running the tests."
+  },
+  {
+    "repo_slug": "python-telegram-bot/python-telegram-bot",
+    "clone_rel": ".eval-cache/freshrecall/python-telegram-bot__python-telegram-bot",
+    "fix_sha": "67a97ae5a7e5225c988abb5d2242b13bfe2ddfbd",
+    "subject": "API 7.10 (#4461, #4460, #4463, #4464)",
+    "doc_path": "tests/README.rst",
+    "line": 75,
+    "token": "tests/test_official.py",
+    "tokens": [
+      "tests/test_official.py"
+    ],
+    "variants": [
+      "tests/test_official.py",
+      "tests/test_official.py.md",
+      "tests/test_official.py.mdx",
+      "tests/test_official.py.rst",
+      "tests/test_official.py.markdown",
+      "tests/test_official.py/index.md",
+      "tests/test_official.py/index.mdx",
+      "tests/tests/test_official.py",
+      "tests/tests/test_official.py.md",
+      "tests/tests/test_official.py.mdx",
+      "tests/tests/test_official.py.rst",
+      "tests/tests/test_official.py.markdown",
+      "tests/tests/test_official.py/index.md",
+      "tests/tests/test_official.py/index.mdx"
+    ],
+    "rem_sha": "1cf63c26c59c3db2c938bffe26898216283b60af",
+    "kind": "file_path",
+    "removed_line": "and then run ``pytest tests/test_official.py``. Note: You need py 3.10+ to run this test."
+  },
+  {
+    "repo_slug": "scrapy/scrapy",
+    "clone_rel": ".eval-cache/freshrecall/scrapy__scrapy",
+    "fix_sha": "1bc0473909e4e5a3d0b62710715b6383c5641765",
+    "subject": "Upgrade CI pins (#8469)",
+    "doc_path": "AGENTS.md",
+    "line": 80,
+    "token": "requirements.txt",
+    "tokens": [
+      "requirements.txt"
+    ],
+    "variants": [
+      "requirements.txt",
+      "requirements"
+    ],
+    "rem_sha": "f11d65f7d66cf2d8560c707c4bb2b76079d45e5f",
+    "kind": "link",
+    "removed_line": "requirements.txt` in `docs/`."
+  },
+  {
+    "repo_slug": "scrapy/scrapy",
+    "clone_rel": ".eval-cache/freshrecall/scrapy__scrapy",
+    "fix_sha": "03bdac8190344360ec95e16b3c7a7393eb0d50dd",
+    "subject": "Move old release notes into per-series pages (#8150)",
+    "doc_path": "docs/news.rst",
+    "line": 3539,
+    "token": "setup.py",
+    "tokens": [
+      "setup.py"
+    ],
+    "variants": [
+      "setup.py",
+      "setup.py.md",
+      "setup.py.mdx",
+      "setup.py.rst",
+      "setup.py.markdown",
+      "setup.py/index.md",
+      "setup.py/index.mdx",
+      "docs/setup.py",
+      "docs/setup.py.md",
+      "docs/setup.py.mdx",
+      "docs/setup.py.rst",
+      "docs/setup.py.markdown",
+      "docs/setup.py/index.md",
+      "docs/setup.py/index.mdx"
+    ],
+    "rem_sha": "8c23da943c5e892515f4fa2eb57229839802010a",
+    "kind": "file_path",
+    "removed_line": "-   Switched from ``setup.py`` to ``pyproject.toml``."
+  },
+  {
+    "repo_slug": "scrapy/scrapy",
+    "clone_rel": ".eval-cache/freshrecall/scrapy__scrapy",
+    "fix_sha": "03bdac8190344360ec95e16b3c7a7393eb0d50dd",
+    "subject": "Move old release notes into per-series pages (#8150)",
+    "doc_path": "docs/news.rst",
+    "line": 5024,
+    "token": "setup.py",
+    "tokens": [
+      "setup.py"
+    ],
+    "variants": [
+      "setup.py",
+      "setup.py.md",
+      "setup.py.mdx",
+      "setup.py.rst",
+      "setup.py.markdown",
+      "setup.py/index.md",
+      "setup.py/index.mdx",
+      "docs/setup.py",
+      "docs/setup.py.md",
+      "docs/setup.py.mdx",
+      "docs/setup.py.rst",
+      "docs/setup.py.markdown",
+      "docs/setup.py/index.md",
+      "docs/setup.py/index.mdx"
+    ],
+    "rem_sha": "8c23da943c5e892515f4fa2eb57229839802010a",
+    "kind": "file_path",
+    "removed_line": "-   Removed direct invocations of ``setup.py``."
+  },
+  {
+    "repo_slug": "scrapy/scrapy",
+    "clone_rel": ".eval-cache/freshrecall/scrapy__scrapy",
+    "fix_sha": "03bdac8190344360ec95e16b3c7a7393eb0d50dd",
+    "subject": "Move old release notes into per-series pages (#8150)",
+    "doc_path": "docs/news.rst",
+    "line": 8681,
+    "token": "setup.py",
+    "tokens": [
+      "setup.py"
+    ],
+    "variants": [
+      "setup.py",
+      "setup.py.md",
+      "setup.py.mdx",
+      "setup.py.rst",
+      "setup.py.markdown",
+      "setup.py/index.md",
+      "setup.py/index.mdx",
+      "docs/setup.py",
+      "docs/setup.py.md",
+      "docs/setup.py.mdx",
+      "docs/setup.py.rst",
+      "docs/setup.py.markdown",
+      "docs/setup.py/index.md",
+      "docs/setup.py/index.mdx"
+    ],
+    "rem_sha": "8c23da943c5e892515f4fa2eb57229839802010a",
+    "kind": "file_path",
+    "removed_line": "- Packaging fix: disallow unsupported Twisted versions in setup.py"
+  },
+  {
+    "repo_slug": "scrapy/scrapy",
+    "clone_rel": ".eval-cache/freshrecall/scrapy__scrapy",
+    "fix_sha": "03bdac8190344360ec95e16b3c7a7393eb0d50dd",
+    "subject": "Move old release notes into per-series pages (#8150)",
+    "doc_path": "docs/news.rst",
+    "line": 8822,
+    "token": "setup.py",
+    "tokens": [
+      "setup.py"
+    ],
+    "variants": [
+      "setup.py",
+      "setup.py.md",
+      "setup.py.mdx",
+      "setup.py.rst",
+      "setup.py.markdown",
+      "setup.py/index.md",
+      "setup.py/index.mdx",
+      "docs/setup.py",
+      "docs/setup.py.md",
+      "docs/setup.py.mdx",
+      "docs/setup.py.rst",
+      "docs/setup.py.markdown",
+      "docs/setup.py/index.md",
+      "docs/setup.py/index.mdx"
+    ],
+    "rem_sha": "8c23da943c5e892515f4fa2eb57229839802010a",
+    "kind": "file_path",
+    "removed_line": "- Packaging fix: disallow unsupported Twisted versions in setup.py"
+  },
+  {
+    "repo_slug": "scrapy/scrapy",
+    "clone_rel": ".eval-cache/freshrecall/scrapy__scrapy",
+    "fix_sha": "03bdac8190344360ec95e16b3c7a7393eb0d50dd",
+    "subject": "Move old release notes into per-series pages (#8150)",
+    "doc_path": "docs/news.rst",
+    "line": 9102,
+    "token": "setup.py",
+    "tokens": [
+      "setup.py"
+    ],
+    "variants": [
+      "setup.py",
+      "setup.py.md",
+      "setup.py.mdx",
+      "setup.py.rst",
+      "setup.py.markdown",
+      "setup.py/index.md",
+      "setup.py/index.mdx",
+      "docs/setup.py",
+      "docs/setup.py.md",
+      "docs/setup.py.mdx",
+      "docs/setup.py.rst",
+      "docs/setup.py.markdown",
+      "docs/setup.py/index.md",
+      "docs/setup.py/index.mdx"
+    ],
+    "rem_sha": "8c23da943c5e892515f4fa2eb57229839802010a",
+    "kind": "file_path",
+    "removed_line": "- Packaging fix: disallow unsupported Twisted versions in setup.py"
+  },
+  {
+    "repo_slug": "scrapy/scrapy",
+    "clone_rel": ".eval-cache/freshrecall/scrapy__scrapy",
+    "fix_sha": "03bdac8190344360ec95e16b3c7a7393eb0d50dd",
+    "subject": "Move old release notes into per-series pages (#8150)",
+    "doc_path": "docs/news.rst",
+    "line": 9634,
+    "token": "setup.py",
+    "tokens": [
+      "setup.py"
+    ],
+    "variants": [
+      "setup.py",
+      "setup.py.md",
+      "setup.py.mdx",
+      "setup.py.rst",
+      "setup.py.markdown",
+      "setup.py/index.md",
+      "setup.py/index.mdx",
+      "docs/setup.py",
+      "docs/setup.py.md",
+      "docs/setup.py.mdx",
+      "docs/setup.py.rst",
+      "docs/setup.py.markdown",
+      "docs/setup.py/index.md",
+      "docs/setup.py/index.mdx"
+    ],
+    "rem_sha": "8c23da943c5e892515f4fa2eb57229839802010a",
+    "kind": "file_path",
+    "removed_line": "- Modernize setup.py (:commit:`362e322`)"
+  },
+  {
+    "repo_slug": "scrapy/scrapy",
+    "clone_rel": ".eval-cache/freshrecall/scrapy__scrapy",
+    "fix_sha": "03bdac8190344360ec95e16b3c7a7393eb0d50dd",
+    "subject": "Move old release notes into per-series pages (#8150)",
+    "doc_path": "docs/news.rst",
+    "line": 9880,
+    "token": "setup.py",
+    "tokens": [
+      "setup.py"
+    ],
+    "variants": [
+      "setup.py",
+      "setup.py.md",
+      "setup.py.mdx",
+      "setup.py.rst",
+      "setup.py.markdown",
+      "setup.py/index.md",
+      "setup.py/index.mdx",
+      "docs/setup.py",
+      "docs/setup.py.md",
+      "docs/setup.py.mdx",
+      "docs/setup.py.rst",
+      "docs/setup.py.markdown",
+      "docs/setup.py/index.md",
+      "docs/setup.py/index.mdx"
+    ],
+    "rem_sha": "8c23da943c5e892515f4fa2eb57229839802010a",
+    "kind": "file_path",
+    "removed_line": "- Fix invalid variable name in setup.py (:gh:`429`)"
+  },
+  {
+    "repo_slug": "tox-dev/filelock",
+    "clone_rel": ".eval-cache/freshrecall/tox-dev__filelock",
+    "fix_sha": "87ccd0fb118dff19ca5b84e05c5ae909075f675e",
+    "subject": "\ud83d\udc77 ci(release): move releases onto shared workflows (#867)",
+    "doc_path": "docs/changelog.rst",
+    "line": 701,
+    "token": "SECURITY.md",
+    "tokens": [
+      "SECURITY.md"
+    ],
+    "variants": [
+      "SECURITY.md",
+      "SECURITY",
+      "docs/SECURITY.md",
+      "docs/SECURITY"
+    ],
+    "rem_sha": "af265f9d068d4a0489953e39664aeaa684e44993",
+    "kind": "link",
+    "removed_line": "- Move SECURITY.md to .github/SECURITY.md"
+  },
+  {
+    "repo_slug": "tox-dev/filelock",
+    "clone_rel": ".eval-cache/freshrecall/tox-dev__filelock",
+    "fix_sha": "87ccd0fb118dff19ca5b84e05c5ae909075f675e",
+    "subject": "\ud83d\udc77 ci(release): move releases onto shared workflows (#867)",
+    "doc_path": "docs/changelog.rst",
+    "line": 915,
+    "token": "tox.ini",
+    "tokens": [
+      "tox.ini"
+    ],
+    "variants": [
+      "tox.ini",
+      "tox.ini.md",
+      "tox.ini.mdx",
+      "tox.ini.rst",
+      "tox.ini.markdown",
+      "tox.ini/index.md",
+      "tox.ini/index.mdx",
+      "docs/tox.ini",
+      "docs/tox.ini.md",
+      "docs/tox.ini.mdx",
+      "docs/tox.ini.rst",
+      "docs/tox.ini.markdown",
+      "docs/tox.ini/index.md",
+      "docs/tox.ini/index.mdx"
+    ],
+    "rem_sha": "0c54837e318ebe8a692b529722430cb38134bf7c",
+    "kind": "file_path",
+    "removed_line": "- Add ``tox.ini`` to sdist :pr:`265`."
+  },
+  {
+    "repo_slug": "tox-dev/filelock",
+    "clone_rel": ".eval-cache/freshrecall/tox-dev__filelock",
+    "fix_sha": "87ccd0fb118dff19ca5b84e05c5ae909075f675e",
+    "subject": "\ud83d\udc77 ci(release): move releases onto shared workflows (#867)",
+    "doc_path": "docs/changelog.rst",
+    "line": 1126,
+    "token": "test.py",
+    "tokens": [
+      "test.py"
+    ],
+    "variants": [
+      "test.py",
+      "test.py.md",
+      "test.py.mdx",
+      "test.py.rst",
+      "test.py.markdown",
+      "test.py/index.md",
+      "test.py/index.mdx",
+      "docs/test.py",
+      "docs/test.py.md",
+      "docs/test.py.mdx",
+      "docs/test.py.rst",
+      "docs/test.py.markdown",
+      "docs/test.py/index.md",
+      "docs/test.py/index.mdx"
+    ],
+    "rem_sha": "06b078a43e9cc9f13f75f3f04c863da8d125e547",
+    "kind": "file_path",
+    "removed_line": "- *added* test.py module to MANIFEST and made tests available in the setup commands :issue:`48`"
+  },
+  {
+    "repo_slug": "tox-dev/filelock",
+    "clone_rel": ".eval-cache/freshrecall/tox-dev__filelock",
+    "fix_sha": "87ccd0fb118dff19ca5b84e05c5ae909075f675e",
+    "subject": "\ud83d\udc77 ci(release): move releases onto shared workflows (#867)",
+    "doc_path": "docs/changelog.rst",
+    "line": 1325,
+    "token": "setup.py",
+    "tokens": [
+      "setup.py"
+    ],
+    "variants": [
+      "setup.py",
+      "setup.py.md",
+      "setup.py.mdx",
+      "setup.py.rst",
+      "setup.py.markdown",
+      "setup.py/index.md",
+      "setup.py/index.mdx",
+      "docs/setup.py",
+      "docs/setup.py.md",
+      "docs/setup.py.mdx",
+      "docs/setup.py.rst",
+      "docs/setup.py.markdown",
+      "docs/setup.py/index.md",
+      "docs/setup.py/index.mdx"
+    ],
+    "rem_sha": "1cf8fcae4e688c60a078b1ec9286637141fb35bf",
+    "kind": "file_path",
+    "removed_line": "- *added* os independent file lock ; *changed* setup.py for pypi"
+  },
+  {
+    "repo_slug": "tox-dev/platformdirs",
+    "clone_rel": ".eval-cache/freshrecall/tox-dev__platformdirs",
+    "fix_sha": "30767225f50938ff9f292ecb99f3a259cce5b255",
+    "subject": "\ud83d\udcdd docs(changelog): rebuild against release history (#510)",
+    "doc_path": "docs/changelog.rst",
+    "line": 45,
+    "token": "SECURITY.md",
+    "tokens": [
+      "SECURITY.md"
+    ],
+    "variants": [
+      "SECURITY.md",
+      "SECURITY",
+      "docs/SECURITY.md",
+      "docs/SECURITY"
+    ],
+    "rem_sha": "da59cc6a5725e9b63bba38c70e9119b73a0cd300",
+    "kind": "link",
+    "removed_line": "- Move SECURITY.md to .github/SECURITY.md"
+  },
+  {
+    "repo_slug": "tox-dev/platformdirs",
+    "clone_rel": ".eval-cache/freshrecall/tox-dev__platformdirs",
+    "fix_sha": "30767225f50938ff9f292ecb99f3a259cce5b255",
+    "subject": "\ud83d\udcdd docs(changelog): rebuild against release history (#510)",
+    "doc_path": "docs/changelog.rst",
+    "line": 291,
+    "token": "tox.ini",
+    "tokens": [
+      "tox.ini"
+    ],
+    "variants": [
+      "tox.ini",
+      "tox.ini.md",
+      "tox.ini.mdx",
+      "tox.ini.rst",
+      "tox.ini.markdown",
+      "tox.ini/index.md",
+      "tox.ini/index.mdx",
+      "docs/tox.ini",
+      "docs/tox.ini.md",
+      "docs/tox.ini.mdx",
+      "docs/tox.ini.rst",
+      "docs/tox.ini.markdown",
+      "docs/tox.ini/index.md",
+      "docs/tox.ini/index.mdx"
+    ],
+    "rem_sha": "e3d1815dd70ffe74361a238ded9a458b4f21e98e",
+    "kind": "file_path",
+    "removed_line": "- Add ``tox.ini`` to sdist"
+  },
+  {
+    "repo_slug": "urfave/cli",
+    "clone_rel": ".eval-cache/freshrecall/urfave__cli",
+    "fix_sha": "3936abae904ed2e08b99e076d2cc0f64761ad021",
+    "subject": "Run make v3approve",
+    "doc_path": "testdata/godoc-v3.x.txt",
+    "line": 776,
+    "token": "testdata/godoc-v2.x.txt",
+    "tokens": [
+      "testdata/godoc-v2.x.txt"
+    ],
+    "variants": [
+      "testdata/godoc-v2.x.txt",
+      "testdata/godoc-v2.x",
+      "testdata/testdata/godoc-v2.x.txt",
+      "testdata/testdata/godoc-v2.x"
+    ],
+    "rem_sha": "cbad25163745719fbdececefa0fe79d92c38a4fe",
+    "kind": "link",
+    "removed_line": ">>>>>>> First cut at using generics for base flag types:testdata/godoc-v2.x.txt"
+  },
+  {
+    "repo_slug": "urfave/cli",
+    "clone_rel": ".eval-cache/freshrecall/urfave__cli",
+    "fix_sha": "3936abae904ed2e08b99e076d2cc0f64761ad021",
+    "subject": "Run make v3approve",
+    "doc_path": "testdata/godoc-v3.x.txt",
+    "line": 2525,
+    "token": "testdata/godoc-v2.x.txt",
+    "tokens": [
+      "testdata/godoc-v2.x.txt"
+    ],
+    "variants": [
+      "testdata/godoc-v2.x.txt",
+      "testdata/godoc-v2.x",
+      "testdata/testdata/godoc-v2.x.txt",
+      "testdata/testdata/godoc-v2.x"
+    ],
+    "rem_sha": "cbad25163745719fbdececefa0fe79d92c38a4fe",
+    "kind": "link",
+    "removed_line": ">>>>>>> First cut at using generics for base flag types:testdata/godoc-v2.x.txt"
+  },
+  {
+    "repo_slug": "urfave/cli",
+    "clone_rel": ".eval-cache/freshrecall/urfave__cli",
+    "fix_sha": "7ca7126677f5280f461325ca8164e58b6295e212",
+    "subject": "Update readme build info",
+    "doc_path": "README.md",
+    "line": 68,
+    "token": "./.travis.yml",
+    "tokens": [
+      "./.travis.yml"
+    ],
+    "variants": [
+      ".travis.yml",
+      ".travis.yml.md",
+      ".travis.yml.mdx",
+      ".travis.yml.rst",
+      ".travis.yml.markdown",
+      ".travis.yml/index.md",
+      ".travis.yml/index.mdx"
+    ],
+    "rem_sha": "74e0ced1758541a6c3bf09f8766a352e2dc204ba",
+    "kind": "file_path",
+    "removed_line": "[`./.travis.yml`](./.travis.yml) and [`./appveyor.yml`](./appveyor.yml)."
+  }
+]

@@ -1,0 +1,455 @@
+{
+  "excluded_candidates": [
+    {
+      "source": "eval/postgate_tt_full_cases.json",
+      "index": 5,
+      "repo_slug": "urllib3/urllib3",
+      "fix_sha": "6446fef0cf432ca035169602a1447a0d8ef53e80",
+      "doc_path": "CHANGES.rst",
+      "line": 4,
+      "token": "setup.py",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_full_cases.json",
+      "index": 9,
+      "repo_slug": "tiangolo/sqlmodel",
+      "fix_sha": "1fb8a7a2e54bcf9a13318e66027a8012725f5b64",
+      "doc_path": "docs/virtual-environments.md",
+      "line": 303,
+      "token": "requirements.txt",
+      "reason": "generic_user_project_filename"
+    },
+    {
+      "source": "eval/postgate_tt_full_cases.json",
+      "index": 10,
+      "repo_slug": "tiangolo/sqlmodel",
+      "fix_sha": "1fb8a7a2e54bcf9a13318e66027a8012725f5b64",
+      "doc_path": "docs/virtual-environments.md",
+      "line": 336,
+      "token": "requirements.txt",
+      "reason": "generic_user_project_filename"
+    },
+    {
+      "source": "eval/postgate_tt_full_cases.json",
+      "index": 11,
+      "repo_slug": "tiangolo/sqlmodel",
+      "fix_sha": "1fb8a7a2e54bcf9a13318e66027a8012725f5b64",
+      "doc_path": "docs/virtual-environments.md",
+      "line": 338,
+      "token": "requirements.txt",
+      "reason": "generic_user_project_filename"
+    },
+    {
+      "source": "eval/postgate_tt_full_cases.json",
+      "index": 12,
+      "repo_slug": "tiangolo/sqlmodel",
+      "fix_sha": "1fb8a7a2e54bcf9a13318e66027a8012725f5b64",
+      "doc_path": "docs/virtual-environments.md",
+      "line": 345,
+      "token": "requirements.txt",
+      "reason": "generic_user_project_filename"
+    },
+    {
+      "source": "eval/postgate_tt_full_cases.json",
+      "index": 13,
+      "repo_slug": "tiangolo/sqlmodel",
+      "fix_sha": "1fb8a7a2e54bcf9a13318e66027a8012725f5b64",
+      "doc_path": "docs/virtual-environments.md",
+      "line": 360,
+      "token": "requirements.txt",
+      "reason": "generic_user_project_filename"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_c.json",
+      "index": 1,
+      "repo_slug": "mkdocs/mkdocs",
+      "fix_sha": "dfb50c9160fe53d6ed1a5839fad2d555ecf25003",
+      "doc_path": "docs/user-guide/deploying-your-docs.md",
+      "line": 86,
+      "token": "mkdocs.yaml",
+      "reason": "generic_user_config_filename"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_c.json",
+      "index": 2,
+      "repo_slug": "sphinx-doc/sphinx",
+      "fix_sha": "9f4c2a9a277a5b4c1b9f0fd0385aeba26c068824",
+      "doc_path": "CHANGES.rst",
+      "line": 1008,
+      "token": "setup.py",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_c.json",
+      "index": 3,
+      "repo_slug": "sphinx-doc/sphinx",
+      "fix_sha": "c835a3c9d3957cbe516975739c801fc071f7c4d8",
+      "doc_path": "CHANGES.rst",
+      "line": 1584,
+      "token": "setup.py",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_c.json",
+      "index": 4,
+      "repo_slug": "sphinx-doc/sphinx",
+      "fix_sha": "2811d45c917fbbb5cc0d405a1ebe65a3dbe5e12a",
+      "doc_path": "CHANGES.rst",
+      "line": 6009,
+      "token": "setup.py",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_c.json",
+      "index": 5,
+      "repo_slug": "sphinx-doc/sphinx",
+      "fix_sha": "2811d45c917fbbb5cc0d405a1ebe65a3dbe5e12a",
+      "doc_path": "CHANGES.rst",
+      "line": 6011,
+      "token": "setup.py",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_c.json",
+      "index": 6,
+      "repo_slug": "sphinx-doc/sphinx",
+      "fix_sha": "0ccf15fae67b9d3486de9baa81b2a25be4f25b2b",
+      "doc_path": "CHANGES.rst",
+      "line": 6185,
+      "token": "sphinx-build.py",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_c.json",
+      "index": 7,
+      "repo_slug": "pydantic/pydantic",
+      "fix_sha": "0359a21197b950562f8f43e998d79042ab64abdb",
+      "doc_path": "docs/integrations/mypy.md",
+      "line": 121,
+      "token": "setup.cfg",
+      "reason": "generic_config_format_example"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 1,
+      "repo_slug": "axios/axios",
+      "fix_sha": "f3d3e243a08deb5aa1f9c1e8d66ad6db537a8be9",
+      "doc_path": "PRE_RELEASE_CHANGELOG.md",
+      "line": 55,
+      "token": "dist/axios.js",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 2,
+      "repo_slug": "axios/axios",
+      "fix_sha": "f3d3e243a08deb5aa1f9c1e8d66ad6db537a8be9",
+      "doc_path": "PRE_RELEASE_CHANGELOG.md",
+      "line": 55,
+      "token": "dist/axios.min.js",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 5,
+      "repo_slug": "axios/axios",
+      "fix_sha": "e90ced495776d0bd0b334830c44b2b49ac87580e",
+      "doc_path": "CHANGELOG.md",
+      "line": 771,
+      "token": "axios.d.ts",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 11,
+      "repo_slug": "encode/uvicorn",
+      "fix_sha": "0d26d93e3d1b64ce01797680b0163a9c7904173b",
+      "doc_path": "README.md",
+      "line": 35,
+      "token": "app.py",
+      "reason": "generic_user_filename"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 12,
+      "repo_slug": "encode/uvicorn",
+      "fix_sha": "0d26d93e3d1b64ce01797680b0163a9c7904173b",
+      "doc_path": "docs/index.md",
+      "line": 37,
+      "token": "app.py",
+      "reason": "generic_user_filename"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 27,
+      "repo_slug": "scrapy/scrapy",
+      "fix_sha": "1bc0473909e4e5a3d0b62710715b6383c5641765",
+      "doc_path": "AGENTS.md",
+      "line": 80,
+      "token": "requirements.txt",
+      "reason": "coincidental_basename_match"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 28,
+      "repo_slug": "scrapy/scrapy",
+      "fix_sha": "03bdac8190344360ec95e16b3c7a7393eb0d50dd",
+      "doc_path": "docs/news.rst",
+      "line": 3539,
+      "token": "setup.py",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 29,
+      "repo_slug": "scrapy/scrapy",
+      "fix_sha": "03bdac8190344360ec95e16b3c7a7393eb0d50dd",
+      "doc_path": "docs/news.rst",
+      "line": 5024,
+      "token": "setup.py",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 30,
+      "repo_slug": "scrapy/scrapy",
+      "fix_sha": "03bdac8190344360ec95e16b3c7a7393eb0d50dd",
+      "doc_path": "docs/news.rst",
+      "line": 8681,
+      "token": "setup.py",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 31,
+      "repo_slug": "scrapy/scrapy",
+      "fix_sha": "03bdac8190344360ec95e16b3c7a7393eb0d50dd",
+      "doc_path": "docs/news.rst",
+      "line": 8822,
+      "token": "setup.py",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 32,
+      "repo_slug": "scrapy/scrapy",
+      "fix_sha": "03bdac8190344360ec95e16b3c7a7393eb0d50dd",
+      "doc_path": "docs/news.rst",
+      "line": 9102,
+      "token": "setup.py",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 33,
+      "repo_slug": "scrapy/scrapy",
+      "fix_sha": "03bdac8190344360ec95e16b3c7a7393eb0d50dd",
+      "doc_path": "docs/news.rst",
+      "line": 9634,
+      "token": "setup.py",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 34,
+      "repo_slug": "scrapy/scrapy",
+      "fix_sha": "03bdac8190344360ec95e16b3c7a7393eb0d50dd",
+      "doc_path": "docs/news.rst",
+      "line": 9880,
+      "token": "setup.py",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 35,
+      "repo_slug": "tox-dev/filelock",
+      "fix_sha": "87ccd0fb118dff19ca5b84e05c5ae909075f675e",
+      "doc_path": "docs/changelog.rst",
+      "line": 701,
+      "token": "SECURITY.md",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 36,
+      "repo_slug": "tox-dev/filelock",
+      "fix_sha": "87ccd0fb118dff19ca5b84e05c5ae909075f675e",
+      "doc_path": "docs/changelog.rst",
+      "line": 915,
+      "token": "tox.ini",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 37,
+      "repo_slug": "tox-dev/filelock",
+      "fix_sha": "87ccd0fb118dff19ca5b84e05c5ae909075f675e",
+      "doc_path": "docs/changelog.rst",
+      "line": 1126,
+      "token": "test.py",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 38,
+      "repo_slug": "tox-dev/filelock",
+      "fix_sha": "87ccd0fb118dff19ca5b84e05c5ae909075f675e",
+      "doc_path": "docs/changelog.rst",
+      "line": 1325,
+      "token": "setup.py",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 39,
+      "repo_slug": "tox-dev/platformdirs",
+      "fix_sha": "30767225f50938ff9f292ecb99f3a259cce5b255",
+      "doc_path": "docs/changelog.rst",
+      "line": 45,
+      "token": "SECURITY.md",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 40,
+      "repo_slug": "tox-dev/platformdirs",
+      "fix_sha": "30767225f50938ff9f292ecb99f3a259cce5b255",
+      "doc_path": "docs/changelog.rst",
+      "line": 291,
+      "token": "tox.ini",
+      "reason": "historical_changelog_or_release_notes"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 41,
+      "repo_slug": "urfave/cli",
+      "fix_sha": "3936abae904ed2e08b99e076d2cc0f64761ad021",
+      "doc_path": "testdata/godoc-v3.x.txt",
+      "line": 776,
+      "token": "testdata/godoc-v2.x.txt",
+      "reason": "generated_test_fixture_not_docs"
+    },
+    {
+      "source": "eval/postgate_tt_fresh_cases_d.json",
+      "index": 42,
+      "repo_slug": "urfave/cli",
+      "fix_sha": "3936abae904ed2e08b99e076d2cc0f64761ad021",
+      "doc_path": "testdata/godoc-v3.x.txt",
+      "line": 2525,
+      "token": "testdata/godoc-v2.x.txt",
+      "reason": "generated_test_fixture_not_docs"
+    }
+  ],
+  "external_url_candidates_skipped": {
+    "eval/postgate_tt_full_excluded.json": 1,
+    "eval/postgate_tt_fresh_cases_c_excluded.json": 3,
+    "eval/postgate_tt_fresh_cases_d_excluded.json": 428
+  },
+  "external_url_sample": [
+    {
+      "repo_slug": "psf/requests",
+      "clone_rel": ".eval-cache/freshrecall/psf__requests",
+      "fix_sha": "92b88fcffb312630dd3e8b94b44be8a746fd585b",
+      "doc_path": "README.md",
+      "line": 23,
+      "token": "https://github.com/psf/requests/blob/master/ext/flourish.png",
+      "reason": "external_url",
+      "rem_sha": "a025522d086cd85e364ffb18ab7ca636a60a14fd",
+      "source_file": "eval/postgate_tt_full_excluded.json"
+    },
+    {
+      "repo_slug": "python-attrs/attrs",
+      "clone_rel": ".eval-cache/freshrecall/python-attrs__attrs",
+      "fix_sha": "e4c9f2796c70cc25a74198cdbd7c9a6f9e1c548f",
+      "doc_path": ".github/CONTRIBUTING.md",
+      "line": 208,
+      "token": "https://github.com/python-attrs/attrs/blob/main/docs/examples.rst",
+      "reason": "external_url",
+      "rem_sha": "1bb28648248e1bed63c1c6b077e7fe4b8260efc8",
+      "source_file": "eval/postgate_tt_fresh_cases_c_excluded.json"
+    },
+    {
+      "repo_slug": "python-trio/trio",
+      "clone_rel": ".eval-cache/freshrecall/python-trio__trio",
+      "fix_sha": "64035c288bb1c6f6f80bee61369030dcf8a0a08a",
+      "doc_path": "docs/source/reference-io.rst",
+      "line": 559,
+      "token": "https://github.com/python-trio/trio/blob/v0.27.0/notes-to-self/file-read-latency.py",
+      "reason": "external_url",
+      "rem_sha": "97200580306772a484b4206f385c54504307b0f8",
+      "source_file": "eval/postgate_tt_fresh_cases_c_excluded.json"
+    },
+    {
+      "repo_slug": "expressjs/express",
+      "clone_rel": ".eval-cache/freshrecall/expressjs__express",
+      "fix_sha": "b52ff7ca60103673367b2e04c3b48cfd09751388",
+      "doc_path": "Readme.md",
+      "line": 272,
+      "token": "https://github.com/expressjs/express/blob/master/Code-Of-Conduct.md",
+      "reason": "external_url",
+      "rem_sha": "52872b84caf8426492108f59c1c229ac991396da",
+      "source_file": "eval/postgate_tt_fresh_cases_c_excluded.json"
+    },
+    {
+      "repo_slug": "axios/axios",
+      "clone_rel": ".eval-cache/freshrecall/axios__axios",
+      "fix_sha": "dfa30a76dcaedaeec7f7e53153d46ee9a14987da",
+      "doc_path": "docs/es/pages/advanced/interceptors.md",
+      "line": 186,
+      "token": "https://github.com/axios/axios/blob/v1.x/test/specs/interceptors.spec.js",
+      "reason": "external_url",
+      "rem_sha": "a7f41f5bb574826ae411e28ba495776442e57614",
+      "source_file": "eval/postgate_tt_fresh_cases_d_excluded.json"
+    },
+    {
+      "repo_slug": "axios/axios",
+      "clone_rel": ".eval-cache/freshrecall/axios__axios",
+      "fix_sha": "dfa30a76dcaedaeec7f7e53153d46ee9a14987da",
+      "doc_path": "docs/fr/pages/advanced/interceptors.md",
+      "line": 186,
+      "token": "https://github.com/axios/axios/blob/v1.x/test/specs/interceptors.spec.js",
+      "reason": "external_url",
+      "rem_sha": "a7f41f5bb574826ae411e28ba495776442e57614",
+      "source_file": "eval/postgate_tt_fresh_cases_d_excluded.json"
+    },
+    {
+      "repo_slug": "axios/axios",
+      "clone_rel": ".eval-cache/freshrecall/axios__axios",
+      "fix_sha": "dfa30a76dcaedaeec7f7e53153d46ee9a14987da",
+      "doc_path": "docs/pages/advanced/interceptors.md",
+      "line": 188,
+      "token": "https://github.com/axios/axios/blob/v1.x/test/specs/interceptors.spec.js",
+      "reason": "external_url",
+      "rem_sha": "a7f41f5bb574826ae411e28ba495776442e57614",
+      "source_file": "eval/postgate_tt_fresh_cases_d_excluded.json"
+    },
+    {
+      "repo_slug": "axios/axios",
+      "clone_rel": ".eval-cache/freshrecall/axios__axios",
+      "fix_sha": "dfa30a76dcaedaeec7f7e53153d46ee9a14987da",
+      "doc_path": "docs/zh/pages/advanced/interceptors.md",
+      "line": 186,
+      "token": "https://github.com/axios/axios/blob/v1.x/test/specs/interceptors.spec.js",
+      "reason": "external_url",
+      "rem_sha": "a7f41f5bb574826ae411e28ba495776442e57614",
+      "source_file": "eval/postgate_tt_fresh_cases_d_excluded.json"
+    },
+    {
+      "repo_slug": "axios/axios",
+      "clone_rel": ".eval-cache/freshrecall/axios__axios",
+      "fix_sha": "6d367b9e2c9be19ab4c4afce7981ff47c4b33eca",
+      "doc_path": "README.md",
+      "line": 1300,
+      "token": "https://github.com/axios/axios/blob/v1.x/UPGRADE_GUIDE.md",
+      "reason": "external_url",
+      "rem_sha": "bbee032b792d459830465f57f05be80013c5fa2a",
+      "source_file": "eval/postgate_tt_fresh_cases_d_excluded.json"
+    }
+  ],
+  "original_tuned_external_url_cases": [
+    "TT04",
+    "TT10",
+    "TT15"
+  ]
+}
