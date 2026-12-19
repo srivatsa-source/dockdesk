@@ -1,6 +1,8 @@
 {
   "source": "eval/human_review_fp_sample.csv",
-  "labeler": "independent human-in-the-loop check (Claude as second labeler)",
+  "second_labeler": "Claude (AI)",
+  "no_human_labeled_these_rows": true,
+  "labeler": "Claude (AI), second labeler; no human labeled these rows",
   "sample_rows": 30,
   "tp": 0,
   "fp": 29,
